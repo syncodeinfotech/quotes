@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "quote_ha_001",
+    "text": "Tafiyar mil dubu tana farawa ne da taku ɗaya na ƙarfin hali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_002",
+    "text": "Kada ka jira gobe don fara abin da zuciyarka ta san zai gina yau ɗinka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_003",
+    "text": "Ko da hanyar ta yi duhu, ƙaramar fitilar ƙwazo ta isa ta nuna maka mataki na gaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_004",
+    "text": "Aikin da aka fara da himma ya riga ya ci rabin wahalar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_005",
+    "text": "Wanda ya ci gaba da motsawa a hankali yakan wuce wanda ya tsaya yana shakka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_006",
+    "text": "Babban makamin nasara shi ne tashi duk sa'ad da gajiya ta buƙaci ka kwanta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ha_007",
+    "text": "Hasken rana ba ya jiran mai barci ya tashi kafin ya haskaka duniya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_008",
+    "text": "Idan ka ƙi miƙa wuya ga kasala, babu wani tsauni da zai hana ka ganin ƙololuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_009",
+    "text": "Kowane babban gini yana tsaye ne a kan tubali ƙanana da aka jera da naci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_010",
+    "text": "Farkon aiki yakan yi nauyi, amma ƙarshensa yakan zama mai daɗi ga wanda ya jure.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_011",
+    "text": "Tsohuwar hanya ba za ta taɓa kai ka sabuwar ƙasa ba; ka koya sabon taku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_012",
+    "text": "Ƙarfin jiki yana da iyaka, amma ƙarfin niyya yana buɗe ƙofofin da ake zatonsu a rufe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_013",
+    "text": "Nasara ba ta zuwa ga masu tsammani kaɗai, sai ga waɗanda suka cika rumbunsu da zufa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_014",
+    "text": "Wanda ya shaƙi ƙurar fage da safe shi ne zai huta a inuwar bishiya da yamma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_015",
+    "text": "Ba yawan hawa bishiya ne nasara ba, sai tsayawa daram da girbin ƴaƴanta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_016",
+    "text": "Inda hankali da aiki suka haɗu, ko dutse ma sai ya ba da ruwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_017",
+    "text": "Kyakkyawan suna da aka gina a hankali ya fi zinariya tsada a kasuwar duniya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_018",
+    "text": "Nasara tana son mai shirin karɓar ta tun kafin ta ƙwanƙwasa ƙofar gidansa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_019",
+    "text": "Duk wanda yake tsoron ɓata hannunsa da taɓo ba zai taɓa gina kyakkyawar tukunya ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_020",
+    "text": "Wani lokaci nasara tana ɓoye ne a bayan ƙoƙarin da ka so ka daina jiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_021",
+    "text": "Raba nasara da abokan tafiyarka yana ƙara mata ɗanɗano da albarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ha_022",
+    "text": "Masu hankali ba sa auna girman nasararsu da ihun jama'a, sai da natsuwar zuciyarsu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_023",
+    "text": "Gaskiyar nasara ita ce ka iya kallon kanka a madubi ba tare da jin kunyar yadda ka kai inda kake ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_024",
+    "text": "Kowane ɗan ƙaramin gyara da ka yi yau yana taruwa ya zama babbar nasara gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_025",
+    "text": "Rayuwa kamar kogi ce; wani wuri mai faɗi da natsuwa, wani wuri mai duwatsu da igiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_026",
+    "text": "Zaman duniya ba zai cika ba sai da ɗanɗanon dariya da kuma darasin hawaye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_027",
+    "text": "Abin da ya fi muhimmanci a rayuwa ba tsawon shekaru ba ne, sai zurfin ma'anar da kowace rana ta ɗauka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_028",
+    "text": "Rana tana faɗuwa don ta koya mana cewa kyakkyawan ƙarshe ma yana buƙatar hutu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_029",
+    "text": "Mai gina rayuwarsa a kan hassada zai manta da shuka filinsa na kansa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_030",
+    "text": "Kowace safiya sabuwar takarda ce; abin da ka rubuta a kanta shi zai zama tarihin gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_031",
+    "text": "A kan gane darajar lafiya ne a lokacin ciwo, darajar ruwa kuma a tsakiyar rani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_032",
+    "text": "Rayuwa mai sauƙi tare da kwanciyar hankali ta fi dukiya mai cike da hayaniya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_033",
+    "text": "Mutum yana tafiya da ƙafafunsa, amma rayuwa tana tafiya ne da zaɓukan zuciyarsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_034",
+    "text": "Babu wanda ya taɓa fita daga duniya da abin da ya tara; sai abin da ya bayar ya ci gaba da rayuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_035",
+    "text": "Kamar yadda zuma ba ta rasa ƙudan ta ba, haka rayuwa ba ta rasa gwajinta ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_036",
+    "text": "Jin daɗin rayuwa yana cikin iya godiya ga abin da yake hannu yayin da ake neman gaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_037",
+    "text": "Ƙauna ta gaskiya ba magana ce ta leɓe ba; aiki ne da ke bayyana a lokacin buƙata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_038",
+    "text": "Zuciyar da ke ɗauke da ƙauna tana jin ƙamshin fure ko a tsakiyar ƙaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ha_039",
+    "text": "Ƙauna mai tsabta tana ɗaukar nauyin juna ba tare da lissafin wanda ya fi ɗauka ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_040",
+    "text": "Kamar yadda ruwa ke sanyaya ƙasa mai zafi, haka kyakkyawar magana ke sanyaya zuciyar masoyi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_041",
+    "text": "Ba kyawun fuska ke riƙe ƙauna ba, sai kyawun hali da tausayin juna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_042",
+    "text": "Masoyi na gaskiya yana riƙe hannunka ko lokacin da iskar matsala ta fara kaɗawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ha_043",
+    "text": "Ƙauna ba ta ginuwa a kan tsoro; tana ginuwa ne a kan yarda da girmamawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_044",
+    "text": "Inda akwai ƙauna mai zurfi, ko gidan da babu kayan alatu yakan cika da haske.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ha_045",
+    "text": "Ka koya wa zuciyarka ta yi ƙauna da taushi, domin abu mai tsauri yakan karye da wuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_046",
+    "text": "Ƙauna ta gaskiya ba ta neman sauya mutum zuwa wani daban; tana taimaka masa ya bunƙasa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_047",
+    "text": "Kamar itacen da jijiyarsa ke zurfi, ƙaunar da aka dasa a gaskiya ba ta girgiza da iska.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_048",
+    "text": "Ko kalmar alheri ɗaya mai ɗumi tana iya cika zuciyar da ta daɗe tana jin sanyi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_049",
+    "text": "Aboki na gaskiya madubi ne; yana nuna maka kuskurenka a asirce kuma ya yaba maka a fili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_050",
+    "text": "Abota ba ta yawan ganin juna ba ce, sai kasancewa tare a zuciya koda nisa ya raba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_051",
+    "text": "Rana ɗaya da aboki mai gaskiya ta fi shekara da mutum goma masu yaudara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_052",
+    "text": "A kan gane abokin arziki ne ba a ranar biki ba, sai a ranar da wani ibtila'i ya faɗa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_053",
+    "text": "Zaɓi abokan da za su ɗaga tunaninka sama, domin tsuntsu yana tashi ne tare da irinsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_054",
+    "text": "Abota mai ƙarfi tana iya ɗaukar saɓani ba tare da ƙiyayya ta shiga tsakani ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_055",
+    "text": "Idan abokinka ya tuntuɓe, kada ka yi masa dariya; miƙa masa hannu ya tashi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_056",
+    "text": "Sirrin zuciya yana samun mafaka ne a kunnen abokin da ya san darajar shiru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_057",
+    "text": "Abokan kirki kamar taurari suke; ko da ba kullum kake ganinsu ba, ka san suna nan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_058",
+    "text": "Dariyar da aka raba da aboki mai gaskiya tana maganin gajiya fiye da dogon barci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_059",
+    "text": "Wanda ke yaɗa laifinka a baya ba aboki ba ne, ko da kuwa kullum yana yi maka murmushi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_060",
+    "text": "Kamar gishiri a cikin miya, aminci yana ba wa abota ɗanɗano mai ɗorewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_061",
+    "text": "Farin ciki ba gidan da ake ƙaura zuwa gare shi ba ne; zama ne na zuciya mai godiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_062",
+    "text": "Wanda ya san yadda zai yi dariya da ƙaramin abin da yake da shi ya fi sarki wadata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_063",
+    "text": "Idan ka sanya murmushi a fuskar wani yau, za ka ji annashuwa ta cika taka zuciyar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_064",
+    "text": "Babu wani kaya da ya fi nauyi kamar fushin da aka ƙi yarwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_065",
+    "text": "Farin ciki yana zama a gidan da aka gina da gamsuwa, ba a kan rige-rigen gasa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_066",
+    "text": "Kada ka jefa mabuɗin farin cikinka a aljihun wani; riƙe shi da kanka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_067",
+    "text": "Sauƙin rai da iskar safiya mai sanyi sun fi tarin kayan ƙyale-ƙyale daɗi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_068",
+    "text": "Zuciyar da ta yafe kuskuren jiya tana buɗe ƙofa ga farin cikin yau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_069",
+    "text": "Neman farin ciki a cikin kyautatawa wasu yana dawo maka da ninki biyu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_070",
+    "text": "Kowace rana tana da ɗan haskenta; kawai sai ka buɗe idonka ka gani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_071",
+    "text": "Ba duka abin da yake kyalkyali ke kawo farin ciki ba; wani lokaci natsuwa ce babbar ni'ima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_072",
+    "text": "Yawan kwatanta rayuwarka da ta wani yana sace maka farin cikin abin da ka mallaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_073",
+    "text": "Hawaye ba alamar rauni ba ne; ruwa ne da ke wanke raunin zuciya a hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_074",
+    "text": "Ko dare ya yi duhu har ya ƙi ƙarewa, alfijir yana da alƙawarin dawowa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_075",
+    "text": "Wasu ciwuka ba su buƙatar shawara da gaggawa; suna buƙatar aboki mai sauraro cikin shiru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ha_076",
+    "text": "Baƙin ciki yana zuwa kamar baƙo; idan ka girmama shi da haƙuri, wata rana zai yi bankwana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_077",
+    "text": "Itacen da iska ta girgiza da ƙarfi shi ne yake koya wa jijiyarsa zurfafawa cikin ƙasa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_078",
+    "text": "Babu damuwa da za ta dawwama har abada; kamar gizagizai, sukan wuce su bar sararin sama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_079",
+    "text": "Wanda ya taɓa sanin zafin baƙin ciki yakan fi fahimtar murmushin wasu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_080",
+    "text": "Ko a tsakiyar jimami, ba wa zuciyarka izinin numfashi da hutu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_081",
+    "text": "Rasa abin ƙauna tana barin gibi, amma tunaninsa mai kyau yakan zama fitila a ciki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ha_082",
+    "text": "Kuka a lokacin da zuciya ta cika yana hana ta fashewa daga ciki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_083",
+    "text": "Ba kowa ke fahimtar nauyin da ke cikin zuciyarka ba, don haka ka tausaya wa kanka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_084",
+    "text": "Bayan kowane ruwan sama mai ƙarfi, ƙasa tana sabunta kanta ta yi tsiro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_085",
+    "text": "Daga ƙaramin tartsatsin wuta ake kunna babbar fitilar da za ta haskaka gari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_086",
+    "text": "Tuna cewa duk itacen kuka mai girma ya taɓa zama ƙaramar ƙwayar iri a ƙasa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_087",
+    "text": "Idan ka ji tsoron rubuta sabon labari, ka tuna tsohon ma ba shi da daraja ba tare da ƙari ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ha_088",
+    "text": "Muryar zuciyarka mai gaskiya ta fi hayaniyar masu shakka ƙarfi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_089",
+    "text": "Duniya tana jiran wani abu mai kyau wanda kai kaɗai za ka iya kawo mata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ha_090",
+    "text": "Kada ka taɓa raina tasirin ɗan alherin da ka yi; wani lokaci shi yake ceton wani daga yanke ƙauna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_091",
+    "text": "Tafiya a kan hanyar da ba kowa ya saba bi ba tana buɗe ganin sabbin kyawawan wurare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_092",
+    "text": "Bari halayenka su yi magana da ƙarfi fiye da duk wani jawabi da za ka yi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_093",
+    "text": "Kowace matsala tana ɗauke da wani sabon darasi da zai ɗaga ka mataki gaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ha_094",
+    "text": "Hasken da kake haskawa ga wasu ba ya taɓa rage hasken taka fitilar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_095",
+    "text": "Zuciyar da ke cike da manufa ba ta jin gajiya da yawan tafiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_096",
+    "text": "Farkon kowane babban canji yana farawa ne da mutum ɗaya da ya ce: za a iya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_097",
+    "text": "Zuciya mai cike da kyakkyawan fata tana ganin hanya inda wasu ke ganin bango.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_098",
+    "text": "Kamar yadda gona ke fitar da abin da aka shuka mata, haka tunani yake haifar da rayuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_099",
+    "text": "Zafi na ɗan lokaci ba zai iya ɓata kyawun gobe idan ka riƙe kyakkyawan tunani ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_100",
+    "text": "Wanda yake duba laifi a komai zai manta da gode wa alherin da ke gabansa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_101",
+    "text": "Sauya kalamanka na ciki daga 'ba zan iya ba' zuwa 'zan koya yadda zan yi'.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_102",
+    "text": "Ko da rana ta ɓuya bayan gajimare, haskenta bai taɓa ɓacewa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_103",
+    "text": "Natsuwar tunani tana farawa ne sa'ad da ka daina damuwa da abin da ba ya hannunka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_104",
+    "text": "Kyakkyawan zato ga mutane da rayuwa yana sa zuciya ta yi sanyi da wadata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_105",
+    "text": "Kada ka bar kuskure guda ɗaya ya shafe ɗaruruwan alheran da ka yi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ha_106",
+    "text": "Kamar furen da ke juyawa wajen rana, juya hankalinka wajen abin da ke gina ka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_107",
+    "text": "Ƙaramin kyakkyawan tunani da safe zai iya sauya yanayin dukan ranarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_108",
+    "text": "Maimakon kirga tuntuɓen da ka sha, kirga irin ƙarfin da ka samu wajen tashi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_109",
+    "text": "Darajarka ba ta ƙaruwa ko raguwa saboda ra'ayin wanda bai san tafiyarka ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_110",
+    "text": "Zaki ba ya waiwaya saboda kukan kura; tsaya daram a kan gaskiyarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_111",
+    "text": "Kafin ka nemi yardar duniya, ka tabbata ka yarda da kanka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_112",
+    "text": "Rashin tsoro ba shi ne kwarin gwiwa ba; ƙarfin hali ne na ci gaba duk da tsoro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_113",
+    "text": "Kamar yadda yatsun hannu ba su yi daidai ba, haka baiwar kowa take ta daban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ha_114",
+    "text": "Kada ka ƙanƙance kanka don ka faranta wa waɗanda ba sa son ganin girmanka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_115",
+    "text": "Kwarin gwiwa yana ginuwa ne duk sa'ad da ka cika alƙawarin da ka ɗauka wa kanka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_116",
+    "text": "Muryarka tana da muhimmanci; ka faɗi gaskiyarka da natsuwa da ladabi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_117",
+    "text": "Wanda ya san inda yake nufi ba ya razana da hayaniyar gefen hanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_118",
+    "text": "Kuskure ɗaya ba ya rage darajarka; kawai yana koya maka yadda za ka ƙware.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ha_119",
+    "text": "Tawali'u tare da kwarin gwiwa shi ne alamar mutum mai cike da hikima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_120",
+    "text": "Fuskanci kowane ƙalubale kamar wani gwaji da zai fito da ƙarfin da ke ɓoye a cikinka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_121",
+    "text": "Kunne biyu da baki ɗaya suna tunatar da mu cewa sauraro ya fi magana muhimmanci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_122",
+    "text": "Dattijo yana gani daga zaune abin da yaro ba zai gani ba ko da ya hau kan bishiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_123",
+    "text": "Mai hikima yana lura da zurfin ruwa kafin ya saka ƙafarsa a ciki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_124",
+    "text": "Gaskiya ba ta buƙatar ihu don a ji ta; hikima kuma ba ta buƙatar girman kai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_125",
+    "text": "Wanda ya yi gaggawar yanke hukunci yakan zama baƙon nadama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_126",
+    "text": "Ruwan da yake gudana cikin shiru yakan fi zurfi da hatsari fiye da wanda ke yin kumfa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_127",
+    "text": "Kamar yadda wuta ke gwada zinariya, haka lokacin wahala ke gwada hikimar mutum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_128",
+    "text": "Fassara abin da ba a faɗa ba tana buƙatar zuciya mai natsuwa da basira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_129",
+    "text": "Ba yawan littattafai ne hikima ba, sai iya aiki da abin da ka karanta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_130",
+    "text": "Mai hankali yana koya daga kuskuren wasu kafin ya faɗa nasa ramin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_131",
+    "text": "Zaɓi lokacin magana da kyau, domin magana kamar kibiya ce idan ta fita ba ta komawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_132",
+    "text": "Neman shawara daga masu basira ba rauni ba ne; ƙara idanu biyu ne a kan hanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_133",
+    "text": "Ilimi fitila ce da ke haskaka zuciya kuma ta kori duhun jahilci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_134",
+    "text": "Abin da aka koya da ƙuruciya yana kama da zane a kan dutse; ba ya gogewa da wuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_135",
+    "text": "Malami mai nagarta yana koya wa ɗalibi yadda zai yi tunani, ba kawai abin da zai haddace ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_136",
+    "text": "Dukiyar da za a iya sacewa ba ta kai ilimin da ke cikin ƙwalwa daraja ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_137",
+    "text": "Ba a taɓa tsufa da neman ilimi; mutum yana ci gaba da koyo ne har ƙarshen numfashinsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_138",
+    "text": "Ilimin da ba shi da kyakkyawan hali yana kama da bishiyar da ba ta da inuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_139",
+    "text": "Buɗe makaranta ɗaya yana iya rufe ƙofar kurkuku goma a gaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_140",
+    "text": "Tambayar abin da ba ka sani ba tana ɗaya daga cikin ƙofofin ilimi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_141",
+    "text": "Karatu yana gina hankali kamar yadda abinci mai kyau ke gina jiki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_142",
+    "text": "Wanda ya ilmantar da yaro ɗaya ya dasa iri mai albarka ga dukan al'umma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ha_143",
+    "text": "Hanyar ilimi tana da ɗan ɗaci a farko, amma ƴaƴanta suna da zaƙi ƙwarai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_144",
+    "text": "Alƙalami ya fi takobi ƙarfi wajen gina zaman lafiya da fahimtar juna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_145",
+    "text": "Sani kamar teku ne; duk yadda ka ɗiba, ba zai taɓa ƙarewa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_146",
+    "text": "Raba sani da wasu ba ya rage naka; yana kunna fitilarsu ne kawai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_147",
+    "text": "Wanda ya san cewa akwai abin da bai sani ba shi ne farkon samun basira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_148",
+    "text": "Kowane mutum da ka haɗu da shi yana da wani abin da za ka iya koya daga gare shi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_149",
+    "text": "Bincike da lura suna cire mayafin zato su bayyana ainihin gaskiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_150",
+    "text": "Littafi mai kyau aboki ne da ba ya gundura kuma yana buɗe sabbin duniyoyi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ha_151",
+    "text": "Abin da ya fi sani hatsari shi ne jahilcin da ke ɗaukar kansa sani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_152",
+    "text": "Ƙwarewa tana zuwa ne daga haɗa sani da aiki na yau da kullum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_153",
+    "text": "Masani mai tawali'u yakan jawo hankalin jama'a fiye da mai taƙama da bayani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_154",
+    "text": "Fahimtar tarihi tana taimaka mana mu guji maimaita kuskuren jiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_155",
+    "text": "Idan ka ji sabon abu, ka bincika shi da natsuwa kafin ka yaɗa shi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_156",
+    "text": "Sani mai amfani shi ne wanda yake sauƙaƙa rayuwar mutane da ƙara masu haske.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_157",
+    "text": "Iyali tushe ne; kamar jijiyar bishiya, su suke riƙe da kai lokacin da iskar duniya ta kaɗa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ha_158",
+    "text": "Gida ba bangon laka ko bulo ba ne; inda ƙauna da fahimta suke ne gida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ha_159",
+    "text": "Addu'ar iyaye tana buɗe ƙofofin da kuɗi da ƙarfi ba za su iya buɗewa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ha_160",
+    "text": "Ƙaramin kuskuren yau ba zai iya ɓata ginin zumunci da aka daɗe ana kiyayewa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_161",
+    "text": "Idan gida yana da kwanciyar hankali, ko da rana ta yi zafi a waje, zuciya tana samun inuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_162",
+    "text": "Haɗin kan ƴan'uwa yana da ƙarfi kamar tsintsiya ɗaya da ba ta karyewa cikin ɗauri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_163",
+    "text": "Lokacin da ka ba wa iyalinka shi ne kyautar da ta fi dukiya ɗorewa a tunaninsu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_164",
+    "text": "Mutunta iyaye yana koya wa ƴaƴanka yadda za su mutunta ka idan lokaci ya yi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_165",
+    "text": "A cikin iyali, kalmar afuwa tana da ikon maido da natsuwa nan take.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_166",
+    "text": "Ba abin da ya fi daɗi kamar komawa gida inda ake jiran ka da murmushin gaskiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_167",
+    "text": "Tarbiyyar gida ita ce jarin farko da ɗa zai fita da shi zuwa fagen duniya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_168",
+    "text": "Koda duniya ta yi maka baƙi, iyalinka masu gaskiya sukan zama mafakarka ta farko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_ha_169",
+    "text": "Kyakkyawar dangantaka tana buƙatar haƙuri biyu: haƙurin sauraro da haƙurin fahimta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_170",
+    "text": "Girmamawa ita ce ginshiƙin duk wata alaƙa da ke son ta daɗe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_171",
+    "text": "Kada ka yanke hukunci a kan mutum lokacin da fushi yake magana a zuciyarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_172",
+    "text": "Inda akwai sadarwa ta gaskiya, rashin fahimta ba ya daɗe yana yawo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_173",
+    "text": "Mutane sukan manta da abin da ka ce, amma ba sa manta da yadda ka sa su ji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_174",
+    "text": "Kyautatawa mai sauƙi da kulawa a kullum sun fi babbar kyauta sau ɗaya a shekara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ha_175",
+    "text": "Idan ka ga abokinka yana kuskure, faɗa masa cikin tausayi ba don kunyata shi ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ha_176",
+    "text": "Zaɓi kalmomi masu taushi; har abada suke gina gada a maimakon bango.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_177",
+    "text": "Dangantaka kamar furanni take; idan ba ka ba ta ruwan kulawa ba, za ta bushe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_178",
+    "text": "Tausayawa ga halin da wani yake ciki yana ƙarfafa igiyar zumunci fiye da komai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_179",
+    "text": "Ka girmama iyakar wasu kamar yadda kake so su girmama taka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_180",
+    "text": "Farkon kowace jituwa shi ne yarda cewa ba kowa zai yi tunani kamar kai ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_181",
+    "text": "Zufar aikin halak tana da ɗanɗano mai daɗi idan lokacin girbi ya iso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ha_182",
+    "text": "Rumbu ba ya cika da fatar baki; sai da noma da rainon shuka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_183",
+    "text": "Wanda ya ci abincin gumi ya san darajar kowace loma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_184",
+    "text": "Babu wani maƙeri da ya iya ƙera kayan aiki mai ƙarfi ba tare da bugun guduma ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_185",
+    "text": "Ƙwazo yana buɗe ƙofar da baiwa kaɗai ba ta iya buɗewa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ha_186",
+    "text": "Aikin da aka yi da tsari da gaskiya yakan yi wa mai shi kyakkyawar shaida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_187",
+    "text": "Idan ka yi aiki da hankali da juriya, ko ƙaramin jarin yau zai zama babban gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ha_188",
+    "text": "Gajiya tana shuɗewa bayan hutu, amma lada da darajar aiki suna ɗorewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_189",
+    "text": "Mai guduwa da safe don tsoron rana zai dawo ya tarar filinsa bai cika ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_190",
+    "text": "Kowace sana'a mai halak tana da girma idan aka yi ta da ƙwazo da amana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ha_191",
+    "text": "Kada ka nemi hanyar gajere mara gaskiya; hanyar aiki tuƙuru ta fi kwanciyar hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_192",
+    "text": "Duk abin da ka sanya zuciya da hannunka a kai zai nuna sakamakon kyakkyawan ƙoƙarinka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_193",
+    "text": "Mafarkin da ba a haɗa da aiki ba yana zama tatsuniyar barci kawai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_194",
+    "text": "Kowane babban abin da muke gani a duniya ya taɓa zama tunani a zuciyar wani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ha_195",
+    "text": "Kada ka bar ƙuncin yau ya ƙuntata girman mafarkinka na gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_196",
+    "text": "Tsuntsu yana iya tashi sama ne saboda ya yarda da fikafikansa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_197",
+    "text": "Mafarki mai kyau yana haskaka duhun dare kuma yana ba wa zuciya alkibla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ha_198",
+    "text": "Idan mafarkinka bai ɗan tsorata ka ba, ƙila ya yi ƙanƙanta da baiwarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_199",
+    "text": "Riƙe mafarkinka a cikin zuciya kamar iri; ka ba shi ruwan ƙwazo da lokaci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_200",
+    "text": "Ba kowa zai ga abin da kake hangowa a nesa ba; ci gaba da ginawa a hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_201",
+    "text": "Mafarkin da ya ginu a kan taimakon jama'a yakan samu albarka mai yawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_202",
+    "text": "Ko da hanyar zuwa burinka ta yi nisa, kowane taku yana kusantar da kai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_203",
+    "text": "Shekaru ba sa tsufa da mafarki; sai ranar da ka daina ƙoƙari ne mafarki ke tsayawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_204",
+    "text": "Ka gina gobe a cikin tunaninka da ƙarfi, sa'an nan ka gina ta da hannunka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_205",
+    "text": "Jirgin da ba shi da alkibla ba zai taɓa sanin wace iska ce ta dace da shi ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_206",
+    "text": "Raba babbar manufarka zuwa ƙananan matakai; haka ne tsauni ke zama mai sauƙin hawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_207",
+    "text": "Manufa ba ta son rarrabuwar hankali; inda idonka yake, can ne ƙafarka za ta dosa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_208",
+    "text": "Rubuta tsarinka yana juya fatan zuciya zuwa aiki da za a iya bi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_209",
+    "text": "Ba duka abin da yake haske a hanya ne ya kamata ya janye ka daga manufarka ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_210",
+    "text": "Wanda yake tsara ranarsa da safe yana mallakar lokacinsa a maimakon bin hayaniya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_211",
+    "text": "Sauya hanyar zuwa manufa idan ta toshe, amma kada ka sauya kyakkyawar manufar kanta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_212",
+    "text": "Ayyuka ƙanana na kowace rana suna gina hanyar zuwa manyan manufofi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_213",
+    "text": "Ka auna ci gabanka da inda kake jiya, ba da inda wani yake yau ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_214",
+    "text": "Manufar da ba ta da lokaci tana iya zama mafarki mara ƙarshe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_215",
+    "text": "Idan ka san dalilin da ya sa kake tafiya, ba za ka gaji da nisan hanyar ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_216",
+    "text": "Tsaftace tsarinka kafin ka fara gudu, domin sauri a hanyar kuskure yana ƙara nisa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_217",
+    "text": "Jagora na gaskiya yana fara jagorantar kansa kafin ya jagoranci wasu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_218",
+    "text": "Girma a jagoranci ba auna ne da yawan masu bin ka ba, sai da yawan waɗanda ka ɗaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_219",
+    "text": "Idan shugaba ya zama bawa ga adalci, jama'a za su bi shi cikin kwanciyar hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_220",
+    "text": "Jagoranci mai hikima yana buɗe kunnen sauraro fiye da buɗe bakin umarni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_221",
+    "text": "Bishiya mai yawan ƴaƴa tana sunkuyar da rassanta; haka jagora mai daraja ke tawali'u.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_222",
+    "text": "Wanda ke neman yabo a kowace hidima bai gama fahimtar ma'anar jagoranci ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_223",
+    "text": "Misali mai kyau yana koyarwa fiye da umarni dubu da aka rubuta a takarda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_224",
+    "text": "Jagora mai jarumta yana tsayawa a gaba yayin wahala, ya tsaya a baya yayin yabo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_225",
+    "text": "Haɗin kai yana bunƙasa ne inda shugaba ke sauraron kowa ba tare da wariya ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_226",
+    "text": "Raba nauyi da gina ƙwarewar na ƙasa da kai yana barin gado mai ɗorewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_227",
+    "text": "Aminci shi ne babban jarin shugaba; idan ya rasa shi, muryarsa ba ta da nauyi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_228",
+    "text": "Zuciya mai tausayi da ƙarfin yanke shawara tare suke sanya jagoranci ya yi amfani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_229",
+    "text": "Ɗa'a gada ce tsakanin inda kake so ka kai da aikin da kake yi yau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_230",
+    "text": "Ɗabi'ar da ka maimaita a kowace rana ita ce za ta zama siffar rayuwarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_231",
+    "text": "Kamun kai a lokacin fushi yana ceton mutum daga nadamar shekaru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_232",
+    "text": "Wanda ya mallaki kansa ya fi mai mulkin garuruwa da yawa ƙarfi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_233",
+    "text": "Koda babu mai kallo, gudanar da aikinka da kyau ita ce ainihin ɗa'a.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_234",
+    "text": "Daidaito a ƙananan al'amura yana kawo nasara a manyan al'amura.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ha_235",
+    "text": "Sauƙin rayuwa yana zuwa ne ga wanda ya koyi cewa 'a'a' ga abin da yake jan sa baya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_236",
+    "text": "Ɗa'a tana buƙatar ɗan wahala yau don ta ba ka ƴanci da natsuwa gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_237",
+    "text": "Kula da bakinka, tunaninka da lokacinka; waɗannan su ne mabuɗan rayuwa mai tsari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_238",
+    "text": "Idan ka saba da tsari a ƙanana, za ka tsaya daram a lokacin da nauyi ya ƙaru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_239",
+    "text": "Zaɓi abin da ya dace a maimakon abin da ya fi sauƙi kawai a yanzu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_240",
+    "text": "Natsuwar ɗa'a ita ce ke sa ƙoƙari mai ɗan lokaci ya zama ci gaba mai ɗorewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_241",
+    "text": "Lokaci kamar ruwan kogi yake; ba ya komawa baya don ya ɗauki abin da aka bari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_242",
+    "text": "Zinare da aka rasa ana iya sake nema, amma daƙiƙar da ta wuce ba ta dawowa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_243",
+    "text": "Jinkiri barawo ne mai sace damar yau yayin da yake alƙawarin gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_244",
+    "text": "Kowace sa'a da ka kashe da kyau tana zama jarin gobe mai albarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_245",
+    "text": "Lokaci yana bayyana ainihin halin mutum da ƙimar abin da ya gina.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_246",
+    "text": "Kamar yadda itace ke buƙatar lokaci don girma, haka manyan abubuwa ke buƙatar lokaci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_247",
+    "text": "Zaman yanzu shi ne kawai lokacin da yake hannunka; jiya ta tafi, gobe ba ta iso ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_248",
+    "text": "Ka girmama lokacin mutane kamar yadda kake so su girmama naka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_249",
+    "text": "Wasu magunguna lokaci kaɗai yake iya ba su; zuciya tana warkewa a hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_ha_250",
+    "text": "Ba yawan ayyuka ke nuna an yi amfani da lokaci ba, sai muhimmancin abin da aka kammala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_251",
+    "text": "Wanda ya san darajar minti goma ba zai ɓata sa'o'i a kan gulma da hayaniya ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_252",
+    "text": "A kowane zamani akwai lokacin shuka da lokacin girbi; kada ka gaggauta abin da bai nuna ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_253",
+    "text": "Haƙuri yana daɗi a ƙarshe ko da farkonsa ya yi kama da ganye mai ɗaci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ha_254",
+    "text": "Damo sarkin haƙuri: da sannu-sannu yake kai wa inda yake nufi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_255",
+    "text": "Ruwan sama da ke ɗiga a hankali yakan huda dutse mai tauri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_256",
+    "text": "Wanda ya ci gaba da haƙuri a tsakiyar guguwa shi ne zai ci inuwar sararin sama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_257",
+    "text": "Gaggawa ba ta da albarka; natsuwa tana cika tukunya da abinci mai daɗi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_258",
+    "text": "Mai haƙuri yakan dafa dutse har ya sha romonsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_259",
+    "text": "Ba komai ne yake buƙatar martani a yanzu ba; wani lokaci shiru da haƙuri sun isa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_260",
+    "text": "Shukar yau ba ta girbuwa gobe; ka ba wa ƙoƙarinka lokaci ya yi girma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_261",
+    "text": "Haƙuri ba tsoro ba ne ko ragwanci; ƙarfin zuciya ne na jira da kyakkyawan fata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_262",
+    "text": "Idan ka yi haƙuri da kuskuren yara da abokai, za ka gina dangantaka mai ɗorewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_263",
+    "text": "A kan gane ƙimar mutum ne lokacin da ya fusata amma ya zaɓi haƙuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_264",
+    "text": "Rana tana buƙatar lokaci kafin ta haskaka kowane sako na ƙauye; yi haƙuri da tafiyarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_265",
+    "text": "Jarumta ba rashin tsoro ba ce; zaɓar abin da ya fi muhimmanci ne duk da tsoro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_266",
+    "text": "Wanda ya faɗi gaskiya a lokacin da ta yi tsada shi ne jarumi na haƙiƙa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_267",
+    "text": "Bakin kogin da ba ka taɓa tsallakawa ba yakan yi maka tsoro har sai ka saka ƙafa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_268",
+    "text": "Jarumtar zuciya tana bayyana ne lokacin da ka ce 'yi haƙuri' bayan ka yi kuskure.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_269",
+    "text": "Kada ka juya baya ga hanya mai kyau kawai don tana da ƙaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_270",
+    "text": "Ƙaramin mataki na jarumta a yau zai buɗe babban kwarin gwiwa gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_271",
+    "text": "Tsayawa tare da raunana a lokacin da wasu ke gudunsu alama ce ta babbar jarumta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_272",
+    "text": "Ba lallai ne ka kasance mai ƙarfin jiki ba don ka zama jarumi; zuciya ce take yi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ha_273",
+    "text": "Yafiya a lokacin da kake da ikon ramawa ita ce mafi girman jarumta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_274",
+    "text": "Duk sabon farawa yana buƙatar jarumtar barin abin da aka saba da shi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_275",
+    "text": "Kamar jirgi a kan teku, jirgi yana da aminci a bakin gaba, amma ba don haka aka gina shi ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_276",
+    "text": "Fuskantar damuwarka ido da ido yana rage mata tsoro nan take.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_277",
+    "text": "Fata ita ce fitilar da ke ci gaba da ci koda iska tana neman kashe ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ha_278",
+    "text": "Babu daminar da ba ta da rani; kowace wahala tana da iyakar lokacinta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_279",
+    "text": "Kamar yadda iri ke kwana a cikin duhun ƙasa kafin ya fito ya ga rana, haka fata take.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_280",
+    "text": "Matuƙar akwai rai da numfashi, akwai damar sabon farawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ha_281",
+    "text": "A tsakiyar rani mai zafi, gizagizai masu cike da ruwa suna ta tasowa a hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_282",
+    "text": "Fata tana ba wa gajiyayyen zuciya ƙarfin ƙara taku ɗaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_283",
+    "text": "Kada ka rufe ƙofar gobenka saboda abin da ya faru a jiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_284",
+    "text": "Taurari suna bayyana da haske ne kawai idan sararin sama ya yi duhu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_ha_285",
+    "text": "Idan ka riƙe fata mai kyau, ko ƙaramin haske zai nuna maka hanyar fita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ha_286",
+    "text": "Zuciya mai cike da fata tana dasa bishiyar da ƴaƴan gaba za su huta a inuwarta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_287",
+    "text": "Abin da ya fi ɓaci yau zai iya zama tushen babban farin ciki gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_288",
+    "text": "Riƙe fata kamar abokiyar tafiya; ba ta barin mutum shi kaɗai a hanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ha_289",
+    "text": "Imani mai ƙarfi yana ba wa zuciya natsuwa koda ba ta ganin dukkan hanyar gaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_290",
+    "text": "Addu'ar gaskiya da ƙoƙarin hannu su ne mabuɗan nasara masu ɗorewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_291",
+    "text": "Abin da aka rubuta wa mutum ba zai taɓa wuce shi ba, sai dai a yi gaggawar kuskure.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_292",
+    "text": "Inda ƙarfin ɗan Adam ya ƙare, can ne imani da tawakkali ke fara aiki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_293",
+    "text": "Zuciya mai cike da imani tana samun kwanciyar hankali ko a tsakiyar hayaniya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_294",
+    "text": "Dogara ga Ubangiji ba yana nufin barin aiki ba; yana nufin yin aiki da kyakkyawan fata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_295",
+    "text": "Imani yana koyar da mu cewa kowane gwaji yana ɗauke da hikimar da ba mu gani yanzu ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_296",
+    "text": "Kyakkyawar niyya ita ce ginshiƙin aikin da ke cike da albarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_297",
+    "text": "Lokacin da ka kasa fahimtar abin da ke faruwa, imani yana riƙe maka hannu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_298",
+    "text": "Sauƙin zuciya da yarda suna hana mutum shiga cikin damuwar da ba ta amfani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ha_299",
+    "text": "Ka shuka alheri cikin imani; ko da ba ka gani yau ba, zai dawo maka a lokaci mafi dacewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_300",
+    "text": "Gaskiyar imani tana bayyana ne ta hanyar kyawawan halaye da tausayin halitta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_301",
+    "text": "Yafiya ba don wanda ya yi laifi kake yi ba; don ka ƴanta taka zuciyar ne daga ƙiyayya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_302",
+    "text": "Riƙe fushi a zuciya kamar ɗaukar garwashi ne da nufin jefa wa wani; kai za ka fara ƙonewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_303",
+    "text": "Babu wanda ba ya tuntuɓe; yafiya ita ce gadar da kowa zai buƙata wata rana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_304",
+    "text": "Yafiya ba ta goge abin da ya faru a baya, amma tana buɗe ƙofar sabuwar gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_305",
+    "text": "Ƙaramin kuskure da aka yafe yana kare dangantakar da aka daɗe ana ginawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_306",
+    "text": "Saurin neman afuwa da saurin yafiya suna zama ado ga zuciya mai girma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_307",
+    "text": "Idan ka yafe, kana zubar da dutsen da ya daɗe yana nauyaya maka kafaɗa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_308",
+    "text": "Ka koya wa kanka yafiya kamar yadda kake fatan a yafe maka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_309",
+    "text": "Zuciyar da ta saba da ramuwar gayya ba ta taɓa sanin daɗin kwanciyar hankali ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_310",
+    "text": "Yafiya tana buƙatar ƙarfin zuciya, yayin da ƙiyayya ke zuwa da sauƙi ga mai rauni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_311",
+    "text": "Barin abin da ya wuce ya huta yana ba wa hankalinka ƙarfin gina yau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_312",
+    "text": "Kamar ruwan sama da ke wanke ƙurar bishiya, yafiya tana tsarkake dangantaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_313",
+    "text": "Zuciya mai godiya tana gano arziki a cikin abin da wasu ke ganinsa ƙarami.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_314",
+    "text": "Godiya tana buɗe ƙofar ƙarin ni'ima, yayin da korafi ke rufe ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ha_315",
+    "text": "Wanda ya gode wa abin da ya samu yau zai san yadda zai kula da abin da zai samu gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_316",
+    "text": "Kalmar godiya daga zuciya tana da ikon sanyaya wahalar da mutum ya sha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_317",
+    "text": "Kafin ka kirga abin da ba ka da shi, ka duba lafiya, numfashi da masoyanka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_318",
+    "text": "Godiya ita ce ginshiƙin wadata ta gaskiya; ba yawan abin da ke ajiye ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ha_319",
+    "text": "Ka koya wa ƴaƴanka su ce 'na gode', domin alheri yana ƙara girma inda aka girmama shi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ha_320",
+    "text": "Ko a tsakiyar wahala, akwai ƙananan abubuwa masu kyau da za a iya gode musu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_321",
+    "text": "Mutumin da ya saba da godiya ba ya rasa murmushi da natsuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_322",
+    "text": "Tuna da waɗanda suka taimaka maka a kan hanya yana kiyaye ka daga girman kai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_323",
+    "text": "Wadatar zuci tana farawa ne a ranar da ka daina raina abin da yake gabanka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_324",
+    "text": "Bari kowace yamma ta ƙare da godiya ga abin da ka koya da wanda ka taimaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_325",
+    "text": "Zaman lafiya yana farawa ne a cikin zuciyar mutum kafin ya bazu zuwa cikin gari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_326",
+    "text": "Zaɓi zama mai kwantar da hankali; wuta ba ta taɓa kashe wuta, ruwa ne ke kashe ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_327",
+    "text": "Inda adalci da fahimta suke, zaman lafiya yana gina gida mai ƙarfi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_328",
+    "text": "Kwanciyar hankali ta fi kowace irin dukiya mai cike da tashin hankali daraja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ha_329",
+    "text": "Magana mai taushi tana rufe ƙofar rigima tun kafin ta buɗe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_330",
+    "text": "Shiru a lokacin hayaniya wani nau'i ne na hikima da kiyaye zaman lafiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_331",
+    "text": "Babu wanda ya taɓa cin nasara a yaƙin da ya ƙona gonar maƙwabcinsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_332",
+    "text": "Natsuwar daji da kukan tsuntsaye suna tunatar da mu kyawun rayuwa mara hayaniya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_333",
+    "text": "Wanda ya rabu da hassada ya sayi zaman lafiya a farashi mai sauƙi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_334",
+    "text": "Ka gina zaman lafiya a cikin gidanka yau, domin al'umma tana ginuwa ne daga gida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ha_335",
+    "text": "Tattaunawa ta gaskiya tana warware abin da ƙarfi da faɗa ba za su iya warwarewa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_336",
+    "text": "Zaman lafiya ba rashin saɓani ba ne; ikon warware shi cikin girmamawa ne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_337",
+    "text": "Zuciya mai tsafta madubi ce da ke haska kyakkyawan hasken gaskiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_338",
+    "text": "Neman ma'anar rayuwa yana buƙatar ɗan shiru da nutsewa cikin tunanin ciki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_339",
+    "text": "Jiki yana buƙatar abinci don rayuwa, ruhi kuma yana buƙatar natsuwa da kyautatawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_340",
+    "text": "Tawali'u yana ɗaukaka ruhi kamar yadda girman kai ke nauyaya shi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_341",
+    "text": "Abin da idonka ba ya gani sau da yawa shi ya fi abin da kake taɓawa dawwama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ha_342",
+    "text": "Kamar iskar da ke hura, gaskiyar ruhi tana kewayawa duk inda zuciya ta buɗe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_343",
+    "text": "Hidima ga gajiyayyu da buƙatattu tana ɗaya daga cikin hanyoyin tsarkake zuciya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_344",
+    "text": "Ka rage hayaniyar waje domin ka ji kiran natsuwar da ke cikin ruhinka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_345",
+    "text": "Wanda ya san kansa da zurfi ba ya rasa hanya a cikin rugujewar duniya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_346",
+    "text": "Kyakkyawar niyya tana mai da ƙaramin aiki ya zama babban abin alheri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ha_347",
+    "text": "Zuciya mai cike da tausayi da godiya tana kusantar da mutum zuwa ga haske.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_348",
+    "text": "Tsaftace ciki ya fi kwalliyar waje daraja da ɗorewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_349",
+    "text": "Dakata, ja numfashi mai zurfi, ka lura da ni'imar da ke gabanka yanzu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_350",
+    "text": "Damuwa kan jiya da tsoron gobe sukan sace maka farin cikin yanzu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_351",
+    "text": "Zuciya kamar ruwan rijiya take; sai ta natsu za a iya ganin ainihin ƙasanta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_352",
+    "text": "Ayyukan yau da kullum kamar shan ruwa da tafiya suna zama hutu idan aka yi su da hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_353",
+    "text": "Lura da motsin zuciyarka ba tare da gaggawar yanke hukunci ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_354",
+    "text": "Gajeren lokacin shiru kowace safiya yana gyara alkiblar hankali dukan yini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_355",
+    "text": "Inda ƙafarka take a yanzu, can ne rayuwarka take; kada ka ɓata ta a wani wuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_356",
+    "text": "Sauraren sautin iska ko ruwan sama yana koya wa zuciya ta yi laushi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_357",
+    "text": "Gudu mara tsayawa yana gaji da jiki; natsuwa tana cika shi da sabon ƙarfi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_358",
+    "text": "Kafin ka amsa magana mai zafi, ja numfashi ka lissafa a zuciyarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_359",
+    "text": "Cikin natsuwa ne mutum yake gane abin da yake da gaske yana da muhimmanci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_360",
+    "text": "Ba lallai ne ka warware duka matsalolin rayuwa yau ba; mai da hankali kan mataki ɗaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_361",
+    "text": "Faɗuwa ba ita ce gazawa ba; ƙin tashi ne bayan ka faɗi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_362",
+    "text": "Kowane kuskure yana ɗauke da darasin da nasara mai sauƙi ba za ta taɓa koya maka ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ha_363",
+    "text": "Wanda bai taɓa yin kuskure ba, ƙila bai taɓa gwada wani sabon abu ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_364",
+    "text": "Daga tokar gazawa ne mutum mai naci yake gina tushen nasararsa ta gaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ha_365",
+    "text": "Kuskure ɗaya ba ya ƙare labarinka; yana buɗe sabon shafi na ƙarin sani ne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_366",
+    "text": "Kada ka ji kunyar farawa daga farko; wannan karon ka fara da gogewa a hannunka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_367",
+    "text": "Yaro ba ya koyon tafiya ba tare da ya yi tuntuɓe sau da yawa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_368",
+    "text": "Karɓar kuskure da ƙarfin hali alama ce ta girma da neman gyara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_369",
+    "text": "Binciki dalilin faɗuwa ba don ka la'anci kanka ba, sai don ka gyara hanyar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_370",
+    "text": "Mutanen da suka kai ƙololuwa sun sha gwada hanyoyin da ba su yi aiki ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ha_371",
+    "text": "Rashin samun abin da ka so a yau yana iya zama kariya daga abin da bai dace da kai ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ha_372",
+    "text": "Tsaftace jikinka daga ƙurar faɗuwa, sa'an nan ka ci gaba da kyakkyawan fata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ha_373",
+    "text": "Bishiya ba ta girma cikin dare ɗaya; bunƙasa tana buƙatar rana, ruwa da lokaci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_374",
+    "text": "Fita daga saba yana da ɗan wahala, amma can ne koyo da bunƙasa suke farawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_375",
+    "text": "Ka zama mai ƙarin sani da tausayi yau fiye da yadda kake a jiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_376",
+    "text": "Bunƙasa ba ta zuwa inda mutum ya yi amanna cewa ya san komai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_377",
+    "text": "Wani lokaci yanke rassa masu bushewa shi ne ke sa itace ya fito da sabbin ganye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_378",
+    "text": "Kowane ƙalubale yana faɗaɗa girman hankalinka da ƙarfin juriya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ha_379",
+    "text": "Ka yi hulɗa da mutanen da ke zaburar da kai ka zama mafi alheri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ha_380",
+    "text": "Karatun sabon abu da gwada sabuwar fasaha suna sa tunani ya zama mai ƙarfi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_381",
+    "text": "Kada ka kwatanta girman matakinka na farko da girman ƙololuwar wani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_382",
+    "text": "Ruwan da yake tsaye wuri ɗaya yakan lalace; ci gaba da motsawa yana tsaftace shi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_383",
+    "text": "Sauraren gyara mai ma'ana yana hanzarta bunƙasa fiye da yabo mara tushe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_384",
+    "text": "Kowace gogewa mai zafi tana cike da iri na kyakkyawan sauyi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_385",
+    "text": "Babban jarin da za ka iya sanyawa shi ne kula da kanka da ƙwarewarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_386",
+    "text": "Kyakkyawan hali ado ne da ba ya tsufa kuma yana buɗe ƙofofi a ko'ina.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_387",
+    "text": "Zaɓi abubuwan da za su gina zuciyarka a maimakon waɗanda za su ɓata maka lokaci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_388",
+    "text": "Mutunta kai yana farawa ne daga cika alƙawuran da kake ɗauka wa kanka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_389",
+    "text": "Wanda ya koyi saurare da tambaya yana gina kansa fiye da mai yawan jayayya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_390",
+    "text": "Tsaftar magana, tsaftar niyya da tsaftar aiki su ne tushen darajar mutum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_391",
+    "text": "Kowace rana dama ce ta daina mummunan hali guda ɗaya da dasa mai kyau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_392",
+    "text": "Ka gina ƙarfin halinka yadda koda babu wanda yake duba ka, za ka zaɓi gaskiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_393",
+    "text": "Raba lokaci don karatu, tunani da hutu yana kiyaye daidaiton rayuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_394",
+    "text": "Kada ka jira wani ya zo ya gyara rayuwarka; ɗaukar nauyi shi ne farkon gyara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_395",
+    "text": "Kula da halinka yana fi kula da abin da mutane ke cewa muhimmanci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_396",
+    "text": "Maimaita kyakkyawan aiki har ya zama ɗabi'a shi ne mafi sauƙin hanyar gina kai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_397",
+    "text": "Ƙirƙira tana farawa ne sa'ad da ka tambayi: shin ba za a iya yi ta wata hanya ba?",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_398",
+    "text": "Kowane mai zane ya taɓa farawa da fentin farko a kan farar takarda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_399",
+    "text": "Tunanin mai ƙirƙira yana haɗa tsoffin abubuwa ya samar da sabuwar fasaha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ha_400",
+    "text": "Kada ka ji tsoron tunaninka na daban; wani lokaci shi ne fitilar sabon zamani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_401",
+    "text": "Natsuwar hankali da kallo mai zurfi suna buɗe ƙofar sabbin ra'ayoyi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_402",
+    "text": "Kamar yadda maƙeri ke sauya baƙin ƙarfe zuwa kayan aiki, haka ƙirƙira ke sauya ra'ayi zuwa amfani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_403",
+    "text": "Gwada sabon abu ba tare da tsoron kuskure ba shi ne abin da ke motsa fasaha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ha_404",
+    "text": "Waƙa, zane da rubutu suna ba wa zuciya muryar faɗin abin da baki bai iya ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ha_405",
+    "text": "Duniya tana bunƙasa ne saboda waɗanda ba su gamsu da tsohon tsari kaɗai ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_406",
+    "text": "Ka ba wa tunaninka damar yawo a tsakanin halitta; can ne ilhamar ƙirƙira ke yawan ɓullowa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_407",
+    "text": "Babbar ƙirƙira sau da yawa tana sauƙaƙa wata wahala ta yau da kullum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ha_408",
+    "text": "Riƙe ƙaramin littafi kusa da kai, domin kyakkyawan ra'ayi yakan zo ba zato.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_409",
+    "text": "Bishiya tana ba da inuwa ga kowa, har ma ga wanda ya ɗaga gatari don sare ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_410",
+    "text": "Kowace safiya rana tana hawa ba tare da hayaniya ba don haskaka kowa daidai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_411",
+    "text": "Kogi ba ya shan ruwan kansa; halitta tana koyar da mu darasin kyautatawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_412",
+    "text": "Yanayin rani da damina suna tuna mana cewa komai yana da lokacinsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ha_413",
+    "text": "Ƙasar da aka kula da ita tana ba da albarka; haka ma muhallinmu yake buƙatar kariya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_414",
+    "text": "Sautin iska a cikin ganyaye yana sanyaya zuciyar da birni ya gaji da ita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_415",
+    "text": "Duba yadda tururuwa take aiki tare; ƙanana idan suka haɗu sukan ɗauki babban nauyi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_416",
+    "text": "Fure yana buɗewa ne a hankali; ba ya gaggawar yin kyau kafin lokacinsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_417",
+    "text": "Kamar yadda sararin sama ke maraba da kowane gajimare, mu koyi karɓar yanayin rayuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ha_418",
+    "text": "Duk abin da mutum ya ɗauka daga ƙasa, hikima ce ya mayar mata da kulawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_419",
+    "text": "Hasken wata a cikin duhun dare yana tuna mana cewa kyawun halitta ba ya ƙarewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_420",
+    "text": "Tafiya a cikin yanayi mai buɗe ido tana wanke ƙurar damuwa daga hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ha_421",
+    "text": "Lafiya ita ce uwar dukiya; ba tare da ita ba, ko gidan zinariya ba ya da daɗi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ha_422",
+    "text": "Barci mai kyau da abinci mai tsafta sun fi magunguna masu tsada kariya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_423",
+    "text": "Kula da jikinka a yau yana ceton ka daga wahalar gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ha_424",
+    "text": "Hutu ba ragwanci ba ne; wajibi ne don maido da ƙarfin jiki da kaifin hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_425",
+    "text": "Ruwa mai tsafta da motsa jiki a kowace rana su ne tushen kuzari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_426",
+    "text": "Kwanciyar hankali tana ciyar da jiki lafiya kamar yadda damuwa ke rage ƙarfinsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_427",
+    "text": "Wanda ya yi gaggawar neman kuɗi ya manta da lafiyarsa zai kashe kuɗin yana neman lafiyar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_428",
+    "text": "Kula da idanu, kunnuwa da zuciya daga abin da ke kawo gajiya mara amfani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_429",
+    "text": "Tsaftar jiki da muhalli ita ce garkuwar farko ta lafiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_430",
+    "text": "Dariya daga zuciya tana sanyaya jijiya kuma tana ƙara wa jiki annashuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_431",
+    "text": "Cin abinci cikin natsuwa da daidaito yana kare jiki fiye da gaggawa da ƙoshi mai yawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ha_432",
+    "text": "Gode wa jikinka saboda ƙarfin da yake ba ka kowace rana, ka kare shi da kyau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_433",
+    "text": "Kasuwanci mai ɗorewa yana ginuwa ne a kan warware matsalar jama'a da gaskiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_434",
+    "text": "Amana ita ce babban jarin ɗan kasuwa; kuɗi sukan tafi su dawo, amma suna yana ɗorewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_435",
+    "text": "Ƙaramin ciniki da aka yi da tsari da juriya zai bunƙasa ya zama babbar sana'a.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_436",
+    "text": "Wanda bai iya ɗaukar kasada mai lissafi ba zai taɓa gina sabuwar hanya ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_437",
+    "text": "Sauraren buƙatar mai saye yana koya wa ɗan kasuwa abin da babu littafin da zai koya masa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_438",
+    "text": "Kyakkyawar hidima da murmushi sukan sa abokin ciniki ya dawo ba tare da talla ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_439",
+    "text": "Tattali a lokacin arziki yana zama garkuwa idan kasuwa ta yi sanyi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_440",
+    "text": "Babu babbar harkar kasuwanci da ba ta taɓa farawa daga ƙaramin teburi ko ɗaki ɗaya ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_441",
+    "text": "Haɗa hannu da mutanen da suka ƙware a abin da ba ka iya ba yana faɗaɗa sana'a.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_442",
+    "text": "Riba mai sauri mara gaskiya tana lalata tushen kasuwancin gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_443",
+    "text": "Kowace matsalar kasuwa tana buɗe ƙofar sabon tunani da ƙirƙira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ha_444",
+    "text": "Tantance lissafin yau da kullum yana hana ƙaramar ɓarna ta zama babbar asara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_445",
+    "text": "Ƙuduri mai ƙarfi yana mayar da 'ba zai yiwu ba' ya zama 'zan gwada har ya yiwu'.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_446",
+    "text": "Ko da iska tana bugawa daga gaba, mai ƙuduri yana gyara alkibla ya ci gaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_447",
+    "text": "Babu dutsen da yake da tauri fiye da naciyar wanda ya ƙi miƙa wuya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_448",
+    "text": "Mai naci ba ya tsayawa a ƙofar farko da aka rufe; yana ƙwanƙwasa ta gaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ha_449",
+    "text": "Kamar yadda kogin ba ya tsayawa har sai ya isa teku, haka zuciya mai ƙuduri take.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_450",
+    "text": "Gajiya tana cewa ka tsaya, amma ƙuduri yana tuna maka dalilin da ya sa ka fara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_451",
+    "text": "Rana mai zafi ba ta hana manomi kula da gonarsa idan yana da burin girbi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ha_452",
+    "text": "Ƙudurin da aka gina a kan gaskiya yana da ƙarfin da ba ya karyewa da wuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_453",
+    "text": "Ba wanda ya fi sauri ne koyaushe yake cin tseren ba, sai wanda bai daina gudu ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_454",
+    "text": "Ƙananan ci gaba da aka yi da naci suna iya sauya abin da ya yi kama da tsayayye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_455",
+    "text": "Idan ka yanke shawarar yin abin da ya dace, kada ka bar shakka ta raunana ka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_456",
+    "text": "Tsayawa daram lokacin da hanya ta yi wuya ita ce ma'anar dauriya ta gaskiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_457",
+    "text": "Ba kowa da yake murmushi a fuskarka ne yake fatan alheri a bayanka ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_458",
+    "text": "Duk abin da ka shuka a kan wasu, wata rana za ka girbi irinsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_459",
+    "text": "Zaɓi yaƙin da za ka yi da hankali; ba kowace magana ce ta cancanci amsa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_460",
+    "text": "Arziki yana zuwa yana tafiya, amma kyakkyawan hali yana zama a gaban gida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_461",
+    "text": "Wanda ya ci gaba da tona wa wani rami yakan manta inda zai ajiye ƙafarsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_462",
+    "text": "Gogewa malami ne mai tsada, amma darasinta yana zama a zuciya har abada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ha_463",
+    "text": "Koda ka san gaskiya, yadda ka faɗe ta yana iya gina ko rushe abin da kake nufi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_464",
+    "text": "A lokacin wadata ne ake tara hikimar da za ta taimake ka a lokacin ƙunci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_465",
+    "text": "Kada ka yarda da komai da kunne ya ji; ka yi bincike da idonka da hankalinka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ha_466",
+    "text": "Abubuwan da suka fi muhimmanci a rayuwa ba su da farashi a kasuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ha_467",
+    "text": "Wanda ya yi maka alheri a lokacin ƙunci, kada ka manta da shi a lokacin yalwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_468",
+    "text": "Alherin da aka yi ba tare da neman lada ba yana zuwa da mafi girman albarka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ha_469",
+    "text": "Kalmar alheri ɗaya mai taushi tana iya zama haske ga mutumin da ke cikin duhu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_470",
+    "text": "Ba lallai ne ka zama mai dukiya ba don ka yi alheri; murmushi ma kyauta ce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_471",
+    "text": "Kamar ƙamshin turare, kyautatawa tana barin alama mai kyau a duk inda ta wuce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_472",
+    "text": "Tausayi ga ƙanana da raunana shi ne ainihin ma'aunin girman mutum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_473",
+    "text": "Taimakon da ka yi wa wani yau yana iya zama addu'ar da za ta cece ka gobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ha_474",
+    "text": "Kada ka jira ranar da za ka yi babban alheri; fara da wanda yake gabanka yanzu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ha_475",
+    "text": "Kyautatawa ba ta ɓata; ko ta dawo da wuri ko a lokacin da ba ka tsammani ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ha_476",
+    "text": "Amsar mugunta da alheri tana kashe wutar ƙiyayya fiye da kowane zance.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ha_477",
+    "text": "Yi wa kanka alheri kamar yadda kake yi wa abokinka mai ƙauna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ha_478",
+    "text": "Girma mai ɗorewa yana cikin yin hidima ga al'umma ba tare da jiran godiya ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_479",
+    "text": "Sauyi abu ne da ba a iya guje masa; hikima ita ce koyon yadda za a dace da shi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_480",
+    "text": "Kowane ƙarshe yana ɗauke da iri na wani sabon farawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ha_481",
+    "text": "Idan ka ci gaba da son sakamako daban, ka sauya yadda kake aikata abin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ha_482",
+    "text": "Rana tana faɗuwa don ta ba wa wata damar haskaka sararin sama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ha_483",
+    "text": "Barin tsohuwar ɗabi'a yana da wuya, amma yana buɗe sararin sabuwar rayuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_484",
+    "text": "Mutanen da suka gina kyakkyawar al'umma sun fara ne daga sauya kansu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_485",
+    "text": "Kamar yadda iska ke kawo sauyin yanayi, haka koyo ke kawo sauyin rayuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ha_486",
+    "text": "Kada ka riƙe abin da lokacinsa ya wuce da ƙarfi; ka bar shi ya tafi cikin salama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_487",
+    "text": "Sabuwar hanya tana buƙatar sabon tunani, ba tsohon tsoro ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_488",
+    "text": "Ƙaramin gyara da aka yi yau yana iya karkatar da rayuwa zuwa kyakkyawar alkibla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ha_489",
+    "text": "Kowace rana tana kawo sauyi; ka zaɓi ka yi girma tare da shi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ha_490",
+    "text": "Gaskiya ɗaci ce a farko, amma tana barin zuciya mai tsabta da natsuwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ha_491",
+    "text": "Ƙarya tana da ƙafafu gajeru; ba ta daɗe tana gudu kafin gaskiya ta cimma ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ha_492",
+    "text": "Wanda ya riƙe gaskiya ba ya buƙatar haddace irin labarin da ya faɗa jiya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ha_493",
+    "text": "Zinare ba ya tsoron wuta; haka gaskiya ba ta tsoron bincike.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ha_494",
+    "text": "Amana tana da tsada; idan ta karye, gyara ta yana buƙatar shekaru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ha_495",
+    "text": "Faɗin gaskiya ga kanka ita ce hanya mafi guntu zuwa gyara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ha_496",
+    "text": "Gaskiyar da aka faɗa da tausayi tana warkarwa; wadda aka faɗa da girman kai tana raunata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ha_497",
+    "text": "Inda aka girmama gaskiya, adalci yana yawo cikin kwanciyar hankali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ha_498",
+    "text": "Mutum mai gaskiya yana samun barci mai daɗi ko da bai mallaki dukiya mai yawa ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ha_499",
+    "text": "Kada ka karkata gaskiya don ka faranta wa aboki; abokin gaskiya zai gode maka daga baya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ha_500",
+    "text": "Hasken gaskiya ba ya ɓacewa; ko an rufe shi, zai ɓullo ta wani wuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_024"
+    ]
+  }
+]

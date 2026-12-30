@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Nhà vật lý lý thuyết nổi tiếng với những đóng góp định hình nền vật lý hiện đại."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Nhà viết kịch và nhà thơ người Anh lừng danh với những vở kịch và vần thơ bất hủ."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristotle",
+    "description": "Triết gia Hy Lạp cổ đại có nhiều tác phẩm sâu rộng về đạo đức, logic và tự nhiên."
+  },
+  {
+    "id": "author_004",
+    "name": "Socrates",
+    "description": "Triết gia Hy Lạp cổ điển nổi tiếng với lối đặt câu hỏi truy tìm chân lý và bản chất sự việc."
+  },
+  {
+    "id": "author_005",
+    "name": "Plato",
+    "description": "Triết gia Hy Lạp và là người sáng lập Học viện tại Athens."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Lãnh tụ phong trào độc lập Ấn Độ, được nhớ đến với tinh thần chân lý và bất bạo động."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Tu sĩ và triết gia Ấn Độ đã đưa tư tưởng Vedanta đến với thế giới rộng lớn."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Nhà khoa học hàng không vũ trụ và cựu Tổng thống Ấn Độ truyền cảm hứng cho hàng triệu người trẻ."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Nhà thơ đoạt giải Nobel, nhà văn, nhạc sĩ và nhà giáo dục người Bengal."
+  },
+  {
+    "id": "author_010",
+    "name": "Khổng Tử",
+    "description": "Triết gia Trung Hoa cổ đại với tư tưởng đề cao đức hạnh, lễ nghĩa và sự hài hòa."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Nhà thơ Ba Tư và nhà thần bí dòng Sufi sống vào thế kỷ XIII."
+  },
+  {
+    "id": "author_012",
+    "name": "Lão Tử",
+    "description": "Hiền triết Trung Hoa cổ đại được truyền tụng là tác giả của Đạo Đức Kinh."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Hoàng đế La Mã và triết gia phái Khắc kỷ, tác giả cuốn Suy tưởng."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Triết gia Khắc kỷ, chính khách và nhà soạn kịch người La Mã."
+  },
+  {
+    "id": "author_015",
+    "name": "Epictetus",
+    "description": "Triết gia Khắc kỷ người Hy Lạp giảng dạy về tự do nội tâm và sự tự chủ."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Nhà tiểu luận, diễn giả và triết gia thuộc trào lưu siêu nghiệm người Mỹ."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Nhà tự nhiên học, nhà tiểu luận người Mỹ và là tác giả cuốn Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Nhà văn trào phúng và tiểu thuyết gia người Mỹ nổi tiếng với lối kể chuyện hóm hỉnh, sắc sảo."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Nhà thơ, nhà viết kịch người Ireland và bậc thầy của những câu cách ngôn sắc bén."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Tác giả, diễn giả và nhà hoạt động người Mỹ đã vượt qua khiếm khuyết vừa mù vừa điếc."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Triết gia và nhà văn Đức nổi tiếng với những phê bình văn hóa sâu sắc, táo bạo."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Nhà bác học, nhà văn, nhà phát minh và chính khách người Mỹ."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Tổng thống thứ mười sáu của Hoa Kỳ, nổi bật với sự chính trực và tầm nhìn đạo đức."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Tổng thống thứ hai mươi sáu của Hoa Kỳ, nhà văn và người tiên phong bảo tồn thiên nhiên."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Tiểu thuyết gia người Anh nổi danh với cái nhìn tinh tế về đời sống xã hội."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Họa sĩ, nhà khoa học, kỹ sư và nhà phát minh kiệt xuất thời Phục Hưng ở Ý."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Tiểu thuyết gia người Anh được nhớ đến với những trang viết giàu lòng trắc ẩn về xã hội."
+  },
+  {
+    "id": "author_028",
+    "name": "Leo Tolstoy",
+    "description": "Đại văn hào và nhà tư tưởng đạo đức người Nga với những chiêm nghiệm sâu lắng về cuộc đời."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Nhà thơ, triết gia người Mỹ gốc Lebanon và là tác giả tác phẩm Nhà tiên tri."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Nhà thơ người Áo được ngưỡng mộ bởi chất thơ nội tâm sâu lắng và giàu cảm xúc."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Nhà thơ Mỹ nổi tiếng với thể thơ tự do ngợi ca con người và thiên nhiên."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Nữ thi sĩ người Mỹ được biết đến với những vần thơ ngắn gọn, giàu sức suy tư."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Nhà văn và nhà tiểu luận theo chủ nghĩa hiện đại người Anh."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Nhà phát minh và doanh nhân người Mỹ biểu trưng cho tinh thần kiên trì thử nghiệm."
+  },
+  {
+    "id": "author_035",
+    "name": "Đức Phật Thích Ca",
+    "description": "Bậc đạo sư tâm linh mà lời dạy của Ngài đã khai sinh ra đạo Phật."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Học giả, nhà chiến lược Ấn Độ cổ đại và là tác giả bộ sách Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Nhà thơ thần bí và bậc thánh người Ấn Độ thế kỷ XV, nổi tiếng với những câu thơ thẳng thắn."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Thi sĩ kiêm bậc thánh Ấn Độ thế kỷ XVI, tác giả trường ca Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Nữ thi sĩ thần bí thế kỷ XVI nổi tiếng với những khúc ca sùng kính sâu sắc."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Nhà thơ kiêm triết gia Tamil cổ đại, tác giả tập thơ cách ngôn Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Nhà thơ Ấn Độ thời trung cổ được kính trọng với những cặp thơ đạo lý súc tích."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Người tiên phong của văn xuôi Hindi và Urdu hiện đại, phản ánh chân thực đời sống thôn quê."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Chính khách Ấn Độ được tưởng nhớ nhờ công lao thống nhất các tiểu quốc thành một quốc gia."
+  },
+  {
+    "id": "author_044",
+    "name": "Tiến sĩ B. R. Ambedkar",
+    "description": "Luật gia, nhà cải cách xã hội Ấn Độ và là kiến trúc sư chính của Hiến pháp Ấn Độ."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Triết gia, nhà thơ và hành giả yoga Ấn Độ hướng tới sự tiến hóa tâm linh."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Thi sĩ kiêm bậc thánh xứ Gujarat thế kỷ XV nổi tiếng với những bài thánh ca tận hiến."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Nhà thơ xứ Gujarat thế kỷ XVII nổi danh với những bài thơ chhappa triết lý sắc bén."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Nhà thơ, nhà sưu tầm văn học dân gian xứ Gujarat được tôn vinh là Thi sĩ Quốc gia."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Nhà thơ, nhà cải cách xứ Gujarat thế kỷ XIX và là người mở đường cho văn xuôi hiện đại."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Nhà thơ nổi tiếng xứ Gujarat được nhớ đến với những vần thơ trữ tình đong đầy cảm xúc."
+  }
+]

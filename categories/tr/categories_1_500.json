@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivasyon",
+    "description": "Harekete geçmeye, kararlılığa ve kişisel ivmeye ilham veren sözler."
+  },
+  {
+    "id": "cat_002",
+    "name": "Başarı",
+    "description": "Emek, istikrarlı çaba ve anlamlı hedeflere ulaşma üzerine düşünceler."
+  },
+  {
+    "id": "cat_003",
+    "name": "Hayat",
+    "description": "Yaşamın her mevsimini dolu dolu yaşamaya dair derin bakış açıları."
+  },
+  {
+    "id": "cat_004",
+    "name": "Aşk ve Sevgi",
+    "description": "Muhabbet, bağlılık, şefkat ve derin sevgi üzerine sözler."
+  },
+  {
+    "id": "cat_005",
+    "name": "Dostluk",
+    "description": "Vefa, güven, neşe ve gerçek yoldaşlığı yücelten dizeler."
+  },
+  {
+    "id": "cat_006",
+    "name": "Mutluluk",
+    "description": "Kanaat, gündelik sevinçler ve gönül ferahlığına dair içgörüler."
+  },
+  {
+    "id": "cat_007",
+    "name": "Hüzün",
+    "description": "Keder, özlem, kırgınlık ve sessiz iyileşme üzerine içten yansımalar."
+  },
+  {
+    "id": "cat_008",
+    "name": "İlham",
+    "description": "Yeni bir bakış açısı ve içsel güç uyandıran yüreklendirici sözler."
+  },
+  {
+    "id": "cat_009",
+    "name": "Olumlu Düşünce",
+    "description": "İyimserliği, dayanıklılığı ve yapıcı bakışı besleyen hatırlatmalar."
+  },
+  {
+    "id": "cat_010",
+    "name": "Özgüven",
+    "description": "Kendi değerine, sesine ve muhakemene güvenmeyi öğütleyen sözler."
+  },
+  {
+    "id": "cat_011",
+    "name": "Bilgelik",
+    "description": "Anlayış, basiret ve zihin berraklığı üzerine zamansız gözlemler."
+  },
+  {
+    "id": "cat_012",
+    "name": "Eğitim",
+    "description": "Öğretme, merak ve yaşam boyu zihni yetiştirme üzerine düşünceler."
+  },
+  {
+    "id": "cat_013",
+    "name": "Bilgi",
+    "description": "Araştırmayı, okumayı, kavrayışı ve bilgi paylaşımını kutlayan sözler."
+  },
+  {
+    "id": "cat_014",
+    "name": "Aile",
+    "description": "Anne baba, kardeşler, yuva ve köklü bağlar üzerine sıcak sözler."
+  },
+  {
+    "id": "cat_015",
+    "name": "İlişkiler",
+    "description": "Empati, iletişim, saygı ve insan bağları üzerine değerlendirmeler."
+  },
+  {
+    "id": "cat_016",
+    "name": "Çalışkanlık",
+    "description": "Gayreti, azmi, ustalığı ve alın terini onurlandıran sözler."
+  },
+  {
+    "id": "cat_017",
+    "name": "Hayaller",
+    "description": "Cesurca düş kurmaya ve vizyonuna sadık kalmaya çağıran sözler."
+  },
+  {
+    "id": "cat_018",
+    "name": "Hedefler",
+    "description": "Odaklanma, yön belirleme ve planları eyleme dönüştürme rehberi."
+  },
+  {
+    "id": "cat_019",
+    "name": "Liderlik",
+    "description": "Hizmet, sorumluluk, tevazu ve örnek olarak öncülük etme dersleri."
+  },
+  {
+    "id": "cat_020",
+    "name": "Disiplin",
+    "description": "İstikrar, öz denetim ve günlük alışkanlıklar üzerine ilkeler."
+  },
+  {
+    "id": "cat_021",
+    "name": "Zaman",
+    "description": "Ömrün kısalığı, doğru an ve her saatin kıymeti üzerine düşünceler."
+  },
+  {
+    "id": "cat_022",
+    "name": "Sabır",
+    "description": "Kalıcı gelişimin yavaş ve kararlı biçimde olgunlaştığını hatırlatan sözler."
+  },
+  {
+    "id": "cat_023",
+    "name": "Cesaret",
+    "description": "Korku, belirsizlik ve zor seçimlerle yürekle yüzleşme sözleri."
+  },
+  {
+    "id": "cat_024",
+    "name": "Umut",
+    "description": "Uzun gecelerin ardından ışığın geri döneceğini müjdeleyen sözler."
+  },
+  {
+    "id": "cat_025",
+    "name": "İnanç",
+    "description": "Sessiz güven, içsel kanaat ve görünmeyen güç üzerine yansımalar."
+  },
+  {
+    "id": "cat_026",
+    "name": "Affetmek",
+    "description": "Kini bırakmak ve kibir yerine huzuru seçmek üzerine sözler."
+  },
+  {
+    "id": "cat_027",
+    "name": "Şükür",
+    "description": "Küçük nimetlerin ve gündelik bereketin değerini bilme düşünceleri."
+  },
+  {
+    "id": "cat_028",
+    "name": "Huzur",
+    "description": "Dinginlik, uyum ve gönül sükûnetine davet eden sözler."
+  },
+  {
+    "id": "cat_029",
+    "name": "Maneviyat",
+    "description": "Ruh, içsel uyanış ve kutsal gaye üzerine tefekkürler."
+  },
+  {
+    "id": "cat_030",
+    "name": "Farkındalık",
+    "description": "Durmak, nefes almak, gözlemlemek ve şimdiki anda kalmak için çağrılar."
+  },
+  {
+    "id": "cat_031",
+    "name": "Başarısızlık",
+    "description": "Aksilikler, tökezlemeler ve daha bilge kalkmak üzerine dürüst dersler."
+  },
+  {
+    "id": "cat_032",
+    "name": "Gelişim",
+    "description": "Olgunlaşmak, konfor alanını aşmak ve kendini geliştirmek üzerine fikirler."
+  },
+  {
+    "id": "cat_033",
+    "name": "Kişisel Gelişim",
+    "description": "Karakter, alışkanlıklar ve kalıcı öz saygı inşa etme rehberi."
+  },
+  {
+    "id": "cat_034",
+    "name": "Yaratıcılık",
+    "description": "Hayal gücü, sanatsal ifade ve özgün düşünce için kıvılcımlar."
+  },
+  {
+    "id": "cat_035",
+    "name": "Doğa",
+    "description": "Mevsimler, gökyüzü, nehirler ve toprağın sessiz bilgeliği üzerine sözler."
+  },
+  {
+    "id": "cat_036",
+    "name": "Sağlık",
+    "description": "Bedene özen gösterme, dinlenme ve zindeliği koruma hatırlatmaları."
+  },
+  {
+    "id": "cat_037",
+    "name": "Girişimcilik",
+    "description": "Yeni işler kurma, ölçülü risk alma ve değer üretme üzerine içgörüler."
+  },
+  {
+    "id": "cat_038",
+    "name": "Azim",
+    "description": "Dirayet, kararlılık ve erken pes etmeme üzerine sözler."
+  },
+  {
+    "id": "cat_039",
+    "name": "Hayat Dersleri",
+    "description": "Deneyim, hatalar ve tefekkürle kazanılmış özlü gerçekler."
+  },
+  {
+    "id": "cat_040",
+    "name": "İyilik",
+    "description": "Merhamet, nezaket ve cömertliği hatırlatan sade sözler."
+  },
+  {
+    "id": "cat_041",
+    "name": "Değişim",
+    "description": "Geçicilik, uyum sağlama ve yeni sayfalara açılma üzerine yansımalar."
+  },
+  {
+    "id": "cat_042",
+    "name": "Hakikat",
+    "description": "Dürüstlüğü, doğruluğu ve karakter berraklığını yücelten sözler."
+  }
+]

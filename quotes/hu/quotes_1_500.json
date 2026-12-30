@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "quote_hu_001",
+    "text": "Az első lépés mindig nehezebbnek látszik, mint az egész út, mégis ez mozdítja meg a holnapot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_002",
+    "text": "Ne a tökéletes pillanatot várd, mert a lendület éppen cselekvés közben születik meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_hu_003",
+    "text": "Addig üsd a vasat, amíg meleg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_hu_004",
+    "text": "Aki ma apró tettel kezd, holnap már maga sem hiszi el, milyen messzire jutott.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_005",
+    "text": "A kifogás kényelmes ágy, de reggelre nem épít fel semmit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_006",
+    "text": "A szikra akkor lobban lángra, ha mersz újra fújni a parázsra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_hu_007",
+    "text": "Nem elég a jót akarni, hanem tenni is kell.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_008",
+    "text": "Ha elfáradt a lábad, állj meg egy lélegzetre, de az irányodat ne téveszd szem elől.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_009",
+    "text": "Minden nagy épület egyetlen szorgalmas kézmozdulattal indult.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_010",
+    "text": "Ahol valódi akarat él, ott a szűk ösvény is járható úttá tágul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_011",
+    "text": "Ma többet ér egy őszinte próbálkozás, mint száz hibátlan terv a fiók mélyén.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_hu_012",
+    "text": "A tett mindig hangosabban beszél a legnagyobb ígéreteknél.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_013",
+    "text": "A tartós eredmény nem a hirtelen tapsból, hanem a csendes kitartásból nő ki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_014",
+    "text": "Ki korán kel, aranyat lel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_015",
+    "text": "A valódi diadal akkor kezdődik, amikor önmagad tegnapi korlátait hagyod magad mögött.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_016",
+    "text": "Sok kicsi sokra megy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_017",
+    "text": "A siker ritkán kopogtat ajtón: legtöbbször a szorgalom nyomán szivárog be.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_018",
+    "text": "Nem az jut fel a csúcsra, aki a leggyorsabban indul, hanem aki nem fordul vissza a meredek előtt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_019",
+    "text": "A jó bornak nem kell cégér.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_020",
+    "text": "Az elismerés édes vendég, de sose tedd őt a munkád egyedüli gazdájává.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_021",
+    "text": "A csillogó eredmények mögött mindig ott lapul néhány éjszaka, amikor senki sem nézett.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_022",
+    "text": "Akkor válik valódivá a győzelem, ha meg tudod osztani másokkal is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_023",
+    "text": "Aki mer, az nyer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_024",
+    "text": "Ne mások mérlegén mérd a haladásodat, mert mindenkinek más a hegye és a terhe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_025",
+    "text": "A meg nem vizsgált életet nem érdemes élni.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_026",
+    "text": "Amíg élünk, tanulnunk kell élni.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_003",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_hu_027",
+    "text": "Addig nyújtózkodj, ameddig a takaród ér.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_028",
+    "text": "Az élet nemcsak a nagy ünnepekből áll, hanem abból is, ahogyan a szürke keddeket megéljük.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_029",
+    "text": "Nem mind arany, ami fénylik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_030",
+    "text": "Minden nap tiszta lap, még ha néha az előző nap tintája át is üt rajta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_031",
+    "text": "Ahány ház, annyi szokás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_032",
+    "text": "A könnyű napok kényeztetik a testet, de a sűrűbb időszakok nevelik a lelket.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_033",
+    "text": "Amilyen az adjonisten, olyan a fogadjisten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_034",
+    "text": "Nem az a gazdag, aki mindent birtokol, hanem aki kevéssel is teljességet érez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_035",
+    "text": "A legértékesebb történeteket nem a kirakatban, hanem a konyhaasztal mellett írják.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_hu_036",
+    "text": "Jobb ma egy veréb, mint holnap egy túzok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_037",
+    "text": "A szeretet nem lánc, hanem csendes fészek, ahová bármikor jó visszatérni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_038",
+    "text": "Aki igazán szeret, a másik hallgatásából is kiolvassa a kimondatlan fáradtságot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_039",
+    "text": "A szerelem ott érik meg, ahol a fellángolás helyére a figyelem és a türelem lép.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_040",
+    "text": "Nincs rózsa tövis nélkül.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_hu_041",
+    "text": "Egy őszinte érintés néha több terhet levesz a vállról, mint egy hosszú vigasztalás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_042",
+    "text": "A szív nem naptár szerint mér: van, hogy egyetlen pillanat mélyebben marad, mint hosszú évek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_hu_043",
+    "text": "Szeretni annyi, mint helyet hagyni a másik növekedésének anélkül, hogy féltenénk magunkat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_044",
+    "text": "A kedvesség az a láthatatlan híd, amelyen a szerelem nap mint nap átkel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_045",
+    "text": "Nem az a szerelem ereje, hogy soha nincs vihar, hanem hogy együtt húzzátok meg a kötelet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_046",
+    "text": "A gyengédség nem gyengeség: ahhoz kell a legnagyobb bátorság, hogy nyitva hagyd a szívedet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_047",
+    "text": "Az igazi kötődésben a csend nem kínos szünet, hanem közös lélegzet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_048",
+    "text": "A szeretetet nem a nagy szavakból, hanem a mindennapi apró gondoskodásból lehet felismerni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_049",
+    "text": "A barátság egyetlen lélek, amely két testben lakozik.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_050",
+    "text": "Bajban ismerszik meg a jó barát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_051",
+    "text": "Igazi barát az, aki akkor is meghallja a hangodat, amikor már nincs erőd beszélni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_052",
+    "text": "Együtt könnyebb a terhet cipelni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_hu_053",
+    "text": "A közös nevetés megrövidíti a leghosszabb utat is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_054",
+    "text": "Olyan emberek mellett érdemes maradni, akiknél nem kell kisebbnek tűnnöd ahhoz, hogy elfogadjanak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_055",
+    "text": "A jó barátság olyan, mint a régi kályha: nem csillog, de télen meleget ad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_056",
+    "text": "Aki a hátad mögött is megvédi a nevedet, azt kétszeresen becsüld meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_057",
+    "text": "Kevés az olyan kincs, mint egy barát, aki őszintén szól akkor is, ha fáj az igazság.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_058",
+    "text": "A távolság próbára teszi a találkozást, de nem képes kioltani a valódi hűséget.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_059",
+    "text": "A barát nemcsak az örömödet ünnepli, hanem csendben ül melletted, ha elfogynak a válaszaid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_hu_060",
+    "text": "Egyetlen megbízható társ többet ér száz zajos ismerősnél.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_061",
+    "text": "A boldogság gyakran nem új dolgok megszerzésében, hanem a meglévők észrevételében rejtőzik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_062",
+    "text": "A derűs szív olyan, mint a nyitott ablak: beengedi a reggeli fényt a legszűkebb szobába is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_hu_063",
+    "text": "Ne halogasd az örömöt addig, amíg minden gondod eltűnik, mert az élet éppen közben zajlik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_064",
+    "text": "A megosztott öröm mindig kettős fényt ad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_065",
+    "text": "Az elégedettség nem lemondás, hanem annak felismerése, hogy mennyi minden már most elég.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_066",
+    "text": "Egy meleg csésze tea és egy nyugodt reggel néha több békét hoz, mint bármilyen luxus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_067",
+    "text": "A nevetés a lélek legolcsóbb és legbiztosabb friss levegője.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_hu_068",
+    "text": "Boldog az, aki nem irigyli a szomszéd kertjét, mert a sajátjában is észreveszi a virágokat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_069",
+    "text": "A kis örömök összefonódva sokkal tartósabb védőhálót adnak, mint a ritka nagy diadalok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_hu_070",
+    "text": "Ha nyugodt a lelkiismereted, még a kemény párna is puha marad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_071",
+    "text": "A boldogság nem állomás a térképen, hanem a lépések közötti könnyedség.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_072",
+    "text": "Ahol őszinte mosoly születik, ott egy percre elcsendesedik a rohanás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_073",
+    "text": "A könny nem vereség, hanem a szív nyelve, amikor a szavak már kevésnek bizonyulnak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_074",
+    "text": "Minden búbánatnak megvan a maga ideje; aki elzárja, az csak hosszabbra nyújtja a telet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_075",
+    "text": "A hiány azért fáj ennyire, mert egyszer valódi érték töltötte ki azt a helyet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_hu_076",
+    "text": "Az esős napokon is megvan a maguk csendes szépsége, ha nem sürgetjük erőszakkal a napsütést.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_077",
+    "text": "Még a megrepedt csésze is hordozhat virágot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_078",
+    "text": "A gyász nem felejtéssel ér véget, hanem azzal, hogy megtanulunk együtt élni az emlékkel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_079",
+    "text": "Néha a legbátrabb mondat az, hogy ma még nehéz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_080",
+    "text": "A bánat elmélyíti az ember tekintetét: aki sírt már szívből, másképpen néz a másik fájdalmára.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_081",
+    "text": "Nem minden árnyék marad estig; még a leghosszabb ború is elvékonyodik egyszer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_082",
+    "text": "A csalódás megérleli a szívet, ha engedjük, hogy bölcsességgé és ne keserűséggé váljon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_083",
+    "text": "Együtt hallgatni a bajban gyakran gyógyítóbb minden okos tanácsnál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_hu_084",
+    "text": "A sebeinkből nem szégyen, hanem emlékeztető lesz arról, hogy túléltük a vihart.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_085",
+    "text": "Egyetlen jó gondolat képes megvilágítani egy olyan utat, amelyet korábban falnak hittél.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_086",
+    "text": "Kicsi a bors, de erős.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_087",
+    "text": "Ahol egy szív lelkesedik, ott mások is könnyebben rátalálnak a saját lángjukra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_hu_088",
+    "text": "Nem kell nagy harsona ahhoz, hogy nyomot hagyj: néha egy kedves mondat is irányt változtat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_089",
+    "text": "A csodák legtöbbször ott kezdődnek, ahol valaki nem hagyja abba a kérdezést.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_hu_090",
+    "text": "Mindannyiunkban alszik egy olyan erő, amelyet csak a próbatételek ébresztenek fel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_091",
+    "text": "Ne a borongós időn bosszankodj: tegyél egy tiszta lámpást az ablakodba mások kedvéért is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_hu_092",
+    "text": "A világ mindig azoknak tárul ki, akik nem félnek kíváncsi szemmel nézni rá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_093",
+    "text": "Egyetlen új szokás is új ajtót nyithat a megszokott mindennapokban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_094",
+    "text": "Minden fa emlékszik rá, milyen kicsi magból indult.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_095",
+    "text": "Az igazi példaképek nem hangosan beszélnek, hanem hitelesen élnek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_hu_096",
+    "text": "Ha megérint valami szép, ne tartsd magadban: oszd meg, és tovább él.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_hu_097",
+    "text": "A lélek olyan színűvé válik, amilyenek a gondolatai.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_098",
+    "text": "Nem maguk a dolgok zavarják meg az embert, hanem a dolgokról alkotott véleménye.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_099",
+    "text": "Ahol csak a hibát keresed, ott még a napfényben is foltot találsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_100",
+    "text": "A derűlátás nem vakság: látja a felhőt, de emlékszik a mögötte lévő égre is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_101",
+    "text": "Minden jó, ha a vége jó.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_102",
+    "text": "Amivel a fejedet táplálod, az előbb-utóbb a hangulatodban és a tetteidben is megjelenik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_103",
+    "text": "Egyetlen biztató gondolat gyakran messzebbre visz, mint egy egész délutánnyi aggódás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_104",
+    "text": "Ha elromlik a napod, ne add oda neki az egész hetedet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_hu_105",
+    "text": "Az akadály, amely a cselekvés útjában áll, maga viszi előre a cselekvést.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_hu_106",
+    "text": "A jó szándék tiszta ablakon át nézi a világot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_107",
+    "text": "A hála átrendezi a tekintetet: ami előbb hiányzott, hirtelen háttérbe szorul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_108",
+    "text": "Nem az a derűs ember, akinek nincsenek nehézségei, hanem aki nem engedi, hogy azok vezessék.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_109",
+    "text": "Nem azért nem merünk, mert nehéz; azért nehéz, mert nem merünk.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_110",
+    "text": "Ne mások árnyékához mérd a saját magasságodat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_111",
+    "text": "Az önbizalom nem hangos kérkedés, hanem csendes bizonyosság arról, hogy képes vagy tanulni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_hu_112",
+    "text": "A saját hangodat csak úgy találod meg, ha nem mások mondatait ismétled egész életen át.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_hu_113",
+    "text": "Aki tisztában van a határaival, az sokkal biztosabban áll a saját lábán.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_114",
+    "text": "Ne kérj bocsánatot azért, hogy helyet foglalsz abban a világban, amelyért megdolgoztál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_115",
+    "text": "Bízz a kezedben: sokkal több mindent bír el, mint amit a kételyeid sugallnak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_116",
+    "text": "Az igazi tartás belülről ered, nem a tükörből vagy a dicséretekből.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_117",
+    "text": "Egyenes gerinccel még a szerény út is méltósággal járható.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_118",
+    "text": "Ha magad sem hiszed el, hogy megérdemled a tiszteletet, másoktól nehezen várhatod el.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_119",
+    "text": "Minden mester volt egyszer bizonytalan kezdő, aki mégis újra próbálkozott.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_hu_120",
+    "text": "A kétely nem ellenség, hanem vendég: hallgasd meg, aztán ne add át neki a kormányt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_121",
+    "text": "Aki másokat ismer, okos; aki önmagát ismeri, bölcs.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_122",
+    "text": "Több szem többet lát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_123",
+    "text": "Sok beszédnek sok az alja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_124",
+    "text": "A bölcsesség ott kezdődik, ahol már nemcsak válaszokat, hanem jobb kérdéseket is keresünk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_125",
+    "text": "Nem zörög a haraszt, ha nem fúj a szél.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_126",
+    "text": "A mértékletesség nem szegénység, hanem annak a művészete, hogy tudd, hol állj meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_127",
+    "text": "Aki előbb mérlegel, ritkábban bánkódik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_128",
+    "text": "A csend néha hangosabb minden szónál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_129",
+    "text": "Jobb félni, mint megijedni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_130",
+    "text": "Az okos ember meghallgatja az ellenvéleményt is, mert abból többet tanul, mint a bólogatásból.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_131",
+    "text": "Nem minden harc érdemli meg az erődet; a nyugalom sokszor nagyobb győzelem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_132",
+    "text": "A tapasztalat a legjobb tanító, még ha olykor magas is a tandíja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_133",
+    "text": "A nevelés gyökerei keserűek, de a gyümölcsei édesek.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_134",
+    "text": "Aki tanul, de nem gondolkodik, elveszik; aki gondolkodik, de nem tanul, veszélyben van.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_135",
+    "text": "Jó pap holtig tanul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_136",
+    "text": "A jó tanár nem teleönti az edényt, hanem kíváncsiságot ébreszt a víz iránt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_hu_137",
+    "text": "Néma gyereknek anyja sem érti a szavát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_138",
+    "text": "A nevelés legnagyobb ajándéka, ha az ember megtanul önállóan kérdezni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_139",
+    "text": "Ami ma nehéz leckének tűnik, holnap magától értetődő eszközzé válik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_140",
+    "text": "A példamutatás többet tanít, mint bármelyik hosszú intelem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_hu_141",
+    "text": "A könyvek mellett az élet iskolája adja a legélesebb gyakorlatot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_142",
+    "text": "Ne a jegyekért tanulj, hanem azért, hogy tisztábban lásd a világ összefüggéseit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_143",
+    "text": "Minden megosztott tudás megerősíti azt is, aki továbbadja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_144",
+    "text": "A türelmes magyarázat hidat épít ott, ahol a sietség csak falat hagyna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_145",
+    "text": "A szó elszáll, az írás megmarad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_146",
+    "text": "A valódi tudás alázatra nevel, mert minden megismert ajtó mögött tíz új kérdés vár.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_147",
+    "text": "Egy jó könyv olyan társ, amely bármikor kész csendben új világot nyitni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_hu_148",
+    "text": "Nem az a tanult, aki sok szót ismer, hanem aki tisztán érti, amit mond.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_149",
+    "text": "A tudás az egyetlen vagyon, amely osztogatás közben csak gyarapodik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_150",
+    "text": "Aki sokat kérdez, talán egyszer zavarba jön; aki sosem kérdez, örökre sötétben marad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_151",
+    "text": "Az olvasás megtanít más szemmel járni olyan utcákban, ahol még sosem jártál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_hu_152",
+    "text": "A tévedés beismerése a tudás egyik legbiztosabb jele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_153",
+    "text": "Jobb lassan és alaposan megérteni egyet, mint felszínesen átfutni száz dolgon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_154",
+    "text": "A kíváncsiság az elme örök ifjúsága.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_hu_155",
+    "text": "A bölcsesség és a tudás kéz a kézben járnak: az egyik megtölt, a másik irányt mutat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_156",
+    "text": "Az okos beszélgetés után az ember többnek érzi magát, mint előtte volt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_157",
+    "text": "A boldog családok mind egyformák; minden boldogtalan család a maga módján boldogtalan.",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_158",
+    "text": "A vér nem válik vízzé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_159",
+    "text": "Az alma nem esik messze a fájától.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_160",
+    "text": "Az otthon nem négy fal és egy tető, hanem azok a hangok, amelyek nyugodtan fogadnak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_161",
+    "text": "A gyökerek láthatatlanul tartják a fát, mégis nekik köszönhető minden tavaszi rügy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_162",
+    "text": "A szülők legnagyobb öröksége nem a ház, hanem a biztonságos emlékek és a jó szó.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_hu_163",
+    "text": "A családi asztal körül az apró történetek tartják össze a generációkat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_164",
+    "text": "A testvérek között sokszor éppen a viták tanítják meg a leghamarabb a békülést.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_hu_165",
+    "text": "Ahol tisztelik az időseket, ott a fiataloknak is biztosabb a talaj a lábuk alatt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_166",
+    "text": "A szeretet családon belül gyakran tettekben bújik el: egy megőrzött meleg vacsorában vagy egy telefonhívásban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_167",
+    "text": "Ne várd az ünnepet ahhoz, hogy megköszönd azoknak, akik mindig ott álltak a háttérben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_168",
+    "text": "A közös gyökér segít akkor is visszatalálni, amikor a szél messzire sodor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_169",
+    "text": "A jó szó aranyat ér.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_170",
+    "text": "Hallgatni nehezebb, mint felelni, mégis a figyelem tartja életben a párbeszédet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_171",
+    "text": "Minden emberi kapcsolat tükör, amely néha azt is megmutatja, amit magunkban nem akartunk látni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_172",
+    "text": "A tisztelet nem egyirányú utca: ahol megfogyatkozik, ott elhalványul a bizalom is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_173",
+    "text": "Ne a vita megnyerésére törekedj, hanem arra, hogy jobban értsétek egymást.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_174",
+    "text": "A bizalom évekig épül, és egyetlen gondatlan szó alatt megrepedhet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_175",
+    "text": "A nyílt határvonalak nem eltávolítanak, hanem megóvják a kapcsolat tisztaságát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_176",
+    "text": "Két ember között a legnagyobb távolság a kimondatlan sérelem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_hu_177",
+    "text": "Az őszinteség együttérzés nélkül kemény, az együttérzés őszinteség nélkül erőtlen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_178",
+    "text": "Ahol köszönet és elismerés lakik, ott könnyebben maradnak meg a kötelékek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_179",
+    "text": "A jó társaságban még a szűk hely is tágasnak tűnik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_180",
+    "text": "Ne félj kimondani, hogy szükséged van valakire: a kötődés emberi erő, nem gyengeség.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_181",
+    "text": "A verejtékkel áztatott munka gyümölcse mindig édesebben ízlik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_hu_182",
+    "text": "Lassan járj, tovább érsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_183",
+    "text": "A szorgalom csendes mester: nem dicsekszik, mégis minden művén látszik a keze nyoma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_184",
+    "text": "A becsületes munka nemcsak a kenyeredet, hanem a nyugodt álmodat is megteremti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_185",
+    "text": "Nem a sietség, hanem a pontosság teszi maradandóvá a kézműves munkát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_186",
+    "text": "Ahol kevés a kedv, ott a kötelességtudat segít át a nehezebb órákon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_187",
+    "text": "A jó munkának nincs szüksége hangos hirdetésre: önmagáért beszél.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_hu_188",
+    "text": "Szegény ember vízzel főz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_hu_189",
+    "text": "Ha valamihez hozzáfogsz, tedd bele a figyelmedet is, ne csak az idődet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_190",
+    "text": "A fáradság elmúlik, de az elvégzett munka büszkesége hosszú ideig veled marad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_hu_191",
+    "text": "A szerencse ritkán találja otthon azt, aki nem dolgozik érte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_192",
+    "text": "A kis részletek iránti türelem választja el a középszerűt a kiválótól.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_193",
+    "text": "Az álmok olyan magvak, amelyeknek bátorság és mindennapi gondozás kell a csírázáshoz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_194",
+    "text": "Ne engedd, hogy mások szűk képzelete szabja meg a saját látóhatárodat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_195",
+    "text": "A nagy álmok éjszaka születnek, de nappal, szorgos lépések között valósulnak meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_196",
+    "text": "Aki sosem mer nagyobbat kérni az élettől, az végül mindig megelégszik a maradékkal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_197",
+    "text": "Az ábránd elaltat, a valódi álom viszont felébreszt reggel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_hu_198",
+    "text": "Minden új találmány és szép alkotás valaki fejében kezdődött el puszta elképzelésként.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_hu_199",
+    "text": "Tartsd meg a gyermekkorból azt a csodálkozást, amely még elhiszi, hogy lehetséges a szebb holnap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_200",
+    "text": "Az álom akkor marad élő, ha időnként megvizsgálod, milyen apró lépést tehetsz felé ma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_hu_201",
+    "text": "Szárnyak nélkül is messzire lehet jutni, ha van iránya a vágyadnak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_202",
+    "text": "Egy tiszta jövőkép segít talpon maradni akkor is, amikor a jelen még ködös.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_203",
+    "text": "Aki elmerül a saját álmában, de elfelejt cselekedni, az ébren is alszik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_204",
+    "text": "Soha ne nézd le a saját kis vágyadat azért, mert másoknak nem tűnik nagynak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_205",
+    "text": "Aki mindenütt van, az sehol sincs.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_206",
+    "text": "Az ezer mérföldes út is egyetlen lépéssel kezdődik.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_207",
+    "text": "Két szék közül a pad alá esik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_208",
+    "text": "A tiszta cél olyan, mint a világítótorony: a ködben is mutatja, merre tarts.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_209",
+    "text": "Az irány fontosabb a sebességnél: rossz úton gyorsan futni csak messzebb visz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_210",
+    "text": "Írd le a szándékodat, és máris tisztábban látod, mi a fontos és mi a puszta zaj.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_211",
+    "text": "A nagy hegyet is apró szakaszokban másszák meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_212",
+    "text": "Ne próbálj mindent egyszerre megváltani: válassz egy értelmes célt, és vidd végig tisztességgel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_213",
+    "text": "A határidő nem bilincs, hanem keret, amely formát ad a szándéknak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_hu_214",
+    "text": "Ha megváltozik az időjárás az úton, igazítsd hozzá a lépésedet, ne rögtön a hazaút mellett dönts.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_215",
+    "text": "Aki nem tudja, hová tart, azt minden kereszteződés elbizonytalanítja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_216",
+    "text": "Az igazi cél nemcsak ad valamit, hanem jobb emberré formál út közben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_217",
+    "text": "Az igazi vezető nem hangosabb a többieknél, hanem világosabban látja a közös utat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_218",
+    "text": "A tiszteletet nem a rang, hanem a következetesség és a méltányosság nyeri el.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_219",
+    "text": "Aki szolgálni tudja a csapatát, azt szívesebben követik, mint aki csak parancsolgat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_220",
+    "text": "A felelősség ott válik valódivá, amikor a hiba idején sem mutogatsz másra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_221",
+    "text": "Jó vezető mellett a többiek nem kicsinek, hanem bátrabbnak érzik magukat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_222",
+    "text": "A bölcs irányító meghallgatja a legcsendesebb hangot is az asztal végén.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_223",
+    "text": "A példamutatás az egyetlen vezetés, amelyre nem kell szavakat pazarolni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_hu_224",
+    "text": "A bizalom kiépítése lassabb, mint a szabályok meghozatala, de sokkal erősebb tartóoszlop.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_225",
+    "text": "A nyugalom vihar idején a legnagyobb ajándék, amit egy vezető adhat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_226",
+    "text": "Nem az a vezetés, hogy mindent magad csinálsz, hanem hogy megtanítasz másokat is szárnyalni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_227",
+    "text": "A dicséretet hangosan, a korrekciót pedig négyszemközt érdemes átadni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_228",
+    "text": "Aki először saját magán kéri számon a szabályokat, annak a szavára mások is figyelnek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_229",
+    "text": "A szabadság igazi őre az önuralom: nélküle minden vágy rabszolgasággá válik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_230",
+    "text": "A következetesség halkabb a lelkesedésnél, mégis messzebbre visz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_231",
+    "text": "A szokások láthatatlan sínek: vagy közelebb visznek a célodhoz, vagy csendben eltérítenek tőle.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_hu_232",
+    "text": "Ne a kedvedre bízd a legfontosabb teendőidet, mert a hangulat szeszélyes tanácsadó.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_233",
+    "text": "A kis rend a szobádban gyakran a belső rend első lépése.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_234",
+    "text": "Aki reggel meg tudja fogni a saját napját, azt este nem sodorja el a káosz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_hu_235",
+    "text": "A mérték nem elveszi az élet ízét, hanem élesebbé teszi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_236",
+    "text": "Minden lemondás, amit egy jobb holnapért vállalsz, befektetés a saját nyugalmadba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_237",
+    "text": "Aki magának adott szavát megtartja, annak a mások iránti ígérete is megbízható lesz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_238",
+    "text": "A fegyelem nem börtön, hanem az a szilárd talaj, amelyről szabadon elrugaszkodhatsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_239",
+    "text": "Az igazi erő abban mutatkozik meg, hogy akkor is abbahagyod, amikor még csábító folytatni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_240",
+    "text": "Mindennap egy kicsivel több rend többet ér, mint évente egyszeri hatalmas elhatározás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_241",
+    "text": "Nem kevés időnk van, hanem sokat elpazarlunk belőle.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_242",
+    "text": "Az idő az örökkévalóság mozgó képmása.",
+    "author_id": "author_005",
+    "category_ids": [
+      "cat_021",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_hu_243",
+    "text": "Az idő minden sebet begyógyít.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_244",
+    "text": "Minden csoda három napig tart.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_245",
+    "text": "Az elveszett pénz visszakereshető, de egy eltékozolt óra soha nem tér vissza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_246",
+    "text": "Ne arra várj, hogy majd több időd lesz; inkább nézd meg, mire adod oda a mait.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_247",
+    "text": "Az idő csendes bíró: kíméletlenül megmutatja, mi volt valódi és mi puszta látszat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_248",
+    "text": "A legszebb ajándék, amit valakinek adhatsz, a megosztott, zavartalan figyelmed.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_hu_249",
+    "text": "A sietség elnyeli az élményeket, a jelenlét pedig tágassá teszi a pillanatot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_250",
+    "text": "Minden évszaknak megvan a maga feladata: ne szüretelj tavasszal, és ne sírj ősszel a nyár után.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_251",
+    "text": "Az idővel nem lehet versenyt futni, de lehet okosan szövetséget kötni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_252",
+    "text": "A tegnap tanulság, a holnap ígéret, de élni csak a mában tudsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_253",
+    "text": "A türelem rózsát terem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_254",
+    "text": "Egy fecske nem csinál nyarat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_255",
+    "text": "Minden kezdet nehéz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_256",
+    "text": "A mag nem nő gyorsabban attól, hogy naponta kihúzod megnézni a gyökerét.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_257",
+    "text": "A türelem nem tétlen várakozás, hanem nyugodt munka a megfelelő időre bízva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_258",
+    "text": "Aki tud várni a saját sorára, azt ritkábban téveszti meg a kapkodás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_259",
+    "text": "A lassan érlelődő gyümölcs íze mindig mélyebb.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_260",
+    "text": "Adj időt magadnak is arra, hogy megértsd, mit érzel, mielőtt válaszolsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_261",
+    "text": "A hosszan tartó változás nem robban, hanem csendben épül kőről kőre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_262",
+    "text": "Egyetlen nyugodt perc meg tud előzni egy egész hetes megbánást.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_263",
+    "text": "A folyó sem egy csapásra vájja ki a völgyet, hanem kitartó simítással.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_264",
+    "text": "A türelem a szív egyik legnemesebb formája: helyet hagy az élet ritmusának.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_265",
+    "text": "A valódi bátorság ott mutatkozik meg, amikor halk hangon, de egyértelműen lépsz előre a kétely közepén.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_266",
+    "text": "Néha a legbátrabb cselekedet az, ha őszintén bevallod, hogy újrakezdésre van szükséged.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_267",
+    "text": "A biztonságos parton sosem derül ki, meddig tart a vitorlád ereje.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_268",
+    "text": "Bátor az, aki akkor is kiáll az igazság mellett, amikor kényelmesebb volna hallgatni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_269",
+    "text": "A kicsi félelem óvatosságra tanít, a túlzott viszont bezárja az ajtókat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_270",
+    "text": "Merj másként gondolkodni akkor is, ha a többség a megszokottat tapsolja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_271",
+    "text": "A nehéz beszélgetés elodázása ritkán old meg bármit; az őszinteség annál gyakrabban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_272",
+    "text": "A legnehezebb ösvényen is elég mindig a következő biztos kőre tenned a lábad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_hu_273",
+    "text": "A szelíd ember bátorsága sokszor mélyebb a hangos hősködésnél.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_274",
+    "text": "Aki ki tudja mondani, hogy nem tudom, az máris bátrabb a színlelőknél.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_275",
+    "text": "A szabadság mindig ott kezdődik, ahol abbahagyod a félelem etetését.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_276",
+    "text": "Ha remeg is a kezed, de az irányod tiszta, már félig győztél.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_277",
+    "text": "A leghosszabb éjszaka sem tudja megakadályozni a hajnalt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_278",
+    "text": "Még a sziklarepedésben is utat talál egy vékony fűszál a nap felé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_279",
+    "text": "A remény az a csendes lámpás, amelyet akkor is őrzünk, amikor még nem látni a partot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_hu_280",
+    "text": "Ne írd le a holnapot a mai fáradtság alapján.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_hu_281",
+    "text": "Amíg egy apró szikra él a szívben, nincs elveszve a történet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_hu_282",
+    "text": "A tél minden ágat lecsupaszít, mégis alatta már készülődik a tavasz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_283",
+    "text": "Aki remél, az nem tagadja a nehézséget, csak nem adja neki az utolsó szót.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_284",
+    "text": "Egy jó szó a sötétben világítótorony lehet valakinek, aki eltévedt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_285",
+    "text": "Minden lezárt fejezet után születhet egy őszintébb kezdés.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_286",
+    "text": "Az eső után mindig tisztábbnak látszik az ég.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_hu_287",
+    "text": "Ha ma csak egy kicsit sikerült továbbmenni, az már bőven elég ahhoz, hogy holnap könnyebb legyen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_288",
+    "text": "A remény nem naiv ábránd, hanem belső erőforrás a nehéz napokra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_hu_289",
+    "text": "A hit nem minden kérdés végét jelenti, hanem azt a bizalmat, hogy a sötétben is van értelme lépni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_290",
+    "text": "A csendes meggyőződés erősebb minden hangos vitánál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_291",
+    "text": "Amikor minden külső támasz megrendül, a belső hit mutatja meg, mire építetted az életedet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_hu_292",
+    "text": "Aki keres, talál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_293",
+    "text": "A bizalom az élet láthatatlan hálója: csak akkor érezzük meg az erejét, amikor elengedjük a görcsöt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_294",
+    "text": "A hit nem vak szemekkel jár, hanem nyitott szívvel figyel az összefüggésekre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_295",
+    "text": "Még a legnagyobb viharban is találhatsz egy mozdulatlan pontot önmagadban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_296",
+    "text": "Az őszinte elköteleződés könnyebbé teszi a lemondást is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_297",
+    "text": "A reménység és a hit testvérek: az egyik előre néz, a másik gyökeret ver.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_298",
+    "text": "Nem mindent láthatunk előre, mégis minden lépésben bízhatunk a jó irányban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_299",
+    "text": "Az igazi hit alázattal jár együtt, nem fölénnyel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_300",
+    "text": "A legnehezebb órákban derül ki, mi az, amit valóban a szívünkbe zártunk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_301",
+    "text": "A legjobb bosszú az, ha nem válsz olyanná, mint aki bántott.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_302",
+    "text": "A régi sérelmet őrizgetni olyan, mint nehéz követ cipelni egy meredek kaptatón.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_303",
+    "text": "Az elengedés nem a múlt átírása, hanem annak belátása, hogy a holnap többet érdemel a régi fájásnál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_304",
+    "text": "Aki békét akar a házában, előbb a saját sértődöttségét tegye le a küszöbön.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_hu_305",
+    "text": "Néha nem a másik érdemli meg a feloldozást, hanem te érdemled meg a nyugalmat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_306",
+    "text": "A büszkeség magas falakat épít, de a megbocsátás kaput nyit rajtuk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_307",
+    "text": "Elengedni nem azt jelenti, hogy nem fájt, hanem hogy már nem hagyod többé uralni magad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_308",
+    "text": "A bocsánatkérés két egyszerű szó, mégis egész hidakat képes újra felépíteni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_309",
+    "text": "Ne felejtsd el magadnak is megbocsátani a régi botlásokat: akkor még nem tudtál jobbat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_310",
+    "text": "A neheztelés lassan mérgezi a kedvet; a jóindulat megtisztítja a levegőt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_hu_311",
+    "text": "Az igazi nagylelkűség akkor mutatkozik meg, amikor visszalőhetnél, mégis a békét választod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_312",
+    "text": "Aki sosem hibázik, az könnyen ítélkezik; aki ismeri a saját gyengeségeit, az irgalmasabb.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_313",
+    "text": "A hála a legolcsóbb gyógyszer a folytonos elégedetlenség ellen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_314",
+    "text": "Az igazán gazdag ember az, aki este békésen sorra tudja venni, mi mindenért lehet hálás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_315",
+    "text": "Ajándék lónak ne nézd a fogát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_316",
+    "text": "A megszokás könnyen elhomályosítja azokat az áldásokat, amelyekért egykor imádkoztál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_317",
+    "text": "Egy őszinte köszönöm több fényt hagy maga után, mint gondolnád.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_318",
+    "text": "Ha a kevésben is megtalálod a jót, a sok sem fog elszédíteni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_319",
+    "text": "A hála nem feledteti a hiányt, de segít észrevenni, ami már most megtart.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_hu_320",
+    "text": "Minden békés reggel olyan ajándék, amelyet sosem szabad magától értetődőnek venni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_hu_321",
+    "text": "Az elismerés hangosan kimondva kétszeresen él: a másikban és benned is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_322",
+    "text": "Aki számon tartja a kapott jót, annak könnyebb másoknak is jót adni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_323",
+    "text": "Néha a legmélyebb imádság egyetlen halk szó: köszönöm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_hu_324",
+    "text": "A hálás szív mindig észreveszi a harmatot a fűszálon, nem csak a sarat az úton.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_325",
+    "text": "A belső béke nem akkor jön el, amikor elcsendesedik a világ, hanem amikor te már nem zajongsz vele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_326",
+    "text": "A nyugalom nem gyávaság, hanem a lélek szilárd kikötője.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_327",
+    "text": "Többet ér egy tál zöldség békében, mint egy lakoma örökös veszekedés közepette.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_hu_328",
+    "text": "A csendben olyan válaszok is megszólalnak, amelyeket a rohanás elnyomott.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_hu_329",
+    "text": "Ne add oda a lelki nyugalmadat olyan dolgokért, amelyek holnapra már nem is számítanak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_330",
+    "text": "A béke két kis döntéssel kezdődik: engedd el, ami elmúlt, és ne félj attól, ami még el sem jött.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_331",
+    "text": "Az egyszerű élet kevesebb terhet hagy a vállon és több teret a szívben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_332",
+    "text": "Ha megőrzed a higgadtságodat a vita hevében, máris a legértékesebb részt védted meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_333",
+    "text": "Egy halk séta az esti levegőben néha több békét ad, mint hosszú óráknyi töprengés.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_334",
+    "text": "A tiszta szándék nyugodt alvást hoz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_335",
+    "text": "Aki békében van önmagával, annak nincs szüksége arra, hogy mindenki más felett győzzön.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_336",
+    "text": "A békesség nem hangos zászló, hanem gyengéd jelenlét a mindennapokban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_337",
+    "text": "A lélek nem siet: az igazán fontos dolgok mindig csendben érnek meg belül.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_338",
+    "text": "Nemcsak kenyérből és tervből áll az ember: a szépség és a csend ugyanolyan táplálék.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_hu_339",
+    "text": "A belső fény akkor válik láthatóvá, ha lelassítasz és figyelsz a lelked halk rezdüléseire.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_340",
+    "text": "Minden élőlény ugyanannak a nagy egésznek a része; aki bántja a másikat, önmagából is elvesz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_341",
+    "text": "Az imádság vagy elmélyülés nem kiszakít az életből, hanem mélyebben gyökereztet benne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_342",
+    "text": "A legmélyebb kérdésekre ritkán találunk gyors választ a felszínen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_343",
+    "text": "A csodálat érzése tartja nyitva a lelket a láthatatlan összhang felé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_344",
+    "text": "Amikor leteszed a szerepeidet, akkor találkozol először igazán önmagaddal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_345",
+    "text": "A szelídség a lélek erejének legbiztosabb jele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_346",
+    "text": "Az élet valódi értelmét nem birtoklásban, hanem szolgálatban és szeretetben találja meg az ember.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_hu_347",
+    "text": "A csillagos ég alatt minden emberi hivalkodás halk és törékeny lesz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_348",
+    "text": "A belső ébredés nem látványos esemény, hanem annak felismerése, hogy már most egész vagy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_hu_349",
+    "text": "Egyetlen mély, figyelmes lélegzet képes megállítani a belső rohanást.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_350",
+    "text": "Ott legyél egész figyelmeddel, ahol a lábad áll.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_hu_351",
+    "text": "Az élet gyakran elsuhan mellettünk, miközben fejben már a jövő hét teendőit írjuk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_hu_352",
+    "text": "Nézd meg jól a mai kenyeret, hallgasd meg a madarakat, és ne vidd át a tegnap zaját a mába.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_353",
+    "text": "A figyelem a legnagyobb udvariasság, amit a másik embernek és a saját pillanatodnak adhatsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_354",
+    "text": "A gondolatok olyanok, mint a felhők: nem kell mindegyiket megtartanod, elég észrevenni, ahogy elúsznak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_355",
+    "text": "Lassabban enni, figyelmesebben hallgatni, nyugodtabban lépni — ezek az egyszerű csodák formálják a napot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_hu_356",
+    "text": "A pillanat sosem unalmas, csak a szétszórt elme nem látja meg a részleteit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_357",
+    "text": "Mielőtt megszólalnál, kérdezd meg magadtól: mi él most bennem valójában?",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_358",
+    "text": "A valódi pihenés ott kezdődik, amikor a fejed is leteszi a szerszámot, nemcsak a kezed.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_hu_359",
+    "text": "Az apró zajok mögött mindig ott lapul egy tiszta, figyelő csend.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_360",
+    "text": "A jelenlét nem különleges gyakorlat, hanem hazatérés az egyszerű valóságba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_hu_361",
+    "text": "Az építő munka ritkán halad hiba nélkül: minden ferde tégla megtanít, hogyan rakd egyenesre a következőt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_362",
+    "text": "Saját hibáján tanul az ember, a bölcs a másén is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_363",
+    "text": "A botlás nem a vég, csak emlékeztető arra, hogy nézz a lábad elé és lépj tovább.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_364",
+    "text": "Egy elrontott kísérlet nem veszteség, hanem közelebb visz a működő úthoz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_365",
+    "text": "Ne a bukás szégyenére figyelj, hanem arra, mennyit tanultál a felállásból.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_366",
+    "text": "Ami nem öl meg, az megerősít.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_367",
+    "text": "A legértékesebb felismerések gyakran a terveink romjai közül bújnak elő.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_368",
+    "text": "A tévedés csak akkor válik kudarccá, ha nem vagy hajlandó változtatni utána.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_369",
+    "text": "Még a legjobb mesterek is többször újrakezdték ugyanazt a darabot, mint ahányszor elsőre sikerült.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_370",
+    "text": "A visszaesés után nem a büszkeség segít, hanem az őszinte számvetés.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_371",
+    "text": "Jobb egy bátor kudarc, mint egy félénk semmittevés.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_372",
+    "text": "A repedésből is megtanulja az ember, hová kell erősebb alapot önteni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_373",
+    "text": "A növekedés mindig egy kicsit kényelmetlen: ott kezdődik, ahol a régi szokás szűknek bizonyul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_374",
+    "text": "Ne maradj ugyanaz csak azért, mert a megszokott biztonságosnak látszik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_375",
+    "text": "Minden apró előrelépés számít, még ha kívülről alig látható is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_376",
+    "text": "A fa a szélben edzi a törzsét; a nyugodt üvegház sosem nevel mély gyökeret.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_377",
+    "text": "A fejlődés nem verseny másokkal, hanem csendes párbeszéd a tegnapi önmagaddal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_378",
+    "text": "Aki kész újra megtanulni azt, amit már tudni vélt, az mindig fiatal marad lélekben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_379",
+    "text": "A tapasztalat akkor válik valódi növekedéssé, ha időt hagysz az átgondolására.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_380",
+    "text": "Egy új nyelv, egy új készség vagy egy új nézőpont egész világokkal gazdagítja a mindennapokat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_hu_381",
+    "text": "Engedd el, ami már nem szolgál, hogy helye legyen annak, amivé válhatsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_382",
+    "text": "A legnehezebb idők gyakran utólag válnak életünk legnagyobb fordulópontjaivá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_383",
+    "text": "Minden jó beszélgetés és kihívás finoman formál rajtunk, ha nyitottak maradunk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_384",
+    "text": "A gyarapodás belülről indul: előbb a szemlélet változik, csak azután a külvilág.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_hu_385",
+    "text": "Akinek van miértje élni, az szinte bármilyen hogyant elvisel.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_033",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_386",
+    "text": "Amikor látod a jót, gondolj arra, hogyan érheted el; amikor látod a rosszat, vizsgáld meg önmagadat.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_387",
+    "text": "A karakter nem a könnyű napokon, hanem a láthatatlan döntésekben épül.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_388",
+    "text": "Légy olyan ember, amilyennel te magad is szívesen leülnél egy hosszú beszélgetésre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_389",
+    "text": "Az igazi önismeret ott kezdődik, ahol már nem mentegeted, hanem őszintén megfigyeled a gyengeségeidet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_390",
+    "text": "Nem kell egy nap alatt megváltozni: elég egy kicsit jobb szokást választani, mint tegnap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_391",
+    "text": "Aki gondosan válogatja a szavait, az előbb-utóbb a gondolatait is rendbe teszi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_392",
+    "text": "A saját magadhoz való hűség nagyobb kincs, mint a tömeg tapsa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_hu_393",
+    "text": "Tedd rendbe a kis ígéreteidet, és sokkal nagyobb önbecsüléssel nézel a tükörbe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_394",
+    "text": "A tanulás legjobb terepe a mindennapi élet, ahol minden döntés egy újabb próba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_hu_395",
+    "text": "Az önmagadra fordított nyugodt idő nem önzés, hanem az erőgyűjtés alapja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_hu_396",
+    "text": "Aki elismeri a hibáját, az aznap erősebb lett, mint tegnap volt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_hu_397",
+    "text": "A képzelet ott épít hidat, ahol a megszokás még csak szakadékot lát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_hu_398",
+    "text": "Az alkotás nem tökéletes vonalakkal kezdődik, hanem bátorsággal az üres lap előtt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_399",
+    "text": "Minden új ötlet először szokatlannak tűnik, mégis ebből születik a fejlődés.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_400",
+    "text": "A csendes séta gyakran több jó gondolatot hoz, mint három óra erőlködés az asztalnál.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_401",
+    "text": "Ne félj összekapcsolni két távoli dolgot: éppen ott születik a friss látásmód.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_402",
+    "text": "A játékosság az alkotás lelke; ha túl komolyan veszed, elszáll a varázs.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_403",
+    "text": "Alkoss akkor is, ha senki sem kéri: az önkifejezés levegőt ad a léleknek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_hu_404",
+    "text": "A tökéletességre való görcsös törekvés sokszor még az első vázlatot is megfojtja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_hu_405",
+    "text": "A kíváncsi szem még egy rozsdás kilincsben is történetet fedez fel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_hu_406",
+    "text": "Az eredetiség nem erőltetett különcség, hanem őszinte tekintet a világra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_407",
+    "text": "Néha elég egyetlen színt vagy szót megváltoztatni, és az egész mű új életre kel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_408",
+    "text": "A művészet emlékeztet rá, hogy a világ több annál, mint amit meg lehet mérni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_hu_409",
+    "text": "Az évszakok sosem sietik el egymást, mégis minden gyümölcs megérik a maga hónapjában.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_410",
+    "text": "Az erdő csendje olyan nyelv, amelyet nem a fül, hanem a nyugodt szív ért meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_411",
+    "text": "A fát gyümölcséről ismerik meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_412",
+    "text": "A folyó megtanít arra, hogy a lágyság kitartással még a követ is átformálja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_413",
+    "text": "Minden őszi lehulló levél előkészíti a tavaszi zöldet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_414",
+    "text": "A kertészkedés türelemre, alázatra és a föld iránti tiszteletre nevel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_415",
+    "text": "A hajnal fénye mindig ugyanazzal a szelídséggel tér vissza, nem számít, milyen volt az éjszaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_416",
+    "text": "Egy tiszta égbolt emlékeztet arra, milyen tágas a világ a mindennapi gondok felett.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_417",
+    "text": "A föld azt adja vissza megsokszorozva, amit gondosan és időben elvetsz bele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_418",
+    "text": "A madarak nem aggódnak a holnapi énekért, mégis megtöltik a reggelt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_419",
+    "text": "A természet ritmusa visszahív oda, ahonnan a siető város elcsalt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_hu_420",
+    "text": "Amíg megőrzünk egy fát és egy tiszta forrást, addig a jövő is kap levegőt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_421",
+    "text": "Az egészség csendes kincs: csak akkor tűnik fel igazán, amikor meginog.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_422",
+    "text": "A pihenés nem lustaság, hanem a tartós munka feltétele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_423",
+    "text": "A test emlékezete hosszú: meghálálja a törődést, és számon kéri a halogatást.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_424",
+    "text": "Egy jó alvás és egy kiadós séta sok gondot egyszerűbbé tesz reggelre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_425",
+    "text": "A mozgás nemcsak az izmokat, hanem a kedvet is megújítja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_426",
+    "text": "A mértékletes asztal és a derűs lélek együtt a leghosszabb élet receptje.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_427",
+    "text": "Ne várd meg, míg a kimerültség kényszerít megállásra: tanulj meg időben lassítani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_hu_428",
+    "text": "A tiszta víz, a friss levegő és a jó szó még mindig a legjobb házipatika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_hu_429",
+    "text": "Ha jól bánsz a testeddel, sokkal szívesebben hordozza majd a terveidet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_hu_430",
+    "text": "A belső feszültség előbb-utóbb a testben is utat keres magának.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_431",
+    "text": "A kis mindennapi séták többet tesznek az életerőért, mint a ritka nagy fogadkozások.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_432",
+    "text": "A valódi jólét harmónia a test, az elme és a szív között.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_433",
+    "text": "A szükség nagy úr.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_hu_434",
+    "text": "A jó üzlet alapja nem a gyors haszon, hanem a kölcsönös bizalom és a valódi érték.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_435",
+    "text": "Aki megérti mások gondját, az mindig talál értelmes munkát magának.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_hu_436",
+    "text": "A megfontolt kockázat nélkül nincs növekedés, de a vakmerőség csak a szerencsére épít.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_437",
+    "text": "A vevő nemcsak terméket vesz, hanem figyelmet, megbízhatóságot és nyugodt érzést.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_438",
+    "text": "Kezdj kicsiben, figyelj alaposan, és csak azután növeld a méretet, ha az alap stabil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_439",
+    "text": "Egy jó ötlet önmagában kevés: a megvalósítás és a kitartás adja meg az értékét.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_440",
+    "text": "A jó hírnév lassan épül, de minden más vagyonnál tovább megmarad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_441",
+    "text": "Ahol probléma akad, ott sokszor egy még nem látott lehetőség is várakozik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_hu_442",
+    "text": "Ne csak többet akarj eladni: akarj valóban jobbat alkotni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_hu_443",
+    "text": "A pénz jó szolga, de rossz gazda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_444",
+    "text": "A kitartó építkezés még a lassú piacokon is biztos nyomot hagy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_hu_445",
+    "text": "Aki szelet vet, vihart arat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_446",
+    "text": "Az elszánt szív akkor is talál fogást a sziklán, amikor mások már lefelé néznek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_447",
+    "text": "A kitartás nem látványos erény, mégis ez dönt el szinte minden hosszú utat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_hu_448",
+    "text": "Ne azért állj meg, mert nehéz, hanem csak akkor, amikor már megérkeztél vagy új utat látsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_hu_449",
+    "text": "A víz cseppje nem erővel, hanem kitartással fúrja át a követ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_450",
+    "text": "A szél szemből fújva nemcsak fékez, hanem megmutatja, milyen erős a tartásod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_451",
+    "text": "Aki hű marad a céljához a száraz hónapokban is, az aratni fog az esős évszakban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_hu_452",
+    "text": "A valódi elhatározás nem a szavak hangosságán, hanem a harmadik nehezebb héten látszik meg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_453",
+    "text": "Ha lassul a tempód, az nem vereség; csak a feladás zárja le az esélyt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_454",
+    "text": "Minden hosszú út során eljön a pont, ahol már csak a makacs szeretet és a hit visz tovább.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_hu_455",
+    "text": "Ne engedd, hogy egyetlen nehéz óra érvénytelenítse hónapok szorgos munkáját.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_hu_456",
+    "text": "Az erős akarat csendes, mint a gyökér, mégis sziklát repeszt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_457",
+    "text": "Aki másnak vermet ás, maga esik bele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_458",
+    "text": "Ki mint vet, úgy arat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_459",
+    "text": "Ahol füst van, ott tűz is van.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_460",
+    "text": "A látszat sokszor csillog, de az igazi érték a használat közben derül ki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_hu_461",
+    "text": "Nem mindent kell megmagyarázni: sok dologról elég, ha megtanulod, mikor lépj arrébb.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_462",
+    "text": "Amit ma kikerülsz, az holnap nagyobb kapuban fog várni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_463",
+    "text": "Egyik kutya, másik eb.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_464",
+    "text": "Az élet ritkán kérdezi meg, készen állsz-e; inkább menet közben tanít meg úszni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_hu_465",
+    "text": "A legfontosabb dolgok legtöbbször nem dolgok, hanem pillanatok és emberek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_466",
+    "text": "Nem a világ tökéletlen volta keserít meg, hanem ha elvárjuk, hogy soha ne hibázzon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_hu_467",
+    "text": "Aki figyelmesen végiggondolja a tegnapi botlását, az holnap már biztosabb kézzel választ irányt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_hu_468",
+    "text": "Jó tett helyébe jót várj.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_469",
+    "text": "A kedvesség nem kerül semmibe, mégis olyan nyomot hagy, amit pénzen nem lehet megvenni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_hu_470",
+    "text": "Egyetlen meleg szó képes felolvasztani egy fagyos napot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_471",
+    "text": "Soha ne felejtsd el, hogy mindenki cipel egy láthatatlan batyut, amiről talán nem tudsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_472",
+    "text": "A jóság akkor igazán tiszta, ha nem vár tapsot és viszonzást.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_hu_473",
+    "text": "A szelíd hang több ajtót nyit ki, mint a legkeményebb kopogtatás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_474",
+    "text": "Nagyobb erő kell a jóindulathoz, mint a gúnyhoz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_475",
+    "text": "Aki figyelmesen bánik a gyengébbel, annak a nagysága nem szorul magyarázatra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_hu_476",
+    "text": "Apró figyelmességekből épül a legmelegebb közösség.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_hu_477",
+    "text": "A jóindulat olyan, mint a fák árnyéka: az is élvezheti, aki csak arra jár.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_478",
+    "text": "Az éles ész akkor válik igazán értékké, ha tapintat és emberi melegség kíséri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_479",
+    "text": "Semmi sem marad ugyanolyan: a bölcsesség az, hogy nem harcolsz a folyással, hanem megtanulsz evezni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_480",
+    "text": "Az új kezdet gyakran egy régi kényelem elengedésének árával jár.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_481",
+    "text": "A változás ijesztő lehet közelről, de távolról sokszor éppen ez mentette meg az utadat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_482",
+    "text": "Ha kinőtted a régi cipőt, ne a lábadat hibáztasd: lépj tovább nagyobbra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_hu_483",
+    "text": "Minden búcsú egyben helyet készít valami újszerű találkozásnak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_484",
+    "text": "A rugalmasság több vihart él túl, mint a merev büszkeség.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_hu_485",
+    "text": "Ne várd, hogy minden külső körülmény megváltozzon, miközben ugyanazokkal a szokásokkal élsz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_hu_486",
+    "text": "A kis napi irányváltások évek alatt egészen új tájra viszik az életet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_hu_487",
+    "text": "Az alkalmazkodás nem önfeladás, hanem élő értelem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_hu_488",
+    "text": "Ha megváltoztatod a kérdést, gyakran egészen új világ nyílik ki előtted.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_hu_489",
+    "text": "Ahol egy út véget ér, ott gyakran csak az ismerős térkép fogy el.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_490",
+    "text": "A hazug embert hamarabb utolérik, mint a sánta kutyát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_491",
+    "text": "Az igazság mindig utat tör magának.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_hu_492",
+    "text": "A tiszta beszéd egyenes útra visz, még ha néha kényelmetlen is az első lépése.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_hu_493",
+    "text": "Egyetlen hazugságnak egész hadseregre van szüksége, hogy megtartsa magát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_hu_494",
+    "text": "A tiszta jellem nem kíván nézőközönséget: ugyanúgy dönt a csendes szobában, mint a zsúfolt téren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_495",
+    "text": "Az igazság nem fél a kérdésektől; csak a látszat rebben meg a fénytől.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_hu_496",
+    "text": "Jobb egy keserű őszinteség, mint egy édesre csomagolt ámítás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_hu_497",
+    "text": "A becsület nem ruha, amelyet csak ünnepeken vesz fel az ember.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_498",
+    "text": "Aki tisztán áll mások előtt, annak nem kell azon töprengenie, mit mondott tegnap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_hu_499",
+    "text": "Az őszinte önvizsgálat néha fáj, de mindig szabaddá tesz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_hu_500",
+    "text": "A valódi igazságot nem lehet hangosabban kiabálni, mert csendben is súlya van.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  }
+]

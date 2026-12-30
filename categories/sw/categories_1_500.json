@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Hamasa",
+    "description": "Kauli zinazochochea hatua, azma na msukumo wa binafsi."
+  },
+  {
+    "id": "cat_002",
+    "name": "Mafanikio",
+    "description": "Tafakuri kuhusu kutimiza malengo, juhudi thabiti na kupata ushindi wenye maana."
+  },
+  {
+    "id": "cat_003",
+    "name": "Maisha",
+    "description": "Mitazamo yenye busara kuhusu kuishi kwa ukamilifu katika kila kipindi."
+  },
+  {
+    "id": "cat_004",
+    "name": "Upendo",
+    "description": "Maneno kuhusu mapenzi, kujitolea, upole na kujali kwa kina."
+  },
+  {
+    "id": "cat_005",
+    "name": "Urafiki",
+    "description": "Misemo inayoheshimu uaminifu, kuaminiana, kicheko na uandamani wa kweli."
+  },
+  {
+    "id": "cat_006",
+    "name": "Furaha",
+    "description": "Hekima kuhusu kuridhika, shangwe ya kila siku na moyo mchangamfu."
+  },
+  {
+    "id": "cat_007",
+    "name": "Huzuni",
+    "description": "Tafakuri za dhati kuhusu majonzi, simanzi, majuto na uponyaji wa taratibu."
+  },
+  {
+    "id": "cat_008",
+    "name": "Msukumo",
+    "description": "Maneno ya kutia moyo yanayofungua mtazamo mpya na nguvu ya ndani."
+  },
+  {
+    "id": "cat_009",
+    "name": "Fikra Chanya",
+    "description": "Vikumbusho vya kukuza matumaini, ustahimilivu na mawazo yenye kujenga."
+  },
+  {
+    "id": "cat_010",
+    "name": "Kujiamini",
+    "description": "Himizo la kuamini thamani yako, sauti yako na maamuzi yako."
+  },
+  {
+    "id": "cat_011",
+    "name": "Hekima",
+    "description": "Uchunguzi usiochuja kuhusu uelewa, utambuzi na uwazi wa fikra."
+  },
+  {
+    "id": "cat_012",
+    "name": "Elimu",
+    "description": "Mawazo kuhusu kufundisha, udadisi na kujifunza maishani kote."
+  },
+  {
+    "id": "cat_013",
+    "name": "Maarifa",
+    "description": "Kauli zinazosherehekea utafiti, usomaji, ufahamu na kushirikishana elimu."
+  },
+  {
+    "id": "cat_014",
+    "name": "Familia",
+    "description": "Maneno ya upendo kuhusu wazazi, ndugu, nyumba na mizizi ya kudumu."
+  },
+  {
+    "id": "cat_015",
+    "name": "Mahusiano",
+    "description": "Tafakuri kuhusu huruma, mawasiliano, heshima na vifungo vya kibinadamu."
+  },
+  {
+    "id": "cat_016",
+    "name": "Kazi Ngumu",
+    "description": "Kauli zinazoheshimu bidii, uvumilivu, ufundi na jasho la halali."
+  },
+  {
+    "id": "cat_017",
+    "name": "Ndoto",
+    "description": "Himizo la kuwaza kwa ujasiri na kubaki mwaminifu kwa maono yako."
+  },
+  {
+    "id": "cat_018",
+    "name": "Malengo",
+    "description": "Mwongozo wa vitendo kuhusu umakini, mwelekeo na kugeuza mipango kuwa matendo."
+  },
+  {
+    "id": "cat_019",
+    "name": "Uongozi",
+    "description": "Masomo kuhusu utumishi, uwajibikaji, unyenyekevu na kuongoza kwa mfano."
+  },
+  {
+    "id": "cat_020",
+    "name": "Nidhamu",
+    "description": "Misingi ya uthabiti, kujidhibiti na tabia njema za kila siku."
+  },
+  {
+    "id": "cat_021",
+    "name": "Wakati",
+    "description": "Tafakuri kuhusu ufupi wa muda, majira sahihi, uwepo na kuthamini kila saa."
+  },
+  {
+    "id": "cat_022",
+    "name": "Subira",
+    "description": "Vikumbusho kuwa ukuaji wa kudumu hujitokeza polepole na kwa uthabiti."
+  },
+  {
+    "id": "cat_023",
+    "name": "Ujasiri",
+    "description": "Maneno ya kukabili hofu, sintofahamu na maamuzi magumu kwa ushujaa."
+  },
+  {
+    "id": "cat_024",
+    "name": "Matumaini",
+    "description": "Uhakikisho wa upole kuwa mwanga hurejea hata baada ya usiku mrefu."
+  },
+  {
+    "id": "cat_025",
+    "name": "Imani",
+    "description": "Tafakuri kuhusu yakini tulivu, msimamo na nguvu isiyoonekana."
+  },
+  {
+    "id": "cat_026",
+    "name": "Msamaha",
+    "description": "Kauli kuhusu kuachilia chuki na kuchagua amani badala ya kiburi."
+  },
+  {
+    "id": "cat_027",
+    "name": "Shukrani",
+    "description": "Mawazo kuhusu kuthamini baraka ndogo na neema za kila siku."
+  },
+  {
+    "id": "cat_028",
+    "name": "Amani",
+    "description": "Mwaliko wa utulivu, maelewano na shwari ndani ya moyo."
+  },
+  {
+    "id": "cat_029",
+    "name": "Kiroho",
+    "description": "Tafakuri kuhusu roho, mwamko wa ndani na kusudi takatifu."
+  },
+  {
+    "id": "cat_030",
+    "name": "Umakini wa Sasa",
+    "description": "Mawaidha ya kutulia, kupumua, kuchunguza na kuishi katika wakati uliopo."
+  },
+  {
+    "id": "cat_031",
+    "name": "Kushindwa",
+    "description": "Masomo ya ukweli kuhusu vikwazo, kujikwaa na kuinuka kwa hekima zaidi."
+  },
+  {
+    "id": "cat_032",
+    "name": "Ukuaji",
+    "description": "Mawazo kuhusu kubadilika, kuvuka mipaka ya mazoea na kuwa bora zaidi."
+  },
+  {
+    "id": "cat_033",
+    "name": "Maendeleo Binafsi",
+    "description": "Mwongozo wa kujenga tabia, mazoea na heshima ya kudumu kwa nafsi."
+  },
+  {
+    "id": "cat_034",
+    "name": "Ubunifu",
+    "description": "Cheche za mawazo mapya, sanaa na fikra za kipekee."
+  },
+  {
+    "id": "cat_035",
+    "name": "Maumbile",
+    "description": "Tafakuri kuhusu misimu, anga, mito na hekima tulivu ya dunia."
+  },
+  {
+    "id": "cat_036",
+    "name": "Afya",
+    "description": "Vikumbusho vya kutunza mwili, kupumzika vyema na kulinda nguvu ya uhai."
+  },
+  {
+    "id": "cat_037",
+    "name": "Ujasiriamali",
+    "description": "Hekima kuhusu kuanzisha miradi, kuchukua hatari kwa busara na kuunda thamani."
+  },
+  {
+    "id": "cat_038",
+    "name": "Azma",
+    "description": "Maneno yanayosherehekea ustahimilivu, msimamo na kutokata tamaa mapema."
+  },
+  {
+    "id": "cat_039",
+    "name": "Masomo ya Maisha",
+    "description": "Kweli zilizokomaa kupitia uzoefu, makosa na tafakuri."
+  },
+  {
+    "id": "cat_040",
+    "name": "Wema",
+    "description": "Vikumbusho rahisi vya huruma, upole na ukarimu."
+  },
+  {
+    "id": "cat_041",
+    "name": "Mabadiliko",
+    "description": "Tafakuri kuhusu kupita kwa mambo, kuzoea hali mpya na kukaribisha sura mpya."
+  },
+  {
+    "id": "cat_042",
+    "name": "Ukweli",
+    "description": "Kauli zinazoheshimu uaminifu, uadilifu na uwazi wa tabia."
+  }
+]

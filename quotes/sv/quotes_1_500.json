@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "quote_sv_001",
+    "text": "Börja där du står med det du har; resten klarnar medan du går.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sv_002",
+    "text": "Den största tröskeln ligger oftast mellan tanken och det första steget.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_003",
+    "text": "Vänta inte på den perfekta stunden; gör denna stund till en början.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_004",
+    "text": "Små gnistor som vårdas varje dag växer till en värmande brasa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_005",
+    "text": "När viljan vaknar hittar även den brantaste stigen fotfäste.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_006",
+    "text": "Den som skjuter upp allt till i morgon lämnar i dag tomt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_007",
+    "text": "Ett halvt steg framåt slår alltid tio lysande planer i byrålådan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_008",
+    "text": "Ditt eget tempo är fullt tillräckligt så länge kompassen pekar rätt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sv_009",
+    "text": "Sluta tveka vid strandkanten; det är ute på vattnet du lär dig ro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_010",
+    "text": "Orken kommer ofta först när händerna väl har börjat arbeta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_011",
+    "text": "Låt inte gårdagens trötthet bestämma hur mycket mod du tar med i dag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_012",
+    "text": "Den som har ett varför att leva för kan uthärda nästan vilket hur som helst.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_013",
+    "text": "Riktig framgång märks inte på ljudet utan på hur stadigt grunden står.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_014",
+    "text": "Den som sår med omtanke behöver inte skryta när skörden mognar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_015",
+    "text": "Mät din seger i hur lugnt du sover när dagen är slut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_016",
+    "text": "Höga toppar nås sällan i ett språng, utan genom jämna andetag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_017",
+    "text": "Värdet av ett verk syns först när det har fått tjäna någon annan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_018",
+    "text": "Den som jagar bifall tappar lätt bort sin egen riktning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_019",
+    "text": "Hantverkarens tysta stolthet överlever alltid dagens snabba rubriker.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_020",
+    "text": "Framgång utan värme blir som ett stort hus där ingen vill slå sig ner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_021",
+    "text": "Det som ser enkelt ut i rampljuset är nästan alltid övat i skymningen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_022",
+    "text": "Äkta vinning är att växa utan att göra någon annan mindre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_023",
+    "text": "När du gör ditt arbete redligt talar resultatet långt efter att du gått.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_024",
+    "text": "Segerns sötma sitter inte i prispallen utan i stegen som bar dig dit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_025",
+    "text": "Livet levs inte bara på fjälltopparna utan mest längs stigen mellan dem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_026",
+    "text": "Den som väntar på att allt ska ordna sig hinner sällan leva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_027",
+    "text": "En bra dag kräver inte stordåd, bara lite ljus och ett vänligt ord.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_028",
+    "text": "Vi bär alla en egen ryggsäck; därför lönar det sig att gå varsamt bredvid andra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_029",
+    "text": "Lagom är inte tråkigt; det är konsten att hålla balansen i stark vind.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_030",
+    "text": "Kaffekoppen på trappan säger ibland mer om ett gott liv än långa listor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_031",
+    "text": "Varje årstid har sitt eget ärende, även den grå novembermorgonen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_032",
+    "text": "Man kan inte hålla fast vinden, men man kan lära sig att segla i den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_033",
+    "text": "Livet blir lättare när vi slutar tävla med andras kalendrar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_034",
+    "text": "Att leva är det mest sällsynta i världen; de flesta människor bara existerar.",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_003",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sv_035",
+    "text": "Det vackra i vardagen gömmer sig sällan; det väntar bara på vår blick.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_036",
+    "text": "Ett rikt liv består av minnen som värmer när vintern dröjer sig kvar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_037",
+    "text": "Kärlek är inte bara stora löften utan vem som brygger kaffet när morgonen är tung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_038",
+    "text": "Där äkta värme finns behöver man sällan höja rösten för att bli hörd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_039",
+    "text": "Att älska någon är att ge plats för den andres tystnad lika väl som för skrattet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_040",
+    "text": "Ömhet märks mest i hur varsamt man hanterar varandras ömma punkter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_041",
+    "text": "Långvarig kärlek liknar en eld som sköts med små vedträn varje kväll.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_042",
+    "text": "Man ser bäst med hjärtat när orden inte längre räcker till.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_043",
+    "text": "Sann kärlek binder ingen; den gör rummet större att andas i.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_044",
+    "text": "Det som ges utan baktanke brukar stanna kvar allra längst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_045",
+    "text": "Även mitt i vintern hittar ett varmt hjärta sätt att tina frusna händer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_046",
+    "text": "Hat övervinns aldrig av hat; hat övervinns bara av kärlek.",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_004",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_sv_047",
+    "text": "Kärleken frågar inte efter perfektion; den frågar om vi vill stanna och lyssna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_048",
+    "text": "Två människor som går i samma riktning behöver sällan hålla krampaktigt i varandra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_049",
+    "text": "En sann vän märks på att tystnaden tillsammans känns lika naturlig som samtalet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_050",
+    "text": "God vänskap rostar inte av tysta månader; den väntar vid samma brygga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_051",
+    "text": "Den vän som vågar säga en obekväm sanning i omtanke är värd sin vikt i guld.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_052",
+    "text": "Delad glädje växer, och delad börda väger alltid hälften så mycket.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_053",
+    "text": "Många hälsar när solen skiner, men få bär paraplyet när skuren drar in.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_054",
+    "text": "Vänskap handlar inte om hur ofta ni ses, utan hur ärligt ni vågar vara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_055",
+    "text": "Det är en stilla rikedom att ha någon som känner igen din trötthet i telefonen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_056",
+    "text": "Ett gott skratt runt köksbordet läker fler sår än långa råd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_057",
+    "text": "Vänner väljs inte för sin felfrihet utan för sitt raka hjärta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_058",
+    "text": "En alltid olåst dörr hos en gammal vän gör världen mycket mindre skrämmande.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_059",
+    "text": "Den som vaktar på sin egen stolthet mister lätt de närmaste bänkkamraterna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_sv_060",
+    "text": "En vän är ett annat jag.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_061",
+    "text": "Lycka kommer sällan i paket; den smyger sig in när man är närvarande i det lilla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_062",
+    "text": "Den som har lagom och vet om det är rikare än den som alltid vill ha mer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_063",
+    "text": "Glädje trivs bäst i ett enkelt sinne som inte skjuter upp tacksamheten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_064",
+    "text": "Det lilla skrattet mitt i vardagen värmer längre än sällsynta fester.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_065",
+    "text": "Många letar efter lyckan på andra sidan sjön fast den ligger i ekan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_066",
+    "text": "Ett lätt samvete ger godare sömn än mjukaste dun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_067",
+    "text": "Den som ger bort en bit solsken behåller alltid värmen i egna händer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_068",
+    "text": "Förnöjsamhet är att se brödet på bordet innan man saknar kakorna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_069",
+    "text": "Lyckan är skygg när den jagas, men nyfiken när man slutar springa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_070",
+    "text": "Nyplockade bär, torr ved och gott sällskap räcker långt för ett helt liv.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_071",
+    "text": "Äkta glädje jämför sig inte; den gläds åt sitt eget ljus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_072",
+    "text": "Ibland är lycka bara att vakna utan brådska en vanlig söndagsmorgon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_073",
+    "text": "Sorg är kärlekens eko när rösten vi älskade har tystnat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sv_074",
+    "text": "Tårar är inget tecken på svaghet; de visar att något har betytt allt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_075",
+    "text": "Även det tyngsta regnet torkar en dag, men det får ta den tid det tar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_076",
+    "text": "Att bära saknad är att ha en plats i hjärtat som alltid förblir möblerad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sv_077",
+    "text": "Man skyndar inte på en islossning med hårda ord; man låter våren arbeta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_078",
+    "text": "Ibland är det modigaste man kan göra att sitta kvar i sitt vemod utan att fly.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_079",
+    "text": "En sorg som får delas i stillhet tappar något av sin vassa kant.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sv_080",
+    "text": "Det som brister lämnar spår, men ärr kan också bära en ny sorts styrka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_081",
+    "text": "Tomma stolar talar tystast när rummen är som fullast.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_sv_082",
+    "text": "Vissa nätter blir långa, och ändå återvänder gryningen utan att fråga om lov.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_083",
+    "text": "Förlust lär oss se värdet i de vanliga dagarna som vi en gång tog för givna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_084",
+    "text": "Läkning sker sällan i raka linjer; ibland är två steg fram och ett tillbaka ändå framåt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_085",
+    "text": "Ett enda tänt ljus räcker för att skingra ett helt rums mörker.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_086",
+    "text": "Vissa människor lämnar spår inte genom makt utan genom hur de får andra att våga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sv_087",
+    "text": "Stora idéer börjar ofta som en försiktig tanke på en sen promenad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sv_088",
+    "text": "Du behöver inte se hela vägen; det räcker med ljus för nästa kurva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sv_089",
+    "text": "Låt andras mod väcka din nyfikenhet i stället för din avundsjuka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_090",
+    "text": "En röst som talar ur äkta övertygelse hörs även i en stökig sal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_091",
+    "text": "Skönhet påminner oss om att världen alltid är större än dagens bekymmer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_092",
+    "text": "Den som vågar drömma med öppna ögon bygger broar åt andra att gå på.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_sv_093",
+    "text": "Varje ny morgon erbjuder ett blankt blad utan gårdagens bläckfläckar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_094",
+    "text": "Titta ibland upp mot stjärnhimlen; det krymper bekymren och vidgar tanken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_095",
+    "text": "Gnistan du letar efter utanför dig själv brinner ofta tyst inom dig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_096",
+    "text": "Ett gott exempel övertygar djupare än hundra vackra tal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sv_097",
+    "text": "Vårt liv är vad våra tankar gör det till.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_098",
+    "text": "Det du väljer att vattna i tankarna är också det som växer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sv_099",
+    "text": "Optimism är inte att blunda för molnen, utan att minnas himlen bakom dem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_100",
+    "text": "Ett vänligt svar i rätt sekund kan vända en hel grå dag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_101",
+    "text": "Byt ut frågan om varför detta händer mot vad du kan ta med dig härifrån.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_102",
+    "text": "Den som bara letar efter sprickor missar att se hur ljuset letar sig in.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_103",
+    "text": "Små tecken på framsteg förtjänar också att firas längs vägen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_104",
+    "text": "Oro löser sällan morgondagen men tömmer nästan alltid dagen på kraft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_105",
+    "text": "När du talar mildare till dig själv blir världen lättare att möta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_106",
+    "text": "En god inställning gör motvinden till en möjlighet att pröva seglen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_107",
+    "text": "Även bakom ett envist regnväder arbetar jorden på nästa sommars blomning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_108",
+    "text": "Det är lättare att hitta lösningar när sinnet inte redan har gett upp.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_109",
+    "text": "Självförtroende växer inte ur stora ord utan ur löften du håller till dig själv.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_110",
+    "text": "Du behöver inte skrika för att ta din plats; stadiga fötter talar tydligt nog.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_111",
+    "text": "Den som står kvar vid sitt eget värde behöver inte trycka ner någon annan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_112",
+    "text": "Jämförelser är tjuvar som stjäl glädjen ur din egen berättelse.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_113",
+    "text": "Våga lita på ditt omdöme även när andra tvivlar på vägen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_114",
+    "text": "Att erkänna vad man inte kan är ett tecken på trygghet, inte brist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_115",
+    "text": "Din röst behövs som den är, inte som ett eko av någon annans.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sv_116",
+    "text": "Sann styrka är att kunna le åt sina egna misstag utan att förminska sig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sv_117",
+    "text": "Ingen annan kan gå skorna åt dig, så välj de som passar dina egna steg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_118",
+    "text": "När du slutar be om ursäkt för att du tar rum börjar du äntligen andas fritt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_119",
+    "text": "Ryggraden syns inte utanpå, men den märks varje gång det blåser snålt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_120",
+    "text": "Ett litet nej i tid ger plats för ett ärligare ja senare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_121",
+    "text": "Det enda jag vet är att jag inget vet.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sv_122",
+    "text": "Den som känner andra är klok; den som känner sig själv är upplyst.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sv_123",
+    "text": "Det är inte händelserna som stör oss, utan våra föreställningar om dem.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_124",
+    "text": "Lyssna hellre dubbelt så mycket som du talar; två öron fick vi av en orsak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_125",
+    "text": "Stilla vatten speglar himlen klarare än en brusande fors.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_126",
+    "text": "Klokskap är att veta vilken strid man ska ta och vilken man ska gå förbi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_127",
+    "text": "Den vise skyndar långsamt när andra tappar huvudet i brådskan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_128",
+    "text": "Tomma tunnor skramlar mest, men tystnad rymmer ofta de tyngsta svaren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_129",
+    "text": "Den som lär sig skilja på viktigt och bråttom sparar många år.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_130",
+    "text": "Erfarenhet är en sträng lärare, men hon lämnar inga halvmesyrer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_131",
+    "text": "Ett gott råd är lätt att ge men svårt att ta emot när stoltheten är i vägen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_132",
+    "text": "Man ser sällan skogens storlek medan man irrar med blicken i marken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_133",
+    "text": "En bra lärare fyller inte bara hinkar; hon tänder en eld för att fråga vidare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sv_134",
+    "text": "Den som vågar ställa en enkel fråga går hem klokare än den som teg av stolthet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sv_135",
+    "text": "Skolan slutar aldrig för den som fortsätter vara nyfiken på världen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_136",
+    "text": "Att förklara något så att en nybörjare förstår är lärandets svåraste prov.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sv_137",
+    "text": "Läsning ger dig sällskap av kloka röster över sekler och hav.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sv_138",
+    "text": "Barn lär sig mycket mindre av vad vi säger än av hur vi själva beter oss.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_sv_139",
+    "text": "Rätt verktyg hjälper, men viljan att öva bär längs hela vägen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_140",
+    "text": "En god utbildning lär oss inte vad vi ska tänka, utan hur vi prövar våra tankar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_141",
+    "text": "Ingen fråga är för liten om den öppnar en dörr som tidigare var stängd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_142",
+    "text": "Misstag på övningsbanan är billigare än misstag i skarpt läge.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sv_143",
+    "text": "Den som lär sig tillsammans med andra kommer både längre och gladare fram.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sv_144",
+    "text": "Nyfikenhet är den enda väska som blir lättare ju mer man fyller den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sv_145",
+    "text": "Den som lär sig utan att tänka går vilse; den som tänker utan att lära sig hamnar i fara.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_146",
+    "text": "Fantasin är viktigare än kunskapen.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sv_147",
+    "text": "Kunskap delas utan att bli mindre; tvärtom växer den när den vandrar vidare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_148",
+    "text": "Ju mer man förstår, desto tydligare ser man hur mycket som återstår att upptäcka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_149",
+    "text": "Böcker är tysta vänner som aldrig avbryter men alltid svarar ärligt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sv_150",
+    "text": "En halv sanning som bärs som hel leder ofta längre vilse än okunskap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_151",
+    "text": "Den som bara söker svar som bekräftar det gamla lär sig sällan något nytt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_152",
+    "text": "Riktig förståelse märks på lugnet när en enkel motfråga dyker upp.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_153",
+    "text": "Att samla fakta är lätt; att se sambandet mellan dem kräver eftertanke.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_154",
+    "text": "Den bästa investeringen du kan göra tar ingen plats i skåpet men följer dig överallt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sv_155",
+    "text": "Varje samtal med någon som tänker annorlunda är en gratis föreläsning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_156",
+    "text": "Insikt kommer inte i brus utan när tanken får en stund att sjunka till botten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_157",
+    "text": "Ett hem är inte fyra väggar utan en plats där man får ta av sig rustningen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_158",
+    "text": "Rötter märks inte ovan jord, men de håller trädet uppe när stormen sliter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_159",
+    "text": "Det bästa arvet vi lämnar barnen är goda minnen och trygga händer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sv_160",
+    "text": "Runt familjens bord får även gamla historier nytt liv varje gång de berättas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_161",
+    "text": "Syskon kan gräla om det lilla och ändå stå mur mot mur när det stora händer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sv_162",
+    "text": "Tid tillsammans slår alltid dyra presenter när barnen senare ser tillbaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_163",
+    "text": "Föräldrars tysta omsorg syns oftast först när man själv bär ansvaret.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_164",
+    "text": "En familj som kan be om förlåtelse växer tätare efter varje spricka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_sv_165",
+    "text": "Mor- och farföräldrars berättelser syr ihop dåtidens värld med vår.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_166",
+    "text": "Det enklaste tecknet på ett varmt hem är skorna som sparkas av i hallen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_167",
+    "text": "När dagarna blir tunga finns inget stadigare ankare än dem som känner dig bäst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sv_168",
+    "text": "Kärlek i familjen visar sig oftare i att laga en trasig jacka än i stora tal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_169",
+    "text": "Goda relationer byggs inte på att vinna diskussioner utan på att förstå varandra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_170",
+    "text": "Respekt börjar där den andras gräns tas på allvar utan suckar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_171",
+    "text": "Det som inte sägs i tid växer gärna till ett missförstånd i tystnaden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_172",
+    "text": "Att lyssna utan att genast planera sitt svar är en sällsynt gåva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_173",
+    "text": "Man kan inte bygga närhet bakom murar man själv har rest i rädsla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_174",
+    "text": "Små sprickor lagas enkelt när båda fortfarande vill hålla i verktygen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_sv_175",
+    "text": "Var rädd om dem som säger till dig när du tappat kursen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_176",
+    "text": "Tillit tar år att snickra ihop och en enda vårdslös lögn att riva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_177",
+    "text": "Ingen relation mår bra av att den ena alltid går på tå.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_178",
+    "text": "När vi möter olikheter med nyfikenhet i stället för misstänksamhet växer vi båda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_179",
+    "text": "Äkta närhet kräver att båda vågar visa sig även när de inte mår som bäst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_180",
+    "text": "Tacksamhet i vardagen är kittet som håller människor kvar bredvid varandra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_181",
+    "text": "Den som slipar yxan en stund fäller trädet med mindre svett.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_182",
+    "text": "Ingen genväg leder till det hantverk som bara händerna kan lära sig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_183",
+    "text": "Ärligt arbete ger en annan sorts trötthet: den som smakar av vila.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sv_184",
+    "text": "Det som byggs med slarv får alltid byggas om i sämre väder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_185",
+    "text": "Flit utan riktning tröttar bara ut skorna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sv_186",
+    "text": "Varje stor mur består av stenar som lagts rakt, en i taget.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_187",
+    "text": "Svett på pannan syns sällan i efterhand, men stadigheten i arbetet gör det.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sv_188",
+    "text": "Den som tar ansvar även när ingen tittar över axeln bygger ett gott rykte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_189",
+    "text": "Vila är ingen motsats till arbete; den är en del av det.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sv_190",
+    "text": "Man skördar sällan samma eftermiddag som man plöjer åkern.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_191",
+    "text": "Det lilla extra du gör av omtanke märks alltid mer än du tror.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_192",
+    "text": "Uthålliga händer överträffar oftast snilleblixtar som saknar tålamod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_193",
+    "text": "En dröm utan datum är bara en vacker målning på väggen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sv_194",
+    "text": "Ge inte bort din dröm till någon som bara känner till sina egna rädslor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_195",
+    "text": "Stora skepp byggs i land, men de ritades för öppet hav.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sv_196",
+    "text": "Vissa drömmar tar längre väg för att hinna växa in i oss.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_197",
+    "text": "Bättre att pröva en djärv idé än att åldras med undran om hur det kunde ha blivit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_198",
+    "text": "Drömmar behöver både vingar för att lyfta och rötter för att hålla i blåsten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_199",
+    "text": "Det är aldrig för sent att lägga om kursen mot det som fortfarande får hjärtat att slå.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_200",
+    "text": "En liten förhoppning kan tända hela morgondagen om man bara vågar skydda den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_201",
+    "text": "Många mål som nu känns omöjliga började som någons stilla skiss på ett papper.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sv_202",
+    "text": "Låt inte bruset från andras förväntningar dränka det du själv längtar efter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_203",
+    "text": "Drömmar mår bäst av lite verklighet och mycket uthållighet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_204",
+    "text": "Att bära en vision i hjärtat ger vardagens slit en tydlig horisont.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_205",
+    "text": "Den som siktar på allt samtidigt träffar sällan mitten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_206",
+    "text": "En klar riktning väger tyngre än hög hastighet åt fel håll.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_207",
+    "text": "Dela upp det stora berget i lagom etapper, så förlorar det sin skräck.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_208",
+    "text": "Skriv ner dina viktigaste mål; en tanke på papper får stadigare fötter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_209",
+    "text": "Att säga nej till distraktioner är att säga ja till det som verkligen räknas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_210",
+    "text": "Justera gärna vägen när kartan förändras, men släpp inte blicken från målet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_211",
+    "text": "Mål som passar din egen värdegrund orkar du bära hela vägen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_212",
+    "text": "Fokus är att välja en god sak och ge den sin odelade uppmärksamhet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_213",
+    "text": "Det som blir gjort varje vecka betyder mer än storslagna löften vid nyår.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_214",
+    "text": "Fira delmålen; långa resor behöver rastplatser för att glädjen ska hålla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_215",
+    "text": "Utan fyr på udden spelar det ingen roll hur starkt motorn arbetar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_216",
+    "text": "Klara prioriteringar skapar mer lugn än ett fullbokat schema.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_217",
+    "text": "En god ledare märks inte på vem som talar högst, utan på vem som lyssnar mest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_218",
+    "text": "Att leda är att röja stig åt andra, inte att ställa sig i vägen för solen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_219",
+    "text": "Respekt förtjänas inte av titeln på dörren utan av hur du behandlar rummet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_220",
+    "text": "Den som tar på sig skulden när det blåser och delar äran när det klarnar vinner förtroende.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_221",
+    "text": "Tydliga förväntningar är en form av omtanke.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_222",
+    "text": "En chef som aldrig vågar säga att hon hade fel lär gruppen att gömma sina misstag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_223",
+    "text": "Lugn smittar lika snabbt som stress; välj noga vad du bär in i rummet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_224",
+    "text": "Styrkan i ett lag syns bäst när vägen blir backig och sikten kort.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_225",
+    "text": "Att ge beröm i rätt tid ger mer fart än hård kritik i efterhand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_226",
+    "text": "Den som vill gå fort går ensam; den som vill bygga något hållbart tar med fler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sv_227",
+    "text": "Ödmjukhet gör ledaren stadigare, aldrig svagare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_228",
+    "text": "Riktigt ledarskap syns först när rummet klarar sig lika bra utan dig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_229",
+    "text": "Det du gör en helt vanlig tisdag formar framtiden mer än dina bästa dagar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sv_230",
+    "text": "Disciplin är att välja det du vill mest framför det som lockar just nu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sv_231",
+    "text": "Små rutiner skyddar oss de dagar då lusten har gått och lagt sig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_232",
+    "text": "Självbehärskning är inte en bur; den är nyckeln som gör dig fri från impulser.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_233",
+    "text": "En timmes stadig övning varje morgon slår tio timmars panik en söndagskväll.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_234",
+    "text": "Ordning runt skrivbordet ger ofta lite extra plats i huvudet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_235",
+    "text": "Att hålla sitt ord till sig själv är grunden till all annan karaktär.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_236",
+    "text": "Du behöver inte bli perfekt över en natt; bara lite mer konsekvent än i går.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_237",
+    "text": "Varje vana börjar som en tunn tråd och blir med tiden ett starkt rep.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_238",
+    "text": "Den som råder över sina morgnar styr ofta resten av dagen med lättare hand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_239",
+    "text": "Konsekvens vinner nästan alltid över korta utbrott av iver.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_240",
+    "text": "Vi blir rättvisa genom att göra rättvisa handlingar.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sv_241",
+    "text": "Tid är pengar.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_021",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_sv_242",
+    "text": "Tiden går inte fortare nu; vi märker bara tydligare hur dyrbar varje timme är.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_243",
+    "text": "Ingen skatt på jorden kan köpa tillbaka en enda bortslösad eftermiddag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_244",
+    "text": "Det vi ger vår tid visar tydligare än våra ord vad vi verkligen håller kärt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_245",
+    "text": "Ibland är den bästa användningen av en timme att sitta helt stilla utan skärm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_246",
+    "text": "Allt har sin egen tid: sådd, väntan, blomning och vila.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_247",
+    "text": "Låt inte brådskan sno åt sig de samtal du kommer minnas längst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_sv_248",
+    "text": "Rätt ögonblick knackar sällan två gånger på samma sätt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_249",
+    "text": "Att slösa bort en sekund i ilska kostar ofta flera timmars lugn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_250",
+    "text": "Åren lär oss att lägga undan det oviktiga och hålla fast vid det äkta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_251",
+    "text": "Gårdagen är historia, morgondagen en gissning; bara denna minut ligger i dina händer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_252",
+    "text": "En långsam promenad i rätt sällskap rymmer mer liv än en jäktad vecka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sv_253",
+    "text": "Gräset växer inte snabbare för att man drar i det.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_254",
+    "text": "Tålamod är inte passiv väntan, utan förmågan att hålla modet uppe under resan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_255",
+    "text": "Även en stark ek började som ett litet ekollon under tunga löv.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_256",
+    "text": "Det som mognar långsamt brukar också tåla vintern bäst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_257",
+    "text": "Låt de heta orden svalna innan du skickar dem vidare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_258",
+    "text": "Rom byggdes inte på en dag, och inte heller ett stilla sinne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_259",
+    "text": "Vissa svar kommer först när man slutar jaga dem med andan i halsen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_260",
+    "text": "Att stå kvar när resultaten dröjer är halva hemligheten bakom allt hantverk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_261",
+    "text": "En droppe i taget urholkar till slut den hårdaste sten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_262",
+    "text": "Tålamod med andra börjar ofta med att ha lite mildare krav på sig själv.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_263",
+    "text": "Skynda dig att börja, men skynda dig inte att döma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_264",
+    "text": "Under varje frusen vinter arbetar tålamodet tyst i jorden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_265",
+    "text": "Det är inte för att saker är svåra som vi inte vågar; det är för att vi inte vågar som de är svåra.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_266",
+    "text": "Mod är inte att vara utan rädsla, utan att ta steget fast hjärtat bultar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_267",
+    "text": "Ett enda ärligt nej kan kräva mer ryggrad än hundra snabba ja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_268",
+    "text": "Att be om hjälp när man inte orkar är också en form av mod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_269",
+    "text": "Det krävs mod att börja om, särskilt när många tittar på.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_270",
+    "text": "Den som står upp för den som står ensam lyser upp hela rummet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_271",
+    "text": "Ibland är det modigaste att stanna kvar och ta det svåra samtalet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_272",
+    "text": "Varje ny stig var en gång okänd mark för den som gick först.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_sv_273",
+    "text": "Rädsla växer när man ryggar tillbaka, men krymper när man ser den i ögonen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_274",
+    "text": "Att vara mjuk i en hård värld kräver mer styrka än att bygga pansar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_275",
+    "text": "Den som aldrig lämnar hamnen får aldrig veta vad båten klarar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_276",
+    "text": "Att stå för det rätta när det kostar något visar vad man verkligen tror på.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_277",
+    "text": "Så länge det finns en liten glöd kvar går det alltid att väcka elden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sv_278",
+    "text": "Efter den mörkaste decembernatten vänder ljuset tillbaka, steg för steg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_279",
+    "text": "Hopp är inte att låtsas att allt är lätt, utan att veta att det kan bli bättre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_280",
+    "text": "Även mellan hårda stenar hittar maskrosen en väg upp mot solen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_281",
+    "text": "Ibland räcker en enda vänlig mening för att bära någon genom hela veckan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_282",
+    "text": "Låt inte ett tungt kapitel lura dig att tro att hela boken är slut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_283",
+    "text": "Fyren lyser inte bara när havet är stilla; den behövs mest i stormen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_284",
+    "text": "Imorgon kan föra med sig en dörr som i kväll ännu inte är ritad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_sv_285",
+    "text": "Ett tänt ljus i fönstret säger mer om hopp än tusen löften.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_sv_286",
+    "text": "Även en sen vår doftar lika starkt när björkarna väl slår ut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_287",
+    "text": "Hopp bär oss över vattnet innan bron är färdigbyggd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sv_288",
+    "text": "Ingen skugga faller om det inte finns ljus någonstans i närheten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_289",
+    "text": "Tro är att ta steget ut på stigen även innan dimman hunnit lätta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_290",
+    "text": "Förtröstan syns inte i frånvaron av tvivel utan i modet att gå vidare ändå.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_291",
+    "text": "Den som bär stilla övertygelse behöver inte övertala hela torget.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_292",
+    "text": "Allt vi litar på kan inte mätas med linjal och våg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sv_293",
+    "text": "Att lita på livet är att veta att man inte bär himlen på egna axlar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_294",
+    "text": "Även ett litet frö kräver tro för att våga spricka upp i mörk jord.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_295",
+    "text": "Inre övertygelse blir en kompass när väderleken slår om.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_296",
+    "text": "Tro utan omtanke i handling blir lätt som ett eko utan röst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_297",
+    "text": "När alla svar tystnar finns ändå en stilla kraft i att våga lita på morgondagen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_298",
+    "text": "Tvivel kan putsa tron renare om man bara vågar ställa frågorna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_299",
+    "text": "Den som sår ett träd vet att det växer även medan hon sover.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_300",
+    "text": "Var trogen det goda du vet, även när belöningen inte syns än.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_301",
+    "text": "Att bära gammalt agg är som att bära tunga stenar i egen ficka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_302",
+    "text": "Förlåtelse suddar inte ut det som hände, men den tar bort makten över framtiden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_303",
+    "text": "Att förlåta sig själv är ofta det svåraste och viktigaste steget mot ro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_304",
+    "text": "Bitterhet skadar bägaren den förvaras i långt mer än den träffar någon annan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sv_305",
+    "text": "En uppriktig ursäkt öppnar fler dörrar än hundra smarta bortförklaringar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_306",
+    "text": "Man kan förlåta i hjärtat och ändå behålla kloka gränser framöver.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_307",
+    "text": "Stoltheten vill ha sista ordet; friden vill bara kunna andas ut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_308",
+    "text": "Att släppa taget om gårdagens oförrätt gör händerna fria för dagen i dag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_309",
+    "text": "Den som aldrig själv har felat har inget att förlåta andra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_310",
+    "text": "Försoning börjar inte alltid med att vara överens, utan med att sluta såra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_311",
+    "text": "Låt inte en gammal spricka bestämma hur du ser på alla nya broar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_312",
+    "text": "Förlåtelse är gåvan du ger dig själv för att kunna sova lugnt igen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_313",
+    "text": "Tacksamhet förvandlar det man redan har till mer än tillräckligt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_314",
+    "text": "Säg tack medan människan fortfarande sitter kvar vid ditt bord.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_315",
+    "text": "Den som räknar sina små gåvor märker snart hur rik dagen faktiskt var.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_316",
+    "text": "Ett enkelt tack är gratis men väger tungt för den som har ansträngt sig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_317",
+    "text": "Tacksamhet är minnet av hjärtat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sv_318",
+    "text": "När du stannar upp för varmt bröd, rena lakan och friska andetag minskar bristen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_319",
+    "text": "Den som aldrig är tacksam för lite får svårt att glädjas åt mycket.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_320",
+    "text": "Att uppskatta det vanliga är en stilla form av livskonst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_321",
+    "text": "Varje ny morgon utan oro är en gåva som lätt hamnar i skymundan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_322",
+    "text": "Tacksamhet stänger inte ute sorgen, men den ger ljuset en plats bredvid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_323",
+    "text": "Stanna ibland och se hur långt du redan har tagit dig från förr.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_324",
+    "text": "Den rikaste människan är inte den som äger mest, utan den som tackar mest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_325",
+    "text": "Inre frid börjar när du slutar försöka vinna varje onödig strid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_326",
+    "text": "En stilla morgon innan huset vaknar är balsam för trötta tankar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_327",
+    "text": "Frid är inte att bruset tystnar utanför, utan att du hittar lugnet inuti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_328",
+    "text": "Förenkla, förenkla.",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_028",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_329",
+    "text": "När du släpper behovet att styra allt blir skuldrorna märkbart lättare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sv_330",
+    "text": "Ett vänligt nej skyddar din frid bättre än ett bittert ja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_331",
+    "text": "Tystnad är inte tomhet; den är platsen där själen hämtar andan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sv_332",
+    "text": "Gå inte till sängs med en tyngd som kunde lösas med ett kort samtal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_333",
+    "text": "Den som inte jagar det som saknas kan vila i det som är.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_334",
+    "text": "Lugn i sinnet är en starkare mur än höga stängsel runt huset.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_335",
+    "text": "Även en kort paus vid ett öppet fönster kan återställa hela dagen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sv_336",
+    "text": "Låt inte andras brådska bestämma pulsen i ditt eget bröst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_337",
+    "text": "Själen hittar sällan svar i bullret; den viskar i det stilla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_338",
+    "text": "Vi är mer än det vi hinner pricka av innan kvällen faller.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_339",
+    "text": "Ett ogranskat liv är inte värt att leva.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_340",
+    "text": "Att se något heligt i vardagens arbete förvandlar plikt till mening.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_341",
+    "text": "Det vi ger ut i tanke och gärning väver sakta det mönster vi lever i.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_342",
+    "text": "Under varje stjärnklar natt påminns man om hur stort livet egentligen är.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_343",
+    "text": "Inre växande märks på att behovet att hävda sig sakta bleknar bort.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_344",
+    "text": "Den som möter varje människa med vördnad lever närmare det väsentliga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_345",
+    "text": "Ljuset du söker i fjärran vilar ofta stilla bakom din egen andning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_346",
+    "text": "En stund av tyst tacksamhet rymmer mer än långa ord om höga ting.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_347",
+    "text": "När sinnet tystnar hörs den inre kompassen tydligare än någonsin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_348",
+    "text": "Sanning och ödmjukhet går alltid hand i hand på själens väg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_349",
+    "text": "Ett djupt andetag är det enklaste ankaret mitt i en stormig dag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_350",
+    "text": "Det som verkligen sker händer nästan alltid här, inte i gårdagen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_351",
+    "text": "Drick ditt kaffe när det är varmt och lägg telefonen åt sidan en stund.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_352",
+    "text": "Närvaro är att låta kroppen och tankarna befinna sig i samma rum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_353",
+    "text": "Lyssna inte bara på orden; lyssna också på pauserna mellan dem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_354",
+    "text": "Lägg märke till vinden i träden; världen påminner dig om att sakta ner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_355",
+    "text": "Att göra två saker samtidigt gör dem ofta halva i stället för en sak hel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sv_356",
+    "text": "En enda helhjärtad stund väger mer än en hel dag i bara farten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_357",
+    "text": "Titta på dina tankar som moln på himlen; alla behöver du inte följa efter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_358",
+    "text": "Även disken går lättare när händerna får känna det varma vattnet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_359",
+    "text": "Full uppmärksamhet är den vackraste gåvan man kan ge en annan människa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_360",
+    "text": "Stanna upp före varje nytt svar; ett andetag ger klokare ord.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_361",
+    "text": "Att snubbla är ingen skam; skammen vore att stanna på marken och sluta gå.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_362",
+    "text": "Den som aldrig har gjort ett misstag har sällan vågat något nytt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_363",
+    "text": "Ett misslyckande är en händelse, inte en etikett att klistra på pannan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_364",
+    "text": "Varje felsteg ritar en tydligare karta över vad som inte fungerade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sv_365",
+    "text": "Ärliga misstag lär oss mer än tursamma genvägar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_366",
+    "text": "Borsta av knäna, kika vad som låg i vägen och ta nästa steg klokare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_367",
+    "text": "Ingen mästare föddes säker på handen; alla började med krokiga streck.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_368",
+    "text": "Motgångar sorterar ut det bräckliga och visar vad som verkligen håller.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_369",
+    "text": "Det sämsta svaret på ett bakslag är att börja tvivla på allt man byggt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_370",
+    "text": "Den som vågar tala öppet om sina felsteg hjälper nästa person över diket.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_371",
+    "text": "Snedsteg smakar beskt en kväll men ger ofta skarpare blick året efter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_372",
+    "text": "Om planen sprack, byt plan — ge inte automatiskt upp hela drömmen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_sv_373",
+    "text": "En resa på tusen mil börjar med ett enda steg.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_032",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_374",
+    "text": "Man växer sällan inne i det helt bekväma; rötterna sträcker sig i motstånd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_375",
+    "text": "Varje ny färdighet känns klumpig innan den blir en självklarhet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_376",
+    "text": "Jämför dagens du med den du var för ett år sedan, inte med grannens fasad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_377",
+    "text": "Den som vågar ändra åsikt när hon lär sig mer visar verklig styrka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_378",
+    "text": "Tillväxt sker sällan med fanfar; den märks när jackan plötsligt sitter annorlunda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_379",
+    "text": "Utan beskärning får trädet svårt att nå fram med frukt på hösten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_380",
+    "text": "Ge dig själv lov att bli nybörjare igen; det håller tanken ung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sv_381",
+    "text": "Ibland måste gamla vanor läggas ner för att nya ska få ljus och plats.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_382",
+    "text": "Nyfikenhet på egna blinda fläckar är genvägen till klokare år.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sv_383",
+    "text": "Ett litet steg varje dag bygger större förvandling än en sällsynt kraftsamling.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_384",
+    "text": "Allt som lever förändras och mognar i sin egen takt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_385",
+    "text": "Karaktären syns inte på festdagar utan när ingen kollar hur du väljer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_386",
+    "text": "Börja med att städa framför din egen dörr innan du rättar till grannens staket.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_387",
+    "text": "Den som lär sig säga nej till det halvbra får plats för det äkta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sv_388",
+    "text": "Självrespekt byggs i tysthet varje gång du håller fast vid dina värderingar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_389",
+    "text": "Välj omgivning med omsorg; vi färgas mer än vi tror av dem vi lyssnar på.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_390",
+    "text": "Skriv ner dina tankar ibland; oreda i huvudet klarnar när den möter papper.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_391",
+    "text": "Att erkänna sin svaghet är början till att inte längre styras av den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_392",
+    "text": "Ödmjukhet och stolthet över eget arbete kan mycket väl bo under samma tak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_393",
+    "text": "Arbeta lika mycket på din lyhördhet som på dina argument.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_394",
+    "text": "Den som ständigt skyller ifrån sig lämnar också makten ifrån sig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sv_395",
+    "text": "En god vana i taget räcker för att rita om hela riktningen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_396",
+    "text": "Bli först den sortens människa du själv skulle vilja luta dig mot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_397",
+    "text": "Kreativitet älskar lite tråkig tid då tankarna får ströva utan karta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_398",
+    "text": "Det första utkastet behöver bara finnas till; finslipningen kommer sedan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_399",
+    "text": "Nyfikenhet är verkstaden där oväntade idéer hittar varandra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sv_400",
+    "text": "Att skapa något med händerna stillar oron som bara snurrar i huvudet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sv_401",
+    "text": "Begränsningar dödar inte fantasin; ofta tvingar de den att bli skarpare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_sv_402",
+    "text": "Stjäl aldrig andras röst; den råa versionen av din egen är alltid mer levande.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_403",
+    "text": "Ibland kommer lösningen först när du reser dig från bordet och tar en promenad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_404",
+    "text": "Att våga leka med tanken är lika viktigt i vuxen ålder som i barndomen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sv_405",
+    "text": "Varje stort konstverk började med en osäker skiss och modet att fortsätta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_406",
+    "text": "Låt inte jakten på perfektion skrämma bort lusten att börja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_407",
+    "text": "Kreativa gnistor trivs bäst när rädslan för att verka löjlig får sitta utanför.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_408",
+    "text": "Ett nytt perspektiv på ett gammalt problem är ofta själva uppfinningen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_409",
+    "text": "Naturen har aldrig bråttom, och ändå hinner allting bli färdigt i tid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_410",
+    "text": "Skogen kräver inget av dig; den låter dig bara andas tills axlarna sjunker.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_411",
+    "text": "Varje löv som faller bäddar för nästa års grönska.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_412",
+    "text": "Havets lugn och storm påminner oss om att inte allt kan hållas stilla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_413",
+    "text": "Det finns inget dåligt väder för den som klär sig efter vinden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_414",
+    "text": "En stund barfota i daggvått gräs jordar mer än tusen goda råd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_415",
+    "text": "Björken böjer sig i stormen medan det stela trädet riskerar att knäckas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sv_416",
+    "text": "Ljuset över en stilla sjö i gryningen kostar ingenting och väger allt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_417",
+    "text": "Vi äger inte jorden; vi lånar den bara en kort stund av dem som kommer efter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_418",
+    "text": "En stig i fjällen lär oss respektera både vädret och våra egna gränser.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_419",
+    "text": "Titta på vattnet: mjukt mot handen, men outtröttligt mot klippan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_420",
+    "text": "När staden blir för högljudd viskar tallskogen tillbaka minnet av lugn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_421",
+    "text": "Kroppen är det enda hem du aldrig kan flytta ifrån; vårda det med respekt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_422",
+    "text": "God sömn är den billigaste och mest underskattade medicinen som finns.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_423",
+    "text": "Rörelse ger energi även de dagar när soffan ropar allra högst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_424",
+    "text": "Den som inte avsätter tid för vila får förr eller senare avsätta tid för återhämtning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_425",
+    "text": "Ett enkelt mål lagat med omtanke värmer både mage och humör.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_426",
+    "text": "Hälsa handlar lika mycket om tankarnas vila som om kroppens styrka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_427",
+    "text": "Frisk luft och en rask promenad löser fler knutar än man tror.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_428",
+    "text": "Lyssna på kroppens viskningar innan de tvingas bli rop.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sv_429",
+    "text": "Att dricka vatten, sträcka på ryggen och gå ut i dagsljuset gör underverk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_430",
+    "text": "Lagom tempo håller längre än ständiga spurter mot tomma batterier.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_431",
+    "text": "Skratta ofta; det lättar både axlar och sinne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_432",
+    "text": "Återhämtning är inte lättja utan underhåll av kraften.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_433",
+    "text": "Den som löser ett verkligt problem åt andra behöver sällan skrika i annonser.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sv_434",
+    "text": "Börja litet, lyssna noga och bygg stadigt innan du sätter full fart.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_435",
+    "text": "Modet att pröva väger tungt, men visdomen att räkna efter håller skeppet flytande.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_436",
+    "text": "Ett gott namn tar år att bygga och är företagets starkaste valuta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_437",
+    "text": "Lyssna mer på kundens vardag än på dina egna förälskade ritningar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_438",
+    "text": "Att skapa värde går före snabba vinster om bygget ska stå kvar om tio år.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sv_439",
+    "text": "En idé på servetten får liv först när den möter verkligheten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_440",
+    "text": "Våga ta kalkylerade kliv; total säkerhet finns bara i stillastående vatten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_441",
+    "text": "De bästa samarbetena byggs med människor som vågar säga emot dig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sv_442",
+    "text": "Kvalitet märks längst när den som sålde varan redan lämnat rummet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_443",
+    "text": "Uthållighet i motvind skiljer en kort trend från en hållbar verksamhet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sv_444",
+    "text": "En enkel och tydlig lösning vinner oftare än en krånglig och dyr.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sv_445",
+    "text": "Den som verkligen vill hitta en väg brukar förr eller senare bygga en.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_446",
+    "text": "Ge inte upp bara för att backen blev brantare nära toppen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_447",
+    "text": "Viljestyrka märks mest när ingen längre hejar från sidlinjen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_448",
+    "text": "Stanna gärna upp för att hämta andan, men tappa inte riktningen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sv_449",
+    "text": "Ett fast beslut väger tyngre än tusen halvhjärtade önskningar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sv_450",
+    "text": "Även en seg rodd mot vinden tar dig framåt så länge årorna arbetar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sv_451",
+    "text": "Styrka är att resa sig en gång till efter att man har fallit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sv_452",
+    "text": "När tvivlet knackar på, svara med dagens uppgift.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_453",
+    "text": "Det tar ofta längre tid än man trodde, men sällan mer än man orkar i små bitar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_454",
+    "text": "Den som stannar kvar när andra vänder hem ser hur molnen spricker upp.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_455",
+    "text": "Låt inte en tung vecka sudda ut månadernas slit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sv_456",
+    "text": "Stadiga steg vinner över hastiga löften.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_457",
+    "text": "Hur någon behandlar den som inte kan ge något tillbaka säger nästan allt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_458",
+    "text": "Man ångrar sällan de vänliga ord man sa, men ofta dem som stannade inne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_459",
+    "text": "De dyraste misstagen görs när man har för bråttom eller för hög röst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_460",
+    "text": "Allt som glänser värmer inte när vintern väl kommer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_461",
+    "text": "Människor glömmer snabbt exakta ord men minns hur du fick dem att känna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_462",
+    "text": "Du kan inte styra vädret, men du bestämmer alltid hur du bemöter det.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_463",
+    "text": "Lova lite försiktigare och håll det lite stadigare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_464",
+    "text": "Det som ser stort ut i kväll krymper ofta förvånansvärt mycket till frukost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sv_465",
+    "text": "Spara kraft till det som fortfarande betyder något om fem år.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sv_466",
+    "text": "Var försiktig med råd från den som aldrig själv har vandrat den vägen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_467",
+    "text": "När allt kommer omkring räknas hur varmt du lämnade rummen efter dig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_468",
+    "text": "Vänlighet kostar inget men lyser upp även den gråaste vardagen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sv_469",
+    "text": "Ett leende till en främling kan vara dagens enda varma möte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sv_470",
+    "text": "Var mild mot alla du möter; du vet sällan vilken strid de kämpar med i tysthet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_471",
+    "text": "Att hålla upp dörren, lyssna klart och tacka är vardagens finaste musik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_472",
+    "text": "Små handlingar av omtanke sprider sig som ringar på stilla vatten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sv_473",
+    "text": "Generositet handlar inte om storleken på gåvan utan värmen bakom den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sv_474",
+    "text": "Tala om andra som du skulle önska att de talade om dig i din frånvaro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_475",
+    "text": "Ett varmt ord i rätt stund kan spara någon en sömnlös natt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_476",
+    "text": "Vänlighet mot sig själv är ofta början till större ömhet mot andra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_477",
+    "text": "Att bry sig på riktigt syns i små steg, inte bara i vackra ord.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_478",
+    "text": "Glöm inte att tacka dem som gör de tysta jobben runt omkring dig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sv_479",
+    "text": "Det enda vi säkert vet om livet är att ingenting står helt stilla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sv_480",
+    "text": "När vindarna vänder bygger vissa vindskydd och andra väderkvarnar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_sv_481",
+    "text": "Att släppa det gamla är inte att glömma det; det är att ge rum åt nästa kapitel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_482",
+    "text": "Varje slut rymmer fröet till en ny början, även när vi inte ser det ännu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sv_483",
+    "text": "Flexibla grenar överlever stormen som knäcker de stela stammarna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_484",
+    "text": "Nya tider frågar efter nya vanor, men gamla värden håller lika stadigt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_485",
+    "text": "Att acceptera förändring tar ofta mer lugn än att slåss mot kalendern.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_486",
+    "text": "Det som kändes främmande i fjol är ibland hemtamt i år.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sv_487",
+    "text": "Stora omställningar börjar nästan alltid med en liten ärlig tanke.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sv_488",
+    "text": "Var inte rädd att vända blad; berättelsen stannade inte på förra sidan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_489",
+    "text": "Våren frågar aldrig om lov innan den smälter den sista snön.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sv_490",
+    "text": "Tala sanning, så slipper du komma ihåg vad du sagt.",
+    "author_id": "author_018",
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_491",
+    "text": "Ärlighet må svida en minut, men lögner värker i åratal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sv_492",
+    "text": "Den som vågar stå för sitt misstag växer i varje klok människas ögon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sv_493",
+    "text": "Sanningen behöver sällan förstärkas med högre röst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sv_494",
+    "text": "Ärlig omtanke är rak men aldrig grym.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sv_495",
+    "text": "Det som döljs i mörker växer sällan till något vackert.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sv_496",
+    "text": "En halvsanning kostar lika mycket förtroende som en hel lögn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_497",
+    "text": "Att vara sann mot sig själv är början på all verklig frihet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sv_498",
+    "text": "Ord utan handling förlorar sakta sin vikt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sv_499",
+    "text": "Klarhet i samtalet skonar båda sidor från långa missförstånd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sv_500",
+    "text": "Hellre en rak och vänlig sanning än en halvhjärtad smickerfras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_005"
+    ]
+  }
+]

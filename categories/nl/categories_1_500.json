@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivatie",
+    "description": "Citaten die aanzetten tot actie, vastberadenheid en vooruitgang."
+  },
+  {
+    "id": "cat_002",
+    "name": "Succes",
+    "description": "Gedachten over prestaties, gestage inzet en het bereiken van waardevolle doelen."
+  },
+  {
+    "id": "cat_003",
+    "name": "Leven",
+    "description": "Zorgvuldige kijkjes op voluit leven in elk seizoen."
+  },
+  {
+    "id": "cat_004",
+    "name": "Liefde",
+    "description": "Woorden over genegenheid, toewijding, tederheid en oprechte zorg."
+  },
+  {
+    "id": "cat_005",
+    "name": "Vriendschap",
+    "description": "Regels die trouw, vertrouwen, humor en echt gezelschap eren."
+  },
+  {
+    "id": "cat_006",
+    "name": "Geluk",
+    "description": "Inzichten over tevredenheid, alledaagse vreugde en een licht hart."
+  },
+  {
+    "id": "cat_007",
+    "name": "Verdriet",
+    "description": "Eerlijke gedachten over rouw, gemis, weemoed en stille heling."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspiratie",
+    "description": "Opbeurende woorden die een frisse blik en innerlijke kracht aanwakkeren."
+  },
+  {
+    "id": "cat_009",
+    "name": "Positief denken",
+    "description": "Herinneringen om optimisme, veerkracht en opbouwende gedachten te voeden."
+  },
+  {
+    "id": "cat_010",
+    "name": "Zelfvertrouwen",
+    "description": "Aanmoediging om te vertrouwen op je eigenwaarde, stem en oordeel."
+  },
+  {
+    "id": "cat_011",
+    "name": "Wijsheid",
+    "description": "Tijdloze observaties over begrip, onderscheidingsvermogen en helderheid."
+  },
+  {
+    "id": "cat_012",
+    "name": "Onderwijs",
+    "description": "Gedachten over lesgeven, nieuwsgierigheid en een leven lang leren."
+  },
+  {
+    "id": "cat_013",
+    "name": "Kennis",
+    "description": "Citaten die onderzoek, lezen, inzicht en gedeelde kennis vieren."
+  },
+  {
+    "id": "cat_014",
+    "name": "Familie",
+    "description": "Warme woorden over ouders, broers en zussen, thuis en blijvende wortels."
+  },
+  {
+    "id": "cat_015",
+    "name": "Relaties",
+    "description": "Bespiegelingen over empathie, communicatie, respect en menselijke banden."
+  },
+  {
+    "id": "cat_016",
+    "name": "Hard werken",
+    "description": "Citaten die vlijt, volharding, vakmanschap en eerlijke arbeid eren."
+  },
+  {
+    "id": "cat_017",
+    "name": "Dromen",
+    "description": "Aanmoediging om groots te verbeelden en trouw te blijven aan je visie."
+  },
+  {
+    "id": "cat_018",
+    "name": "Doelen",
+    "description": "Praktische richtlijnen voor focus, richting en het omzetten van plannen in daden."
+  },
+  {
+    "id": "cat_019",
+    "name": "Leiderschap",
+    "description": "Lessen over dienstbaarheid, verantwoordelijkheid, bescheidenheid en het goede voorbeeld geven."
+  },
+  {
+    "id": "cat_020",
+    "name": "Discipline",
+    "description": "Principes voor regelmaat, zelfbeheersing en dagelijkse gewoonten."
+  },
+  {
+    "id": "cat_021",
+    "name": "Tijd",
+    "description": "Overdenkingen over vergankelijkheid, het juiste moment, aandacht en het waarderen van elk uur."
+  },
+  {
+    "id": "cat_022",
+    "name": "Geduld",
+    "description": "Herinneringen dat blijvende groei langzaam en gestaag tot stand komt."
+  },
+  {
+    "id": "cat_023",
+    "name": "Moed",
+    "description": "Woorden om angst, onzekerheid en moeilijke keuzes dapper onder ogen te zien."
+  },
+  {
+    "id": "cat_024",
+    "name": "Hoop",
+    "description": "Zachte zekerheden dat het licht terugkeert, zelfs na lange nachten."
+  },
+  {
+    "id": "cat_025",
+    "name": "Geloof",
+    "description": "Bespiegelingen over stil vertrouwen, overtuiging en onzichtbare kracht."
+  },
+  {
+    "id": "cat_026",
+    "name": "Vergeving",
+    "description": "Citaten over het loslaten van wrok en het kiezen van vrede boven trots."
+  },
+  {
+    "id": "cat_027",
+    "name": "Dankbaarheid",
+    "description": "Gedachten over het waarderen van eenvoudige zegeningen en dagelijkse rijkdom."
+  },
+  {
+    "id": "cat_028",
+    "name": "Vrede",
+    "description": "Uitnodigingen tot stilte, harmonie en kalmte in het hart."
+  },
+  {
+    "id": "cat_029",
+    "name": "Spiritualiteit",
+    "description": "Beschouwingen over de ziel, innerlijk ontwaken en een diepere bedoeling."
+  },
+  {
+    "id": "cat_030",
+    "name": "Aandacht",
+    "description": "Uitnodigingen om stil te staan, te ademen, waar te nemen en in het nu te leven."
+  },
+  {
+    "id": "cat_031",
+    "name": "Falen",
+    "description": "Eerlijke lessen over tegenslag, struikelen en wijzer weer opstaan."
+  },
+  {
+    "id": "cat_032",
+    "name": "Groei",
+    "description": "Ideeën over ontwikkelen, buiten je vertrouwde omgeving stappen en meer worden."
+  },
+  {
+    "id": "cat_033",
+    "name": "Persoonlijke ontwikkeling",
+    "description": "Leidraad voor het bouwen aan karakter, gewoonten en blijvend zelfrespect."
+  },
+  {
+    "id": "cat_034",
+    "name": "Creativiteit",
+    "description": "Vonken voor verbeelding, kunstzinnige expressie en oorspronkelijk denken."
+  },
+  {
+    "id": "cat_035",
+    "name": "Natuur",
+    "description": "Bespiegelingen over seizoenen, luchten, rivieren en de stille wijsheid van de aarde."
+  },
+  {
+    "id": "cat_036",
+    "name": "Gezondheid",
+    "description": "Herinneringen om voor het lichaam te zorgen, goed te rusten en levenskracht te beschermen."
+  },
+  {
+    "id": "cat_037",
+    "name": "Ondernemerschap",
+    "description": "Inzichten over het opbouwen van ondernemingen, weloverwogen risico's en waarde creëren."
+  },
+  {
+    "id": "cat_038",
+    "name": "Vastberadenheid",
+    "description": "Woorden die doorzettingsvermogen en volhouden vieren."
+  },
+  {
+    "id": "cat_039",
+    "name": "Levenslessen",
+    "description": "Echte waarheden, geleerd door ervaring, fouten en bezinning."
+  },
+  {
+    "id": "cat_040",
+    "name": "Vriendelijkheid",
+    "description": "Eenvoudige herinneringen aan mededogen, zachtheid en vrijgevigheid."
+  },
+  {
+    "id": "cat_041",
+    "name": "Verandering",
+    "description": "Overdenkingen over vergankelijkheid, aanpassen en het verwelkomen van nieuwe hoofdstukken."
+  },
+  {
+    "id": "cat_042",
+    "name": "Waarheid",
+    "description": "Citaten die eerlijkheid, integriteit en helderheid van karakter eren."
+  }
+]

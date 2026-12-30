@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivation",
+    "description": "Citations qui inspirent l'action, la détermination et l'élan personnel."
+  },
+  {
+    "id": "cat_002",
+    "name": "Réussite",
+    "description": "Réflexions sur l'accomplissement, l'effort constant et l'atteinte d'objectifs qui comptent."
+  },
+  {
+    "id": "cat_003",
+    "name": "Vie",
+    "description": "Regards profonds sur l'art de vivre pleinement chaque saison."
+  },
+  {
+    "id": "cat_004",
+    "name": "Amour",
+    "description": "Paroles sur l'affection, le dévouement, la tendresse et l'attachement sincère."
+  },
+  {
+    "id": "cat_005",
+    "name": "Amitié",
+    "description": "Pensées célébrant la loyauté, la confiance, le rire et la vraie complicité."
+  },
+  {
+    "id": "cat_006",
+    "name": "Bonheur",
+    "description": "Éclairages sur le contentement, les joies simples et la légèreté du cœur."
+  },
+  {
+    "id": "cat_007",
+    "name": "Tristesse",
+    "description": "Réflexions sincères sur la peine, le deuil, la nostalgie et l'apaisement discret."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspiration",
+    "description": "Mots lumineux qui éveillent un regard neuf et ravivent la force intérieure."
+  },
+  {
+    "id": "cat_009",
+    "name": "Pensée positive",
+    "description": "Rappels pour cultiver l'optimisme, la résilience et un esprit constructif."
+  },
+  {
+    "id": "cat_010",
+    "name": "Confiance en soi",
+    "description": "Encouragements à croire en sa valeur, sa voix et son jugement."
+  },
+  {
+    "id": "cat_011",
+    "name": "Sagesse",
+    "description": "Observations intemporelles sur le discernement, la compréhension et la lucidité."
+  },
+  {
+    "id": "cat_012",
+    "name": "Éducation",
+    "description": "Réflexions sur l'enseignement, la curiosité et l'apprentissage tout au long de la vie."
+  },
+  {
+    "id": "cat_013",
+    "name": "Connaissance",
+    "description": "Citations célébrant la recherche, la lecture, le savoir et la transmission."
+  },
+  {
+    "id": "cat_014",
+    "name": "Famille",
+    "description": "Mots chaleureux sur les parents, les proches, le foyer et les racines durables."
+  },
+  {
+    "id": "cat_015",
+    "name": "Relations",
+    "description": "Réflexions sur l'empathie, le dialogue, le respect et les liens humains."
+  },
+  {
+    "id": "cat_016",
+    "name": "Travail acharné",
+    "description": "Citations honorant la diligence, la persévérance, le métier et l'effort honnête."
+  },
+  {
+    "id": "cat_017",
+    "name": "Rêves",
+    "description": "Encouragements à imaginer grand et à rester fidèle à sa vision."
+  },
+  {
+    "id": "cat_018",
+    "name": "Objectifs",
+    "description": "Repères concrets sur la concentration, le cap et le passage du projet à l'action."
+  },
+  {
+    "id": "cat_019",
+    "name": "Leadership",
+    "description": "Leçons sur le service, la responsabilité, l'humilité et la force de l'exemple."
+  },
+  {
+    "id": "cat_020",
+    "name": "Discipline",
+    "description": "Principes de régularité, de maîtrise de soi et d'habitudes quotidiennes."
+  },
+  {
+    "id": "cat_021",
+    "name": "Temps",
+    "description": "Méditations sur la brièveté, l'instant juste, la présence et la valeur de chaque heure."
+  },
+  {
+    "id": "cat_022",
+    "name": "Patience",
+    "description": "Rappels que ce qui dure mûrit avec lenteur et constance."
+  },
+  {
+    "id": "cat_023",
+    "name": "Courage",
+    "description": "Paroles pour affronter la peur, l'incertitude et les choix difficiles avec bravoure."
+  },
+  {
+    "id": "cat_024",
+    "name": "Espoir",
+    "description": "Douces promesses que la lumière revient toujours après les longues nuits."
+  },
+  {
+    "id": "cat_025",
+    "name": "Foi",
+    "description": "Réflexions sur la confiance tranquille, la conviction et la force invisible."
+  },
+  {
+    "id": "cat_026",
+    "name": "Pardon",
+    "description": "Citations sur l'abandon de la rancœur et le choix de la paix plutôt que de l'orgueil."
+  },
+  {
+    "id": "cat_027",
+    "name": "Gratitude",
+    "description": "Pensées pour savourer les bienfaits simples et la richesse du quotidien."
+  },
+  {
+    "id": "cat_028",
+    "name": "Paix",
+    "description": "Invitations au silence, à l'harmonie et au calme intérieur."
+  },
+  {
+    "id": "cat_029",
+    "name": "Spiritualité",
+    "description": "Contemplations sur l'âme, l'éveil intérieur et le sens sacré de l'existence."
+  },
+  {
+    "id": "cat_030",
+    "name": "Pleine conscience",
+    "description": "Invitations à faire une pause, respirer, observer et habiter l'instant présent."
+  },
+  {
+    "id": "cat_031",
+    "name": "Échec",
+    "description": "Leçons lucides sur les revers, les faux pas et l'art de se relever plus sage."
+  },
+  {
+    "id": "cat_032",
+    "name": "Croissance",
+    "description": "Idées pour évoluer, sortir de sa zone de confort et devenir davantage soi-même."
+  },
+  {
+    "id": "cat_033",
+    "name": "Développement personnel",
+    "description": "Repères pour forger son caractère, ses habitudes et le respect de soi."
+  },
+  {
+    "id": "cat_034",
+    "name": "Créativité",
+    "description": "Étincelles pour l'imagination, l'expression artistique et la pensée originale."
+  },
+  {
+    "id": "cat_035",
+    "name": "Nature",
+    "description": "Réflexions sur les saisons, les cieux, les rivières et la sagesse discrète de la terre."
+  },
+  {
+    "id": "cat_036",
+    "name": "Santé",
+    "description": "Rappels pour prendre soin du corps, bien se reposer et préserver sa vitalité."
+  },
+  {
+    "id": "cat_037",
+    "name": "Entrepreneuriat",
+    "description": "Regards sur l'art de bâtir des projets, de prendre des risques mesurés et de créer de la valeur."
+  },
+  {
+    "id": "cat_038",
+    "name": "Détermination",
+    "description": "Paroles célébrant la ténacité, la volonté et le refus d'abandonner trop tôt."
+  },
+  {
+    "id": "cat_039",
+    "name": "Leçons de vie",
+    "description": "Vérités essentielles forgées par l'expérience, les erreurs et le recul."
+  },
+  {
+    "id": "cat_040",
+    "name": "Bienveillance",
+    "description": "Simples rappels de compassion, de douceur et de générosité."
+  },
+  {
+    "id": "cat_041",
+    "name": "Changement",
+    "description": "Réflexions sur l'impermanence, l'adaptation et l'accueil de nouveaux chapitres."
+  },
+  {
+    "id": "cat_042",
+    "name": "Vérité",
+    "description": "Citations honorant l'honnêteté, l'intégrité et la clarté du caractère."
+  }
+]

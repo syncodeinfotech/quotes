@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivación",
+    "description": "Frases que inspiran acción, determinación e impulso personal."
+  },
+  {
+    "id": "cat_002",
+    "name": "Éxito",
+    "description": "Reflexiones sobre los logros, el esfuerzo constante y las metas con propósito."
+  },
+  {
+    "id": "cat_003",
+    "name": "Vida",
+    "description": "Perspectivas profundas para vivir plenamente cada etapa."
+  },
+  {
+    "id": "cat_004",
+    "name": "Amor",
+    "description": "Palabras sobre el afecto, la entrega, la ternura y el cuidado sincero."
+  },
+  {
+    "id": "cat_005",
+    "name": "Amistad",
+    "description": "Líneas que honran la lealtad, la confianza, la risa y la compañía verdadera."
+  },
+  {
+    "id": "cat_006",
+    "name": "Felicidad",
+    "description": "Miradas sobre la alegría cotidiana, el contentamiento y el corazón sereno."
+  },
+  {
+    "id": "cat_007",
+    "name": "Tristeza",
+    "description": "Reflexiones honestas sobre la pena, el duelo, la añoranza y el consuelo."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspiración",
+    "description": "Palabras edificantes que despiertan nuevas perspectivas y fuerza interior."
+  },
+  {
+    "id": "cat_009",
+    "name": "Pensamiento positivo",
+    "description": "Recordatorios para cultivar el optimismo, la resiliencia y la claridad mental."
+  },
+  {
+    "id": "cat_010",
+    "name": "Autoconfianza",
+    "description": "Estímulo para confiar en tu valor, tu voz y tu propio criterio."
+  },
+  {
+    "id": "cat_011",
+    "name": "Sabiduría",
+    "description": "Observaciones atemporales sobre la comprensión, el discernimiento y la lucidez."
+  },
+  {
+    "id": "cat_012",
+    "name": "Educación",
+    "description": "Ideas sobre la enseñanza, la curiosidad y la formación continua de la mente."
+  },
+  {
+    "id": "cat_013",
+    "name": "Conocimiento",
+    "description": "Frases que celebran la investigación, la lectura y el aprendizaje compartido."
+  },
+  {
+    "id": "cat_014",
+    "name": "Familia",
+    "description": "Palabras cálidas sobre padres, hermanos, hogar y raíces duraderas."
+  },
+  {
+    "id": "cat_015",
+    "name": "Relaciones",
+    "description": "Reflexiones sobre la empatía, el respeto, el diálogo y los lazos humanos."
+  },
+  {
+    "id": "cat_016",
+    "name": "Trabajo duro",
+    "description": "Frases que honran la constancia, el oficio, la entrega y el esfuerzo honesto."
+  },
+  {
+    "id": "cat_017",
+    "name": "Sueños",
+    "description": "Ánimo para imaginar sin límites y mantenerse fiel a la propia visión."
+  },
+  {
+    "id": "cat_018",
+    "name": "Metas",
+    "description": "Guías prácticas sobre enfoque, rumbo y conversión de planes en hechos."
+  },
+  {
+    "id": "cat_019",
+    "name": "Liderazgo",
+    "description": "Lecciones de servicio, responsabilidad, humildad y ejemplo."
+  },
+  {
+    "id": "cat_020",
+    "name": "Disciplina",
+    "description": "Principios para la constancia, el autodominio y los hábitos diarios."
+  },
+  {
+    "id": "cat_021",
+    "name": "Tiempo",
+    "description": "Meditaciones sobre la brevedad, el momento oportuno y el valor de cada hora."
+  },
+  {
+    "id": "cat_022",
+    "name": "Paciencia",
+    "description": "Recordatorios de que el crecimiento duradero avanza sin prisa y con firmeza."
+  },
+  {
+    "id": "cat_023",
+    "name": "Valentía",
+    "description": "Palabras para afrontar el miedo, la incertidumbre y las decisiones difíciles."
+  },
+  {
+    "id": "cat_024",
+    "name": "Esperanza",
+    "description": "Certezas suaves de que la luz regresa incluso tras las noches largas."
+  },
+  {
+    "id": "cat_025",
+    "name": "Fe",
+    "description": "Reflexiones sobre la confianza serena, la convicción y la fuerza invisible."
+  },
+  {
+    "id": "cat_026",
+    "name": "Perdón",
+    "description": "Frases sobre soltar el rencor y elegir la paz por encima del orgullo."
+  },
+  {
+    "id": "cat_027",
+    "name": "Gratitud",
+    "description": "Pensamientos para apreciar los pequeños dones y la abundancia cotidiana."
+  },
+  {
+    "id": "cat_028",
+    "name": "Paz",
+    "description": "Invitaciones a la quietud, la armonía y la calma interior."
+  },
+  {
+    "id": "cat_029",
+    "name": "Espiritualidad",
+    "description": "Contemplaciones sobre el alma, el despertar interior y el propósito sagrado."
+  },
+  {
+    "id": "cat_030",
+    "name": "Atención plena",
+    "description": "Invitaciones a pausar, respirar, observar y habitar el momento presente."
+  },
+  {
+    "id": "cat_031",
+    "name": "Fracaso",
+    "description": "Lecciones sinceras sobre los tropiezos, las caídas y el arte de levantarse."
+  },
+  {
+    "id": "cat_032",
+    "name": "Crecimiento",
+    "description": "Ideas sobre evolucionar, salir de la comodidad y superarse cada día."
+  },
+  {
+    "id": "cat_033",
+    "name": "Desarrollo personal",
+    "description": "Orientación para forjar carácter, buenos hábitos y respeto propio."
+  },
+  {
+    "id": "cat_034",
+    "name": "Creatividad",
+    "description": "Chispas para la imaginación, la expresión artística y el pensamiento original."
+  },
+  {
+    "id": "cat_035",
+    "name": "Naturaleza",
+    "description": "Reflexiones sobre las estaciones, el cielo, los ríos y la sabiduría de la tierra."
+  },
+  {
+    "id": "cat_036",
+    "name": "Salud",
+    "description": "Recordatorios para cuidar el cuerpo, descansar bien y proteger la vitalidad."
+  },
+  {
+    "id": "cat_037",
+    "name": "Emprendimiento",
+    "description": "Claves sobre construir proyectos, asumir riesgos medidos y crear valor."
+  },
+  {
+    "id": "cat_038",
+    "name": "Determinación",
+    "description": "Palabras que celebran la firmeza, el temple y la negativa a rendirse pronto."
+  },
+  {
+    "id": "cat_039",
+    "name": "Lecciones de vida",
+    "description": "Verdades destiladas a través de la experiencia, los errores y la reflexión."
+  },
+  {
+    "id": "cat_040",
+    "name": "Bondad",
+    "description": "Sencillos recordatorios de compasión, dulzura y generosidad."
+  },
+  {
+    "id": "cat_041",
+    "name": "Cambio",
+    "description": "Reflexiones sobre la impermanencia, la adaptación y los nuevos comienzos."
+  },
+  {
+    "id": "cat_042",
+    "name": "Verdad",
+    "description": "Frases que honran la honestidad, la integridad y la rectitud de carácter."
+  }
+]

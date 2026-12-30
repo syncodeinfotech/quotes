@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motiváció",
+    "description": "Olyan gondolatok, amelyek cselekvésre, elszántságra és belső lendületre ösztönöznek."
+  },
+  {
+    "id": "cat_002",
+    "name": "Siker",
+    "description": "Elmélkedések a teljesítményről, a kitartó erőfeszítésről és a célok eléréséről."
+  },
+  {
+    "id": "cat_003",
+    "name": "Élet",
+    "description": "Mély nézőpontok arról, hogyan éljünk teljességben az élet minden szakaszában."
+  },
+  {
+    "id": "cat_004",
+    "name": "Szerelem",
+    "description": "Szavak a ragaszkodásról, az odaadásról, a gyengédségről és az őszinte törődésről."
+  },
+  {
+    "id": "cat_005",
+    "name": "Barátság",
+    "description": "Gondolatok a hűségről, a bizalomról, a közös nevetésről és az igaz társaságról."
+  },
+  {
+    "id": "cat_006",
+    "name": "Boldogság",
+    "description": "Belátások az elégedettségről, a mindennapi örömökről és a derűs szívről."
+  },
+  {
+    "id": "cat_007",
+    "name": "Szomorúság",
+    "description": "Őszinte gondolatok a bánatról, a gyászról, a vágyakozásról és a csendes gyógyulásról."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspiráció",
+    "description": "Felemelő szavak, amelyek friss szemléletet és belső erőt ébresztenek."
+  },
+  {
+    "id": "cat_009",
+    "name": "Pozitív gondolkodás",
+    "description": "Emlékeztetők a derűlátás, a lelki rugalmasság és az építő szemlélet ápolására."
+  },
+  {
+    "id": "cat_010",
+    "name": "Önbizalom",
+    "description": "Bátorítás, hogy bízzunk saját értékünkben, hangunkban és ítélőképességünkben."
+  },
+  {
+    "id": "cat_011",
+    "name": "Bölcsesség",
+    "description": "Időtálló megfigyelések a megértésről, a tisztánlátásról és a mérlegelésről."
+  },
+  {
+    "id": "cat_012",
+    "name": "Oktatás",
+    "description": "Gondolatok a tanításról, a kíváncsiságról és az élethosszig tartó tanulásról."
+  },
+  {
+    "id": "cat_013",
+    "name": "Tudás",
+    "description": "Idézetek, amelyek a kérdezést, az olvasást, a felismerést és a közös tanulást ünneplik."
+  },
+  {
+    "id": "cat_014",
+    "name": "Család",
+    "description": "Meleg szavak a szülőkről, a testvérekről, az otthonról és a maradandó gyökerekről."
+  },
+  {
+    "id": "cat_015",
+    "name": "Kapcsolatok",
+    "description": "Elmélkedések az empátiáról, a párbeszédről, a tiszteletről és az emberi kötelékekről."
+  },
+  {
+    "id": "cat_016",
+    "name": "Kemény munka",
+    "description": "Gondolatok a szorgalomról, az állhatatosságról, a szakmai igényességről és a becsületes munkáról."
+  },
+  {
+    "id": "cat_017",
+    "name": "Álmok",
+    "description": "Bátorítás arra, hogy merjünk nagyot álmodni, és maradjunk hűek a jövőképünkhöz."
+  },
+  {
+    "id": "cat_018",
+    "name": "Célok",
+    "description": "Gyakorlatias útmutatás az összpontosításhoz, az irányhoz és a tervek tettekre váltásához."
+  },
+  {
+    "id": "cat_019",
+    "name": "Vezetés",
+    "description": "Tanulságok a szolgálatról, a felelősségről, az alázatról és a példamutatásról."
+  },
+  {
+    "id": "cat_020",
+    "name": "Fegyelem",
+    "description": "Alapelvek a következetességhez, az önuralomhoz és a mindennapi szokásokhoz."
+  },
+  {
+    "id": "cat_021",
+    "name": "Idő",
+    "description": "Elmélkedések a mulandóságról, az időzítésről, a jelenlétről és minden óra értékéről."
+  },
+  {
+    "id": "cat_022",
+    "name": "Türelem",
+    "description": "Emlékeztetők arra, hogy a maradandó fejlődés lassan és egyenletesen bontakozik ki."
+  },
+  {
+    "id": "cat_023",
+    "name": "Bátorság",
+    "description": "Szavak ahhoz, hogy szembenézzünk a félelemmel, a bizonytalansággal és a nehéz döntésekkel."
+  },
+  {
+    "id": "cat_024",
+    "name": "Remény",
+    "description": "Gyengéd biztatás, hogy még a leghosszabb éjszaka után is visszatér a fény."
+  },
+  {
+    "id": "cat_025",
+    "name": "Hit",
+    "description": "Gondolatok a csendes bizalomról, a meggyőződésről és a láthatatlan belső erőről."
+  },
+  {
+    "id": "cat_026",
+    "name": "Megbocsátás",
+    "description": "Idézetek a neheztelés elengedéséről és arról, hogy a békét válasszuk a büszkeség helyett."
+  },
+  {
+    "id": "cat_027",
+    "name": "Hála",
+    "description": "Gondolatok az egyszerű áldások és a mindennapi bőség megbecsüléséről."
+  },
+  {
+    "id": "cat_028",
+    "name": "Béke",
+    "description": "Hívás a csendhez, az összhanghoz és a szív belső nyugalmához."
+  },
+  {
+    "id": "cat_029",
+    "name": "Spiritualitás",
+    "description": "Elmélkedések a lélekről, a belső ébredésről és a mélyebb életcélról."
+  },
+  {
+    "id": "cat_030",
+    "name": "Tudatos jelenlét",
+    "description": "Ösztönzések a megállásra, a légzésre, a megfigyelésre és a jelen pillanat megélésére."
+  },
+  {
+    "id": "cat_031",
+    "name": "Kudarc",
+    "description": "Őszinte tanulságok a visszaesésekről, a botlásokról és a bölcsebb újrakezdésről."
+  },
+  {
+    "id": "cat_032",
+    "name": "Fejlődés",
+    "description": "Gondolatok az átalakulásról, a komfortzóna átlépéséről és a kibontakozásról."
+  },
+  {
+    "id": "cat_033",
+    "name": "Önfejlesztés",
+    "description": "Útmutatás a jellem, a jó szokások és a tartós önbecsülés építéséhez."
+  },
+  {
+    "id": "cat_034",
+    "name": "Kreativitás",
+    "description": "Szikrák a képzelet, a művészi kifejezés és az eredeti gondolkodás számára."
+  },
+  {
+    "id": "cat_035",
+    "name": "Természet",
+    "description": "Elmélkedések az évszakokról, az égről, a folyókról és a föld csendes bölcsességéről."
+  },
+  {
+    "id": "cat_036",
+    "name": "Egészség",
+    "description": "Emlékeztetők a test gondozására, a mély pihenésre és az életerő megőrzésére."
+  },
+  {
+    "id": "cat_037",
+    "name": "Vállalkozás",
+    "description": "Belátások az értékteremtésről, a megfontolt kockázatról és a kitartó építkezésről."
+  },
+  {
+    "id": "cat_038",
+    "name": "Elszántság",
+    "description": "Szavak, amelyek az állhatatosságot, az akaraterőt és a kitartást ünneplik."
+  },
+  {
+    "id": "cat_039",
+    "name": "Életleckék",
+    "description": "Tapasztalatból, tévedésekből és elmélkedésből megszületett igazságok."
+  },
+  {
+    "id": "cat_040",
+    "name": "Kedvesség",
+    "description": "Egyszerű emlékeztetők az együttérzésről, a gyengédségről és a nagylelkűségről."
+  },
+  {
+    "id": "cat_041",
+    "name": "Változás",
+    "description": "Elmélkedések a mulandóságról, az alkalmazkodásról és az új fejezetek elfogadásáról."
+  },
+  {
+    "id": "cat_042",
+    "name": "Igazság",
+    "description": "Idézetek az őszinteség, a feddhetetlenség és a jellem tisztaságának tiszteletéről."
+  }
+]

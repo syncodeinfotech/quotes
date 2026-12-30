@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Teoretický fyzik, který zásadně ovlivnil moderní fyziku."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Anglický dramatik a básník proslulý nadčasovými dramaty a verši."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristotelés",
+    "description": "Starověký řecký filozof, autor mnoha spisů o etice, logice a přírodě."
+  },
+  {
+    "id": "author_004",
+    "name": "Sókratés",
+    "description": "Klasický řecký filozof známý zpochybňováním předpokladů a hledáním pravdy."
+  },
+  {
+    "id": "author_005",
+    "name": "Platón",
+    "description": "Řecký filozof a zakladatel athénské Akademie."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahátma Gándhí",
+    "description": "Vůdce indického hnutí za nezávislost, symbol pravdy a nenásilného odporu."
+  },
+  {
+    "id": "author_007",
+    "name": "Svámí Vivékánanda",
+    "description": "Indický mnich a filozof, který představil védántu širšímu světu."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalám",
+    "description": "Letecký a kosmický vědec a bývalý prezident Indie, jenž inspiroval miliony mladých lidí."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabíndranáth Thákur",
+    "description": "Bengálský básník, spisovatel, skladatel a pedagog, nositel Nobelovy ceny."
+  },
+  {
+    "id": "author_010",
+    "name": "Konfucius",
+    "description": "Starověký čínský filozof, jehož učení kladlo důraz na ctnost a harmonii."
+  },
+  {
+    "id": "author_011",
+    "name": "Rúmí",
+    "description": "Perský básník a súfijský mystik třináctého století."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao-c’",
+    "description": "Starověký čínský mudrc, kterému se tradičně připisuje spis Tao te ťing."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Římský císař a stoický filozof, autor díla Hovory k sobě."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Římský stoický filozof, státník a dramatik."
+  },
+  {
+    "id": "author_015",
+    "name": "Epiktétos",
+    "description": "Řecký stoický filozof, který učil vnitřní svobodě a sebeovládání."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Americký esejista, řečník a transcendentalistický filozof."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Americký přírodovědec, esejista a autor knihy Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Americký humorista a romanopisec proslulý břitkým vtipem a vypravěčstvím."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Irský básník, dramatik a mistr epigramů."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Kellerová",
+    "description": "Americká spisovatelka, přednášející a obhájkyně lidských práv, která překonala hluchoslepotu."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Německý filozof a spisovatel známý ostrou kritikou kultury."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Americký polyhistor, spisovatel, vynálezce a státník."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Šestnáctý prezident Spojených států ceněný pro svou morální pevnost."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Šestadvacátý prezident Spojených států, spisovatel a ochránce přírody."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austenová",
+    "description": "Anglická romanopiskyně oslavovaná pro bystrý společenský postřeh."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Italský renesanční umělec, vědec, inženýr a vynálezce."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Anglický romanopisec známý soucitným zobrazením společnosti."
+  },
+  {
+    "id": "author_028",
+    "name": "Lev Tolstoj",
+    "description": "Ruský romanopisec a morální myslitel proslulý hlubokými úvahami o životě."
+  },
+  {
+    "id": "author_029",
+    "name": "Chalíl Džibrán",
+    "description": "Libanonsko-americký básník, filozof a autor knihy Prorok."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Rakouský básník obdivovaný pro lyrickou hloubku a niternost."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Americký básník známý volným veršem oslavujícím lidstvo a přírodu."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinsonová",
+    "description": "Americká básnířka ceněná pro stručné a meditativní verše."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolfová",
+    "description": "Anglická modernistická spisovatelka a esejistka."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Americký vynálezce a podnikatel proslulý vytrvalým experimentováním."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Duchovní učitel, jehož nauka položila základy buddhismu."
+  },
+  {
+    "id": "author_036",
+    "name": "Čánakja",
+    "description": "Starověký indický učitel, stratég a autor spisu Arthašástra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabír Dás",
+    "description": "Indický mystický básník a světec patnáctého století proslulý upřímnými dvojveršími."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsídás",
+    "description": "Indický světec a básník šestnáctého století, autor eposu Rámčaritmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mírábáí",
+    "description": "Mystická básnířka šestnáctého století známá duchovními písněmi."
+  },
+  {
+    "id": "author_040",
+    "name": "Tiruvalluvar",
+    "description": "Klasický tamilský básník a filozof, autor díla Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahím",
+    "description": "Středověký indický básník uctívaný pro výstižná mravní dvojverší."
+  },
+  {
+    "id": "author_042",
+    "name": "Munší Prémčand",
+    "description": "Průkopník moderní hindské a urdské prózy zobrazující venkovský život."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardár Vallabhbháí Patél",
+    "description": "Indický státník proslulý sjednocením knížecích států do jednoho národa."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ámbédkar",
+    "description": "Indický právník, sociální reformátor a hlavní tvůrce indické ústavy."
+  },
+  {
+    "id": "author_045",
+    "name": "Šrí Aurobindo",
+    "description": "Indický filozof, básník a jogín zaměřený na duchovní vývoj."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Gudžarátský světec a básník patnáctého století proslulý duchovními hymny."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Gudžarátský básník sedmnáctého století známý břitkými filozofickými verši."
+  },
+  {
+    "id": "author_048",
+    "name": "Džhavérčand Méghání",
+    "description": "Gudžarátský básník, folklorista a spisovatel uctívaný jako národní pěvec."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Gudžarátský básník, reformátor a průkopník moderní prózy devatenáctého století."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalápí",
+    "description": "Významný gudžarátský básník proslulý lyrickými a hluboce procítěnými verši."
+  }
+]

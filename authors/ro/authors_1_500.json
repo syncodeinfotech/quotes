@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Fizician teoretician renumit pentru contribuțiile care au modelat fizica modernă."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Dramaturg și poet englez, celebrat pentru piese și versuri nemuritoare."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristotel",
+    "description": "Filosof grec antic care a scris pe larg despre etică, logică și natură."
+  },
+  {
+    "id": "author_004",
+    "name": "Socrate",
+    "description": "Filosof grec clasic, cunoscut pentru întrebările profunde și căutarea adevărului."
+  },
+  {
+    "id": "author_005",
+    "name": "Platon",
+    "description": "Filosof grec și fondatorul Academiei din Atena."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Lider al independenței Indiei, cunoscut pentru adevăr și rezistență nonviolentă."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Călugăr și filosof indian care a făcut cunoscută filosofia Vedanta în întreaga lume."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Om de știință în domeniul aerospațial și fost președinte al Indiei, care a inspirat milioane de tineri."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Poet, scriitor, compozitor și pedagog bengalez, laureat al Premiului Nobel."
+  },
+  {
+    "id": "author_010",
+    "name": "Confucius",
+    "description": "Filosof chinez antic ale cărui învățături au pus accentul pe virtute și armonie."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Poet persan și mistic sufit din secolul al XIII-lea."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Tzu",
+    "description": "Înțelept chinez antic căruia i se atribuie în mod tradițional lucrarea Tao Te Ching."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Împărat roman și filosof stoic, autorul celebrelor Gânduri către sine însumi."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Filosof stoic roman, om de stat și dramaturg."
+  },
+  {
+    "id": "author_015",
+    "name": "Epictet",
+    "description": "Filosof stoic grec care a propovăduit libertatea interioară și stăpânirea de sine."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Eseist, conferențiar și filosof transcendentalist american."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Naturalist și eseist american, autorul volumului Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Umorist și romancier american, celebru pentru spiritul său ascuțit și talentul de povestitor."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Poet și dramaturg irlandez, maestru al aforismelor."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Scriitoare, conferențiară și activistă americană care a depășit surdocecitatea."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Filosof și scriitor german, cunoscut pentru critica sa incisivă asupra culturii."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Polimat, scriitor, inventator și om de stat american."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Al șaisprezecelea președinte al Statelor Unite, remarcat pentru claritatea sa morală."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Al douăzeci și șaselea președinte al Statelor Unite, scriitor și apărător al naturii."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Romancieră engleză celebrată pentru observațiile fine și ironia socială."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Artist, om de știință, inginer și inventator italian al Renașterii."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Romancier englez amintit pentru portretele pline de compasiune ale societății."
+  },
+  {
+    "id": "author_028",
+    "name": "Lev Tolstoi",
+    "description": "Romancier și gânditor moral rus, cunoscut pentru reflecțiile sale profunde despre viață."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Poet și filosof libanezo-american, autorul cărții Profetul."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Poet austriac admirat pentru lirismul său introspectiv și profund."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Poet american cunoscut pentru versul liber care celebrează umanitatea și natura."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Poetă americană celebrată pentru versurile ei concise și meditative."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Scriitoare și eseistă modernistă engleză."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Inventator și antreprenor american, cunoscut pentru perseverența sa în experimentare."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Învățător spiritual ale cărui învățături au pus bazele budismului."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Învățător și strateg indian antic, autorul tratatului Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Poet mistic și sfânt indian din secolul al XV-lea, cunoscut pentru distihurile sale sincere."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Poet și sfânt indian din secolul al XVI-lea, autorul epopeii Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Poetă mistică și devotată din secolul al XVI-lea, celebră pentru cântecele sale spirituale."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Poet-filosof tamil clasic, autorul culegerii Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Poet indian medieval venerat pentru distihurile sale morale concise."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Pionier al prozei moderne hindi și urdu, dedicat vieții rurale."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Om de stat indian, amintit pentru unirea statelor princiare într-o singură națiune."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Jurist, reformator social indian și principalul arhitect al Constituției Indiei."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Filosof, poet și yoghin indian preocupat de evoluția spirituală."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Poet-sfânt gujarati din secolul al XV-lea, renumit pentru imnurile sale devoționale."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Poet gujarati din secolul al XVII-lea, cunoscut pentru poemele sale filosofice tăioase."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Poet, folclorist și scriitor gujarati, onorat cu titlul de Rashtriya Shayar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Poet, reformator și pionier al prozei moderne gujarati din secolul al XIX-lea."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Renumit poet gujarati, amintit pentru versurile sale lirice și profund emoționante."
+  }
+]

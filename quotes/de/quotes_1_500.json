@@ -1,0 +1,4925 @@
+[
+  {
+    "id": "quote_de_001",
+    "text": "Aller Anfang ist schwer, doch wer losgeht, hat die halbe Strecke bereits gewonnen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_002",
+    "text": "Wer morgens mit einem Lächeln anpackt, macht den Tag zu seinem Verbündeten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_003",
+    "text": "Kleine Schritte, Tag für Tag gegangen, versetzen mit der Zeit ganze Berge.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_004",
+    "text": "Aufgeschoben ist nicht aufgehoben – und doch verliert jedes Zögern ein Stück Schwung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_005",
+    "text": "Wer will, findet Wege; wer nicht will, findet Gründe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_006",
+    "text": "Das Leben ist wie Fahrradfahren. Um die Balance zu halten, muss man in Bewegung bleiben.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_001",
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_007",
+    "text": "Man erntet nur, was man mit Tatkraft und Zuversicht in den Boden gelegt hat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_008",
+    "text": "Ein Funke Begeisterung zündet mehr als ein ganzes Regal voller guter Vorsätze.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_009",
+    "text": "Nicht das Reden über den Gipfel bringt dich nach oben, sondern der nächste Tritt auf den Pfad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_de_010",
+    "text": "Frisch gewagt ist halb gewonnen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_011",
+    "text": "Wer den Wind fürchtet, wird nie ein Segel setzen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_de_012",
+    "text": "Der beste Zeitpunkt, einen Baum zu pflanzen, ist heute, solange die Erde noch warm ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_013",
+    "text": "Übung macht den Meister.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_014",
+    "text": "Strebe nicht danach, ein erfolgreicher Mensch zu werden, sondern ein wertvoller.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_002",
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_015",
+    "text": "Ohne Fleiß kein Preis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_016",
+    "text": "Steter Tropfen höhlt den Stein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_017",
+    "text": "Wer hoch hinauswill, muss zuerst ein festes Fundament legen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_018",
+    "text": "Es ist noch kein Meister vom Himmel gefallen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_019",
+    "text": "Echter Erfolg zeigt sich nicht im Beifall, sondern in der Ruhe nach getaner Arbeit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_020",
+    "text": "Wer seinen Kurs hält, wenn alle anderen abdrehen, erreicht sein eigenes Ufer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_021",
+    "text": "Auf einen einzigen Schlag fällt keine Eiche.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_022",
+    "text": "Auch eine Reise von tausend Meilen beginnt mit einem einzigen Schritt.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_002",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_de_023",
+    "text": "Sorgfalt im Kleinen ist die stille Mutter des Großen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_024",
+    "text": "Wer seine Lorbeeren sucht, darf das Gießen des Baumes nicht vergessen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_025",
+    "text": "Wer ein Warum zu leben hat, erträgt fast jedes Wie.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_003",
+      "cat_038",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_026",
+    "text": "Mehr als die Vergangenheit interessiert mich die Zukunft, denn in ihr gedenke ich zu leben.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_003",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_027",
+    "text": "Man sieht nur mit dem Blick der Jahre, wie leicht manche schwere Stunde im Rückblick war.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_028",
+    "text": "Leben heißt nicht nur zu atmen, sondern jedem Tag ein Stück Wärme abzuringen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_029",
+    "text": "Lerne aus gestern, lebe für heute, hoffe für morgen. Das Wichtigste ist, nicht aufzuhören zu fragen.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_003",
+      "cat_013",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_030",
+    "text": "Jeder ist seines Glückes Schmied.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_031",
+    "text": "Was du heute denkst, prägt den Klang deiner morgigen Worte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_032",
+    "text": "Wie man in den Wald hineinruft, so schallt es heraus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_033",
+    "text": "Wer das Leben nur nach dem Nützlichen misst, übersieht die Blumen am Wegrand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_034",
+    "text": "Verloren sei uns der Tag, wo nicht einmal getanzt wurde!",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_035",
+    "text": "Nicht jede Wolke bringt Regen, und nicht jeder Regen verdirbt das Fest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_036",
+    "text": "Die Kunst des Lebens besteht darin, im Sturm die eigene Melodie nicht zu verlieren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_037",
+    "text": "Am Anfang gehören alle Gedanken der Liebe. Später gehört dann alle Liebe den Gedanken.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_004",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_038",
+    "text": "Liebe ist es, zwei Einsamkeiten zu beschützen, zu grenzen und zu grüßen.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_039",
+    "text": "Wo Liebe wohnt, wird selbst die kleinste Kammer weit und hell.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_040",
+    "text": "Liebe macht nicht blind – sie sieht nur das Leise, das andere überhören.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_041",
+    "text": "Zuneigung wächst nicht in großen Schwüren, sondern im Tee, den man am Morgen reicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_042",
+    "text": "Alte Liebe rostet nicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_043",
+    "text": "Geteilte Freude ist doppelte Freude, geteiltes Leid ist halbes Leid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_044",
+    "text": "Liebe fragt nicht nach Perfektion, sondern nach Ehrlichkeit und einem offenen Herzen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_045",
+    "text": "Was das Herz mit Liebe baut, hält länger als jede Mauer aus Stein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_de_046",
+    "text": "Ein sanftes Wort zur rechten Zeit öffnet Türen, vor denen Zorn scheitert.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_047",
+    "text": "Liebe braucht Raum zum Atmen, genau wie ein junger Baum Licht und Wind braucht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_048",
+    "text": "In der Not erkennt man den wahren Freund.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_049",
+    "text": "Nicht Mangel an Liebe, sondern Mangel an Freundschaft macht die unglücklichen Ehen.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_005",
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_050",
+    "text": "Echte Freunde sind wie Laternen auf einem dunklen Heimweg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_051",
+    "text": "Alte Freunde und guter Wein werden mit den Jahren nur kostbarer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_021",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_052",
+    "text": "Ein offenes Ohr eines Freundes heilt oft tiefer als hundert kluge Ratschläge.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_053",
+    "text": "Freundschaft gedeiht dort, wo man schweigen kann, ohne sich fremd zu fühlen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_054",
+    "text": "Wer einen treuen Freund gefunden hat, trägt einen Schatz, den kein Sturm davonträgt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_055",
+    "text": "Freundschaft zählt nicht die Stunden der Nähe, sondern das Vertrauen in der Ferne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_056",
+    "text": "Ein ehrlicher Freund sagt dir nicht nur, was dir schmeichelt, sondern was dir hilft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_057",
+    "text": "Kleine Gesten der Treue halten Bande länger zusammen als feierliche Versprechen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_058",
+    "text": "Wo man zusammen lacht, wächst ein Band, das selbst schwere Tage trägt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_059",
+    "text": "Eine ruhige und bescheidene Lebensweise bringt mehr Glück als das Streben nach Erfolg, verbunden mit ständiger Unruhe.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_060",
+    "text": "Ein Tisch, ein Stuhl, eine Schüssel Obst und eine Geige; was braucht man sonst noch zum Glück?",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_061",
+    "text": "Ein glücklicher Mensch ist zu zufrieden mit der Gegenwart, um sich übermäßig Gedanken über die Zukunft zu machen.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_006",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_062",
+    "text": "Das Glück wohnt selten in der Ferne; meist sitzt es still am eigenen Küchentisch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_063",
+    "text": "Glück ist kein Zielbahnhof, sondern die Art, wie man den Weg genießt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_064",
+    "text": "Wer wenig braucht, um froh zu sein, besitzt ein Königreich im eigenen Herzen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_065",
+    "text": "Zufriedenheit schmeckt süßer als jeder Überfluss.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_066",
+    "text": "Lachen ist der kürzeste Weg zwischen zwei Herzen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_067",
+    "text": "Ein heiteres Gemüt verwandelt grauen Regen in beruhigendes Rauschen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_068",
+    "text": "Das Glück vermehrt sich, wenn man es mit anderen teilt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_de_069",
+    "text": "Morgenstund hat Gold im Mund.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_070",
+    "text": "Je stiller, geduldiger und offener wir als Traurige sind, um so tiefer und um so unbeirrter geht das Neue in uns ein.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_007",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_071",
+    "text": "Tränen waschen das Herz rein, damit wieder Platz für ruhiges Licht bleibt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_072",
+    "text": "Die Zeit heilt nicht jede Narbe, doch sie lehrt uns, sanft mit ihr zu gehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_073",
+    "text": "Hinter jedem stillen Lächeln wohnt manchmal ein Schmerz, der erst gehört werden will.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_074",
+    "text": "Kummer braucht kein lautes Verstecken, sondern Geduld und ein mitfühlendes Wort.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_075",
+    "text": "Auch die tiefste Nacht dauert nicht länger als bis zum ersten Morgengrauen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_076",
+    "text": "Abschied tut weh, weil die gemeinsame Zeit wirklich etwas wert war.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_027",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_077",
+    "text": "Im Regen weint der Himmel mit, ohne dass man erklären muss, warum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_078",
+    "text": "Wer den Schmerz zulässt statt ihn zu verdrängen, findet schneller zurück zur Stille.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_079",
+    "text": "Die Hoffnung ist das schlimmste der Übel, weil sie die Qual der Menschen verlängert.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_007",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_080",
+    "text": "Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_081",
+    "text": "Das Schönste, was wir erleben können, ist das Geheimnisvolle.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_008",
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_082",
+    "text": "Du musst dein Leben ändern.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_008",
+      "cat_041",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_083",
+    "text": "Ohne Musik wäre das Leben ein Irrtum.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_084",
+    "text": "Ein einzelner Lichtstrahl genügt, um einem ganzen Zimmer die Richtung zu weisen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_085",
+    "text": "Staunen ist der Anfang jeder neuen Erkenntnis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_de_086",
+    "text": "Wer die Fenster seiner Seele öffnet, lädt den Frühling ins Haus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_087",
+    "text": "Große Gedanken wachsen oft im Stillen, fernab vom Lärm des Marktes.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_028",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_de_088",
+    "text": "Das Schaffen ist die große Erlösung vom Leiden und des Lebens Leichtwerden.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_de_089",
+    "text": "Lass dich nicht vom Mittelmaß einengen, solange deine Neugier noch Flügel hat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_090",
+    "text": "Ein gutes Buch ist eine Brücke zu Gedanken, die Jahrhunderte überdauern.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_de_091",
+    "text": "Nach Regen folgt wieder Sonnenschein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_092",
+    "text": "Wer den Blick auf die Blüten richtet, stolpert seltener über die Dornen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_093",
+    "text": "Zuversicht heißt nicht, den Sturm zu leugnen, sondern dem Dach zu vertrauen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_023",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_de_094",
+    "text": "Ein freundlicher Gedanke am Morgen färbt den ganzen Tag heller.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_095",
+    "text": "Kopf hoch – die Welt sieht von oben anders aus als aus dem Schatten der Sorge.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_de_096",
+    "text": "Nicht alles liegt in unserer Hand, doch unsere Haltung zum Tag gehört uns.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_097",
+    "text": "Jeder neue Morgen wischt den Staub von gestern ein Stück zur Seite.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_098",
+    "text": "Wer das Gute in anderen sucht, entdeckt es oft auch in sich selbst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_099",
+    "text": "Selbst ein kleiner Lichtblick kann ein schweres Herz wieder tragen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_100",
+    "text": "Optimismus ist das Vertrauen, dass sich ehrliche Mühe am Ende lohnt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_016",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_101",
+    "text": "Werde, der du bist.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_010",
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_102",
+    "text": "Wer sich selbst vertraut, braucht den Lärm fremder Zustimmung nicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_103",
+    "text": "Einen eigenen Schritt zu wagen zählt mehr, als tausend fremden Spuren zu folgen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_104",
+    "text": "Selbstachtung beginnt an dem Tag, an dem du aufhörst, dich ständig kleinzureden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_105",
+    "text": "Wer seine eigene Stimme kennt, geht aufrecht durch jedes Gespräch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_106",
+    "text": "Niemand kann dir deinen Wert nehmen, solange du ihn nicht selbst aus der Hand gibst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_107",
+    "text": "Zweifel sind ein schlechter Ratgeber, wenn dein Herz längst klar sieht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_108",
+    "text": "Du musst nicht allen gefallen, um ein gerader und verlässlicher Mensch zu sein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_109",
+    "text": "Ein ruhiges Selbstbewusstsein schreit nicht; es handelt einfach.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_019",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_110",
+    "text": "Trau dir zu, dass du auch in fremdem Gewässer schwimmen lernst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_111",
+    "text": "Wer sich mit anderen vergleicht, vergisst leicht, was im eigenen Garten wächst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_112",
+    "text": "Steh zu deinem Weg, auch wenn andere ihn erst verstehen, wenn du angekommen bist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_113",
+    "text": "Ich weiß, dass ich nichts weiß.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_114",
+    "text": "Was mich nicht umbringt, macht mich stärker.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_011",
+      "cat_038",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_de_115",
+    "text": "Reden ist Silber, Schweigen ist Gold.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_116",
+    "text": "Nur die ergangenen Gedanken haben Wert.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_011",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_117",
+    "text": "Wer mit Ungeheuern kämpft, mag zusehen, dass er nicht dabei zum Ungeheuer wird.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_118",
+    "text": "Die Schlange, welche sich nicht häuten kann, geht zugrunde.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_011",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_119",
+    "text": "Wer viel einst zu verkünden hat, schweigt viel in sich hinein.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_120",
+    "text": "Das Glück deines Lebens hängt von der Beschaffenheit deiner Gedanken ab.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_011",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_121",
+    "text": "Klugheit sieht den Fehler des anderen; Weisheit prüft zuerst den eigenen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_122",
+    "text": "Stille Wasser sind tief.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_123",
+    "text": "Wer wenig spricht, hört doppelt so viel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_124",
+    "text": "Man lernt nicht aus den Jahren selbst, sondern aus der Ruhe, mit der man sie bedenkt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_125",
+    "text": "Der Klügere gibt nach – doch nicht, um die Wahrheit zu opfern, sondern den Frieden zu retten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_126",
+    "text": "Bildung ist das, was übrig bleibt, wenn man alles, was man in der Schule gelernt hat, vergessen hat.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_127",
+    "text": "Man lernt nicht für die Schule, sondern für das Leben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_128",
+    "text": "Man verdirbt einen Jüngling am sichersten, wenn man ihn anleitet, den Gleichdenkenden höher zu achten als den Andersdenkenden.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_012",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_129",
+    "text": "Wer fragt, ist fünf Minuten lang ein Narr; wer nicht fragt, bleibt es ein Leben lang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_de_130",
+    "text": "Ein guter Lehrer schenkt keine fertigen Antworten, sondern weckt den Mut zum eigenen Denken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_010",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_de_131",
+    "text": "Lesen gibt dem Geist Flügel, ohne dass man den Stuhl verlassen muss.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_de_132",
+    "text": "Wer aufhört zu lernen, bleibt stehen, auch wenn er weitergeht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_133",
+    "text": "Erziehung beginnt nicht mit strengen Worten, sondern mit einem stimmigen Vorbild.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_de_134",
+    "text": "Die Neugier eines Kindes ist der kostbarste Schatz jeder Schule.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_de_135",
+    "text": "Bildung öffnet Türen, doch Anstand entscheidet, wie man einen Raum betritt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_136",
+    "text": "Man lernt nie aus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_137",
+    "text": "Eine Sprache mehr zu sprechen bedeutet, die Welt durch ein zweites Fenster zu sehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_138",
+    "text": "Phantasie ist wichtiger als Wissen, denn Wissen ist begrenzt.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_013",
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_139",
+    "text": "Ich habe keine besondere Begabung, sondern bin nur leidenschaftlich neugierig.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_140",
+    "text": "Wissen ist Macht, doch erst Weisheit macht es menschlich.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_141",
+    "text": "Wer viel weiß, sollte nicht prahlen, sondern klar und einfach erklären können.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_142",
+    "text": "Erfahrung ist die strengste, aber ehrlichste Lehrerin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_039",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_de_143",
+    "text": "Ein halbes Wissen ist oft lauter als eine ganze Erkenntnis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_144",
+    "text": "Die klügste Antwort beginnt meist mit einem guten Zuhören.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_145",
+    "text": "Wer Wissen teilt, behält es selbst und verdoppelt seinen Nutzen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_de_146",
+    "text": "Irrtümer sind keine Schande, wenn sie den Blick schärfen für das nächste Mal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_147",
+    "text": "Tiefe Erkenntnis verlangt Geduld mit den eigenen Fragen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_148",
+    "text": "Nicht die Menge der gelesenen Seiten zählt, sondern was im Herzen Wurzeln schlägt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_149",
+    "text": "Wer genau beobachtet, entdeckt in kleinen Dingen große Gesetze.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_150",
+    "text": "Blut ist dicker als Wasser.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_151",
+    "text": "Familie ist der Hafen, in den man zurückkehrt, wenn das Meer draußen zu laut wird.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_152",
+    "text": "Zuhause ist nicht nur ein Ort auf der Karte, sondern der Klang vertrauter Stimmen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_153",
+    "text": "Eltern geben ihren Kindern Wurzeln zum Halten und Flügel zum Gehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_032",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_154",
+    "text": "Ein warmes Wort am Abendbrottisch wiegt mehr als das teuerste Geschenk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_155",
+    "text": "Geschwister streiten im Sommer und halten im Winter wie eine Mauer zusammen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_de_156",
+    "text": "Wer seine Großeltern fragt, liest in einem lebendigen Geschichtsbuch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_011",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_157",
+    "text": "Wo man einander ausreden lässt, bleibt das Haus auch in schweren Tagen warm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_158",
+    "text": "Eine Familie wächst an den Jahren, die man füreinander da war.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_159",
+    "text": "Kinder merken nicht nur, was wir sagen, sondern vor allem, wie wir miteinander umgehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_160",
+    "text": "Ehrfurcht vor den eigenen Wurzeln gibt Kraft für die eigenen Zweige.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_161",
+    "text": "In der Familie zählt am Ende nicht, wer recht hatte, sondern wer geblieben ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_162",
+    "text": "Ein Lachen im Wohnzimmer macht selbst einen engen Tag weit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_163",
+    "text": "Vertrauen wächst langsam wie ein Baum und fällt zuweilen in einer einzigen Stunde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_164",
+    "text": "Respekt zeigt sich im Ton, den man anschlägt, wenn man nicht einer Meinung ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_165",
+    "text": "Echte Nähe entsteht, wenn man den anderen so sein lässt, wie er ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_166",
+    "text": "Ein ehrliches Gespräch klärt mehr als Wochen voller stiller Vermutungen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_167",
+    "text": "Zuhören heißt nicht warten, bis man endlich selbst sprechen darf.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_030",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_168",
+    "text": "Wer Brücken baut, statt Mauern zu ziehen, hat auch im Sturm ein Dach.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_de_169",
+    "text": "Gute Beziehungen leben vom Geben und Nehmen ohne kleinliches Nachrechnen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_de_170",
+    "text": "Nachsicht im Kleinen schützt das große Band.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_171",
+    "text": "Worte können streicheln oder schneiden; klug ist, wer vor dem Sprechen kurz atmet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_172",
+    "text": "Zeit miteinander ist die ehrlichste Währung der Zuneigung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_021",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_de_173",
+    "text": "Wer seine Fehler offen eingesteht, macht das Gespräch wieder leicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_de_174",
+    "text": "Verständnis verlangt oft mehr Mut als Widerspruch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_023",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_175",
+    "text": "Ein Dankeschön zur rechten Stunde hält Herzen frisch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_176",
+    "text": "Erst die Arbeit, dann das Vergnügen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_177",
+    "text": "Ehrliche Arbeit schändet nicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_178",
+    "text": "Fleiß hat noch keinem geschadet, und Ausdauer macht aus Talent ein Handwerk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_179",
+    "text": "Wer morgens mit beiden Händen zupackt, schläft abends ruhiger.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_de_180",
+    "text": "Handwerk hat goldenen Boden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_181",
+    "text": "Viele Hände machen der Arbeit bald ein Ende.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_de_182",
+    "text": "Schweiß am Vormittag erspart Ärger am Abend.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_183",
+    "text": "Was man gründlich tut, muss man selten zweimal tun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_184",
+    "text": "Beharrlichkeit im Werk ist leiser als Talent, aber verlässlicher.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_185",
+    "text": "Keine Ernte ohne Aussaat, kein Brot ohne Geduld am Ofen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_186",
+    "text": "Wer sich für die kleine Aufgabe nicht zu schade ist, wächst in die große hinein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_032",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_de_187",
+    "text": "Mühe allein macht nicht laut, doch ihre Früchte sprechen deutlich.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_188",
+    "text": "Gut Ding will Weile haben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_189",
+    "text": "Vielleicht sind alle Drachen unseres Lebens Prinzessinnen, die nur darauf warten, uns einmal schön und mutig zu sehen.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_190",
+    "text": "Die Zukunft steht fest, wir aber bewegen uns im unendlichen Raum.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_191",
+    "text": "Und jetzt wollen wir glauben an ein langes Jahr, das uns gegeben ist, neu, unberührt, voll nie gewesener Dinge.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_192",
+    "text": "Träume sind die Entwürfe, aus denen wache Hände später Wirklichkeit bauen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_de_193",
+    "text": "Wer gar nicht träumt, vergisst bald, wofür sich der Aufbruch lohnt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_194",
+    "text": "Ein Traum braucht keine Erlaubnis, nur den ersten Schritt ins Helle.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_de_195",
+    "text": "Bewahre dir ein Stück Staunen, selbst wenn der Alltag nüchtern rechnet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_de_196",
+    "text": "Manchmal ist der längere Weg der einzige, der zu den eigenen Träumen führt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_197",
+    "text": "Halte deine Träume fest, doch vergiss darüber nicht, die Straße unter deinen Füßen zu sehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_030",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_de_198",
+    "text": "Wo die Vorstellungskraft wohnt, ist selbst ein enger Horizont weit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_199",
+    "text": "Ein Traum, den man mit Ausdauer füttert, wird früher oder später ein Plan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_200",
+    "text": "Nicht jeder Traum geht gleich in Erfüllung, doch jeder schenkt dem Schritt eine Richtung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_201",
+    "text": "Wer sein Ziel kennt, findet auch bei Gegenwind seinen Weg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_202",
+    "text": "Ein Ziel ohne Plan bleibt oft ein schöner Wunsch am Fensterbrett.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_203",
+    "text": "Besser ein kleiner Schritt zum Ziel als ein großer Vorsatz auf dem Papier.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_204",
+    "text": "Wer zwei Hasen zugleich jagt, fängt keinen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_205",
+    "text": "Klare Ziele ordnen den Tag wie ein Kompass die Fahrt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_206",
+    "text": "Nicht jedes Ziel erreicht man auf der geraden Straße; manchmal führt der Umweg sicherer hin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_207",
+    "text": "Wer das große Ziel in kleine Meilen teilt, verliert die Scheu vor dem Berg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_208",
+    "text": "Ein Ziel, das zum eigenen Herzen passt, trägt auch durch müde Wochen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_209",
+    "text": "Überprüfe deinen Kurs in Ruhe, statt blind im Kreis zu laufen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_210",
+    "text": "Anfang und Ende müssen zusammenstimmen, sonst bleibt das Werk halbe Arbeit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_211",
+    "text": "Wer weiß, wohin er will, erkennt schneller, was er unterwegs liegen lassen kann.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_212",
+    "text": "Große Pläne reifen nicht über Nacht, aber sie brauchen jeden Morgen eine ruhige Stunde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_213",
+    "text": "Der Kompass zeigt nach Norden – laufen musst du schon selbst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_214",
+    "text": "Wer sich selbst nicht befehlen kann, der soll gehorchen.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_019",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_215",
+    "text": "Gute Führung beginnt damit, dass man zuerst selbst anpackt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_216",
+    "text": "Wer andere führen will, muss zuerst lernen, ihnen ehrlich zuzuhören.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_217",
+    "text": "Verantwortung wächst nicht aus dem Titel, sondern aus der Ruhe in schwierigen Stunden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_218",
+    "text": "Ein Vorbild wirkt leiser als jede Rede, doch es bleibt länger im Gedächtnis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_219",
+    "text": "Wer Lob teilt und Fehler zuerst bei sich prüft, gewinnt echtes Vertrauen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_220",
+    "text": "Wahre Stärke erhebt andere, statt sie kleinzuhalten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_221",
+    "text": "Gemeinsam zieht man den Karren leichter aus dem Schlamm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_016",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_de_222",
+    "text": "Wer klare Worte findet, erspart seinem Umfeld unnötige Umwege.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_de_223",
+    "text": "Führen heißt, den Weg auch dann zu beleuchten, wenn das Licht noch schwach ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_024",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_224",
+    "text": "Bescheidenheit steht keinem schlechter als einem, der viel zu sagen hat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_225",
+    "text": "Einen Fehler früh zu korrigieren zeugt von Größe, nicht von Schwäche.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_226",
+    "text": "Ordnung ist das halbe Leben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_227",
+    "text": "Wer von seinem Tag nicht zwei Drittel für sich hat, ist ein Sklave.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_228",
+    "text": "Beständigkeit schlägt den großen Anlauf, der nach drei Tagen verebbt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_229",
+    "text": "Was du dir täglich vornimmst, formt leise deinen Charakter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_230",
+    "text": "Selbstbeherrschung ist ein stiller Sieg, den niemand beklatscht, der aber alles trägt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_231",
+    "text": "Frühes Aufstehen schenkt dir eine ruhige Stunde, bevor der Lärm beginnt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_232",
+    "text": "Kleine Ordnung im Raum macht oft auch den Kopf ein Stück freier.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_233",
+    "text": "Nicht die Lust des Augenblicks, sondern die Treue zur Aufgabe bringt voran.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_234",
+    "text": "Wer heute sorgsam mit seiner Kraft haushaltet, hat morgen noch Reserven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_235",
+    "text": "Gewohnheiten sind erst dünne Fäden und später feste Seile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_236",
+    "text": "Ein klares Nein zur rechten Zeit schützt dein wichtigstes Ja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_237",
+    "text": "Wer das Unwichtige aussortiert, gewinnt Platz für das Echte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_238",
+    "text": "Pünktlichkeit ist eine leise Form des Respekts gegenüber der Zeit des anderen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_239",
+    "text": "Es ist nicht wenig Zeit, die wir haben, sondern viel Zeit, die wir nicht nutzen.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_021",
+      "cat_039",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_240",
+    "text": "Wenn man zwei Stunden lang mit einem netten Mädchen zusammensitzt, meint man, es wäre eine Minute. Sitzt man aber eine Minute auf einem heißen Ofen, meint man, es wären zwei Stunden. Das ist Relativität.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_241",
+    "text": "Herr: es ist Zeit. Der Sommer war sehr groß.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_021",
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_242",
+    "text": "Kommt Zeit, kommt Rat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_243",
+    "text": "Die Zeit wartet auf niemanden, doch sie schenkt jedem denselben neuen Morgen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_244",
+    "text": "Verlorenes Geld lässt sich wiederverdienen, eine verlorene Stunde kehrt nie zurück.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_245",
+    "text": "Wer sich keine Zeit für Ruhe nimmt, merkt irgendwann, wie laut die Erschöpfung wird.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_246",
+    "text": "Alles hat seine Zeit – das Säen, das Warten und die Ernte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_247",
+    "text": "Das Jetzt ist die einzige Stunde, in der du wirklich etwas bewegen kannst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_de_248",
+    "text": "Gute Erinnerungen sind Zeit, die man zweimal erleben darf.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_249",
+    "text": "Eile verdirbt oft das Feinere an einem Tag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_250",
+    "text": "Wer die Gegenwart versäumt, während er auf morgen wartet, verliert beides.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_251",
+    "text": "Ein ruhiger Abend ohne Hast ist ein kleines Geschenk aus reiner Zeit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_028",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_252",
+    "text": "Geduld ist alles!",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_253",
+    "text": "Reifen wie der Baum, der seine Säfte nicht drängt und getrost in den Stürmen des Frühlings steht.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_022",
+      "cat_035",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_254",
+    "text": "In der Ruhe liegt die Kraft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_255",
+    "text": "Geduld bringt Rosen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_256",
+    "text": "Man kann das Gras nicht schneller wachsen lassen, indem man daran zieht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_257",
+    "text": "Wer wartet, bis der Staub sich legt, sieht die Straße deutlich.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_258",
+    "text": "Großes Vertrauen reift wie gutes Holz: langsam und ohne Lärm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_015",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_259",
+    "text": "Geduld ist nicht untätiges Sitzen, sondern ruhiges Dranbleiben ohne Bitterkeit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_260",
+    "text": "Was schwer geworden ist, löst sich selten mit einem ruckartigen Griff.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_261",
+    "text": "Die besten Gespräche entstehen, wenn man dem anderen Zeit zum Überlegen lässt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_262",
+    "text": "Manche Antworten kommen erst, wenn man aufhört, sie herbeizuzwingen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_263",
+    "text": "Auch der langsamste Fluss findet schließlich seinen Weg ins Meer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_264",
+    "text": "Warte nicht nur geduldig auf den Sommer – lerne auch den Herbst zu genießen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_027",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_265",
+    "text": "Dem Mutigen gehört die Welt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_266",
+    "text": "Mut heißt nicht, keine Angst zu haben, sondern trotz klopfendem Herzen loszugehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_267",
+    "text": "Wer nicht wagt, der nicht gewinnt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_002",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_de_268",
+    "text": "Einen Irrtum offen zuzugeben verlangt oft mehr Mut als jeder große Auftritt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_de_269",
+    "text": "Auch ein kleines Nein gegen das Falsche hat Gewicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_270",
+    "text": "Manchmal beginnt ein neues Leben schlicht damit, eine alte Tür zuzuziehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_271",
+    "text": "Mut wächst, jedes Mal wenn man der eigenen Ausrede widerspricht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_272",
+    "text": "Aufrecht zu bleiben, wenn der Wind sich dreht, zeigt den wahren Halt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_273",
+    "text": "Wer zuerst die Wahrheit sagt, braucht manchmal ein starkes Rückgrat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_274",
+    "text": "Sprich freundlich, aber verstecke deine Überzeugung nicht aus falscher Scheu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_275",
+    "text": "Wer nie ins tiefe Wasser steigt, erfährt nie, wie sicher er schwimmt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_276",
+    "text": "Selbst ein kleiner Schritt aus der Angst heraus verändert den ganzen Blickwinkel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_009",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_277",
+    "text": "Die Hoffnung stirbt zuletzt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_de_278",
+    "text": "Selbst unter tiefem Schnee bereitet die Erde schon den nächsten Frühling vor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_279",
+    "text": "Solange noch ein Fenster offensteht, findet das Licht seinen Weg hinein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_280",
+    "text": "Hoffnung ist das stille Vertrauen, dass das letzte Kapitel noch nicht geschrieben ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_de_281",
+    "text": "Ein einziges freundliches Wort kann in einem grauen Tag wie ein Sonnenfleck liegen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_282",
+    "text": "Nach jedem langen Winter kehrt das Grün zurück, ohne sich um die Zweifel zu kümmern.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_283",
+    "text": "Wer Hoffnung bewahrt, gibt dem Morgen eine offene Tür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_de_284",
+    "text": "Auch kleine Kerzen lassen sich nicht von der Größe eines Raumes einschüchtern.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_023",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_285",
+    "text": "Morgen ist ein neues Blatt – niemand verlangt, dass du die Fehler von gestern weiterschreibst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_026",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_286",
+    "text": "Wo ein Funken Zuversicht glimmt, lässt sich neues Feuer entfachen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_de_287",
+    "text": "Hoffnung heißt, den Samen in die Erde zu legen, auch wenn der Himmel noch bewölkt ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_288",
+    "text": "Kein Sturm weht ewig; irgendwann legt sich der Wind über dem Tal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_028",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_de_289",
+    "text": "Die Wissenschaft ohne Religion ist lahm, die Religion ohne Wissenschaft ist blind.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_025",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_290",
+    "text": "Vertrauen in das Unsichtbare gibt den Füßen oft den sichersten Halt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_291",
+    "text": "Glaube beginnt dort, wo die Rechnung aufhört und das stille Herz weitergeht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_292",
+    "text": "Ein gefestigter Glaube macht nicht laut, sondern ruhig und freundlich.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_293",
+    "text": "Wer an das Gute im Menschen glaubt, weckt es manchmal erst auf.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_294",
+    "text": "Überzeugung trägt weiter als bloße Gewohnheit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_295",
+    "text": "Selbst in der Unsicherheit kann man anständig, wach und getrost bleiben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_296",
+    "text": "Tiefer Glaube stellt Fragen nicht ab – er hält sie nur geduldiger aus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_de_297",
+    "text": "Zutrauen zum Leben ist ein Anker, wenn der Grund unter den Füßen schwankt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_298",
+    "text": "Was man im Innersten glaubt, verrät sich nicht in Reden, sondern im Alltag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_299",
+    "text": "Wer dem eigenen Gewissen treu bleibt, hat einen stillen Begleiter auf jedem Weg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_300",
+    "text": "Vertrauen heißt auch, das Ergebnis einmal loszulassen, nachdem man sein Bestes getan hat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_301",
+    "text": "Vergebung ändert die Vergangenheit nicht, aber sie macht die Zukunft wieder leicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_302",
+    "text": "Wer alten Groll wie einen Stein im Rucksack trägt, ermüdet zuerst selbst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_303",
+    "text": "Irren ist menschlich, Verzeihen schenkt dem Herzen wieder Luft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_304",
+    "text": "Verzeihen heißt nicht, Unrecht gutzuheißen, sondern den eigenen Frieden zu schützen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_305",
+    "text": "Manchmal ist der schwerste Mensch, dem man vergeben muss, man selbst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_306",
+    "text": "Ein Schwamm löscht das Geschriebene leichter als ein Messer – Nachsicht heilt besser als Stolz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_307",
+    "text": "Wer vergibt, zerbricht nicht an dem, was gestern war.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_032",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_308",
+    "text": "Frieden kehrt ein, sobald man aufhört, auf eine perfekte Entschuldigung zu warten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_309",
+    "text": "Kleine Beleidigungen verwehen schneller, wenn man sie nicht jeden Tag neu anbläst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_310",
+    "text": "Nachsicht baut Brücken, wo Rechtbehalten nur Gräben zieht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_311",
+    "text": "Das Loslassen alter Verletzungen ist ein stilles Geschenk an das eigene Morgen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_041",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_de_312",
+    "text": "Dankbarkeit macht aus einem einfachen Tag ein kleines Fest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_313",
+    "text": "Wer für das Kleine nicht dankt, wird auch vom Großen selten satt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_011",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_314",
+    "text": "Ein warmes Bett, ein ruhiger Morgen und ein gutes Wort – mehr braucht ein Dank oft nicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_315",
+    "text": "Wer aufzählt, was er hat, merkt bald, wie reich sein Tisch gedeckt ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_316",
+    "text": "Dankbarkeit schaut nicht neidisch über den Zaun, sondern liebevoll in den eigenen Hof.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_317",
+    "text": "Ein ausgesprochenes Danke verliert nichts an Wert, selbst wenn man es spät sagt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_318",
+    "text": "Schätze die Gesundheit, solange sie leise und selbstverständlich ihren Dienst tut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_319",
+    "text": "Erinnerungen an geleistete Hilfe sind die besten Zinsen eines Menschenlebens.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_de_320",
+    "text": "Selbst in knappen Tagen bleibt etwas, für das das Herz danken kann.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_321",
+    "text": "Wer dankbar isst, trinkt und atmet, lebt zweimal bewusster.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_de_322",
+    "text": "Dankbarkeit verwandelt Gewohnheit zurück in Staunen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_008",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_323",
+    "text": "Frieden kann nicht durch Gewalt aufrechterhalten werden; er kann nur durch Verständnis erreicht werden.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_028",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_324",
+    "text": "Wer Frieden im eigenen Herzen sucht, darf keinen Krieg mit der Vergangenheit führen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_de_325",
+    "text": "Innerer Friede beginnt in dem Augenblick, in dem du nicht jedes Wort beantworten musst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_326",
+    "text": "Ein stilles Haus mit Brot und Güte ist besser als ein Palast voll Streit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_327",
+    "text": "Frieden ist nicht bloß die Abwesenheit von Lärm, sondern die Gegenwart von Gelassenheit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_328",
+    "text": "Wer sich von unnötigen Vergleichen befreit, hört wieder die eigene Ruhe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_010",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_329",
+    "text": "Ein gutes Gespräch bei offenem Fenster löst mehr als drei laute Argumente.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_330",
+    "text": "In der Stille zeigt sich oft, was gar nicht so dringend war.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_331",
+    "text": "Friedlich bleiben heißt, die eigene Kraft zu kennen und sie nicht zu vergeuden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_332",
+    "text": "Wo Güte am Tisch sitzt, verliert der Zorn seinen Platz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_040",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_de_333",
+    "text": "Wer abends mit sich im Reinen ist, schläft auch ohne Samtkissen tief.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_de_334",
+    "text": "Der größte Friede wohnt oft zwischen zwei einfachen Atemzügen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_335",
+    "text": "Man muss die Fragen selbst lieben wie verschlossene Stuben.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_336",
+    "text": "Lebe jetzt die Fragen. Vielleicht lebst du dann allmählich, ohne es zu merken, eines fernen Tages in die Antwort hinein.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_029",
+      "cat_022",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_337",
+    "text": "Die Seele atmet am tiefsten dort, wo niemand etwas von ihr fordert.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_338",
+    "text": "Das Wesentliche trägt selten eine Preismarke und selten ein lautes Gewand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_339",
+    "text": "Stille ist die Sprache, in der das Herz ohne Umwege spricht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_340",
+    "text": "Wer Ehrfurcht vor dem Kleinen bewahrt, findet Sinn auch im Alltäglichen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_341",
+    "text": "Tiefe Einkehr macht nicht weltfremd – sie macht sanfter für die Welt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_342",
+    "text": "Man findet sich selbst selten im Hasten, sondern meist im ruhigen Gehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_343",
+    "text": "Das Licht, das du suchst, wirft oft schon Schatten unter deinen eigenen Füßen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_344",
+    "text": "Ein ruhiger Geist sieht im Wassertropfen den ganzen Himmel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_345",
+    "text": "Demut öffnet Räume, an denen der Stolz achtlos vorbeigeht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_346",
+    "text": "Trink deinen Tee langsam, hör dem Wind zu und lass den Moment einfach Moment sein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_347",
+    "text": "Ein tiefer Atemzug kann zwischen Reiz und Antwort eine ganze Brücke bauen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_348",
+    "text": "Wer nur auf die nächste Aufgabe blickt, verliert den Geschmack der jetzigen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_349",
+    "text": "Achtsamkeit heißt, die Tür zu hören, wenn sie aufgeht, und den Vogel, wenn er singt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_350",
+    "text": "Prüfe deine Gedanken wie Wolken: Nicht jede musst du festhalten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_351",
+    "text": "Langsam essen, aufrecht sitzen, freundlich sprechen – darin liegt mehr Ruhe als in großen Kursen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_352",
+    "text": "Wer ganz bei der Sache ist, macht selbst Einfaches schön.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_016",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_353",
+    "text": "Beobachte den Tag, bevor du ihn bewertest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_354",
+    "text": "Der Augenblick flüstert; nur wer stehen bleibt, hört ihn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_355",
+    "text": "Schau manchmal vom Bildschirm hoch in den Himmel – er hat immer noch Platz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_de_356",
+    "text": "Im Bewusstsein des Kleinen wächst die Ruhe für das Große.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_357",
+    "text": "Hinfallen ist keine Schande, liegen bleiben schon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_358",
+    "text": "Aus Fehlern wird man klug.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_359",
+    "text": "Ein Umweg gehört manchmal genauso zur Karte wie die Hauptstraße.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_360",
+    "text": "Wer nie gestolpert ist, hat selten einen neuen Weg betreten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_361",
+    "text": "Niederlagen sind harte Prüfer, aber sie zeigen genau, wo der nächste Schnitt sitzen muss.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_362",
+    "text": "Ein verpasster Versuch ist kein verlorenes Leben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_363",
+    "text": "Lass den Rückschlag dir die Aufgabe erklären, nicht deinen Wert.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_364",
+    "text": "Wer nach dem Sturz den Staub abklopft und ruhig weitergeht, hat schon zweimal gewonnen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_365",
+    "text": "Die besten Handwerker haben am Anfang mehr Holz verschnitten als andere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_de_366",
+    "text": "Auch ein Riss im Krug lässt noch Licht hinein – und zeigt, wo man reparieren kann.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_367",
+    "text": "Prüfe nicht nur, warum es schiefging, sondern auch, was beim nächsten Mal trägt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_368",
+    "text": "Der Mensch ist das noch nicht festgestellte Tier.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_369",
+    "text": "Man wächst nicht im warmen Zimmer allein, sondern auch im kühlen Wind draußen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_370",
+    "text": "Reife zeigt sich darin, dass man alte Aufregungen ruhiger ziehen lässt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_371",
+    "text": "Jeder neue Gedanke weitet die Wände des eigenen Denkens.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_372",
+    "text": "Wer heute ein wenig geduldiger ist als gestern, ist schon gewachsen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_373",
+    "text": "Wachstum geschieht meist leise, wie das Bilden von Jahresringen im Baum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_374",
+    "text": "Verlasse ab und zu das Gewohnte, damit deine Neugier nicht einrostet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_375",
+    "text": "Nicht alles, was drückt, will dich brechen; manches will dich strecken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_038",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_de_376",
+    "text": "Ein gutes Umfeld gießt deine Stärken ohne viel Aufhebens.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_377",
+    "text": "Wer seine Fehler als Dünger nutzt, sieht im nächsten Jahr neue Triebe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_031",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_378",
+    "text": "Wachstum beginnt oft mit einem kleinen Unbehagen und endet mit neuer Weite.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_379",
+    "text": "Selbsterkenntnis ist der erste Schritt zur Besserung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_380",
+    "text": "Wer morgens zuerst sein eigenes Denken aufräumt, lässt den Tag klarer eintreten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_381",
+    "text": "Charakter zeigt sich, wenn niemand zuschaut und kein Lob wartet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_382",
+    "text": "Vergleiche dich nicht mit dem Glanz eines anderen, sondern mit dem, was du gestern noch nicht konntest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_383",
+    "text": "Pflege gute Gewohnheiten wie einen Garten, sonst übernimmt das Unkraut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_de_384",
+    "text": "Ehrliche Selbstkritik ist nützlich; ständige Selbstverachtung hilft niemandem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_385",
+    "text": "Wer Verantwortung für seine Worte übernimmt, wird jeden Tag ein Stück verlässlicher.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_de_386",
+    "text": "Lerne zu sagen: Ich habe mich geirrt. Dieser kurze Satz befreit ganze Jahre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_387",
+    "text": "Die Gesellschaft, die du wählst, färbt langsam auf deine Sprache ab.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_388",
+    "text": "Stärke entsteht dort, wo man freundlich zu sich bleibt und dennoch konsequent handelt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_de_389",
+    "text": "Wer sich Zeit zum Nachdenken gönnt, läuft seltener hinter fremden Wünschen her.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_390",
+    "text": "Die Wahrheit ist hässlich: wir haben die Kunst, damit wir nicht an der Wahrheit zugrunde gehn.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_391",
+    "text": "Das Kunstwerk ist unendlich einsam.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_de_392",
+    "text": "Kreativität beginnt oft damit, dass man zwei alltägliche Dinge neu nebeneinanderlegt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_393",
+    "text": "Ein weißes Blatt ist kein Hindernis, sondern eine offene Wiese.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_394",
+    "text": "Lass den Entwurf unvollkommen entstehen; feilen kann man immer noch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_395",
+    "text": "Die besten Einfälle klopfen an, wenn die Hände beschäftigt und der Kopf locker ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_396",
+    "text": "Wer spielt wie ein Kind, findet oft Lösungen, die dem Ernst entgehen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_006",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_de_397",
+    "text": "Kunst verlangt mehr Hingabe als Eitelkeit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_398",
+    "text": "Schöpferische Kraft wächst, wenn man Dinge nicht bloß benutzt, sondern betrachtet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_de_399",
+    "text": "Mut zum eigenen Strich macht ein Bild lebendig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_400",
+    "text": "Wo Neugier fragen darf, bleiben die Ideen nicht lange aus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_de_401",
+    "text": "Wer jetzt kein Haus hat, baut sich keines mehr.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_035",
+      "cat_021",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_de_402",
+    "text": "Lass dir alles geschehen: Schönheit und Schrecken. Man muss nur gehn: Kein Gefühl ist das endgültigste.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_035",
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_de_403",
+    "text": "Denn das Schöne ist nichts als des Schrecklichen Anfang, den wir noch grade ertragen.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_035",
+      "cat_008",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_404",
+    "text": "Im Wald wird die Stimme von selbst leiser und der Kopf von selbst klarer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_405",
+    "text": "Der Herbst lehrt, wie schön das Loslassen sein kann.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_de_406",
+    "text": "Kein Baum beklagt sich über den Winter; er spart seine Kraft für den April.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_407",
+    "text": "Ein Spaziergang am Wasser spült mehr Sorgen fort als ein langer Rat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_408",
+    "text": "Die Natur eilt nicht, und dennoch wird jedes Blatt zur rechten Zeit grün.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_409",
+    "text": "Wer einen Garten pflegt, lernt jeden Sommer neu zu staunen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_410",
+    "text": "Die Berge stehen ruhig da und erinnern uns daran, wie klein mancher Ärger ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_411",
+    "text": "Ein Vogel singt nicht, weil der Himmel fehlerlos ist, sondern weil der Morgen da ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_412",
+    "text": "Die Erde gibt treu zurück, was man ihr mit Geduld anvertraut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_de_413",
+    "text": "Frische Luft und weite Sicht heilen manches, was im Zimmer zu eng geworden ist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_414",
+    "text": "Nichts wird die Gesundheit der Menschen so sehr fördern und die Chancen für ein Überleben auf der Erde so sehr erhöhen wie die Entwicklung hin zu einer vegetarischen Ernährung.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_036",
+      "cat_035",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_415",
+    "text": "Gesundheit ist nicht alles, aber ohne Gesundheit ist alles nichts.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_039",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_416",
+    "text": "Ein gesunder Schlaf ist der einfachste Arzt im ganzen Haus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_417",
+    "text": "Wer den Körper wie ein geliehenes Werkzeug pflegt, kommt weiter und bleibt froher.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_418",
+    "text": "Bewegung weckt nicht nur die Beine, sondern lüftet auch die Gedanken durch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_419",
+    "text": "Ein Glas klares Wasser, eine Pause im Licht und rechtzeitiges Schlafen – oft beginnt Besserung genau dort.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_420",
+    "text": "Lachen entspannt die Brust tiefer als jede strenge Pflicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_421",
+    "text": "Höre auf Müdigkeit, bevor sie dir die Entscheidung abnimmt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_422",
+    "text": "Maßhalten am Tisch schenkt Leichtigkeit bis in den Abend hinein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_423",
+    "text": "Ein täglicher Gang ins Freie ist Medizin ohne Beipackzettel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_424",
+    "text": "Innere Ruhe hält den Puls freundlicher als jede Hast.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_425",
+    "text": "Wer gut für sich sorgt, hat auch mehr Kraft, für andere da zu sein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_040",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_de_426",
+    "text": "Kleine Pausen retten den langen Tag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_427",
+    "text": "Wer eine gute Idee hat, muss sie irgendwann vom Tisch in den Alltag tragen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_de_428",
+    "text": "Ehrlicher Nutzen für den Kunden hält ein Geschäft länger am Leben als laute Werbung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_429",
+    "text": "Ein kluges Wagnis rechnet genau und geht dann beherzt los.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_430",
+    "text": "Auch das größte Haus begann mit einem einzelnen sauberen Ziegel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_431",
+    "text": "Höre dem Markt mit Geduld zu, doch verliere deine eigene Handschrift nicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_010",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_de_432",
+    "text": "Verlässlichkeit ist das stillste, aber beste Kapital jedes Unternehmens.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_433",
+    "text": "Wer ein Problem wirklich löst, muss die Lösung kaum anpreisen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_de_434",
+    "text": "In mageren Monaten zeigt sich, wie klug in fetten Monaten gewirtschaftet wurde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_435",
+    "text": "Wagen und Wägen gehören bei jedem Aufbau zusammen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_436",
+    "text": "Ein starkes Team trägt weiter als der klügste Einzelkämpfer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_de_437",
+    "text": "Fehler im Kleinen sind billige Lektionen für den großen Schritt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_de_438",
+    "text": "Qualität merkt sich der Kunde noch lange, nachdem er den Preis vergessen hat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_439",
+    "text": "Wo ein Wille ist, da ist ein Weg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_440",
+    "text": "Wer sein Ziel festhält, lässt sich von einem verregneten Dienstag nicht abbringen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_441",
+    "text": "Dranbleiben ist oft die ganze Zauberkunst hinter scheinbaren Wundern.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_de_442",
+    "text": "Ein entschlossener Schritt zerbricht das lange Zögern.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_de_443",
+    "text": "Aufgeben ist leicht – weitergehen schreibt die Geschichte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_de_444",
+    "text": "Nicht die schnellste Flamme brennt am längsten, sondern die ruhig genährte Glut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_445",
+    "text": "Wer sich eine Sache fest vorgenommen hat, findet auch nach Rückschlägen zurück in den Takt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_031",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_de_446",
+    "text": "Feste Vorsätze prüfen sich erst, wenn es unbequem wird.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_447",
+    "text": "Ein gerades Nein zu Ablenkungen ist ein kraftvolles Ja zum eigenen Ziel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_448",
+    "text": "Auch wenn der Wind von vorn bläst, trägt jedes ruhige Treten ein Stück vorwärts.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_de_449",
+    "text": "Entschlossenheit schreit nicht; sie erscheint einfach jeden Tag pünktlich.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_de_450",
+    "text": "Solange du noch einen nächsten Schritt siehst, ist der Weg nicht zu Ende.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_de_451",
+    "text": "Der Wert eines Menschen liegt in dem, was er gibt, und nicht in dem, was er zu empfangen imstande ist.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_452",
+    "text": "Wer andern eine Grube gräbt, fällt selbst hinein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_453",
+    "text": "Hochmut kommt vor dem Fall.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_de_454",
+    "text": "Man sieht erst spät, welche Umwege eigentlich Abkürzungen zur Reife waren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_032",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_455",
+    "text": "Es ist nicht alles Gold, was glänzt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_de_456",
+    "text": "Was du einem Menschen in schwerer Stunde schenkst, bleibt länger als tausend nette Worte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_de_457",
+    "text": "Kleider machen Leute, doch erst Verhalten hält sie im Raum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_de_458",
+    "text": "Wer zu schnell urteilt, übersieht oft den größten Teil der Geschichte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_459",
+    "text": "Nicht alles, was laut ist, hat auch Gewicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_460",
+    "text": "Spare in der Zeit, so hast du in der Not.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_461",
+    "text": "Am Ende des Tages zählt nicht die volle Liste, sondern die Wärme, die man hinterließ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_462",
+    "text": "Schlechte Tage haben auch nur vierundzwanzig Stunden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_024",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_463",
+    "text": "Wer nichts überstürzt, muss selten später bereuen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_464",
+    "text": "Freundlichkeit kostet nichts und ist dennoch mehr wert als mancher Prunk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_de_465",
+    "text": "Ein freundliches Wort wiegt leicht auf der Zunge und schwer im Herzen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_466",
+    "text": "Sei sanft mit Menschen – fast jeder trägt eine Sorge, die man ihm nicht ansieht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_007",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_467",
+    "text": "Güte beginnt im Alltag: beim Grüßen, beim Zuhören und beim Platzmachen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_468",
+    "text": "Wer anderen ein Licht anzündet, sieht auch selbst den Weg besser.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_de_469",
+    "text": "Großzügigkeit zeigt sich nicht erst im Reichtum, sondern in einem offenen Herzen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_470",
+    "text": "Ein Lächeln über die Straße hinweg kann einen fremden Tag wenden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_471",
+    "text": "Mitleid allein beobachtet; Freundlichkeit reicht die Hand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_de_472",
+    "text": "Sanftmut ist keine Schwäche, sondern Kraft unter ruhiger Führung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_473",
+    "text": "Behandle Menschen, die dir nichts nützen können, genauso höflich wie die großen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_474",
+    "text": "Ein kleines Lob, ehrlich gemeint, bleibt manchmal wochenlang warm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_009",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_475",
+    "text": "Wer teilt, macht selbst einen bescheidenen Tisch festlich.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_de_476",
+    "text": "Mit Freundlichkeit öffnet man mehr Türen als mit Ungeduld.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_de_477",
+    "text": "Nichts ist beständiger als der Wandel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_478",
+    "text": "Wer sich an alte Ufer klammert, verpasst die neuen Inseln.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_de_479",
+    "text": "Jedes Ende trägt still den Anfang eines neuen Kapitels in sich.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_de_480",
+    "text": "Veränderung tut anfangs weh, weil Gewohnheit so bequem sitzt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_de_481",
+    "text": "Wenn der Wind sich dreht, bauen die einen Mauern und die anderen Windmühlen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_034",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_de_482",
+    "text": "Auch die Jahreszeiten fragen nicht um Erlaubnis, bevor sie wechseln.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_de_483",
+    "text": "Loslassen schafft Raum für das, was wirklich zu heute passt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_026",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_de_484",
+    "text": "Wer offen bleibt für Neues, altert langsamer im Kopf.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_de_485",
+    "text": "Umbruch ist selten ordentlich, aber fast immer der Boden für Frisches.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_de_486",
+    "text": "Was gestern half, muss morgen nicht mehr das Richtige sein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_487",
+    "text": "Ein frischer Anstrich beginnt damit, dass man den alten Staub abfegt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_de_488",
+    "text": "Nicht gegen den Fluss zu schwimmen, sondern klug zu steuern, spart Kraft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_489",
+    "text": "Überzeugungen sind gefährlichere Feinde der Wahrheit als Lügen.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_042",
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_de_490",
+    "text": "Ehrlich währt am längsten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_491",
+    "text": "Lügen haben kurze Beine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_492",
+    "text": "Die Wahrheit braucht keinen großen Putz; sie trägt sich am besten schlicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_493",
+    "text": "Wer bei der Wahrheit bleibt, muss sich nicht merken, wem er was erzählt hat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_de_494",
+    "text": "Klarheit ist eine Form der Freundlichkeit, selbst wenn sie kurz schmerzt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_de_495",
+    "text": "Wahrheit ohne Mitgefühl verletzt leicht; Mitgefühl ohne Wahrheit trügt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_496",
+    "text": "Ein ehrliches Gesicht und ein offenes Wort sind selten geworden und deshalb kostbar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_de_497",
+    "text": "Zweifel sind die ehrlichen Türwächter vor falschen Gewissheiten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_498",
+    "text": "Sag, was stimmt – nicht nur, was gerade Beifall bringt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_de_499",
+    "text": "Aufrichtigkeit gegenüber sich selbst ist die Wurzel jeder echten Klarheit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_de_500",
+    "text": "Die Zeit bringt früher oder später ans Licht, was im Schatten lag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_021",
+      "cat_039"
+    ]
+  }
+]

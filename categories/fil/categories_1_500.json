@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Pagganyak",
+    "description": "Mga kasabihang nagpapasiklab ng kilos, determinasyon, at sigasig."
+  },
+  {
+    "id": "cat_002",
+    "name": "Tagumpay",
+    "description": "Mga pagninilay sa nakamit na gawain, tiyaga, at makabuluhang layunin."
+  },
+  {
+    "id": "cat_003",
+    "name": "Buhay",
+    "description": "Malalim na pananaw sa ganap na pamumuhay sa bawat yugto ng panahon."
+  },
+  {
+    "id": "cat_004",
+    "name": "Pag-ibig",
+    "description": "Mga salita tungkol sa pagmamahal, pagkalinga, katapatan, at lambing."
+  },
+  {
+    "id": "cat_005",
+    "name": "Pagkakaibigan",
+    "description": "Mga linyang pumupuri sa katapatan, tiwala, halakhak, at tunay na samahan."
+  },
+  {
+    "id": "cat_006",
+    "name": "Kaligayahan",
+    "description": "Mga pananaw sa kapanatagan, payak na tuwa, at masayang puso."
+  },
+  {
+    "id": "cat_007",
+    "name": "Kalungkutan",
+    "description": "Tapat na pagninilay sa pighati, pangungulila, at tahimik na paghilom."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspirasyon",
+    "description": "Mga salitang nagpapaangat ng loob at nagbibigay ng panibagong lakas."
+  },
+  {
+    "id": "cat_009",
+    "name": "Positibong Pag-iisip",
+    "description": "Mga paalala na alagaan ang pag-asa, tatag, at mabuting pananaw."
+  },
+  {
+    "id": "cat_010",
+    "name": "Tiwala sa Sarili",
+    "description": "Paghihikayat na pahalagahan ang sariling kakayahan, tinig, at pasya."
+  },
+  {
+    "id": "cat_011",
+    "name": "Karunungan",
+    "description": "Walang-kupas na aral tungkol sa pag-unawa, pagkilatis, at linaw ng isip."
+  },
+  {
+    "id": "cat_012",
+    "name": "Edukasyon",
+    "description": "Mga kaisipan tungkol sa pagtuturo, pag-uusisa, at panghabambuhay na pagkatuto."
+  },
+  {
+    "id": "cat_013",
+    "name": "Kaalaman",
+    "description": "Mga kasabihang nagpapahalaga sa pagbabasa, pagsisiyasat, at pagbabahagi ng aral."
+  },
+  {
+    "id": "cat_014",
+    "name": "Pamilya",
+    "description": "Maiinit na salita tungkol sa magulang, kapatid, tahanan, at pinagmulan."
+  },
+  {
+    "id": "cat_015",
+    "name": "Relasyon",
+    "description": "Mga pagninilay sa malasakit, pag-uusap, paggalang, at ugnayan ng tao."
+  },
+  {
+    "id": "cat_016",
+    "name": "Kasipagan",
+    "description": "Mga kasabihang kumikilala sa sipag, tiyaga, husay, at marangal na paggawa."
+  },
+  {
+    "id": "cat_017",
+    "name": "Pangarap",
+    "description": "Paghihikayat na mangarap nang malaki at manatiling tapat sa iyong hinahangad."
+  },
+  {
+    "id": "cat_018",
+    "name": "Layunin",
+    "description": "Praktikal na gabay sa pagtuon, direksyon, at pagsasakatuparan ng mga balak."
+  },
+  {
+    "id": "cat_019",
+    "name": "Pamumuno",
+    "description": "Mga aral sa paglilingkod, pananagutan, kababaang-loob, at pagiging huwaran."
+  },
+  {
+    "id": "cat_020",
+    "name": "Disiplina",
+    "description": "Mga prinsipyo para sa pagiging pare-pareho, pagpipigil sa sarili, at mabuting gawi."
+  },
+  {
+    "id": "cat_021",
+    "name": "Panahon",
+    "description": "Mga pagninilay sa ikli ng buhay, tamang sandali, at pagpapahalaga sa bawat oras."
+  },
+  {
+    "id": "cat_022",
+    "name": "Pagtitiyaga",
+    "description": "Mga paalala na ang matibay na paglago ay unti-unting hinuhubog ng panahon."
+  },
+  {
+    "id": "cat_023",
+    "name": "Tapang",
+    "description": "Mga salita sa pagharap sa takot, alinlangan, at mahihirap na pasya."
+  },
+  {
+    "id": "cat_024",
+    "name": "Pag-asa",
+    "description": "Magiliw na paalala na bumabalik ang liwanag kahit pagkatapos ng mahabang gabi."
+  },
+  {
+    "id": "cat_025",
+    "name": "Pananampalataya",
+    "description": "Mga pagninilay sa tahimik na pagtitiwala, paniniwala, at di-nakikitang lakas."
+  },
+  {
+    "id": "cat_026",
+    "name": "Pagpapatawad",
+    "description": "Mga kasabihan tungkol sa pagbitaw sa sama ng loob at pagpili ng kapayapaan."
+  },
+  {
+    "id": "cat_027",
+    "name": "Pasasalamat",
+    "description": "Mga kaisipan sa pagpapahalaga sa maliliit na biyaya at araw-araw na grasya."
+  },
+  {
+    "id": "cat_028",
+    "name": "Kapayapaan",
+    "description": "Mga paanyaya sa katahimikan, pagkakasundo, at kapanatagan ng loob."
+  },
+  {
+    "id": "cat_029",
+    "name": "Espirituwalidad",
+    "description": "Mga pagninilay sa kaluluwa, panloob na pagkamulat, at sagradong layunin."
+  },
+  {
+    "id": "cat_030",
+    "name": "Kamalayan",
+    "description": "Mga paalala na huminto, huminga, magmasid, at mamuhay sa kasalukuyang sandali."
+  },
+  {
+    "id": "cat_031",
+    "name": "Kabiguan",
+    "description": "Tapat na mga aral tungkol sa pagkadapa, pagsubok, at muling pagbangon nang mas marunong."
+  },
+  {
+    "id": "cat_032",
+    "name": "Paglago",
+    "description": "Mga ideya sa pagbabago, paglampas sa nakasanayan, at pagiging mas mabuting tao."
+  },
+  {
+    "id": "cat_033",
+    "name": "Paghubog ng Sarili",
+    "description": "Gabay sa paglinang ng mabuting asal, gawi, at matatag na dangal."
+  },
+  {
+    "id": "cat_034",
+    "name": "Pagkamalikhain",
+    "description": "Mga kislap para sa imahinasyon, sining, at malayang pag-iisip."
+  },
+  {
+    "id": "cat_035",
+    "name": "Kalikasan",
+    "description": "Mga pagninilay sa panahon, langit, ilog, at tahimik na karunungan ng lupa."
+  },
+  {
+    "id": "cat_036",
+    "name": "Kalusugan",
+    "description": "Mga paalala na alagaan ang katawan, magpahinga nang sapat, at ingatan ang sigla."
+  },
+  {
+    "id": "cat_037",
+    "name": "Pagnenegosyo",
+    "description": "Mga pananaw sa pagtatayo ng kabuhayan, maingat na pakikipagsapalaran, at paglikha ng halaga."
+  },
+  {
+    "id": "cat_038",
+    "name": "Determinasyon",
+    "description": "Mga salitang pumupuri sa tatag ng loob at hindi pagsuko nang maaga."
+  },
+  {
+    "id": "cat_039",
+    "name": "Mga Aral ng Buhay",
+    "description": "Mga katotohanang natutunan mula sa karanasan, pagkakamali, at pagninilay."
+  },
+  {
+    "id": "cat_040",
+    "name": "Kabaitan",
+    "description": "Payak na mga paalala ng habag, kahinahunan, at pagkabukas-palad."
+  },
+  {
+    "id": "cat_041",
+    "name": "Pagbabago",
+    "description": "Mga pagninilay sa di-panghabambuhay na kalagayan, pag-angkop, at bagong yugto."
+  },
+  {
+    "id": "cat_042",
+    "name": "Katotohanan",
+    "description": "Mga kasabihang nagpaparangal sa katapatan, dangal, at linaw ng pagkatao."
+  }
+]

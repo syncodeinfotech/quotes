@@ -1,0 +1,4836 @@
+[
+  {
+    "id": "quote_pt_001",
+    "text": "O primeiro passo não precisa ser grandioso; basta que seja verdadeiro e feito hoje.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_002",
+    "text": "Quem espera o vento perfeito acaba vendo o barco envelhecer no cais.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_003",
+    "text": "A vontade acorda o sonho, mas é o braço disposto que o tira do papel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_pt_004",
+    "text": "Não espere sentir ânimo para agir; muitas vezes o ânimo chega no meio da caminhada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_005",
+    "text": "Mesmo uma fogueira pequena aquece quem decide não entregar a noite ao frio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_006",
+    "text": "Cada manhã entrega uma folha em branco, mas só a atitude segura a caneta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_007",
+    "text": "A pressa de começar sem rumo cansa; a coragem de começar com calma transforma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_008",
+    "text": "Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_009",
+    "text": "Quando a desculpa encontra eco, o talento adormece; quando a ação encontra espaço, tudo desperta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_010",
+    "text": "Um passo firme no cascalho vale mais do que mil planos desenhados na areia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_011",
+    "text": "A energia que você gasta adiando o inevitável daria para construir a metade da ponte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_012",
+    "text": "Comece com o que cabe nas suas mãos hoje; o horizonte se aproxima de quem anda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_013",
+    "text": "Sucesso sem paz de espírito é apenas um troféu pesado demais para carregar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_014",
+    "text": "A colheita vistosa no outono quase sempre nasce do trabalho silencioso de janeiro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_015",
+    "text": "Vencer não é passar por cima de alguém, mas deixar de tropeçar nos próprios limites.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_016",
+    "text": "A genialidade é um por cento de inspiração e noventa e nove por cento de transpiração.",
+    "author_id": "author_034",
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_pt_017",
+    "text": "Quem mede vitória apenas pelo aplauso esquece que a raiz cresce longe dos olhares.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_018",
+    "text": "O êxito duradouro prefere a constância discreta ao brilho apressado de uma noite.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_019",
+    "text": "Celebrar o degrau alcançado dá fôlego para encarar a escada que ainda sobe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_pt_020",
+    "text": "Não inveje o pódio de quem suou no treino que você preferiu pular.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_021",
+    "text": "A verdadeira conquista começa quando você consegue dormir em paz com as próprias escolhas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_pt_022",
+    "text": "Subir rápido demais raramente ensina a apreciar a paisagem nem a firmar o pé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_023",
+    "text": "O talento abre a janela, mas é o caráter que sustenta a casa de pé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_pt_024",
+    "text": "Quem constrói valor para os outros acaba encontrando o próprio lugar ao sol.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_025",
+    "text": "A vida não pede pressa; pede presença inteira em cada estação que atravessamos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_026",
+    "text": "Enquanto esperamos pela vida, ela passa.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_027",
+    "text": "Viver bem é aprender a dançar mesmo quando a música muda de compasso sem avisar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_028",
+    "text": "Há dias de semeadura e dias de colheita; confundir os dois gera apenas angústia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_029",
+    "text": "A beleza da travessia não está na estrada lisa, mas nas histórias colhidas na curva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_030",
+    "text": "Não guarde a louça boa apenas para visitas raras; você também merece o melhor do dia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_031",
+    "text": "A vida encolhe quando tentamos controlar tudo e se alarga quando acolhemos o mistério.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_032",
+    "text": "Entre o ontem que já partiu e o amanhã que ainda não veio, o hoje é nossa única morada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_033",
+    "text": "Quem trata a própria rotina como prisão perde o milagre escondido no café quente da manhã.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_034",
+    "text": "A existência ganha sentido quando deixamos de apenas acumular dias e começamos a habitá-los.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_035",
+    "text": "Nem toda tempestade vem para derrubar a casa; algumas lavam a poeira dos vidros.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_036",
+    "text": "Um bom retrato da vida não se faz só de luzes; as sombras também dão profundidade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_pt_037",
+    "text": "Amar de verdade é cuidar da liberdade do outro com a mesma delicadeza com que se segura um passarinho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_038",
+    "text": "O amor maduro não promete céu sem nuvens, mas abrigo firme quando a chuva chega.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_039",
+    "text": "Quem ama com pressa tropeça nas palavras; quem ama com calma escuta até o silêncio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_040",
+    "text": "Não há gesto mais bonito no amor do que transformar um dia comum em lugar seguro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_041",
+    "text": "O carinho que sobrevive ao tédio da terça-feira vale mais do que promessas de verão.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_042",
+    "text": "Amar também é dizer a verdade com doçura quando o silêncio confortável machucaria depois.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_pt_043",
+    "text": "A ternura não enfraquece ninguém; apenas mostra quem teve coragem de tirar a armadura.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_044",
+    "text": "O amor começa no encanto, mas floresce mesmo na escolha diária de permanecer gentil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_045",
+    "text": "Onde existe respeito genuíno, até as diferenças aprendem a sentar na mesma mesa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_046",
+    "text": "Não procure no amor alguém que complete sua metade, mas alguém que celebre sua inteireza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_047",
+    "text": "Pequenos cuidados repetidos sem alarde são a linguagem mais honesta do afeto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_048",
+    "text": "Amar a si mesmo sem arrogância é a escola que ensina a amar o outro sem posse.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_049",
+    "text": "Amigo de verdade é quem segura a lanterna quando você não consegue enxergar o próximo degrau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_050",
+    "text": "Na fartura a mesa vive cheia; na escassez é que se conhece quem fica para lavar a louça.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_pt_051",
+    "text": "A amizade sincera não cobra presença todo dia, mas nunca deixa a porta encostada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_052",
+    "text": "Quem divide o riso multiplica a alegria; quem divide o silêncio alivia o peso do peito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_pt_053",
+    "text": "Um conselho franco dado com afeto vale mais do que dez elogios ensaiados.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_pt_054",
+    "text": "As melhores amizades têm gosto de conversa demorada e cheiro de casa aberta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_055",
+    "text": "Amigo leal não concorda com todo erro seu; ele segura sua mão enquanto você corrige o passo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_056",
+    "text": "O tempo separa estradas, mas não desfaz o nó de quem caminhou junto na tempestade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_057",
+    "text": "Quem cultiva bons amigos nunca atravessa o inverno completamente desabrigado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_058",
+    "text": "Na verdadeira amizade não existe disputa de brilho; uma vela não apaga a outra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_059",
+    "text": "Há pessoas que chegam como brisa leve e logo viram raiz na nossa história.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_060",
+    "text": "Perdoar o tropeço de um amigo custa menos do que carregar a ausência dele pelo resto da vida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_pt_061",
+    "text": "A felicidade raramente faz barulho; quase sempre ela entra pela cozinha com cheiro de pão fresco.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_062",
+    "text": "Quem só se alegra nos grandes acontecimentos passa meses em jejum de contentamento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_063",
+    "text": "A alegria mais duradoura não nasce de ter mais, mas de desejar com mais leveza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_064",
+    "text": "Um coração em paz transforma um banco de praça em refúgio de rei.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_pt_065",
+    "text": "Rir de si mesmo é o atalho mais curto para devolver ar leve ao dia pesado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_pt_066",
+    "text": "A felicidade é vizinha da gratidão; difícil uma morar onde a outra nunca é convidada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_pt_067",
+    "text": "Não adie o prazer de uma boa conversa esperando a agenda finalmente ficar vazia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_068",
+    "text": "Contentamento não é acomodação; é celebrar a água fresca enquanto ainda se cava o poço.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_069",
+    "text": "Às vezes a alegria inteira de uma semana cabe em uma tarde sem pressa ao sol.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_070",
+    "text": "Quem reparte o pouco que tem descobre um sorriso que o dinheiro não sabe comprar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_071",
+    "text": "A leveza começa quando deixamos de exigir que o dia seja perfeito para merecer gratidão.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_072",
+    "text": "A paz de não dever explicação a toda plateia já é meia felicidade conquistada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_073",
+    "text": "A lágrima que se permite cair lava a vista para que o amanhã não fique turvo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_074",
+    "text": "Não há vergonha em silenciar quando o peito ainda está aprendendo o nome da própria dor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_075",
+    "text": "A saudade é o eco bonito de alguém que deixou luz suficiente dentro da gente.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_076",
+    "text": "O luto não segue calendário; há feridas que só aceitam fechar no passo manso do tempo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_077",
+    "text": "Mesmo a tristeza mais funda é visita passageira, não escritura definitiva da alma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_078",
+    "text": "Fingir sorriso o tempo inteiro cansa mais do que admitir que o dia hoje doeu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_042",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_079",
+    "text": "Quando a noite parece longa demais, lembre-se de que o céu não pergunta se você está pronto para amanhecer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_080",
+    "text": "Há perdas que não se consertam, mas aprendem a morar ao lado da vida que segue.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_081",
+    "text": "Escutar alguém triste sem tentar apressar sua cura já é uma forma rara de consolo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_082",
+    "text": "A dor amadurece o olhar quando não a deixamos endurecer o coração.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_083",
+    "text": "Chorar não desfaz a força de ninguém; o rio também precisa transbordar antes de encontrar leito novo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_084",
+    "text": "A melancolia também ensina: ela mostra o que realmente importava dentro do que perdemos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_085",
+    "text": "Uma palavra bem colocada pode acender uma janela inteira em alguém que já pensava em desistir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_086",
+    "text": "Não se pode atravessar o mar apenas olhando para a água.",
+    "author_id": "author_009",
+    "category_ids": [
+      "cat_008",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_087",
+    "text": "Há exemplos silenciosos que mudam uma vida inteira sem precisar subir em palanque.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_088",
+    "text": "A beleza sobrevive nos cantos teimosos: uma flor nascendo na fresta da calçada já diz tudo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_089",
+    "text": "Quando o olhar se renova, até a estrada antiga revela curvas que nunca tínhamos notado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_pt_090",
+    "text": "Não é o tamanho da voz que inspira multidões, mas a coerência de quem vive o que diz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_091",
+    "text": "O que você cultiva em segredo hoje pode virar sombra para alguém amanhã.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_092",
+    "text": "O céu mais estrelado não precisa provar nada; ele apenas cumpre a própria luz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_093",
+    "text": "Toda grande obra começou como um rabisco tímido protegido por alguém que acreditou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_pt_094",
+    "text": "A gentileza inesperada em um dia apressado devolve a fé na beleza humana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_095",
+    "text": "Não diminua a própria luz para caber em uma sala que prefere ficar no escuro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_096",
+    "text": "O encontro com um bom livro pode abrir portas que nem sabíamos existir na nossa parede.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_pt_097",
+    "text": "Otimismo não é negar a chuva; é consertar o telhado antes que ela caia e confiar que o sol volta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_098",
+    "text": "Aquilo que alimentamos no pensamento ganha raízes e logo começa a escolher nossos passos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_099",
+    "text": "Trocar a reclamação pela curiosidade muda o peso de quase todo problema.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_100",
+    "text": "Um revés não é sentença; muitas vezes é apenas um desvio que mostra estrada melhor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_101",
+    "text": "Quem procura defeito em cada esquina raramente enxerga as portas abertas no caminho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_102",
+    "text": "Falar consigo mesmo com respeito muda a forma como você enfrenta o espelho e o mundo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_103",
+    "text": "Nem toda nuvem traz tempestade; algumas apenas oferecem sombra boa para o meio-dia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_104",
+    "text": "O olhar construtivo não ignora a rachadura no muro, mas já imagina onde colocar o tijolo novo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_105",
+    "text": "A esperança treinada vira hábito: até nas manhãs cinzas ela encontra um motivo para começar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_106",
+    "text": "Sofremos mais na imaginação do que na realidade.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_107",
+    "text": "Um pensamento sereno no começo do dia vale mais do que dez explicações no fim da tarde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_pt_108",
+    "text": "Cada obstáculo vencido sem azedume engrossa a casca e adoça a alma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_109",
+    "text": "Confiar em si mesmo não é achar que nunca erra, mas saber que sabe levantar depois do erro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_110",
+    "text": "Quem vive pedindo permissão para existir acaba esquecendo o som da própria voz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_111",
+    "text": "Comparar seu bastidor com o palco alheio é a receita mais rápida para diminuir o próprio valor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_112",
+    "text": "A segurança verdadeira fala baixo; quem grita demais geralmente está tentando se convencer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_113",
+    "text": "Respeite o próprio ritmo como quem respeita a maré: cada árvore floresce na sua estação.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_114",
+    "text": "A firmeza nasce quando suas promessas feitas a si mesmo passam a ser cumpridas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_115",
+    "text": "Não espere que todo mundo entenda o caminho que só a sua consciência consegue enxergar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_116",
+    "text": "Você já sobreviveu a dias que jurava não aguentar; isso também merece um voto de confiança.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_117",
+    "text": "O elogio alheio é bom de ouvir, mas não pode virar o alicerce da sua autoestima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_118",
+    "text": "A humildade de aprender e a firmeza de opinar cabem perfeitamente na mesma pessoa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_119",
+    "text": "Quando você se trata com dignidade, ensina ao mundo a altura mínima em que deve tratá-lo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_015",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_120",
+    "text": "A árvore de raízes fundas não pede desculpa ao vento por ficar de pé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_121",
+    "text": "Só sei que nada sei.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_pt_122",
+    "text": "Ouvir com atenção é a forma mais rara e mais lucrativa de ficar sábio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_123",
+    "text": "A prudência olha duas vezes antes de saltar; a sabedoria pergunta se o salto é mesmo necessário.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_124",
+    "text": "Quem sabe calar na hora certa evita consertos que levariam anos para cicatrizar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_pt_125",
+    "text": "Não são as coisas que nos perturbam, mas a opinião que temos sobre elas.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_126",
+    "text": "Saber diferenciar o urgente do importante economiza metade da vida e quase todo o desespero.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_127",
+    "text": "A inteligência encontra respostas rápidas; a sabedoria aprende a fazer perguntas melhores.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_pt_128",
+    "text": "Um grão de bom senso pesa mais do que um saco inteiro de teorias sem uso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_129",
+    "text": "Quem nunca muda de opinião por orgulho confunde teimosia com firmeza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_130",
+    "text": "A experiência é simplesmente o nome que damos aos nossos erros.",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_011",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_131",
+    "text": "Água parada apodrece, mas rio agitado demais não reflete o céu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_132",
+    "text": "O tolo briga para ter razão; o sábio escolhe proteger a paz e a verdade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_pt_133",
+    "text": "Aprender sem pensar é em vão; pensar sem aprender é perigoso.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_134",
+    "text": "A educação tem raízes amargas, mas os seus frutos são doces.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_012",
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_135",
+    "text": "O melhor professor não entrega todas as respostas; ele desperta a sede de descobri-las.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_136",
+    "text": "Ensinar é aprender duas vezes, agora com a paciência de enxergar pelos olhos do outro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_137",
+    "text": "Uma pergunta sincera em sala de aula vale mais do que uma apostila decorada em silêncio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_pt_138",
+    "text": "Educar é plantar sombra sabendo que outra geração vai se sentar debaixo da árvore.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_pt_139",
+    "text": "A escola prepara para provas; a boa educação prepara para pensar quando ninguém deu gabarito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_140",
+    "text": "Quem respeita a dúvida do aprendiz constrói confiança que dura a vida inteira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_141",
+    "text": "Nenhum diploma substitui o hábito de ler com o coração aberto e a mente atenta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_142",
+    "text": "Corrigir sem humilhar é a marca de quem realmente nasceu para ensinar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_143",
+    "text": "A curiosidade bem cuidada atravessa décadas sem perder o brilho da infância.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_144",
+    "text": "Formar caráter e aguçar a mente caminham juntos; um sem o outro sempre fica manco.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_145",
+    "text": "A imaginação é mais importante que o conhecimento.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_013",
+      "cat_034",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_pt_146",
+    "text": "Conhecimento que não vira bondade ou serviço é apenas bagagem bonita sem destino.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_147",
+    "text": "Cada livro bem lido acrescenta uma janela nova para enxergar o mesmo quarteirão.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_148",
+    "text": "A ignorância fala alto porque não suspeita do tamanho do oceano que desconhece.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_149",
+    "text": "Aprender algo novo todos os dias é o jeito mais barato de manter a mente moça.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_150",
+    "text": "Não é o que você olha que importa, mas o que você vê.",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_013",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_151",
+    "text": "Dividir o que se sabe nunca diminui quem ensina; pelo contrário, afia o entendimento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_pt_152",
+    "text": "A dúvida honesta é a mãe da ciência e a irmã mais prudente da verdade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_pt_153",
+    "text": "Ler sem refletir é comer sem mastigar: enche a mesa, mas pouco alimenta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_154",
+    "text": "O saber verdadeiro torna a pessoa mais gentil com o próprio erro e com o alheio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_155",
+    "text": "Quem só escuta quem concorda consigo termina preso em uma sala de espelhos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_156",
+    "text": "A biblioteca mais humilde guarda conversas com mentes que atravessaram séculos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_021",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_157",
+    "text": "A família é a primeira escola onde aprendemos o tom de voz que o mundo vai ouvir de nós.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_pt_158",
+    "text": "Casa de verdade não é a que tem móvel caro, mas a que tem porta sempre pronta para acolher.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_pt_159",
+    "text": "Honrar os pais em vida vale infinitamente mais do que qualquer homenagem apressada depois.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_160",
+    "text": "Entre irmãos, o desentendimento é nuvem rápida quando o cuidado de fundo continua inteiro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_pt_161",
+    "text": "As refeições simples divididas sem tela à mesa viram as memórias mais ricas da velhice.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_162",
+    "text": "Nenhuma árvore esquece a raiz quando o vento aperta no alto da copa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_163",
+    "text": "O lar saudável não exige perfeição; exige desculpas sinceras e abraços rápidos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_pt_164",
+    "text": "Os filhos aprendem mais pelo modo como os pais tratam o dia comum do que pelos discursos de domingo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_165",
+    "text": "Cuidar dos mais velhos é pagar com ternura a paciência que um dia nos segurou no colo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_166",
+    "text": "Família é onde o silêncio não incomoda e o riso não precisa de explicação.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_167",
+    "text": "A herança mais bonita que pais podem deixar é um exemplo limpo e a lembrança de muito afeto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_042",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_pt_168",
+    "text": "O tempo gasto brincando com quem amamos nunca aparece perdido na conta da vida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_169",
+    "text": "Todo vínculo saudável precisa de dois braços abertos e nenhum dedo apontado o tempo inteiro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_pt_170",
+    "text": "Conversar de coração aberto evita metade das guerras silenciosas que adoecem as relações.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_pt_171",
+    "text": "Não faças aos outros o que não queres que te façam.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_172",
+    "text": "Empatia não é concordar com tudo; é respeitar a história que formou o passo do outro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_173",
+    "text": "Relação que exige diminuir você para funcionar não é abrigo; é gaiola.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_174",
+    "text": "A confiança sobe de escada e desce de elevador; cuide bem de cada promessa pequena.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_175",
+    "text": "Escutar para compreender, e não apenas para rebater, transforma qualquer discussão em ponte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_176",
+    "text": "Limites claros não afastam quem gosta de verdade; apenas organizam a casa para que todos respirem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_177",
+    "text": "Gente que celebra sua vitória sem sombra de inveja merece cadeira cativa na sua mesa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_178",
+    "text": "Nunca tome uma decisão definitiva quando a raiva estiver dirigindo a conversa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_179",
+    "text": "A delicadeza no trato cotidiano sustenta mais vínculos do que grandes declarações em feriado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_pt_180",
+    "text": "Pedir desculpas com clareza e sem rodeios ainda é uma das formas mais elegantes de maturidade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_pt_181",
+    "text": "O suor honesto nunca envergonha as mãos; pelo contrário, dá peso verdadeiro ao pão na mesa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_182",
+    "text": "Não há atalho sustentável para o que exige ofício, atenção e horas bem dedicadas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_183",
+    "text": "Trabalhar bem quando ninguém está olhando constrói uma reputação que nenhum anúncio compra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_184",
+    "text": "A energia e a persistência conquistam todas as coisas.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_016",
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_185",
+    "text": "Quem trata o pequeno serviço com capricho já está treinando para o grande projeto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_186",
+    "text": "O esforço constante fura a rocha onde a pressa apenas lasca a ferramenta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_187",
+    "text": "Descanso bem feito não é preguiça; faz parte da inteligência de quem trabalha para durar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_188",
+    "text": "Gosto de quem termina o que começa sem fazer barulho desnecessário no caminho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_189",
+    "text": "O trabalho ganha nobreza quando deixa a vida de alguém um pouco mais fácil ou mais bonita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_040",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_190",
+    "text": "Antes de reclamar da escassez, pergunte se você deu o seu melhor com o que já tinha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_027",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_191",
+    "text": "Mãos ocupadas com propósito reclamam menos do peso das horas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_192",
+    "text": "O capricho no acabamento é a assinatura silenciosa de quem respeita o próprio ofício.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_034",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_193",
+    "text": "Sonhar alto não custa nada; o segredo é construir escadas à altura da janela que você imaginou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_194",
+    "text": "Um sonho sem data e sem esforço é apenas uma visita agradável antes de dormir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_195",
+    "text": "Não conte todos os seus sonhos para quem tem medo até da própria sombra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_196",
+    "text": "Os maiores projetos do mundo já foram rascunhos tachados de impossíveis no primeiro café.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_197",
+    "text": "Quem abandona o próprio sonho cedo demais passa a trabalhar de plateia no sonho alheio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_198",
+    "text": "Deixe espaço para sonhar de novo mesmo depois que a vida virou uma ou duas páginas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_199",
+    "text": "O sonho verdadeiro não serve para fugir da realidade, mas para melhorar o jeito como a encaramos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_003",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_200",
+    "text": "Regue seus planos com paciência; semente boa não brota porque alguém puxou o caule.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_201",
+    "text": "Nunca é tarde para trocar um destino emprestado por um caminho que faça sentido para você.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_202",
+    "text": "A imaginação abre o mapa, mas é a disciplina que compra o bilhete da viagem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_020",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_pt_203",
+    "text": "Proteja a faísca do seu sonho nos dias de vento contrário; ela ainda vai acender a fogueira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_204",
+    "text": "Sonhar bonito é lembrar à alma que o tamanho atual do quarto não define o tamanho do céu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_205",
+    "text": "Quem atira para todos os lados gasta pólvora sem acertar nem a própria direção.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_206",
+    "text": "O começo é a parte mais importante do trabalho.",
+    "author_id": "author_005",
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_207",
+    "text": "Metas claras transformam dias dispersos em tijolos alinhados no mesmo muro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_208",
+    "text": "Dizer não ao que distrai é o jeito mais honesto de dizer sim ao que você quer construir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_209",
+    "text": "Divida a montanha em trilhas curtas; ninguém chega ao cume tentando dar um único pulo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_210",
+    "text": "Revisar a rota não é sinal de derrota; até o melhor navegador ajusta a vela ao vento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_211",
+    "text": "Anote seu objetivo onde os olhos encontrem todo dia; o que some da vista logo some da agenda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_212",
+    "text": "Pequenos avanços medidos toda semana derrubam projetos que pareciam imensos no papel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_032",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_213",
+    "text": "Um plano simples executado hoje vence um plano impecável guardado até o próximo mês.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_214",
+    "text": "Escolha poucas prioridades e cuide delas como quem cuida de jardim pequeno e bem regado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_215",
+    "text": "O foco não consiste apenas em apertar o passo, mas em escolher a rua certa antes de correr.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_216",
+    "text": "Quando o destino tem clareza, até os desvios ensinam a voltar mais rápido.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_217",
+    "text": "Liderar de verdade é servir primeiro, assumir o erro na frente e dividir o mérito no fim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_218",
+    "text": "O exemplo carrega mais autoridade do que o cargo impresso na porta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_219",
+    "text": "Um bom líder não forma seguidores obedientes; forma pessoas seguras para andar sozinhas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_220",
+    "text": "Quando o capitão mantém a calma na tempestade, a tripulação encontra fôlego para remar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_221",
+    "text": "Ouvir quem está na linha de frente evita erros que nenhuma planilha no andar de cima enxerga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_222",
+    "text": "O respeito imposto pelo medo dura até o portão; o respeito conquistado dura a jornada inteira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_223",
+    "text": "Corrigir em particular e reconhecer em público é uma regra simples que transforma equipes inteiras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_224",
+    "text": "Liderança sem coerência vira apenas discurso decorado que ninguém se dá o trabalho de seguir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_225",
+    "text": "Quem quer ir rápido caminha sem peso; quem quer ir longe cuida bem de quem caminha ao lado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_pt_226",
+    "text": "Sozinhos podemos fazer tão pouco; juntos podemos fazer muito.",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_019",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_pt_227",
+    "text": "A grandeza de um chefe se mede no modo como ele trata quem não pode lhe dar vantagem nenhuma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_228",
+    "text": "Assumir responsabilidade sem procurar bode expiatório já coloca você acima da média.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_229",
+    "text": "A disciplina é o abraço firme que o seu eu de hoje dá no seu eu de amanhã.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_pt_230",
+    "text": "O hábito pequeno feito todo dia molda mais caráter do que o esforço épico de um sábado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_231",
+    "text": "Onde a motivação vacila por cansaço, a rotina bem treinada mantém o barco no rumo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_232",
+    "text": "Liberdade de verdade não é fazer tudo o que dá vontade; é não virar escravo de todo impulso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_233",
+    "text": "Quem arruma a própria casa antes de cobrar a rua aprende a arte do autodomínio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_234",
+    "text": "Constância não precisa ser brilhante; precisa apenas aparecer de novo amanhã.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_235",
+    "text": "A ponte entre o que você sabe e o que você vive se chama repetição consciente.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_013",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_236",
+    "text": "Cuidado com as pequenas concessões diárias: elas ensinam o passo seguinte a amolecer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_039",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_237",
+    "text": "Dormir cedo, cumprir a palavra e começar no horário já resolvem metade do caos da semana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_036",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_238",
+    "text": "O autodomínio nasce quando você decide responder com escolha em vez de reagir por hábito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_239",
+    "text": "Uma hora bem protegida todo dia rende mais do que um domingo inteiro cheio de promessas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_240",
+    "text": "A firmeza mansa dura muito mais do que o rigor exagerado que quebra na primeira semana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_022",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_241",
+    "text": "O tempo perdido nunca mais se encontra.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_242",
+    "text": "O relógio não devolve minutos, mas o uso atento transforma um instante em memória.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_243",
+    "text": "Temos menos pressa quando percebemos que nem tudo merece um pedaço da nossa hora.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_244",
+    "text": "O tempo é o juiz mais sereno: ele não discute, apenas mostra o fruto de cada escolha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_245",
+    "text": "Não diga que falta tempo para quem você ama; a agenda revela com frieza o que virou prioridade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_246",
+    "text": "Há momentos que pedem correria e momentos que só florescem se deixados em paz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_247",
+    "text": "Guardar o telefone na gaveta durante o almoço já acrescenta duas horas de vida ao dia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_pt_248",
+    "text": "O amanhã é um ótimo lugar para guardar planos, mas um péssimo lugar para esconder abraços.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_249",
+    "text": "Cada estação que passa deixa lição; pena de quem gasta o verão inteiro reclamando do calor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_027",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_250",
+    "text": "Envelhecer com graça é trocar a pressa de provar pela sabedoria de aproveitar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_251",
+    "text": "O minuto desperdiçado esperando ficar perfeito não volta para elogiar sua cautela.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_252",
+    "text": "A melhor hora para cuidar da própria saúde foi ontem; a segunda melhor está acontecendo agora.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_036",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_253",
+    "text": "Uma jornada de mil léguas começa com o primeiro passo.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_022",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_254",
+    "text": "Quem abre o botão da flor antes da hora não acelera a primavera; apenas rasga a pétala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_255",
+    "text": "A paciência não é esperar de braços cruzados; é saber manter o passo firme enquanto o fruto amadurece.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_256",
+    "text": "O que demora para criar raiz costuma aguentar muito mais ventania.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_257",
+    "text": "Respirar fundo antes de responder já desarmou mais tempestades do que qualquer argumento longo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_258",
+    "text": "A pressa raramente entrega trabalho fino; quase sempre entrega retrabalho cansado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_259",
+    "text": "Dê ao tempo o direito de terminar a parte que as suas mãos não conseguem apressar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_021",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_260",
+    "text": "Ser paciente com os outros começa no dia em que você aprende a ser paciente com os próprios tropeços.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_040",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_pt_261",
+    "text": "A água morna ferve sem gritar; a calma bem treinada resolve mais do que o desespero.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_pt_262",
+    "text": "Algumas portas não estão trancadas contra você; apenas esperam o horário certo de abrir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_263",
+    "text": "O aprendiz que respeita o compasso da lição aprende para nunca mais esquecer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_264",
+    "text": "Esperar em paz é uma das provas mais bonitas de confiança no caminho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_265",
+    "text": "Coragem não é ausência de tremor no joelho; é atravessar a ponte mesmo sentindo o vento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_266",
+    "text": "Dizer não quando todo mundo espera um sim fácil exige uma bravura discreta e rara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_267",
+    "text": "O medo aumenta toda vez que você recua um passo; encolhe toda vez que você encara de perto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_268",
+    "text": "A verdade precisa de quem a sustente em voz calma mesmo quando a sala prefere aplaudir o conforto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_269",
+    "text": "Recomeçar do zero depois de perder o rumo exige mais coragem do que nunca ter saído de casa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_270",
+    "text": "Quem escolhe a comodidade por pavor do erro acaba pagando o aluguel mais caro: o arrependimento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_039",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_pt_271",
+    "text": "Às vezes o ato mais valente do dia é pedir ajuda sem esconder a própria fragilidade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_272",
+    "text": "Não espere o frio na barriga passar para defender o que sua consciência sabe ser justo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_273",
+    "text": "A bravura cotidiana mora em levantar de novo depois de uma notícia difícil e fazer o café.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_274",
+    "text": "O mar só parece imenso para quem nunca tirou o pé da areia seca.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_275",
+    "text": "Enfrentar a própria sombra é a única maneira de deixar de ter medo do escuro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_033",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_276",
+    "text": "Um passo honesto contra a corrente vale mais do que mil certezas ditas em voz baixa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_277",
+    "text": "A esperança não ignora o inverno; ela apenas guarda sementes secas para quando a terra esquentar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_pt_278",
+    "text": "Nenhuma nuvem conseguiu, até hoje, apagar o sol para sempre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_279",
+    "text": "Mesmo quando a resposta não chega hoje, o simples fato de seguir adiante já mantém a porta aberta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_280",
+    "text": "A madrugada mais fechada é sempre a que precede o primeiro fio de luz na janela.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_281",
+    "text": "Acender uma vela para alguém hoje lembra ao seu próprio coração que a claridade existe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_282",
+    "text": "A esperança verdadeira tem mãos calejadas: ela acredita e também ajuda a construir o amanhã.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_283",
+    "text": "Enquanto houver fôlego, ainda cabe um capítulo inteiro que você nem imaginou escrever.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_pt_284",
+    "text": "Uma pequena melhora hoje já basta para desmentir o desespero de ontem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_285",
+    "text": "Quem planta árvores na própria velhice sabe muito bem o nome da esperança.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_286",
+    "text": "Não confunda um capítulo cansativo com o final do livro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_287",
+    "text": "A janela aberta deixa entrar o vento que renova o quarto e espanta o mofo do pessimismo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_288",
+    "text": "O otimismo sereno nasce da certeza de que o bem também trabalha em silêncio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_289",
+    "text": "A fé tranquila não precisa ver o fim da escada para firmar o pé no primeiro degrau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_290",
+    "text": "Quando as forças da mente se esgotam, a confiança serena sustenta o coração em pé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_291",
+    "text": "Ter fé é continuar cuidando do jardim mesmo nas semanas em que a chuva se atrasa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_292",
+    "text": "A oração sincera não muda sempre a estrada; quase sempre muda quem precisa percorrê-la.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_293",
+    "text": "Quem entrega o que não controla dorme mais leve do que quem tenta vigiar o céu inteiro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_294",
+    "text": "A convicção verdadeira não precisa desmerecer a crença alheia para ficar de pé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_295",
+    "text": "Acreditar no invisível é reconhecer que a raiz trabalha mesmo debaixo da terra fria.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_296",
+    "text": "Há momentos em que a única sabedoria possível é confiar e seguir um dia de cada vez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_297",
+    "text": "A fé sem gestos concretos é apenas palavra bonita pousada na prateleira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_298",
+    "text": "Manter o bem no coração em tempos duros já é um testemunho silencioso de esperança.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_299",
+    "text": "A certeza do amanhã mora no descanso de quem fez a própria parte com honestidade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_300",
+    "text": "A luz da alma não se apaga por causa do barulho lá fora.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_301",
+    "text": "Guardar ressentimento é tomar veneno esperando que o outro fique doente.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_302",
+    "text": "Perdoar não é apagar a história nem fingir que não doeu; é retirar o passado da cabeceira da cama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_pt_303",
+    "text": "O orgulho cobra caro pelo silêncio; o perdão devolve o ar fresco sem exigir derrota.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_304",
+    "text": "Quem perdoa solta duas pessoas: quem errou e a si mesmo do peso da mágoa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_305",
+    "text": "A paz vale mais do que ganhar a última palavra de uma briga antiga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_pt_306",
+    "text": "Perdoar a si mesmo pelos erros de quando se sabia menos é o começo de toda cura honesta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_307",
+    "text": "A vingança alimenta a fogueira; a misericórdia apaga a brasa e devolve a noite tranquila.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_pt_308",
+    "text": "Você pode perdoar alguém de longe e ainda assim proteger os próprios limites com calma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_309",
+    "text": "Rancor velho ocupa na memória o espaço que deveria pertencer a boas lembranças novas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_009",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_310",
+    "text": "Reconciliar exige coragem dos dois lados; soltar a raiva exige sabedoria apenas do seu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_311",
+    "text": "A cicatriz bem aceita deixa de doer e passa a contar que você sobreviveu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_312",
+    "text": "O coração leve não é o que nunca foi ferido, mas o que não coleciona feridas abertas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_313",
+    "text": "Agradecer pelo que já mora na mesa multiplica o gosto da comida e a paz da casa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_pt_314",
+    "text": "Quem só repara no que falta vive pobre mesmo dentro de um pomar carregado.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_315",
+    "text": "Um obrigado sincero transforma a pressa de quem serve em sorriso leve no fim do turno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_316",
+    "text": "A gratidão é a memória do coração que não deixa o bem virar paisagem esquecida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_004",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_317",
+    "text": "Há mil motivos comuns esperando nosso olhar todo dia: água limpa, pão quente e quem nos espera.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_003",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_pt_318",
+    "text": "Começar a noite lembrando de três coisas boas do dia acalma mais do que qualquer pressa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_319",
+    "text": "A pessoa grata não ignora a dificuldade; apenas recusa que ela apague o resto da paisagem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_320",
+    "text": "Reconhecer quem ajudou na subida é o sinal mais claro de nobreza no topo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_019",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_pt_321",
+    "text": "Nem todo presente vem embrulhado; às vezes vem como saúde calma em uma manhã comum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_322",
+    "text": "O contentamento nasce no instante em que você percebe que já tem hoje algo que um dia pediu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_323",
+    "text": "A gratidão não é dívida pesada; é alegria que volta em forma de reconhecimento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_324",
+    "text": "Valorizar o presente impede que a gente só descubra o preço das coisas depois que partem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_325",
+    "text": "A serenidade verdadeira não depende de rua silenciosa, mas de mente que sabe descansar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_326",
+    "text": "Falar menos sobre o que não acrescenta já reduz pela metade o barulho da alma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_327",
+    "text": "Não entre em toda discussão para a qual você recebe convite; nem toda faísca merece seu fôlego.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_328",
+    "text": "A paz de consciência é o travesseiro mais macio que uma pessoa pode conquistar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_329",
+    "text": "A calmaria não é ausência de vento, mas âncora bem lançada no fundo certo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_pt_330",
+    "text": "Quem simplifica os próprios desejos descobre uma riqueza que não dá trabalho para vigiar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_331",
+    "text": "Cinco minutos de silêncio verdadeiro valem mais do que uma hora de reclamação compartilhada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_332",
+    "text": "Escolher a calma diante da provocação é guardar a própria energia para o que realmente importa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_333",
+    "text": "Quando você para de brigar com a realidade, sobra força para transformá-la com lucidez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_041",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_334",
+    "text": "Uma casa tranquila cura mais cansaço do que qualquer viagem corrida de fim de semana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_335",
+    "text": "A harmonia começa no tom de voz com que você trata quem vê todos os dias.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_pt_336",
+    "text": "Onde há simplicidade e honestidade, a paz raramente demora a puxar uma cadeira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_337",
+    "text": "O silêncio interior é a língua em que a alma finalmente consegue ser ouvida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_338",
+    "text": "Não basta carregar perguntas elevadas se os nossos passos continuam pisando no bem dos outros.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_339",
+    "text": "O sagrado não vive trancado longe do mundo; ele aparece no cuidado honesto com a vida comum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_340",
+    "text": "Quem se conhece em profundidade já não sente tanta pressa de parecer grande aos olhos alheios.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_341",
+    "text": "A alma precisa de respiro tanto quanto o corpo precisa de água limpa e sono.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_342",
+    "text": "Despertar espiritualmente é aprender a olhar com compaixão até para o que ainda não entendemos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_343",
+    "text": "O caminho para o alto quase sempre começa descendo até a humildade de servir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_344",
+    "text": "A gratidão e o assombro diante de uma noite estrelada são formas silenciosas de reverência.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_345",
+    "text": "Quando a mente para de correr em círculos, o coração lembra o que realmente importa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_346",
+    "text": "Nenhuma riqueza externa preenche o vazio que só a coerência interior sabe acalmar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_347",
+    "text": "O encontro verdadeiro com o mistério torna a gente mais simples, não mais orgulhoso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_348",
+    "text": "Cada gesto feito com inteireza transforma o cotidiano em chão fecundo para o espírito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_349",
+    "text": "Onde estão seus pés agora é o único endereço onde a vida realmente acontece.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_350",
+    "text": "Beber o chá sentindo o calor da xícara já é uma lição inteira de presença.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_351",
+    "text": "A mente distraída mora na ansiedade do amanhã ou na reprise cansada do ontem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_352",
+    "text": "Pausar três respirações antes de abrir a próxima mensagem devolve o leme à sua mão.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_353",
+    "text": "Quem faz uma coisa de cada vez com inteireza descobre que o dia rende mais e cansa menos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_354",
+    "text": "Observar o próprio pensamento sem se agarrar a ele ensina que você não é a tempestade que passa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_355",
+    "text": "A pressa cega o detalhe: perdemos o canto do pássaro porque estávamos ouvindo a própria pressa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_356",
+    "text": "Ouvir alguém sem preparar a resposta na cabeça é o presente mais raro da nossa época.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_357",
+    "text": "Perceber o corpo cansado antes do esgotamento é sabedoria de quem escuta sinais pequenos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_358",
+    "text": "Caminhar devagar olhando para as árvores acalma perguntas que a correria só multiplicava.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_pt_359",
+    "text": "Cada tarefa simples — varrer a varanda, lavar a louça — pode ser descanso se feita sem briga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_360",
+    "text": "A vida escapa pelos dedos de quem vive inteiro dentro da próxima notificação.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_361",
+    "text": "Tropeçar no caminho faz parte de quem anda; só nunca cai quem resolveu virar estátua.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_362",
+    "text": "O erro bem examinado vira mestre exigente, mas econômico: ensina uma lição que fica.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_363",
+    "text": "Um projeto que deu errado não carimba a sua testa; apenas revela o que precisa de ajuste.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_037",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_364",
+    "text": "O impedimento à ação faz avançar a ação; o que está no caminho torna-se o caminho.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_365",
+    "text": "Cair dói, mas permanecer no chão culpando a pedra dói muito mais tempo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_366",
+    "text": "Quem tem vergonha do próprio fracasso quase nunca aprende o que ele veio explicar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_367",
+    "text": "Não apague as páginas rasuradas do seu caderno; foi nelas que a sua letra melhorou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_pt_368",
+    "text": "A derrota ensina humildade, mostra quem fica do lado e lapida o caráter de verdade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_369",
+    "text": "Falhar tentando algo honesto é mais digno do que acertar apenas porque escolheu não arriscar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_370",
+    "text": "Um plano que quebrou cedo economiza o desperdício de descobrir a falha tarde demais.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_018",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_371",
+    "text": "O segredo de levantar mais sábio é perguntar o que mudou na sua visão depois da queda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_372",
+    "text": "Até a ponte mais firme já começou com um cálculo riscado e refeito na prancheta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_pt_373",
+    "text": "O que não me mata me fortalece.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_032",
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_374",
+    "text": "Crescer quase sempre aperta um pouco antes de dar espaço novo para respirar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_375",
+    "text": "Não se cobre vencer o mundo inteiro; basta superar um pouco o próprio passo de ontem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_376",
+    "text": "A zona de conforto é quentinha, mas quase nunca produz fruto novo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_377",
+    "text": "Quem recusa qualquer incômodo acaba trocando a chance de evoluir por uma rotina parada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_378",
+    "text": "Toda habilidade que hoje parece natural um dia já foi tentativa desajeitada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_379",
+    "text": "Evoluir é deixar para trás roupas, hábitos e desculpas que já não servem na sua altura.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_380",
+    "text": "A conversa que desafia sua ideia antiga faz você crescer muito mais do que o elogio morno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_381",
+    "text": "Poda bem feita não machuca a árvore por maldade; prepara espaço para o galho forte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_382",
+    "text": "O crescimento verdadeiro é silencioso: só percebemos a altura quando olhamos para trás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_383",
+    "text": "Aprender a mudar de ideia sem sentir derrota é sinal de inteligência viva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_384",
+    "text": "Quem investe na própria melhora colhe juros que ninguém consegue confiscar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_385",
+    "text": "Todos pensam em mudar o mundo, mas ninguém pensa em mudar a si mesmo.",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_033",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_386",
+    "text": "Seu caráter aparece de verdade no jeito como você age quando ninguém está contando pontos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_387",
+    "text": "Trocar uma queixa por uma atitude pequena por dia já muda o rumo inteiro do mês.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_388",
+    "text": "Quem cuida dos próprios hábitos constrói um destino mais firme do que quem só conta com sorte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_389",
+    "text": "A maturidade chega quando você deixa de procurar culpados e começa a procurar soluções.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_390",
+    "text": "Honrar a própria palavra em coisas miúdas cria respeito diante do espelho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_391",
+    "text": "O autoconhecimento é o mapa que impede você de correr rápido na direção errada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_392",
+    "text": "A leitura diária e a companhia de gente boa afinam o pensamento sem fazer barulho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_pt_393",
+    "text": "Saber dizer desculpe, obrigado e não são três ferramentas indispensáveis para a vida adulta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_394",
+    "text": "Menos desculpa elaborada, mais ajuste simples e sincero.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_395",
+    "text": "O progresso pessoal não é corrida contra o vizinho, mas cuidado fiel com o próprio jardim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_pt_396",
+    "text": "Construir calma por dentro é o investimento mais útil que você pode levar para qualquer idade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_397",
+    "text": "A criatividade nasce quando você permite que duas ideias improváveis tomem café na mesma mesa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_398",
+    "text": "Não espere a inspiração perfeita para escrever a primeira linha; a mão andando chama a ideia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_399",
+    "text": "O olhar curioso transforma sucata em invenção e silêncio em melodia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_400",
+    "text": "O medo de fazer algo imperfeito já engavetou mais livros e canções do que a falta de talento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_pt_401",
+    "text": "O ócio sem culpa é a oficina secreta onde as melhores ideias gostam de descansar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_pt_402",
+    "text": "Copiar um mestre ensina o passo; ouvir a própria estranheza ensina a voz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_pt_403",
+    "text": "Cada rascunho torto é um pedaço de argila ficando mais dócil na mão do artesão.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_404",
+    "text": "A arte não serve apenas para enfeitar a sala; serve para lembrar que a gente sente fundo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_405",
+    "text": "Perguntar por quê duas vezes a mais do que o normal quase sempre abre uma porta inédita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_406",
+    "text": "Misturar ofícios diferentes oxigena a cabeça e espanta a repetição cansada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_pt_407",
+    "text": "Restrição bem aceita não mata a invenção; muitas vezes afia a imaginação.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_pt_408",
+    "text": "Um caderno no bolso captura faíscas que a pressa da rua apagaria em dois minutos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_020",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_409",
+    "text": "A natureza não tem pressa e, ainda assim, não deixa nenhuma estação fora do prazo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_410",
+    "text": "Um rio não briga com a pedra no leito; contorna em paz e segue rumo ao mar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_411",
+    "text": "As árvores ensinam duas virtudes raras: oferecer sombra sem pedir placa e soltar folhas no outono.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_412",
+    "text": "Sentar perto da terra devolve ao peito a escala certa dos nossos pequenos problemas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_413",
+    "text": "O pôr do sol inteiro acontece de graça todo fim de tarde para quem levanta os olhos da tela.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_414",
+    "text": "A semente não duvida do próprio tamanho; apenas aceita o escuro da terra e trabalha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_415",
+    "text": "Cuidar de uma simples planta na janela já lembra que a vida responde a carinho constante.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_020",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_pt_416",
+    "text": "Depois da chuva mais pesada, o cheiro de terra molhada parece agradecer pela limpeza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_417",
+    "text": "As aves não carregam estoque para dez anos, mas também não deixam de cantar ao amanhecer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_418",
+    "text": "Quem respeita o chão onde pisa está cuidando da casa dos filhos que ainda nem nasceram.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_419",
+    "text": "Cada onda que chega na areia prova que recomeçar pode ser bonito e firme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_038",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_420",
+    "text": "A montanha quieta aguenta vento, sol e geada sem perder a serenidade do cume.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_421",
+    "text": "Quem não reserva tempo para cuidar do corpo acaba sendo obrigado a reservar tempo para a doença.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_422",
+    "text": "Dormir bem é a reforma silenciosa que a mente e o corpo precisam fazer toda noite.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_423",
+    "text": "Água limpa, comida simples, sol da manhã e caminhada curta valem mais do que muita fórmula cara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_424",
+    "text": "A saúde também mora no modo como você descansa a língua, a culpa e o excesso de preocupação.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_pt_425",
+    "text": "Cuidar do prato e do movimento não é vaidade; é carinho pela vida que você ainda quer viver.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_426",
+    "text": "Uma caminhada sem pressa clareia pensamentos que ficaram embolados o dia inteiro na cadeira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_pt_427",
+    "text": "O corpo sussurra quando precisa de pausa; ignorar o sussurro é esperar pelo grito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_428",
+    "text": "Equilíbrio vale mais do que radicalismo: saúde durável gosta de rotina gentil e constante.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_429",
+    "text": "A risada leve e a companhia agradável são vitaminas que nenhuma farmácia vende em frasco.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_pt_430",
+    "text": "Respirar devagar é lembrar ao corpo agitado que nem toda hora exige estado de alerta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_pt_431",
+    "text": "Dizer não ao excesso de compromisso também é um excelente remédio preventivo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_432",
+    "text": "Respeitar o limite do próprio cansaço não é fraqueza; é manutenção inteligente da jornada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_433",
+    "text": "Empreender de verdade é enxergar uma dor comum e trabalhar com firmeza para resolvê-la bem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_434",
+    "text": "Nenhum negócio cresce em base firme quando tenta vender fumaça em vez de valor real.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_pt_435",
+    "text": "Ouvir o cliente com humildade ensina mais do que qualquer palestra motivacional.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_436",
+    "text": "Assumir risco calculado é coragem lúcida; apostar tudo na sorte é apenas pressa disfarçada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_437",
+    "text": "Começar pequeno com caixa organizado ganha fôlego para crescer quando a oportunidade bater.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_438",
+    "text": "A confiança construída em dez anos de honestidade vale mais do que o lucro fácil de uma tarde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_439",
+    "text": "Todo empreendedor descobre cedo que o plano inicial raramente sobrevive ao primeiro encontro com a rua.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_pt_440",
+    "text": "Inovar não exige reinventar a roda; muitas vezes basta girar a mesma roda sem ranger.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_441",
+    "text": "Quem cuida bem de quem trabalha consigo constrói uma empresa que atravessa invernos inteiros.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_pt_442",
+    "text": "A persistência inteligente ajusta o produto sem abandonar o propósito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_038",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_pt_443",
+    "text": "O primeiro cliente satisfeito abre mais portas do que o anúncio mais barulhento da avenida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_444",
+    "text": "Aprender a fechar a conta com serenidade é tão importante quanto saber sonhar grande.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_445",
+    "text": "Quem tem um porquê para viver pode suportar quase qualquer como.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_038",
+      "cat_003",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_446",
+    "text": "Água mole em pedra dura, tanto bate até que fura.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_447",
+    "text": "A firmeza não se prova no dia em que tudo vai bem, mas na segunda-feira em que ninguém aplaude.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_pt_448",
+    "text": "Mudar a estratégia quando preciso é inteligência; abandonar o caminho ao primeiro vento é pressa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_449",
+    "text": "Um passo firme todo dia desmoraliza obstáculos que pareciam muralhas intransponíveis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_450",
+    "text": "A persistência silenciosa raramente chama atenção no começo, mas quase sempre surpreende no fim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_pt_451",
+    "text": "Decidir continuar mesmo cansado exige conhecer o valor do descanso e o tamanho do propósito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_036",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_pt_452",
+    "text": "Nenhuma montanha diminui por reclamação; diminui para quem não solta a trilha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_453",
+    "text": "O nó difícil não se desfaz na pancada, mas na insistência calma da ponta certa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_454",
+    "text": "Quando a vontade de desistir bater forte, dê apenas mais um pequeno passo antes de julgar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_455",
+    "text": "Quem aprende a esperar sem esmorecer descobre uma força que nunca soube ter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_456",
+    "text": "O caminho mais longo vence quando é percorrido por quem recusa virar as costas cedo demais.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_457",
+    "text": "Nem todo silêncio é vazio; muitas vezes é a resposta mais educada que alguém pode oferecer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_458",
+    "text": "Quem promete com facilidade demais geralmente entrega com dificuldade demais.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_459",
+    "text": "A gente aprende tarde que quase nada tem o tamanho gigante que o medo desenhou na véspera.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_023",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_pt_460",
+    "text": "Não julgue a caminhada alheia com base no trecho curto que passou na sua frente.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_461",
+    "text": "A simplicidade no modo de viver economiza tempo, dinheiro e boa parte das vaidades cansativas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_462",
+    "text": "O caráter de alguém aparece nos pequenos trocos e nas promessas feitas sem testemunha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_463",
+    "text": "Carregar mochila cheia de opiniões alheias atrasa até a caminhada mais curta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_pt_464",
+    "text": "O que está bem começado já está pela metade.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_039",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_pt_465",
+    "text": "A gratidão chega mais depressa quando percebemos quantas coisas poderiam ter dado errado e não deram.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_pt_466",
+    "text": "Quem nunca diz não acaba se ressentindo justamente das pessoas que tentou agradar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_467",
+    "text": "Dinheiro compra cama boa, relógio caro e mesa farta, mas não compra paz nem amigo leal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_pt_468",
+    "text": "Uma gentileza pequena feita sem esperar retorno deixa o dia mais claro para quem dá e para quem recebe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_pt_469",
+    "text": "Falar com delicadeza não custa moeda nenhuma e pode salvar a tarde de alguém exausto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_pt_470",
+    "text": "A compaixão verdadeira não pergunta se a pessoa merece; pergunta se está precisando de ajuda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_471",
+    "text": "Quem ajuda o outro a carregar a sacola descobre que o próprio peso parece mais leve na volta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_pt_472",
+    "text": "Bondade sem firmeza pode virar passividade; firmeza sem bondade vira apenas dureza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_473",
+    "text": "Trate o desconhecido na rua com a mesma educação com que gostaria de ser recebido longe de casa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_474",
+    "text": "Não espere ficar rico para repartir; quem não divide um pão raramente divide uma mesa cheia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_475",
+    "text": "A paciência com o erro alheio é uma das formas mais bonitas de generosidade cotidiana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_022",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_pt_476",
+    "text": "Fazer o bem em silêncio guarda a alma limpa da vaidade de querer aplauso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_pt_477",
+    "text": "Um elogio sincero dito na hora certa vale muito mais do que um discurso bonito depois.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_pt_478",
+    "text": "O mundo fica mais suportável toda vez que alguém escolhe acolher em vez de ridicularizar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_479",
+    "text": "Mudar de rumo não significa que a estrada anterior foi perdida; só significa que você aprendeu a ler o mapa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_480",
+    "text": "As folhas que caem não traem a árvore; apenas abrem espaço para a brotação da estação seguinte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_481",
+    "text": "Quem tem pavor de fechar uma porta acaba ficando preso no corredor frio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_pt_482",
+    "text": "Adaptar-se ao vento novo é mais inteligente do que passar a vida reclamando da direção.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_483",
+    "text": "Toda transformação honesta começa por um pequeno desconforto que vale a pena atravessar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_pt_484",
+    "text": "Não confunda fidelidade ao passado com obrigação de repetir sempre o mesmo hábito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_485",
+    "text": "Recomeçar com calma leva consigo o que você aprendeu, sem precisar carregar o que pesou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_026",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_486",
+    "text": "A mudança assusta quando imaginamos tudo de uma vez; fica simples quando damos um passo pequeno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_pt_487",
+    "text": "Renovar a casa, o hábito ou o círculo de conversas devolve ar limpo aos pensamentos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_pt_488",
+    "text": "Nada permanece igual para sempre: essa é a tristeza da perda e também a boa notícia da cura.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_pt_489",
+    "text": "Flexibilidade não é falta de raiz; o bambu dobra na ventania justamente porque é forte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_pt_490",
+    "text": "A mentira ganha corrida curta; a verdade quase sempre vence a maratona inteira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_491",
+    "text": "Viver na verdade economiza o cansaço terrível de lembrar o que você inventou ontem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_pt_492",
+    "text": "A franqueza sem compaixão machuca à toa; a compaixão sem verdade engana por conforto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_493",
+    "text": "Ser honesto quando ninguém vai conferir é a assinatura mais limpa de um caráter inteiro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_494",
+    "text": "A meia-verdade costuma causar mais estrago do que a mentira escancarada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_pt_495",
+    "text": "O espelho mais útil nem sempre é o que elogia, mas o que mostra onde precisa de conserto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_496",
+    "text": "Prometer pouco e cumprir inteiro vale muito mais do que encher o ar de discursos bonitos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_019",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_pt_497",
+    "text": "Quem aceita ouvir uma verdade incômoda de um amigo raro está sempre um passo à frente.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_pt_498",
+    "text": "A clareza nas intenções desfaz suspeitas antes mesmo que virem mágoa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_pt_499",
+    "text": "A integridade não se aluga por ocasião; ou mora na casa toda, ou vive de fachada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_pt_500",
+    "text": "A verdade pode esperar no silêncio por um tempo, mas nunca perde a força de iluminar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_022",
+      "cat_024"
+    ]
+  }
+]

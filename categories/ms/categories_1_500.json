@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivasi",
+    "description": "Kata-kata yang menyuntik semangat, keazaman, dan dorongan untuk bertindak."
+  },
+  {
+    "id": "cat_002",
+    "name": "Kejayaan",
+    "description": "Renungan tentang pencapaian, usaha berterusan, dan matlamat yang bermakna."
+  },
+  {
+    "id": "cat_003",
+    "name": "Kehidupan",
+    "description": "Pandangan mendalam untuk menjalani setiap fasa kehidupan dengan penuh erti."
+  },
+  {
+    "id": "cat_004",
+    "name": "Cinta",
+    "description": "Ungkapan tentang kasih sayang, kesetiaan, kelembutan, dan keprihatinan yang tulus."
+  },
+  {
+    "id": "cat_005",
+    "name": "Persahabatan",
+    "description": "Kata-kata yang menghargai kesetiaan, kepercayaan, tawa, dan teman sejati."
+  },
+  {
+    "id": "cat_006",
+    "name": "Kebahagiaan",
+    "description": "Renungan tentang rasa cukup, kegembiraan sederhana, dan hati yang ceria."
+  },
+  {
+    "id": "cat_007",
+    "name": "Kesedihan",
+    "description": "Luahan jujur tentang duka, kehilangan, kerinduan, dan pemulihan yang perlahan."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspirasi",
+    "description": "Kata-kata yang membangkitkan pandangan baharu dan kekuatan dalaman."
+  },
+  {
+    "id": "cat_009",
+    "name": "Pemikiran Positif",
+    "description": "Peringatan untuk memupuk sikap optimis, ketahanan, dan fikiran yang membina."
+  },
+  {
+    "id": "cat_010",
+    "name": "Keyakinan Diri",
+    "description": "Dorongan untuk mempercayai nilai, pendirian, dan pertimbangan diri sendiri."
+  },
+  {
+    "id": "cat_011",
+    "name": "Kebijaksanaan",
+    "description": "Pemerhatian abadi tentang kefahaman, kebijaksanaan menilai, dan kejernihan akal."
+  },
+  {
+    "id": "cat_012",
+    "name": "Pendidikan",
+    "description": "Renungan tentang pengajaran, sifat ingin tahu, dan pembelajaran sepanjang hayat."
+  },
+  {
+    "id": "cat_013",
+    "name": "Ilmu",
+    "description": "Kata-kata yang meraikan pembacaan, pencarian kebenaran, dan perkongsian pengetahuan."
+  },
+  {
+    "id": "cat_014",
+    "name": "Keluarga",
+    "description": "Ungkapan mesra tentang ibu bapa, adik-beradik, rumah tangga, dan akar persaudaraan."
+  },
+  {
+    "id": "cat_015",
+    "name": "Perhubungan",
+    "description": "Renungan tentang empati, komunikasi, hormat, dan ikatan sesama insan."
+  },
+  {
+    "id": "cat_016",
+    "name": "Kerja Keras",
+    "description": "Kata-kata yang menghargai ketekunan, kesungguhan, dan hasil titik peluh yang jujur."
+  },
+  {
+    "id": "cat_017",
+    "name": "Impian",
+    "description": "Dorongan untuk berani berangan-angan dan setia mengejar wawasan sendiri."
+  },
+  {
+    "id": "cat_018",
+    "name": "Matlamat",
+    "description": "Panduan praktikal tentang tumpuan, arah tuju, dan menukar perancangan menjadi tindakan."
+  },
+  {
+    "id": "cat_019",
+    "name": "Kepimpinan",
+    "description": "Pengajaran tentang khidmat, tanggungjawab, kerendahan hati, dan kepimpinan melalui teladan."
+  },
+  {
+    "id": "cat_020",
+    "name": "Disiplin",
+    "description": "Prinsip ketekalan, pengawalan diri, dan amalan harian yang membentuk watak."
+  },
+  {
+    "id": "cat_021",
+    "name": "Masa",
+    "description": "Renungan tentang singkatnya waktu, ketepatan masa, dan menghargai setiap saat."
+  },
+  {
+    "id": "cat_022",
+    "name": "Kesabaran",
+    "description": "Peringatan bahawa pertumbuhan yang berkekalan memerlukan masa dan ketenangan."
+  },
+  {
+    "id": "cat_023",
+    "name": "Keberanian",
+    "description": "Kata-kata untuk berdepan dengan ketakutan, ketidakpastian, dan pilihan yang sukar."
+  },
+  {
+    "id": "cat_024",
+    "name": "Harapan",
+    "description": "Keyakinan lembut bahawa cahaya tetap muncul selepas malam yang panjang."
+  },
+  {
+    "id": "cat_025",
+    "name": "Keimanan",
+    "description": "Renungan tentang keyakinan, keteguhan hati, dan kekuatan batin yang tidak kelihatan."
+  },
+  {
+    "id": "cat_026",
+    "name": "Kemaafan",
+    "description": "Kata-kata tentang melepaskan dendam dan memilih ketenangan mengatasi ego."
+  },
+  {
+    "id": "cat_027",
+    "name": "Kesyukuran",
+    "description": "Renungan tentang menghargai nikmat sederhana dan kecukupan setiap hari."
+  },
+  {
+    "id": "cat_028",
+    "name": "Ketenangan",
+    "description": "Ajakan kepada kedamaian jiwa, keharmonian, dan keheningan di dalam hati."
+  },
+  {
+    "id": "cat_029",
+    "name": "Kerohanian",
+    "description": "Renungan tentang jiwa, kesedaran batin, dan tujuan hidup yang suci."
+  },
+  {
+    "id": "cat_030",
+    "name": "Kesedaran Diri",
+    "description": "Peringatan untuk berhenti sejenak, bernafas, memerhati, dan menghayati saat kini."
+  },
+  {
+    "id": "cat_031",
+    "name": "Kegagalan",
+    "description": "Pengajaran jujur tentang kekalahan, tersungkur, dan bangkit dengan lebih bijak."
+  },
+  {
+    "id": "cat_032",
+    "name": "Pertumbuhan",
+    "description": "Gagasan tentang berkembang, melangkaui zon selesa, dan menjadi insan yang lebih baik."
+  },
+  {
+    "id": "cat_033",
+    "name": "Pembangunan Diri",
+    "description": "Panduan untuk membina keperibadian, tabiat positif, dan maruah diri yang kukuh."
+  },
+  {
+    "id": "cat_034",
+    "name": "Kreativiti",
+    "description": "Percikan ilham untuk daya imaginasi, seni, dan pemikiran yang asli."
+  },
+  {
+    "id": "cat_035",
+    "name": "Alam Semula Jadi",
+    "description": "Renungan tentang musim, langit, sungai, dan kebijaksanaan senyap alam."
+  },
+  {
+    "id": "cat_036",
+    "name": "Kesihatan",
+    "description": "Peringatan untuk menjaga tubuh, berehat secukupnya, dan memelihara tenaga hidup."
+  },
+  {
+    "id": "cat_037",
+    "name": "Keusahawanan",
+    "description": "Pandangan tentang membina perniagaan, menilai risiko, dan mencipta nilai sebenar."
+  },
+  {
+    "id": "cat_038",
+    "name": "Ketabahan",
+    "description": "Kata-kata yang meraikan kecekalan, tekad, dan semangat untuk tidak mudah mengalah."
+  },
+  {
+    "id": "cat_039",
+    "name": "Pengajaran Hidup",
+    "description": "Kebenaran yang ditimba melalui pengalaman, kesilapan, dan muhasabah diri."
+  },
+  {
+    "id": "cat_040",
+    "name": "Kebaikan",
+    "description": "Peringatan ringkas tentang belas kasihan, budi pekerti, dan kemurahan hati."
+  },
+  {
+    "id": "cat_041",
+    "name": "Perubahan",
+    "description": "Renungan tentang kefanaan, penyesuaian diri, dan keberanian menyambut lembaran baharu."
+  },
+  {
+    "id": "cat_042",
+    "name": "Kebenaran",
+    "description": "Kata-kata yang menjunjung kejujuran, integriti, dan ketulusan watak."
+  }
+]

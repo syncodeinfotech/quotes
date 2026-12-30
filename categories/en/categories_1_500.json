@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivation",
+    "description": "Quotes that inspire action, determination, and personal momentum."
+  },
+  {
+    "id": "cat_002",
+    "name": "Success",
+    "description": "Reflections on achievement, steady effort, and reaching meaningful goals."
+  },
+  {
+    "id": "cat_003",
+    "name": "Life",
+    "description": "Thoughtful perspectives on living fully through every season."
+  },
+  {
+    "id": "cat_004",
+    "name": "Love",
+    "description": "Words about affection, devotion, tenderness, and deep care."
+  },
+  {
+    "id": "cat_005",
+    "name": "Friendship",
+    "description": "Lines honoring loyalty, trust, laughter, and true companionship."
+  },
+  {
+    "id": "cat_006",
+    "name": "Happiness",
+    "description": "Insights on contentment, ordinary joy, and a cheerful heart."
+  },
+  {
+    "id": "cat_007",
+    "name": "Sadness",
+    "description": "Honest reflections on sorrow, grief, longing, and quiet healing."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspiration",
+    "description": "Uplifting words that spark fresh perspective and inner strength."
+  },
+  {
+    "id": "cat_009",
+    "name": "Positive Thinking",
+    "description": "Reminders to nurture optimism, resilience, and constructive thought."
+  },
+  {
+    "id": "cat_010",
+    "name": "Self Confidence",
+    "description": "Encouragement to trust your worth, voice, and judgment."
+  },
+  {
+    "id": "cat_011",
+    "name": "Wisdom",
+    "description": "Timeless observations on understanding, discernment, and clarity."
+  },
+  {
+    "id": "cat_012",
+    "name": "Education",
+    "description": "Thoughts on teaching, curiosity, and lifelong schooling of the mind."
+  },
+  {
+    "id": "cat_013",
+    "name": "Knowledge",
+    "description": "Quotes celebrating inquiry, reading, insight, and shared learning."
+  },
+  {
+    "id": "cat_014",
+    "name": "Family",
+    "description": "Warm words about parents, siblings, home, and lasting roots."
+  },
+  {
+    "id": "cat_015",
+    "name": "Relationships",
+    "description": "Reflections on empathy, communication, respect, and human bonds."
+  },
+  {
+    "id": "cat_016",
+    "name": "Hard Work",
+    "description": "Quotes honoring diligence, persistence, craft, and honest labor."
+  },
+  {
+    "id": "cat_017",
+    "name": "Dreams",
+    "description": "Encouragement to imagine boldly and stay faithful to your vision."
+  },
+  {
+    "id": "cat_018",
+    "name": "Goals",
+    "description": "Practical guidance on focus, direction, and turning plans into action."
+  },
+  {
+    "id": "cat_019",
+    "name": "Leadership",
+    "description": "Lessons on service, responsibility, humility, and guiding by example."
+  },
+  {
+    "id": "cat_020",
+    "name": "Discipline",
+    "description": "Principles for consistency, self-mastery, and daily habits."
+  },
+  {
+    "id": "cat_021",
+    "name": "Time",
+    "description": "Meditations on brevity, timing, presence, and valuing each hour."
+  },
+  {
+    "id": "cat_022",
+    "name": "Patience",
+    "description": "Reminders that enduring growth unfolds slowly and steadily."
+  },
+  {
+    "id": "cat_023",
+    "name": "Courage",
+    "description": "Words for facing fear, uncertainty, and difficult choices bravely."
+  },
+  {
+    "id": "cat_024",
+    "name": "Hope",
+    "description": "Gentle assurances that light returns even after long nights."
+  },
+  {
+    "id": "cat_025",
+    "name": "Faith",
+    "description": "Reflections on quiet trust, conviction, and unseen strength."
+  },
+  {
+    "id": "cat_026",
+    "name": "Forgiveness",
+    "description": "Quotes about letting go of resentment and choosing peace over pride."
+  },
+  {
+    "id": "cat_027",
+    "name": "Gratitude",
+    "description": "Thoughts on appreciating simple blessings and everyday abundance."
+  },
+  {
+    "id": "cat_028",
+    "name": "Peace",
+    "description": "Invitations to stillness, harmony, and calm within the heart."
+  },
+  {
+    "id": "cat_029",
+    "name": "Spirituality",
+    "description": "Contemplations on the soul, inner awakening, and sacred purpose."
+  },
+  {
+    "id": "cat_030",
+    "name": "Mindfulness",
+    "description": "Prompts to pause, breathe, observe, and inhabit the present moment."
+  },
+  {
+    "id": "cat_031",
+    "name": "Failure",
+    "description": "Honest lessons about setbacks, stumbling, and rising wiser."
+  },
+  {
+    "id": "cat_032",
+    "name": "Growth",
+    "description": "Ideas on evolving, stretching beyond comfort, and becoming more."
+  },
+  {
+    "id": "cat_033",
+    "name": "Personal Development",
+    "description": "Guidance for building character, habits, and lasting self-respect."
+  },
+  {
+    "id": "cat_034",
+    "name": "Creativity",
+    "description": "Sparks for imagination, artistic expression, and original thinking."
+  },
+  {
+    "id": "cat_035",
+    "name": "Nature",
+    "description": "Reflections on seasons, skies, rivers, and the quiet wisdom of earth."
+  },
+  {
+    "id": "cat_036",
+    "name": "Health",
+    "description": "Reminders to care for the body, rest deeply, and protect vitality."
+  },
+  {
+    "id": "cat_037",
+    "name": "Entrepreneurship",
+    "description": "Insights on building ventures, taking measured risks, and creating value."
+  },
+  {
+    "id": "cat_038",
+    "name": "Determination",
+    "description": "Words celebrating grit, resolve, and refusing to give up too soon."
+  },
+  {
+    "id": "cat_039",
+    "name": "Life Lessons",
+    "description": "Distilled truths earned through experience, mistakes, and reflection."
+  },
+  {
+    "id": "cat_040",
+    "name": "Kindness",
+    "description": "Simple reminders of compassion, gentleness, and generosity."
+  },
+  {
+    "id": "cat_041",
+    "name": "Change",
+    "description": "Reflections on impermanence, adaptation, and welcoming new chapters."
+  },
+  {
+    "id": "cat_042",
+    "name": "Truth",
+    "description": "Quotes honoring honesty, integrity, and clarity of character."
+  }
+]

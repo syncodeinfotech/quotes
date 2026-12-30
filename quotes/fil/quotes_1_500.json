@@ -1,0 +1,4599 @@
+[
+  {
+    "id": "quote_fil_001",
+    "text": "Simulan mo kahit mabigat ang unang hakbang; sa paggalaw unti-unting gumagaan ang paa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_002",
+    "text": "Huwag mong hintaying maging ganap ang panahon bago magpunla, dahil hindi naghihintay ang lupa sa perpektong ulan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_003",
+    "text": "Kapag malinaw sa iyo kung bakit ka bumabangon, hindi madaling matabunan ng antok ang iyong hangarin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_fil_004",
+    "text": "Kahit maliit na apoy sa lampara ay sapat nang magtaboy ng dilim sa buong silid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_005",
+    "text": "Ang taong kumikilos habang nag-iisip pa ang iba ay nauuna nang makakita ng bukang-liwayway.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_006",
+    "text": "Hindi nakukuha sa buntong-hininga ang layo ng nilalakad; nakukuha ito sa sunod-sunod na paghakbang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_007",
+    "text": "Gisingin mo ang sarili sa gawa, hindi sa pangakong bukas na lamang sisimulan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_008",
+    "text": "Kung may tinig sa loob mo na nagsasabing kaya mo pa, pakinggan mo iyon nang higit kaysa ingay ng pagdududa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_009",
+    "text": "Sa bawat umagang may hininga ka pa, may bagong pirasong luwad na maaari mong hubugin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_010",
+    "text": "Ang siglang nagmumula sa sariling pagpapasya ay mas matibay kaysa palakpak ng karamihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_011",
+    "text": "Itaas mo ang sagwan kahit malayo pa ang pampang; ang bawat hila ay naglalapit sa iyo sa tahanan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_012",
+    "text": "Kapag nais mong umusad, bitawan mo muna ang mga dahilang matagal mo nang yakap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_013",
+    "text": "Tahimik kung dumating ang tagumpay sa bahay ng matiyagang nagtanim at nagdilig nang walang reklamo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_014",
+    "text": "Hindi sa taas ng tayog nasusukat ang panalo, kundi sa tibay ng pundasyong hindi nakikita ng iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_015",
+    "text": "Bago ka pumitas ng hinog na mangga, matagal ka munang nagtiis sa lilim ng paghihintay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_016",
+    "text": "Mas matamis ang ani kapag bawat butil ay may bakas ng sarili mong pawis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_017",
+    "text": "Maraming umaasam ng korona ngunit iilan lamang ang nakahandang magbuhat ng responsibilidad nito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_fil_018",
+    "text": "Kapag nakamit mo na ang rurok, alalahanin mo ang mga hagdanang nagdala sa iyo roon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_019",
+    "text": "Hindi laging malakas ang ugong ng tagumpay; minsan ito ay payapang ginhawa pagkatapos ng tapat na paggawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_020",
+    "text": "Ang tunay na panalo ay iyong nananatiling magalang kahit nasa itaas na ng bundok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_021",
+    "text": "Bawat maliit na gawaing natatapos nang maayos ay isang lihim na bato sa gusali ng iyong tagumpay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_022",
+    "text": "Hindi mo kailangang lampasan ang iba upang umangat; sapat nang malampasan mo ang dati mong sarili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_023",
+    "text": "Ang karangalan ay tumatagal kapag nakaugat sa dangal at hindi sa pansamantalang papuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_024",
+    "text": "Huwag mong madaliin ang pagkilala; kusang umaalingawngaw ang galing kapag hinog na ang bunga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_025",
+    "text": "Parang ilog ang buhay: may bahaging mababaw na madaling tawirin, at may malalim na kailangang igalang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_026",
+    "text": "Hindi nasusukat ang ganda ng buhay sa dami ng naipon, kundi sa lalim ng mga alaala at ugnayang binuo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_027",
+    "text": "Matutong tanggapin ang ambon at ang sikat ng araw; pareho silang kailangan ng damo upang yumabong.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_028",
+    "text": "May mga pintong nagsasara upang matutunan nating magtayo ng sariling bintana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_024",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_029",
+    "text": "Sa halip na magreklamo sa lamig ng gabi, magsindi ka ng kahit munting siga para sa sarili at sa kapwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_030",
+    "text": "Iba-iba ang bilis ng ating pamumulaklak; may maagang bumubuka, may naghihintay pa ng tamang simoy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_031",
+    "text": "Piliin mong maging magaan sa bitbiting galit at mabigat sa pagpapahalaga sa mabubuting bagay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_026",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_032",
+    "text": "Hindi laging malinaw ang kasunod na liko ng daan, ngunit sapat ang ilaw para sa susunod mong hakbang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_fil_033",
+    "text": "Maglaan ng panahon upang tikman ang mainit na kape at katahimikan ng sariling umaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_034",
+    "text": "Ang buhay ay hindi paligsahan ng bilis; isa itong paglalakbay ng pagdama at pag-unawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_035",
+    "text": "Kung minsan ang pinakamalaking biyaya ay ang mga simpleng gabing walang gulo sa tahanan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_036",
+    "text": "Tandaan mong kahit ang pinakamatandang puno ay nagsimula lamang sa isang tahimik na buto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_037",
+    "text": "Nagpapakilala ang tunay na pagmamahal sa mga sandaling walang nakakakita at wala ring inaasahang kapalit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_038",
+    "text": "Hindi lamang matamis na salita ang pag-ibig; ito rin ang paghihintay nang may habag sa tahimik na ulan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_039",
+    "text": "Kapag mahal mo ang isang tao, iniingatan mo pati ang kanyang katahimikan at ang kanyang mga pangarap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_fil_040",
+    "text": "Marunong makinig ang pusong nagmamahal kahit sa mga buntong-hiningang hindi nasasambit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_041",
+    "text": "Ang wagas na pag-ibig ay hindi nagtatali ng pakpak; tinuturuan ka nitong lumipad nang may babalikang pugad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_042",
+    "text": "Sa hapag ng pagmamahal, kahit payak na ulam ay nagiging pista kapag may pag-aalala at ngiti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_fil_043",
+    "text": "Nagtatagal ang damdamin kapag inaalagaan ito araw-araw sa maliliit na pagkalinga at paggalang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_044",
+    "text": "Huwag mong sukatin ang lalim ng pag-ibig sa laki ng handog, kundi sa tapat na presensya sa oras ng pangangailangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_045",
+    "text": "Kayang lunasan ng isang mahinahong yakap ang pagod na hindi maipaliwanag ng isang daang talata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_046",
+    "text": "Mas pinagtitibay ng pag-unawa ang dalawang puso kaysa sa walang-katapusang pagkakasundo sa bawat bagay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_047",
+    "text": "Magmahal ka nang may dangal upang hindi mawala ang sarili mo habang minamahal mo ang iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_048",
+    "text": "Parang amihan sa tag-init ang pagmamahal na magaan, magalang, at nakagiginhawa sa kaluluwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_049",
+    "text": "Sa oras ng bagyo mo makikilala kung sinong kaibigan ang tunay na nagdadala ng payong at kung sino ang nakikisilong lamang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_050",
+    "text": "Ang mabuting kaibigan ay hindi laging pumapalakpak sa iyo; siya rin ang marunong magpaalala kapag lumalayo ka na sa tama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_051",
+    "text": "Kahit matagal kayong hindi nagkikita, ang tapat na pagkakaibigan ay nagpapatuloy na parang kahapon lamang huling nagkausap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_052",
+    "text": "Walang katumbas ang halakhak na pinagsasaluhan ng dalawang taong parehong nakakaintindi ng pinagdadaanan ng isa't isa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_053",
+    "text": "Piliin mo ang mga kasamang nagpapataas ng iyong kabutihan at hindi ang mga nagpapagaling ng iyong hinanakit sa tsismis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_054",
+    "text": "Mas mahalaga ang iisang tapat na kasangga sa dilim kaysa isang libong kakilala sa liwanag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_055",
+    "text": "Ang pagkakaibigang binuo sa paggalang ay hindi madaling mabasag ng maliit na hindi pagkakaunawaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_fil_056",
+    "text": "Kapag may kaibigang nagagalak sa iyong tagumpay nang walang halong inggit, ingatan mo siya na parang kayamanan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_057",
+    "text": "Minsan sapat nang maupo sa tabi ng kaibigang tahimik upang gumaan ang bigat sa kanyang dibdib.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_058",
+    "text": "Nakikita ang lalim ng samahan sa paraan ng pag-aalaga ninyo sa pangalan ng isa't isa kapag wala siya sa silid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_059",
+    "text": "Hindi kailangang maging perpekto ang kaibigan upang maging karapat-dapat sa iyong tiwala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_fil_060",
+    "text": "Parang tulay ang tunay na kaibigan: naroroon siya upang magdugtong kapag malapad na ang pagitan ng iyong lakas at pagod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_fil_061",
+    "text": "Nagtatago ang payak na ligaya sa mga bagay na madalas nating daanan nang nagmamadali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_062",
+    "text": "Kapag kontento ang puso sa kung ano ang sapat, nagiging maluwag kahit ang maliit na bahay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_063",
+    "text": "Hindi laging maingay ang tuwa; kung minsan ito ay payapang pagtulog nang walang bigat sa konsensya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_064",
+    "text": "Natututo tayong ngumiti nang totoo kapag huminto tayong ihambing ang ating ani sa bakuran ng kapitbahay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_065",
+    "text": "Ang kagalakang ibinabahagi ay hindi nababawasan; bagkus, dumodoble itong bumabalik sa sariling dibdib.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_066",
+    "text": "Pahalagahan mo ang malamig na hangin sa hapon at ang mainit na tawa sa hapag-kainan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_fil_067",
+    "text": "Mas magaan ang hakbang ng taong marunong magpatawa sa sarili sa gitna ng maliliit na aberya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_068",
+    "text": "Hindi mabibili ng maraming salapi ang sarap ng mahimbing na gabi at malinis na hangarin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_069",
+    "text": "Kapag binitawan mo ang pangangailangang magustuhan ng lahat, lumalaya ang iyong tunay na saya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_070",
+    "text": "Magtanim ka ng kabutihan sa araw-araw; kusang sumisibol ang gaan ng kalooban sa likod nito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_071",
+    "text": "Ang tunay na sigla ay hindi naghihintay ng malaking okasyon upang magdiwang ng buhay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_072",
+    "text": "Kahit isang tasang mainit na salabat at mabuting kuwentuhan ay nakabubuo na ng magandang araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_073",
+    "text": "Huwag mong ikahiya ang luha; para itong ulan na naghuhugas ng alikabok sa pagod na puso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_074",
+    "text": "May mga gabing mas mabigat ang katahimikan kaysa kahit anong sigaw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_fil_075",
+    "text": "Hindi lahat ng ngiti ay tanda ng galak; ang iba ay matapang lamang na takip ng pangungulila.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_076",
+    "text": "Bigyan mo ng panahon ang sariling magluksa; hindi minamadali ang paghilom ng malalim na sugat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_077",
+    "text": "Kahit ang pinakamadilim na dapithapon ay dumarating din upang magbigay-daan sa mga tala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_078",
+    "text": "Sa pighati natin minsan naririnig nang malinaw kung ano at sino ang tunay na mahalaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_079",
+    "text": "Kung minsan, ang pinakamabait na magagawa mo para sa malungkot ay hayaan siyang huminga nang hindi pinipilit sumaya agad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_080",
+    "text": "Hindi kahinaan ang umaming masakit; simula iyon ng matapat na pag-aalaga sa sarili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_042",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_fil_081",
+    "text": "Dumaan man ang mahabang tag-ulan sa loob mo, hindi nalulunod nang tuluyan ang ugat ng pag-asa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_082",
+    "text": "May lungkot na hindi nangangailangan ng lunas agad, kundi ng malambot na pag-unawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_083",
+    "text": "Kapag naalala mo ang mga lumisan, hindi lamang hapdi ang nananatili kundi ang init ng kanilang iniwang aral.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_fil_084",
+    "text": "Natututo ang matang pahalagahan ang liwanag pagkatapos nitong mapagod sa mahabang dilim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_085",
+    "text": "Kahit ang isang munting binhi ay kayang magsibak ng bato kapag patuloy itong sumisibol patungo sa araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_038",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_086",
+    "text": "Hindi mo alam kung sinong nakatingin sa iyong tahimik na sipag at kumukuha roon ng lakas ng loob.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_087",
+    "text": "Gawing parol ang iyong kabutihan upang magbigay-liwanag sa mga taong naliligaw sa dilim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_088",
+    "text": "Minsan isang maikling salita ng pagtitiwala ang kailangan upang muling bumangon ang pusong napagod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_089",
+    "text": "Piliin mong maging bukal ng sigla sa gitna ng mundong madaling mapagod sa reklamo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_090",
+    "text": "Ang ganda ng isang buhay ay nakikita sa dami ng pusong napaangat nito nang hindi nagmamalaki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_091",
+    "text": "Huwag maliitin ang kaya mong likhain mula sa payak na kamay at tapat na layunin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_092",
+    "text": "Kahit baluktot ang daang nilakaran mo noon, may tuwid na aral kang maibabahagi sa iba ngayon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_093",
+    "text": "Kapag kumikislap ang alab sa loob mo, hindi kailangan ng malakas na hangin upang magliyab ito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_094",
+    "text": "Ang mga kuwento ng pagbangon ay mas makapangyarihan kaysa kahit anong pangangaral.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_fil_095",
+    "text": "Mag-iwan ka ng bakas ng liwanag sa bawat lugar na iyong madaraanan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_096",
+    "text": "Hindi natatapos ang kakayahan mong magsimula muli hangga't may bagong umagang sumisikat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_097",
+    "text": "Ang isipang sinanay maghanap ng pag-asa ay nakakakita ng silong kahit sa gitna ng malakas na ulan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_098",
+    "text": "Kapag maayos mong binibihisan ng mabuting pananaw ang umaga, mas magaan dalhin ang buong maghapon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_099",
+    "text": "Hindi pagbulag sa problema ang magandang pananaw; ito ay paniniwalang may paraan sa kabila ng bigat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_100",
+    "text": "Kung patuloy mong dinidiligan ang pangamba, iyon ang lalaki sa bakuran ng iyong isip.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_101",
+    "text": "Sa bawat aberya, may dalawang tanong: sino ang sisisihin, o ano ang susunod na hakbang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_fil_102",
+    "text": "Mas madaling humanap ng kulay kapag hindi mo ipinikit ang mata sa maliliit na liwanag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_103",
+    "text": "Palitan mo ang bulong ng kawalan ng tiwala ng tahimik na paalalang kaya mong matuto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_104",
+    "text": "Ang mabuting saloobin ay parang payong sa tag-init: hindi nito pinipigil ang init, ngunit pinapagaan nito ang lakad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_105",
+    "text": "Huwag mong hayaang lamunin ng iisang pangit na oras ang kabuuan ng isang magandang araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_106",
+    "text": "Kapag pinili mong maging magalang sa sariling isip, unti-unting sumusunod ang kapanatagan sa puso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_107",
+    "text": "Hindi lahat ng unos ay dumating upang manira; ang iba ay naghuhugas lamang ng nakabarang daan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_108",
+    "text": "Itanim mo sa isip ang posibleng mangyaring mabuti nang may kasamang sipag at kahinahunan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_109",
+    "text": "Hindi mo kailangang sumigaw upang mapakinggan; ang taong tiwala sa sarili ay marunong magsalita nang mahinahon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_110",
+    "text": "Kilalanin mo ang sariling halaga bago mo ito ipatantiya sa opinyon ng ibang tao.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_111",
+    "text": "Huwag kang matakot tumayo nang mag-isa kapag alam mong tama ang iyong kinatatayuan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_112",
+    "text": "Ang pagtitiwala sa sarili ay hindi kayabangan; ito ay payapang pagkilala sa sariling kakayahan at limitasyon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_113",
+    "text": "Tumitibay ang loob sa bawat pangakong tinutupad mo sa sarili mo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_114",
+    "text": "Kapag alam mo ang sarili mong kuwento, hindi ka madaling mabubuwag ng maling haka-haka ng iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_115",
+    "text": "Hindi nakasasalalay ang iyong ganda o galing sa pagtulad sa yapak ng iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_fil_116",
+    "text": "Magsalita ka nang malinaw kahit bahagyang nanginginig ang tinig; doon nagsisimula ang tibay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_117",
+    "text": "Piliin mong maging matalik na kaibigan ng sarili mo sa mga araw na tila malamig ang mundo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_118",
+    "text": "Ang bawat bagong kasanayang natututunan ay nagdadagdag ng tahimik na tatag sa iyong tindig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_119",
+    "text": "Huwag mong maliitin ang sariling liwanag para lamang magkasya sa maliit na silid ng iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_fil_120",
+    "text": "Matutong magpasalamat sa sarili mong tapang na nagdala sa iyo hanggang dito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_121",
+    "text": "Marunong ang nakakaalam kung kailan magsasalita, ngunit mas marunong ang nakakaalam kung kailan tatahimik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_122",
+    "text": "Hindi nasusukat ang talino sa bilis ng sagot, kundi sa lalim ng pakikinig bago magpasya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_123",
+    "text": "Ang punong mabunga ay yumuyuko; gayundin ang taong tunay na may lalim ang pang-unawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_040",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_124",
+    "text": "Bago ka maghusga sa pagkakamali ng kapwa, silipin mo muna kung gaano karami ang hindi mo nakikita sa kanyang kuwento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_125",
+    "text": "Mas malinaw ang pagtingin kapag humupa na ang alikabok ng galit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_126",
+    "text": "Walang sinumang nagiging pantas nang hindi muna dumaan sa kahihiyan ng sariling kamalian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_127",
+    "text": "Ingatan mo ang bibig kapag mainit ang ulo, dahil ang salitang nabitawan ay mahirap nang bawiin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_020",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_128",
+    "text": "Ang marunong ay nagtatanong nang may kababaang-loob; ang mapagmataas ay nagmamadaling magbigay ng sagot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_129",
+    "text": "Hindi lahat ng nakakasilaw ay ginto, at hindi lahat ng tahimik ay mahina.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_130",
+    "text": "Piliin mo ang mga labang karapat-dapat sa iyong lakas; hindi bawat ingay ay dapat patulan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_131",
+    "text": "Mas tumatagal ang payong ibinubulong nang may malasakit kaysa utos na isinisigaw nang may poot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_132",
+    "text": "Natututo ang matalino sa sariling dapa; ang mas matalino ay natututo sa dapa ng iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_133",
+    "text": "Ang mabuting edukasyon ay hindi lamang pumupuno ng ulo, kundi nagpapatalas din ng puso sa paggawa ng tama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_134",
+    "text": "Ang gurong nagtuturo nang may pagmamahal ay nagtatanim ng ilaw na hindi namamatay sa habang-buhay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_fil_135",
+    "text": "Hindi natatapos ang pag-aaral sa araw ng pagtanggap ng diploma; doon pa lamang nagsisimula ang tunay na pagsusulit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_136",
+    "text": "Kahit anong bagyo ang dumating, hindi maiaalis ng sinuman ang aral na nakatatak sa iyong isip.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_137",
+    "text": "Mas mahalaga ang tanong na nagpapaisip kaysa sa sagot na kinakabisado lamang para sa pagsusulit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_138",
+    "text": "Ang tahanan ang unang paaralan kung saan natututunan ang paggalang bago pa man ang alpabeto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_fil_139",
+    "text": "Kapag tinuturuan mo ang iba nang malinaw, lalo mo ring nauunawaan ang sarili mong kaalaman.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_140",
+    "text": "Buksan mo ang silid-aralan ng buhay sa bawat taong may kakaibang karanasan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_141",
+    "text": "Ang edukasyong walang kababaang-loob ay nagiging palamuti lamang imbes na tulong sa kapwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_142",
+    "text": "Bawat batang tinuruang magbasa nang malaya ay isang pinto patungo sa mas maliwanag na bukas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_143",
+    "text": "Hindi sa dami ng medalyang nakasabit nasusukat ang pagkatuto, kundi sa husay at dangal ng pagpapasya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_144",
+    "text": "Alagaan mo ang pag-uusisa ng bata; doon nagsisimula ang dakilang pagtuklas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_fil_145",
+    "text": "Ang aklat ay parang tahimik na kaibigan na handang magpautang ng karanasan mula sa iba't ibang siglo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_146",
+    "text": "Habang lumalawak ang iyong nalalaman, lalo mong nakikitang kay dami pa palang dapat matutunan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_147",
+    "text": "Ang kaalamang ibinabahagi ay hindi nababawasan; parang kandilang nagpapasindi ng iba pang kandila.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_148",
+    "text": "Mas mapanganib ang kalahating pagkaunawa kaysa malinaw na pag-aming hindi pa alam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_149",
+    "text": "Magbasa ka hindi upang makipagtalo nang mas malakas, kundi upang umunawa nang mas malalim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_150",
+    "text": "Walang nasasayang na oras sa pagsisiyasat ng bagay na nagpapatalas ng isip at kabutihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_151",
+    "text": "Ang karunungang hindi ginagamit sa kabutihan ay parang yamang nakabaon lamang sa ilalim ng lupa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_152",
+    "text": "Makinig sa matatanda para sa aral ng kahapon, at sa kabataan para sa tanaw ng bukas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_014",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_153",
+    "text": "Bawat paglalakbay ay nagbibigay ng araling hindi kayang ilapat ng mapa sa papel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_154",
+    "text": "Pangalagaan mo ang iyong gutom sa bagong kaalaman; iyon ang nagpapanatiling bata ng diwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_155",
+    "text": "Kapag marunong kang magtanong nang tapat, malapit ka nang makakita ng linaw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_156",
+    "text": "Ang tunay na yaman ng isip ay nakikita sa payak na paliwanag ng masalimuot na bagay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_157",
+    "text": "Sa gitna ng maingay na mundo, ang pamilya ang unang kanlungan kung saan hindi mo kailangang magpanggap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_158",
+    "text": "Hindi nasusukat sa laki ng bahay ang init ng tahanan, kundi sa dami ng paggalang sa loob nito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_159",
+    "text": "Ang mga aral ng magulang ay madalas lamang lubos na nauunawaan kapag ikaw na mismo ang pumapasan ng gabi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_160",
+    "text": "Kahit magkakaiba ng ugali ang magkakapatid, iisang ugat pa rin ang nagpapatibay sa kanilang puno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_fil_161",
+    "text": "Walang katulad ang hapag na may sama-samang tawanan kahit payak lamang ang nakahain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_162",
+    "text": "Pangalagaan mo ang mga magulang habang naririyan pa sila upang marinig ang iyong pasasalamat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_163",
+    "text": "Sa panahon ng kagipitan, ang kamag-anak na may malasakit ay mas mabilis dumating kaysa ginhawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_164",
+    "text": "Hindi perpekto ang bawat pamilya, ngunit ang kusang pagpapatawad ang nagpapaganda sa kanilang kuwento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_fil_165",
+    "text": "Ang tinig ng tahanan ay dala-dala mo sa puso kahit saan ka mapadpad ng pangarap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_fil_166",
+    "text": "Turuan mo ang mga anak ng dangal at kabaitan; higit itong tatagal kaysa mamanahing lupain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_167",
+    "text": "Minsan ang pinakamalaking regalong maibibigay mo sa pamilya ay ang buong-puso mong oras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_168",
+    "text": "Kung nais mong lumaki ang anak na marunong magmahal, ipakita mo ito araw-araw sa pakikitungo mo sa tahanan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_fil_169",
+    "text": "Tumitibay ang ugnayan kapag parehong handang makinig nang hindi muna naghahanap ng sisisihin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_170",
+    "text": "Ang paggalang ang tahimik na haligi na sumasalo sa pagitan ng dalawang magkaibang isip.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_171",
+    "text": "Hindi kailangang maging pareho ang lahat ng hilig upang maging maayos ang pagsasama; sapat ang malasakit at katapatan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_172",
+    "text": "Ang mabuting hangganan ay hindi naglalayo ng loob; pinananatili nitong malusog at magalang ang ugnayan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_173",
+    "text": "Mas madaling ayusin ang malaking tampuhan kapag maliit pa lamang ay pinag-uusapan na nang mahinahon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_174",
+    "text": "Alagaan mo ang mga taong hindi nagsasawang magpaalala sa iyo ng iyong kabutihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_175",
+    "text": "Ang tiwala ay parang salamin: madaling basagin ng iisang kasinungalingan at matagal buuin muli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_176",
+    "text": "Kapag laging may halong paghahambing, nauubos ang tamis ng pagsasamahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_177",
+    "text": "Ipakita mo sa gawa ang malasakit; higit itong nauunawaan kaysa sa malalaking pangako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_178",
+    "text": "Ang pag-unawang ibinibigay mo sa iba ay bumabalik bilang kapayapaan sa sarili mong dibdib.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_179",
+    "text": "Matutong magpasalamat kahit sa maliliit na tulong ng kapwa upang hindi lumamig ang samahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_180",
+    "text": "Hindi lahat ng taong nakakasalamuha ay nakalaang manatili; pasalamatan ang mga dumaan at nag-iwan ng aral.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_039",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_181",
+    "text": "Ang lupang inaararo nang maaga ay unang nakatatanggap ng grasya mula sa ulap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_fil_182",
+    "text": "Hindi nahihiya ang marangal na kamay na may bakas ng pawis at alikabok ng tapat na hanapbuhay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_183",
+    "text": "Ang sipag ay tulad ng pag-ipon ng patak ng ulan; sa katagalan, napupuno rin ang malaking banga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_184",
+    "text": "Kapag tapat ka sa maliit na gawain ngayon, inihahanda mo ang sarili sa mas malaking tiwala bukas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_185",
+    "text": "Walang nakakita ng tunay na ginhawa nang hindi muna dumaan sa tapat na pagpapagal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_fil_186",
+    "text": "Mas pinahahalagahan ang gawang pinag-isipan at pinagtiyagaan kaysa sa minadaling trabaho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_187",
+    "text": "Gumising nang may layunin, kumilos nang may husay, at magpahinga nang may malinis na konsensya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_036",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_fil_188",
+    "text": "Kahit mapurol pa ang itak, sa tuloy-tuloy na paghasa ay magagamit din ito nang maayos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_189",
+    "text": "Hindi nawawalan ng kabuluhan ang tapat na pagsisikap; kahit hindi agad makita ang bunga, lumalalim ang ugat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_190",
+    "text": "Igalang mo ang sarili mong hanapbuhay, sapagkat doon nakatindig ang iyong dangal at kalayaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_191",
+    "text": "Ang taong hindi natatakot marumihan ang kamay sa paggawa ay bihirang magutom sa oportunidad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_fil_192",
+    "text": "Huwag mong hanapin ang pinakamadaling daan kung alam mong mas matibay ang daang pinaghirapan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_193",
+    "text": "Malawak ang langit para sa mga pangarap na may kasamang sipag at mabuting layunin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_194",
+    "text": "Ang pangarap na hindi sinasamahan ng hakbang ay nananatiling magandang kuwento lamang sa unan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_fil_195",
+    "text": "Huwag mong hayaang sukatin ng maliliit na hinala ang laki ng iyong hinahangad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_196",
+    "text": "Minsan dumarating ang pangarap hindi sa isang iglap, kundi sa unti-unting pagbuo ng tiwala at kakayahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_197",
+    "text": "Alagaan mo ang mumunting pangarap kahit pinagtatawanan pa ito ng mga taong takot mangahas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_198",
+    "text": "Kapag may pangarap kang nagpapasaya hindi lamang sa iyo kundi pati sa pamilya, mas lumalalim ang iyong lakas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_014",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_199",
+    "text": "Hindi nauubusan ng edad ang pangarap; habang may tibok ang puso, maaari pang magsimula ng bagong obra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_200",
+    "text": "Isulat mo sa diwa ang direksyong nais mong marating upang hindi ka tangayin ng bawat hangin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_fil_201",
+    "text": "Ang pangarap ay parang parol sa dulo ng daan: maliit tingnan sa malayo, ngunit sapat upang hindi ka maligaw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_202",
+    "text": "Piliin mong mangarap nang tapat sa sarili mong puso, hindi ayon sa hinihingi lamang ng paligid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_203",
+    "text": "Kahit matagalan ang paglapit sa pangarap, mahalagang hindi ka tumitigil sa paglalakad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_204",
+    "text": "Ang malaking gusali ng bukas ay nagsisimula sa payak na guhit sa papel ngayon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_fil_205",
+    "text": "Ang bangkang walang timon ay madaling itaboy ng kahit mahinang alon; gayundin ang araw na walang layunin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_206",
+    "text": "Mas malinaw ang paghakbang kapag hinati mo ang malaking layunin sa maliliit na gawain ngayong araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_207",
+    "text": "Hindi sapat ang bilis kung mali naman ang direksyong iyong tinatahak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_208",
+    "text": "Piliin mong ituon ang lakas sa tatlong mahalagang bagay kaysa manghina sa sampung sagabal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_209",
+    "text": "Kapag nagtugma ang iyong mga gawi at ang iyong layunin, nagiging natural ang pag-usad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_210",
+    "text": "Bago ka magtayo ng bagong balak, suriin mo muna kung ano ang dapat iwanan sa lumang listahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_211",
+    "text": "Mas mabuting magpatuloy nang dahan-dahan sa tiyak na landas kaysa tumakbo nang paikot-ikot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_212",
+    "text": "Huwag mong kalimutang ipagdiwang ang bawat yugtong nalalampasan papunta sa pangunahing layunin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_213",
+    "text": "Ang malinaw na layunin ay nagpapadali sa pagsasabi ng hindi sa mga tuksong nakakaubos ng oras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_214",
+    "text": "Tiyakin mong may kasamang kabutihan ang bawat layuning inilalagay mo sa iyong harapan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_215",
+    "text": "Baguhin ang paraan kung hindi gumagana, ngunit huwag agad talikuran ang mabuting direksyon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_216",
+    "text": "Ang araw na may malinaw na pakay ay nagtatapos nang may tahimik na kasiyahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_217",
+    "text": "Ang mabuting pinuno ay nauuna sa gawa at nahuhuli sa pag-angkin ng papuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_218",
+    "text": "Hindi sa lakas ng sigaw nasusukat ang pamumuno, kundi sa tiwalang nakatanim sa puso ng mga kasama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_219",
+    "text": "Ang pinakamalakas na aral ng isang pinuno ay ang paraan niya ng pakikitungo sa pinakapayak na kasapi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_220",
+    "text": "Kapag nagkaisa ang buong barangay dahil sa tapat na gabay, kahit mabigat na bubong ay gagaan sa bayanihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_221",
+    "text": "Tatanggapin ng pinuno ang pananagutan kapag nagkamali, at ibibigay ang karangalan sa grupo kapag nagtagumpay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_222",
+    "text": "Ang pamumunong walang pakikinig ay nagiging utos na walang puso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_223",
+    "text": "Hindi nakukuha ang respeto sa titulo sa pintuan; inuukit ito sa katapatan ng iyong halimbawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_224",
+    "text": "Tinutulungan ng mahusay na pinuno ang iba na lumago upang hindi lamang siya ang marunong sa silid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_225",
+    "text": "Sa gitna ng kaguluhan, ang pinunong kalmado ang nagsisilbing angkla ng buong pangkat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_226",
+    "text": "Ang paglilingkod ang pinakadalisay na anyo ng tunay na kapangyarihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_227",
+    "text": "Huwag mong pangunahan ang mga tao sa pamamagitan ng takot; akayin mo sila gamit ang malinaw na pananaw at dangal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_228",
+    "text": "Mas matagal ang tatak ng pinunong marunong umamin ng pagkukulang at itama agad ito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_229",
+    "text": "Ang disiplina ay tahimik na pangangalaga sa kinabukasan kahit tinatamad pa ang kasalukuyan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_230",
+    "text": "Hindi lamang sa malalaking sandali nabubuo ang tatag, kundi sa paulit-ulit na gawing ginagawa araw-araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_231",
+    "text": "Kapag hawak mo ang sarili mong gawi, hindi ka madaling madadala ng pabago-bagong damdamin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_232",
+    "text": "Ang maliit na hakbang na ginagawa tuwing umaga ay mas malakas kaysa minsang pagpilit tuwing katapusan ng buwan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_233",
+    "text": "Kalayaan ang bunga ng disiplina: kapag kaya mong disiplinahin ang sarili, hindi mo na kailangang bantayan ng iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_234",
+    "text": "Bantayan mo ang iyong maliliit na oras dahil doon madalas tumatakas ang mahahalagang pangarap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_fil_235",
+    "text": "Hindi madaling pumili ng tama kapag mas masarap ang madali, ngunit doon tumitibay ang dangal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_236",
+    "text": "Ang taong maayos sa maliit na detalye ay nakapaghahanda ng matibay na saligan sa malalaking gawain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_fil_237",
+    "text": "Kapag nadapa sa sariling pangako, bumangon kinabukasan nang walang mahabang pagsisisi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_238",
+    "text": "Mas payapa ang isip kapag may kaayusan ang mesa, ang iskedyul, at ang pananagutan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_239",
+    "text": "Ang pagpipigil sa sarili sa sandali ng tukso ay isang tagumpay na tahimik ngunit makapangyarihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_fil_240",
+    "text": "Sanayin ang kamay na tapusin ang sinimulan bago kumuha ng panibagong libangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_fil_241",
+    "text": "Parang tubig na dumadaan sa palad ang oras: hindi mo ito mapipigil, ngunit mapipili mo kung paano ito gagamitin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_242",
+    "text": "Ang pinakamahalagang regalong maibibigay mo sa minamahal ay ang buo mong presensya habang naririyan pa ang pagkakataon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_fil_243",
+    "text": "Huwag mong ipagpaliban sa bukas ang mabuting salita na kaya namang sabihin ngayong araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_244",
+    "text": "Tinatapos ng panahon ang lahat ng unos at pinatutunayan din nito kung ano ang tunay na matibay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_024",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_245",
+    "text": "Mas mabuting gugulin ang hapon sa tahimik na pagkatuto kaysa ubusin ito sa alitan na walang pupuntahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_013",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_246",
+    "text": "Hindi mo maibabalik ang lumipas na oras, kaya pahalagahan mo ang bawat minutong nasa kamay mo pa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_247",
+    "text": "May kanya-kanyang takdang panahon ang pagtatanim, paghihintay, at pag-aani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_248",
+    "text": "Ang maikling pakikinig ngayon ay nakakaiwas sa mahabang pagsisisi bukas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_249",
+    "text": "Kung minsan, kailangan lamang ng kaunting distansya sa oras upang luminaw ang dating masalimuot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_250",
+    "text": "Ang bawat araw ay isang pahinang minsan lamang masusulat; punuin mo ito ng malinis na kuwento.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_fil_251",
+    "text": "Piliin mo kung saan mo ibinubuhos ang iyong mga gabi, sapagkat doon nahuhubog ang iyong kinabukasan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_252",
+    "text": "Huwag mong sukatin ang buhay sa haba ng taon lamang, kundi sa dami ng makabuluhang sandali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_fil_253",
+    "text": "Hindi lumalago ang palay sa isang gabing paghila; kailangan nito ng ulan, araw, at pananahimik ng lupa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_254",
+    "text": "Habang hinihintay mong maluto ang sinaing, huwag mong buksan nang buksan ang takip upang hindi masayang ang init.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_255",
+    "text": "Ang tiyaga ay lakas na hindi sumisigaw ngunit unti-unting nakakaakyat sa matarik na bundok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_256",
+    "text": "Kapag nagmamadali ka sa pag-unawa, madalas kang nadudulas sa maling hinala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_257",
+    "text": "May mga bungang mas matamis kapag pinabayaang mahinog sa sarili nitong sanga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_258",
+    "text": "Matutong huminga nang malalim bago tumugon sa taong mainit ang ulo; minsan sapat na ang ilang segundo upang maiwasan ang away.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_259",
+    "text": "Hindi nangangahulugang mabagal ka kung matagal mong itinatayo ang pundasyon ng iyong kinabukasan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_fil_260",
+    "text": "Sa tahimik na pagtitiyaga nahuhubog ang tibay na hindi kayang buwagin ng isang pagkadapa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_261",
+    "text": "Kahit gaano katigas ang bato, sa paulit-ulit na patak ng tubig ay nagkakaroon din ito ng uka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_262",
+    "text": "Huwag mong pitasin ang bulaklak habang buko pa lamang; ibigay mo sa kanya ang karapatang bumuka sa tamang umaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_263",
+    "text": "Nakikita ang totoong pagtitiyaga kapag wala pang nakikitang bunga ngunit patuloy ka pa ring nagdidilig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_fil_264",
+    "text": "Kung pagod ka na sa paghihintay, magpahinga ka lamang sa lilim ngunit huwag mong putulin ang punla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_fil_265",
+    "text": "Hindi kawalan ng takot ang katapangan, kundi ang paghakbang pasulong kahit nanginginig pa ang tuhod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_fil_266",
+    "text": "Mas matapang ang taong marunong humingi ng tawad kaysa sa taong pilit na nagtatago sa maling yabang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_026",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_267",
+    "text": "Minsan ang pinakamatapang na desisyon ay ang lumayo sa lugar na matagal nang sumisira sa iyong kapayapaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_268",
+    "text": "Harapin mo ang maliit na pangamba ngayon bago ito lumaki at maghari sa buong silid ng iyong isip.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_269",
+    "text": "Kahit nagsisimula sa munting hakbang ang pagtindig para sa tama, umuugong iyon sa budhi ng marami.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_270",
+    "text": "Walang bagong pampang na natutuklasan ang bangkang natatakot umalis sa pamilyar na baybayin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_fil_271",
+    "text": "Magsalita ng totoo kahit alam mong mas gusto ng paligid ang maginhawang kasinungalingan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_272",
+    "text": "Nasa loob mo na ang tibay na kailangan; kailangan mo lamang itong gisingin sa oras ng pagsubok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_273",
+    "text": "Ang pag-aming kailangan mo ng tulong ay tanda ng matapang na pagpapakumbaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_274",
+    "text": "Huwag mong hayaang diktahan ng mga nabigo ang lawak ng iyong susubukan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_fil_275",
+    "text": "Sa gitna ng malakas na habagat, natututunan ng kawayan ang tapang sa pagyuko at muling pagtayo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_276",
+    "text": "Piliin mong harapin ang bukas nang bukas ang palad at matatag ang dibdib.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_277",
+    "text": "Kahit gaano kahaba ang magdamag, hindi pa kailanman nabigo ang bukang-liwayway sa pagdating nito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_fil_278",
+    "text": "Sa ilalim ng tuyong lupa pagkatapos ng tag-init, may mga binhing tahimik na naghihintay lamang ng unang patak ng ulan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_279",
+    "text": "Habang may isang maliit na dahon pang berde sa sanga, may rason pa upang maniwala sa muling pagsibol.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_280",
+    "text": "Hindi kailangang makita agad ang dulo ng tulay upang maramdaman mong may kabilang ibayo pa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_fil_281",
+    "text": "Ang pag-asang itinatanim sa puso ay nagiging salbabida sa pinakamalalim na laot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_282",
+    "text": "Pagkatapos ng mabigat na bagyo, mas malinaw ang langit at mas sariwa ang simoy ng hangin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_283",
+    "text": "Iabot mo ang kamay sa taong nawawalan ng pag-asa; kung minsan ikaw ang sagot sa tahimik niyang dasal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_284",
+    "text": "May mga bagong pinto na sumusulpot lamang kapag handa ka nang lumingon mula sa nakaraan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_285",
+    "text": "Huwag mong isara ang aklat ng iyong buhay sa gitna ng malungkot na kabanata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_fil_286",
+    "text": "Ang liwanag ng isang bituin ay sapat na upang alalahanin mong hindi buong gabi ang dilim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_fil_287",
+    "text": "Sa bawat bagong umaga, may alok na pagkakataon upang ayusin ang dapat ayusin at simulan ang maganda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_288",
+    "text": "Manatiling bukas sa mabuting sorpresa ng bukas kahit napagod ka ng kahapon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_289",
+    "text": "Nagbibigay ng panatag na hininga ang pananampalataya kapag tapos na ang lahat ng kaya mong gawin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_290",
+    "text": "Hindi laging nakikita ng mata ang daang inihahanda sa iyo, ngunit nararamdaman ng payapang puso ang gabay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_fil_291",
+    "text": "Kapag ipinagkakatiwala mo sa Maykapal ang hindi mo kayang kontrolin, gumagaan ang iyong mga balikat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_292",
+    "text": "Ang taimtim na dasal ay hindi laging nagbabago ng kalagayan sa isang iglap; madalas pinatatatag muna nito ang iyong loob.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_fil_293",
+    "text": "Magtiwala kang may mas malawak na larawan kaysa maliit na bahaging nakikita mo ngayon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_294",
+    "text": "Mas matibay ang pag-asang nakasandal sa matatag na paniniwala kaysa sa pabago-bagong paligid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_295",
+    "text": "Sa katahimikan ng gabi, doon madalas naririnig ng kaluluwa ang tahimik na sagot sa mga tanong ng araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_296",
+    "text": "Ipagpatuloy mo ang tapat na paggawa at ipaubaya sa langit ang bunga ng iyong kabutihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_297",
+    "text": "Hindi ka kailanman lubusang nag-iisa kapag may matibay kang paniniwala na gumagabay sa iyo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_298",
+    "text": "Kapag nasubok ang paniniwala sa oras ng kawalan, doon nakikita ang tunay nitong lalim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_fil_299",
+    "text": "Pumikit nang sandali, magpasalamat, at muling humakbang nang may tiwala sa bukas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_300",
+    "text": "Huwag mawalan ng pagtitiwala dahil lamang natagalan ang sagot; ang mabuting biyaya ay laging dumarating sa tamang oras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_301",
+    "text": "Ang pagpapatawad ay hindi paglimot sa sugat, kundi pagpiling huwag na itong dagdagan ng lason ng galit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_302",
+    "text": "Kapag patuloy mong yakap ang sama ng loob, ikaw din ang nasusunog ng apoy na inihahanda mo para sa iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_303",
+    "text": "Palayain mo ang nakaraan upang makahinga nang maluwag ang iyong kasalukuyan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_304",
+    "text": "Huwag kalimutang patawarin pati ang sarili mo sa mga pagkakamaling ginawa noong hindi ka pa ganoon karunong.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_032",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_305",
+    "text": "May dignidad ang pagbitaw sa alitan kapag alam mong mas mahalaga ang iyong kapayapaan kaysa manalo sa pagtatalo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_306",
+    "text": "Ang pusong marunong magpatawad ay nagiging magaan at muling nagkakaroon ng puwang para sa ligaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_307",
+    "text": "Hindi kailangang hintaying humingi muna ng tawad ang nakasakit upang piliin mong alisin ang pait sa sariling dibdib.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_308",
+    "text": "Magkahiwalay ang pagpapatawad at ang pagbabalik ng dating tiwala; maaari mong palayain ang galit nang may karunungan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_309",
+    "text": "Mas pinagaganda ng awa ang pagkatao kaysa sa walang-hanggang pagbibilang ng kasalanan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_310",
+    "text": "Sa bawat gabi, piliin mong ibaba ang mabibigat na tampo bago ka humiga upang magising kang sariwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_311",
+    "text": "Hindi kahinaan ang pag-abot ng kamay ng pagkakasundo; kailangan ito ng matibay na loob.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_312",
+    "text": "Ang sugat na nililinisan ng pagpapatawad ay mas mabilis gumaling at nag-iiwan ng aral sa halip na poot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_313",
+    "text": "Nagiging mayaman ang payak na buhay sa sandaling matutunan mong bilangin ang mga biyayang dati mong itinuturing na karaniwan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_314",
+    "text": "Maraming bagay sa iyo ngayon na minsan mong taimtim na hiniling noon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_fil_315",
+    "text": "Ang pasasalamat ay nagpapalaki sa kaunting nasa mesa at nagpapapayapa sa pusong abala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_316",
+    "text": "Bago matulog, isipin ang kahit tatlong munting bagay na nagpangiti sa iyo ngayong araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_317",
+    "text": "Salamat sa mga taong nanatili, at salamat din sa mga umalis na nagturo sa iyo ng sariling lakas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_318",
+    "text": "Hindi napapansin ng pusong mapagpasalamat ang kakulangan dahil abala ito sa pagpapahalaga sa sapat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_319",
+    "text": "Sabihin mo nang malakas ang iyong pasasalamat sa mga taong tumutulong sa iyo; hindi ito kailanman nakakasawang marinig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_320",
+    "text": "Kahit ang malamig na tubig pagkatapos ng mahabang paglalakad ay isa nang malaking biyaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_321",
+    "text": "Ang taong marunong lumingon sa pinanggalingan ay laging marunong magpahalaga sa mga tumulong sa kanyang daan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_fil_322",
+    "text": "Kapag puno ng pasasalamat ang umaga, mas mahirap makapasok ang inggit at reklamo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_323",
+    "text": "Magpasalamat sa kalakasan ng katawan ngayong araw, sapagkat maraming naghahangad ng ganyang ginhawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_fil_324",
+    "text": "Ang payak na pagkilala sa kabutihan ng iba ay nagdudulot ng init na bumabalik sa sariling tahanan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_325",
+    "text": "Nagsisimula ang katahimikan sa labas kapag natutunan mo munang payapain ang digmaan sa loob ng isip.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_326",
+    "text": "Hindi kailangang patulan ang bawat maling paratang; minsan ang pinakamatalinong sagot ay tahimik na kapayapaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_327",
+    "text": "Masarap matulog nang may malinis na budhi at walang tinatagong galit sa dibdib.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_328",
+    "text": "Kapag napapaligiran ka ng ingay, humanap ka ng isang sulok kung saan maririnig mong muli ang sarili mong hininga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_329",
+    "text": "Ang tunay na kapayapaan ay hindi kawalan ng pagsubok, kundi ang pagkakaroon ng matatag na loob sa gitna nito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_330",
+    "text": "Piliin mo ang mga usapang nagpapagaan ng loob kaysa sa mga umpukang puno ng intriga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_fil_331",
+    "text": "Mas mahalaga ang magaan na gabi sa tahanan kaysa sa karangyaang puno ng sigawan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_fil_332",
+    "text": "Kapag pinili mong maging mabait kaysa maging laging tama sa pagtatalo, nananalo ang kapanatagan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_333",
+    "text": "Parang salamin ng lawa sa madaling-araw ang isip na hindi ginugulo ng labis na paghahambing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_334",
+    "text": "Lumayo nang may paggalang sa mga bagay na paulit-ulit lamang bumabasag sa iyong katahimikan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_335",
+    "text": "Ang payapang tahanan ay itinayo gamit ang pasensya, lambing, at bukas na pang-unawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_336",
+    "text": "Huwag ipagpalit ang kapayapaan ng kalooban sa saglit na paghanga ng mga taong hindi naman nagdadala ng iyong bigat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_337",
+    "text": "Higit pa sa nakikita ng mata ang ating tunay na tahanan; alagaan mo ang kaluluwang hindi nasisira ng panahon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_fil_338",
+    "text": "Sa bawat gawang may dalisay na layunin, lumalapit ang tao sa kabutihang higit sa kanyang sarili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_339",
+    "text": "Hindi lamang sa loob ng sambahan naroroon ang kabanalan; nasasaksihan din ito sa tapat na pagtulong sa nangangailangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_340",
+    "text": "Ang taong marunong magpakumbaba ay mas malinaw na nakakaramdam ng sagradong ganda ng buhay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_341",
+    "text": "Kapag tahimik ang isip sa pag-iisa, doon nagiging malinaw ang bulong ng konsensya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_342",
+    "text": "Bawat pagpapatawad, bawat tapat na yakap, at bawat tahimik na panalangin ay nagpapayaman sa diwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_fil_343",
+    "text": "Huwag mong kalimutang pakainin ang kaluluwa ng kabutihan, musika, at katahimikan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_344",
+    "text": "Mas malalim ang ligayang nagmumula sa malinis na layunin kaysa sa anumang panlabas na palamuti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_345",
+    "text": "Tinuturuan tayo ng kabukiran, ng dagat, at ng langit na maging magalang sa hiwaga ng paglikha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_346",
+    "text": "Kapag binibitawan natin ang pagmamataas, nagkakaroon ng puwang ang liwanag sa loob ng puso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_347",
+    "text": "Ang mabuting asal ang buhay na panalangin na nauunawaan ng lahat ng tao.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_348",
+    "text": "Magsilbi ka nang walang inaasahang sukli; doon nagiging ganap ang diwa ng pagiging tao.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_fil_349",
+    "text": "Huminto nang isang saglit at damhin ang hangin sa iyong pisngi; dito sa ngayon nagaganap ang tunay na buhay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_fil_350",
+    "text": "Kapag ang isip ay palaging nasa kahapon o nasa bukas, nakakaligtaan mo ang regalong nakalapag sa iyong harapan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_351",
+    "text": "Huminga nang mabagal bago sumagot; doon nagtatagpo ang damdamin at ang katalinuhan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_352",
+    "text": "Masdan mo ang iyong mga iniisip nang hindi agad hinuhusgahan, tulad ng pagmasid sa mga ulap na dumaraan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_353",
+    "text": "Ang simpleng pagkain nang hindi nagmamadali at nakatuon sa lasa ay isa nang uri ng paggalang sa katawan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_354",
+    "text": "Hindi kailangang punuin ng ingay ang bawat minuto; may hiwagang itinuturo ang sandaling walang ginagawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_355",
+    "text": "Kapag ganap kang naroroon sa kausap mo, nararamdaman niya ang halaga nang walang maraming salita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_356",
+    "text": "Kilalanin ang pagod kapag dumating ito sa balikat; ang katawang pinapakinggan ay mas matagal lumalaban.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_fil_357",
+    "text": "Pansinin ang kulay ng dapithapon habang umuuwi ka; libre ang kagandahan para sa matang bukas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_358",
+    "text": "Huwag mong hayaang lamunin ng maliliit na alalahanin ang payapang umagang nasa harap mo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_359",
+    "text": "Kapag marunong kang magmasid sa sariling galit, hindi ka agad nito nauutusan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_360",
+    "text": "Dahan-dahan sa paghakbang ngayong araw; hindi hinahabol ng oras ang taong gising sa sandali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_361",
+    "text": "Ang pagkadapa ay hindi katapusan ng kuwento; patunay lamang ito na hindi ka nanatiling nakaupo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_362",
+    "text": "Maraming magandang ani ang nagsimula muna sa maling panahon ng pagtatanim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_363",
+    "text": "Huwag mong ituring na kahihiyan ang pagkakamali kung doon mo naman natutunan ang mas matibay na paraan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_364",
+    "text": "Mas malinaw ang aral na ibinubulong ng pagkabigo kaysa sa madaling papuri ng suwerte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_365",
+    "text": "Kapag nabasag ang unang palayok, mas bihasa na ang kamay ng magpapalayok sa susunod na luwad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_366",
+    "text": "Ang totoong pagkatalo ay kapag hinayaan mong patayin ng iisang sablay ang lahat ng susunod mong pagsubok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_367",
+    "text": "Pagpagin ang alikabok sa tuhod, tingnan kung ano ang naging lubak, at muling ituloy ang lakad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_fil_368",
+    "text": "Walang dalubhasang hindi muna naging baguhan na maraming ulit na nagkamali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_369",
+    "text": "Kung hindi umayon ang plano, hindi ibig sabihin na hindi ka na karapat-dapat sa magandang bukas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_370",
+    "text": "Matutong magpasalamat sa mga sariling palpak na nagpatahimik sa yabang at nagpalalim sa pag-unawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_371",
+    "text": "Kahit lumubog ang araw sa likod ng bundok, hindi ibig sabihin na napawi na ang init nito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_372",
+    "text": "Gumagawa ng matibay na haligi ang mga bato ng karanasang minsan nating kinatisuran.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_373",
+    "text": "Nagkakaroon ng bagong sanga ang puno lamang kapag pinapayagan itong lagpasan ang dating hugis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_374",
+    "text": "Hindi mo mararamdaman ang paglago kung patuloy kang nananatili sa sulok kung saan hindi ka na nasusubok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_375",
+    "text": "Mas magandang umunlad nang dahan-dahan araw-araw kaysa manatiling pareho sa nakalipas na limang taon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_376",
+    "text": "Ang totoong paglago ay nakikita kapag hindi ka na nagagalit sa mga bagay na dati'y sumisira sa buong araw mo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_377",
+    "text": "Kung bahagyang masikip ang pinagdaraanan mo ngayon, baka lumalaki ka na lamang para sa dati mong silid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_378",
+    "text": "Huwag mong kalimutang lingunin nang may ngiti ang bersyon mo noon na ginawa ang lahat ng kanyang nakakaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_379",
+    "text": "Bawat bagong tanong na tinatanggap mo nang may kababaang-loob ay pataba sa iyong pag-unlad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_380",
+    "text": "Nagpapalit ng balat ang mga lumalaki; minsan masakit iwan ang luma, ngunit kinakailangan upang makahinga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_381",
+    "text": "Piliin mong matuto sa bawat pag-uusap, maging sa mga taong hindi mo kapareho ng pananaw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_382",
+    "text": "Ang pinakamagandang kompetisyon ay ang tahimik na pagsisikap na maging mas mabuting tao kaysa kahapon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_383",
+    "text": "Kapag nagbago na ang iyong mga gawi, tahimik ding magbabago ang direksyon ng iyong kinabukasan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_384",
+    "text": "Hayaang palalimin ng panahon ang iyong pang-unawa nang hindi nawawala ang init ng iyong kabaitan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_385",
+    "text": "Ang dangal ng pagkatao ay hinuhubog sa mga pagpipiliang ginagawa mo kapag walang ibang nanonood.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_386",
+    "text": "Ayusin mo muna ang sariling bakuran bago ka pumuna sa damuhan ng kapitbahay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_387",
+    "text": "Mas malaki ang naiaambag ng mabuting asal kaysa sa kumikinang na damit o mamahaling palamuti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_388",
+    "text": "Sanayin ang isip na magtanong ng solusyon bago magpadala sa reklamo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_fil_389",
+    "text": "Bawat maliit na pagtupad sa pangako sa sarili ay nagdaragdag ng bigat sa iyong salita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_390",
+    "text": "Ang pagiging tapat sa sariling kahinaan ang pinakamabilis na daan upang malunasan ito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_391",
+    "text": "Ingatan mo ang iyong pangalan; mas madali itong alagaan habang malinis kaysa linisin kapag nadungisan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_392",
+    "text": "Matutong makinig nang dalawang beses bago magbitaw ng sariling palagay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_393",
+    "text": "Piliin mo ang mga aklat, kaibigan, at libangang unti-unting nagpapabuti sa iyong diwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_005",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_394",
+    "text": "Hindi ka nakatali sa lumang ugali; bawat bagong araw ay nagbibigay ng pagkakataong bumuo ng mas maayos na gawi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_395",
+    "text": "Ang kababaang-loob ay hindi pagmamaliit sa sarili, kundi sapat na lakas upang patuloy pang matuto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_396",
+    "text": "Ingatan ang iyong oras, ang iyong salita, at ang iyong galit; doon nakikilala ang tunay na pagpipigil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_397",
+    "text": "Nagigising ang imahinasyon kapag binibigyan mo ng katahimikan ang isip upang maglaro ng bagong ideya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_398",
+    "text": "Huwag matakot gumuhit sa labas ng linya; doon madalas nakatago ang mga bagong landas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_399",
+    "text": "Mula sa ordinaryong putik nakalilikha ang magaling na kamay ng bangang may ganda at silbi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_400",
+    "text": "Ang bawat awit, tula, at obra ay isang tulay mula sa damdaming hindi kayang sabihin nang payak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_fil_401",
+    "text": "Kadalasan, dumarating ang pinakamalinaw na ideya kapag huminto ka na sa pagpilit at nagpahinga nang sandali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_fil_402",
+    "text": "Pangalagaan mo ang kislap ng pagtataka sa iyong mga mata; iyon ang apoy ng malikhaing diwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_403",
+    "text": "Hindi kailangang maging ganap ang unang borador; ang mahalaga ay may nabuo ka nang simula.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_fil_404",
+    "text": "Pinagtatagpo ng malikhaing isip ang dalawang bagay na tila walang kaugnayan upang makalikha ng bago.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_405",
+    "text": "Bigyan mo ng puwang ang sariling magkamali sa paglikha; doon sumisibol ang kakaibang estilo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_fil_406",
+    "text": "Ang sining ay hindi paligsahan ng mamahaling gamit, kundi ng katapatan sa ipinapahayag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_407",
+    "text": "Hayaang dumaloy ang iyong kuwento sa sariling tinig; walang ibang makakabigkas nito gaya mo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_408",
+    "text": "Bawat lumang bagay ay may bagong gamit sa mata ng taong marunong magmasid nang malikhain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_fil_409",
+    "text": "Walang hinahabol na oras ang punong-kahoy, ngunit sa tahimik nitong pag-inog ay nagbubunga ito nang sagana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_410",
+    "text": "Tinuturuan tayo ng dagat na manatiling malalim kahit maingay ang mga alon sa ibabaw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_411",
+    "text": "Kapag marunong tayong magbigay ng pahinga sa lupa, mas masagana nitong binabalik ang ani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_fil_412",
+    "text": "Sa bawat huni ng ibon sa madaling-araw, parang pinapaalalahanan ang mundo na muling magsimula.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_413",
+    "text": "Hindi pinipilit ng ilog ang batong nakaharang; yumuyuko ito, umiikot, at patuloy na umaagos patungong dagat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_414",
+    "text": "Ang pag-aalaga sa bundok at ilog ay tahimik na pagmamahal sa susunod na salinlahi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_415",
+    "text": "Kahit sa gitna ng bitak sa semento, nakahahanap ng paraan ang munting halaman upang masilayan ang araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_fil_416",
+    "text": "Nasa kalikasan ang pinakamatandang aklat ng balanse: kumukuha lamang ng sapat at nagbabalik nang may paggalang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_417",
+    "text": "Ang amoy ng bagong basang lupa pagkatapos ng ulan ay tila paalala na laging may sariwang simula.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_418",
+    "text": "Manood ka ng paglubog ng araw paminsan-minsan upang maalalang maganda pa rin kahit ang pagtatapos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_419",
+    "text": "Matatag ang kawayan sa gitna ng bagyo dahil marunong itong yumuko nang hindi nababali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_420",
+    "text": "Huwag mong sirain ang lilim na maaaring pagpahingahan ng mga darating pang manlalakbay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_421",
+    "text": "Ang katawan ay hindi makina na walang katapusan; kailangan din nito ng pahinga, tubig, at malumanay na pag-aalaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_422",
+    "text": "Hindi katamaran ang pagpapahinga; ito ang paraan ng katawan upang huminga at bumalik nang mas malakas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_423",
+    "text": "Aanhin ang malaking ipon kung nauubos naman ang lakas at hindi na matamasa ang payak na ligaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_fil_424",
+    "text": "Piliin ang pagkaing nagpapalakas sa iyo kaysa sa nakakapagod lamang sa sikmura.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_425",
+    "text": "Ang mahimbing na tulog ay isa sa pinakamabuting lunas na ibinibigay ng kalikasan nang libre.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_426",
+    "text": "Alagaan mo ang kapayapaan ng isip tulad ng pag-aalaga mo sa kalusugan ng katawan; magkarugtong ang dalawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_427",
+    "text": "Kahit maikling paglalakad sa labas tuwing hapon ay nagpapasigla na sa pagod na diwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_fil_428",
+    "text": "Makinig sa mahinang bulong ng pagod bago ito sumigaw bilang karamdaman.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_429",
+    "text": "Mas madaling ingatan ang sigla ngayon kaysa habulin itong muli kapag tuluyan nang nawala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_fil_430",
+    "text": "Ang tawa mula sa puso at malinis na paghinga ay mabisang gamot sa mabigat na linggo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_fil_431",
+    "text": "Huwag ubusin ang sariling baso upang makapagsilbi pa sa iba nang walang halong pagkaubos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_432",
+    "text": "Kapag maayos ang kalagayan ng katawan, mas magaan ding gampanan ang mga pangarap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_fil_433",
+    "text": "Nagtatagal ang negosyo kapag nakatayo ito sa tiwala ng mamimili at hindi lamang sa mabilis na tubo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_434",
+    "text": "Simulan mo sa maliit na kaya mong alagaan nang maayos; doon nahuhubog ang kakayahan para sa mas malaki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_435",
+    "text": "Ang bawat suliranin sa paligid ay nagtatago ng pagkakataon para sa taong marunong gumawa ng tapat na solusyon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_fil_436",
+    "text": "Huwag mong ubusin ang binhing nakalaan sa susunod na tanim upang lamang maghanda sa isang gabi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_437",
+    "text": "Ang magalang na paglilingkod sa unang mamimili ang pinakamatibay na patalastas na hindi nabibili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_438",
+    "text": "Matutong magkuwenta nang malinaw bago maglakas-loob sa malaking pautang o pakikipagsapalaran.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_439",
+    "text": "Mas mahaba ang buhay ng kabuhayang marunong makinig sa hinihingi ng panahon at umangkop nang maaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_440",
+    "text": "Hindi nakukuha sa suwerte ang matatag na kita, kundi sa tapat na produkto at walang-sawang pagtitiyaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_441",
+    "text": "Piliin mo ang kasosyong pareho mo ng dangal, kahit magkaiba pa kayo ng paraan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_442",
+    "text": "Kapag nagbuhos ka ng totoong malasakit sa bawat gawang ibinebenta, kusang bumabalik ang mga tao.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_443",
+    "text": "Ang maliit na tindahang tapat sa timbang ay mas pinagkakatiwalaan kaysa malaking pamilihang mapanlinlang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_444",
+    "text": "Tanggapin ang mahinahong puna ng mamimili bilang libreng gabay upang mas gumaling pa ang iyong gawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_445",
+    "text": "Kapag buo ang loob, nakahahanap ng daan ang mga paa kahit sa matarik na batuhan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_446",
+    "text": "Huwag mong itapon ang sagwan dahil lamang lumakas nang bahagya ang hangin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_447",
+    "text": "Ang matatag na layunin ay hindi lumilihis sa bawat ingay ng duda sa tabing-daan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_fil_448",
+    "text": "Kahit mabagal ang pag-akyat, mahalaga ay pasulong pa rin ang bawat yapak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_fil_449",
+    "text": "Mas natatakot ang pagsubok sa taong tumitindig muli pagkatapos ng ikatlong pagkadapa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_fil_450",
+    "text": "Piliin mong magpahinga nang sandali kung pagod na, ngunit huwag mong gawing tirahan ang pagsuko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_fil_451",
+    "text": "Hindi kailangang matapos ngayong gabi ang buong bundok; sapat nang malampasan mo ang susunod na kanto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_fil_452",
+    "text": "Ang determinasyon ay tahimik na pangako sa sarili na hindi ka aalis hangga't hindi natatapos nang maayos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_453",
+    "text": "Kahit matagal pumutok ang bato, sa bawat hampas ay may bitak na naghahanda sa tagumpay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_fil_454",
+    "text": "Basta malinaw na marangal ang ipinaglalaban, huwag kang manghina sa dami ng hadlang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_455",
+    "text": "Sa gitna ng ulan na tila walang katapusan, ang taong matibay ay marunong gumawa ng sariling bubong.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_fil_456",
+    "text": "Ipagpatuloy mo ang lakad kahit ikaw na lamang ang naniniwala sa dulo nito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_fil_457",
+    "text": "Hindi lahat ng ngiti ay pagkakaibigan, at hindi lahat ng tapat na puna ay kaaway.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_458",
+    "text": "Mas malinaw mong nakikilala ang sarili kapag dumaan ka na sa tahimik na panahon ng kawalan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_459",
+    "text": "Ang tunay na kayamanan ng pagtanda ay ang dami ng taong naalala kang may ngiti at respeto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_460",
+    "text": "Hindi mo madadala ang lahat ng nakalipas; piliin lamang ang aral at bitawan na ang bigat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_fil_461",
+    "text": "Kapag nagbago ang kalagayan ng buhay, doon mo makikita ang tunay na kulay ng mga nakapaligid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_fil_462",
+    "text": "Natututo tayong pahalagahan ang simpleng kalusugan lamang kapag naranasan na natin ang magkasakit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_463",
+    "text": "Ang salitang binitiwan sa init ng ulo ay parang batong inihagis sa lawa: lumulubog ito agad ngunit matagal humupa ang mga alon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_464",
+    "text": "Walang garantiyang madali ang lahat ng bukas, kaya patatagin mo ang iyong kakayahang umangkop.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_fil_465",
+    "text": "Mas magandang matuto sa maliit na paalala kaysa hintayin pang masaktan ng malaking aral.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_466",
+    "text": "Ang taong hindi natututong magtipid sa panahon ng sagana ay mabibigatan sa panahon ng tagtuyot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_467",
+    "text": "Sa dulo ng mahabang araw, ang pinakamahalaga ay hindi kung gaano ka kasikat kundi kung naging mabuti ka ba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_468",
+    "text": "Kahit payak na ngiti o magalang na bati ay maaaring magpagaan sa mabigat na pasanin ng isang estranghero.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_fil_469",
+    "text": "Hindi nababawasan ang iyong kinang kapag tinutulungan mo ang iba na magningning din.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_fil_470",
+    "text": "Maging malumanay sa bawat nakakasalubong; hindi mo alam kung anong tahimik na laban ang kanyang itinatago.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_471",
+    "text": "Ang kabaitang walang hinihintay na kapalit ang pinakadalisay na yaman ng pagkatao.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_fil_472",
+    "text": "Kung hindi mo kayang tumulong nang malaki, sapat na ang huwag dagdagan ang bigat ng iba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_473",
+    "text": "Mas tumatagal sa alaala ng tao kung paano mo siya pinahalagahan kaysa kung ano ang iyong ibinigay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_474",
+    "text": "Magbigay nang maluwag sa loob at huwag nang ipagmalaki pa sa iba ang iyong ginawang tulong.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_475",
+    "text": "Ang isang tasang mainit na tubig sa taong pagod ay may bigat na katumbas ng malaking habag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_476",
+    "text": "Piliin ang magiliw na pananalita; libre ito, ngunit kayang maghilom ng sugatang araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_477",
+    "text": "Nakikita ang tunay na ugali ng tao sa paraan niya ng pakikitungo sa mga taong walang maibabalik sa kanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_fil_478",
+    "text": "Kapag nagbigay ka ng kapayapaan sa tahanan ng iba, bumabalik ito bilang gaan sa sarili mong buhay.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_479",
+    "text": "Walang nananatili sa iisang anyo magpakailanman; maging ang dagat ay nagpapalit ng kislap sa bawat oras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_fil_480",
+    "text": "Hindi palaging pagkawala ang pagtatapos ng isang yugto; minsan ito ay pagsisimula ng mas maayos na tahanan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_481",
+    "text": "Ang mga punong hindi nakakabit nang matigas sa tuyong dahon ay mas mabilis yumabong sa bagong ulan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_482",
+    "text": "Tanggapin ang paglipas ng panahon nang may pasasalamat sa lugar na minsang naging magandang silong.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_fil_483",
+    "text": "Mas magaan ang buhay kapag natutunan mong umangkop sa bagong hangin sa halip na magmatigas laban dito.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_484",
+    "text": "Simulan mo ang pagbabagong hinahangad mo sa paligid sa pamamagitan ng pag-aayos ng sarili mong gawi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_485",
+    "text": "May mga paglipat na nakakatakot sa una, ngunit kalaunan ay pasasalamatan mo dahil dito ka lumawak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_486",
+    "text": "Kung hindi na kasya ang dating sapatos, huwag pilitin ang paa; panahon na para sa bagong hakbang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_fil_487",
+    "text": "Kahit gaano kaliit ang pagbabagong ginagawa ngayon, lumilikha ito ng malaking alon sa susunod na taon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_fil_488",
+    "text": "Huwag mong hanapin ang nakaraan sa bagong umaga; bigyan ng puwang ang bagong kuwentong dumarating.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_fil_489",
+    "text": "Ang kahandaang matuto muli ang pinakamabuting sandata sa mundong laging gumagalaw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_fil_490",
+    "text": "Maaaring matakpan nang sandali ang katotohanan ng usok ng tsismis, ngunit kusa itong lumilitaw kapag humangin na.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_fil_491",
+    "text": "Mas magaan dalhin ang isang payak na katotohanan kaysa sa sampung kasinungalingang kailangang bantayan araw-araw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_492",
+    "text": "Ang taong tapat sa maliliit na bagay ay mapagkakatiwalaan kahit sa mabibigat na tungkulin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_fil_493",
+    "text": "Huwag mong baluktutin ang iyong katapatan upang lamang makuha ang madaling sang-ayon ng nakararami.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_fil_494",
+    "text": "Ang pagiging totoo nang walang halong malisya ay nagpapalaya sa iyong isip at sa iyong ugnayan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_495",
+    "text": "Sabihin ang katotohanan nang may kahinahunan upang ito ay pakinggan at hindi lamang ikasakit ng loob.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_fil_496",
+    "text": "Mas matibay ang isang mapait na paalalang totoo kaysa sa matamis na bolang nakaliligaw.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_fil_497",
+    "text": "Kapag malinaw ang iyong konsensya, hindi ka natatakot kahit suriin ng liwanag ang iyong gawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_fil_498",
+    "text": "Nagtatagal ang respeto sa taong tumutupad sa kanyang pangako kahit hindi na ito madali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_fil_499",
+    "text": "Piliin mong maging pareho ang iyong mukha sa harap ng tao at kapag nag-iisa na lamang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_fil_500",
+    "text": "Ang bawat tapat na hakbang ay nagdadala sa iyo ng tahimik na dangal na hindi nabibili ng salapi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_006"
+    ]
+  }
+]

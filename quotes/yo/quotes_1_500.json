@@ -1,0 +1,4517 @@
+[
+  {
+    "id": "quote_yo_001",
+    "text": "Bí ọ̀run bá ṣú, kò ní pé kí àgbẹ̀ dẹ́kun gbígbin irúgbìn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_002",
+    "text": "Ìgbésẹ̀ kékeré tí a gbé lónìí sàn ju ètò ńlá tí a fi sùn sí ọ̀la lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_yo_003",
+    "text": "Ọwọ́ àrà ẹni la fi ń tún ìwà ara ẹni ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_004",
+    "text": "Ẹni tí kò gbin lóòrùn kò ní kó lórò nígbà òjò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_005",
+    "text": "Má dúró de ìgbà tí gbogbo ọ̀nà yóò mọ́ kedere; bẹ̀rẹ̀ níbi tí ẹsẹ̀ rẹ bá gbé ọ dé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_006",
+    "text": "Ìpinnu alágbára máa ń ṣí ilẹ̀kùn níbi tí ìṣòro ti ń halẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_007",
+    "text": "Àpọ́n tí kò rẹ̀wẹ̀sì ló máa ń rí ìbùkún nínú làálàá rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_008",
+    "text": "Bí o bá ń wo òkè láìgùn ún, òkè náà yóò máa ga sí i lójú rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_009",
+    "text": "Òwúrọ̀ tuntun kọ̀ọ̀kan jẹ́ àǹfààní míì láti bẹ̀rẹ̀ pẹ̀lú ìgboyà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_010",
+    "text": "Ọ̀lẹ́ ń wá àwáwí; alákitiyan ń wá ọ̀nà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_011",
+    "text": "Ẹyẹ tó bá fẹ́ fò kúrò ní ilẹ̀ gbọ́dọ̀ gbẹ́kẹ̀lé ìyẹ́ apá rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_012",
+    "text": "Àgbá kì í ró nígbà tó bá kún fún ọ̀rọ̀; ṣe iṣẹ́ tí èso iṣẹ́ rẹ yóò fi sọ̀rọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_013",
+    "text": "Àṣeyọrí kì í ṣe òjò tí ń rọ̀ látòkè wá; èso làálàá àti ìdúróṣinṣin ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_014",
+    "text": "Ilé ńlá kì í dúró lójú kan lọ́jọ́ kan; òkúta kọ̀ọ̀kan tí a fi sùúrù tò ni ń gbé e ga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_001",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_015",
+    "text": "Ọba tó bá fẹ́ kí ìlú òun ròrò yóò kọ́kọ́ mú inú àwọn ará ìlú dùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_yo_016",
+    "text": "Iṣẹ́ tí a ṣe pẹ̀lú òtítọ́ ọkàn ní iyì tí kò lópin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_017",
+    "text": "Ẹni tí kò bẹ̀rù òòrùn ọ̀sán ni yóò gbádùn òjìji àṣeyọrí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_018",
+    "text": "Kò sí ọ̀pẹ́ tí a ń kórè láìgbin irúgbìn rẹ̀ sílẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_019",
+    "text": "Àṣeyọrí tòótọ́ kì í fọ́ni lójú; ó ń múni rẹ̀lẹ̀ pẹ̀lú ìmoore.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_020",
+    "text": "Bí ọ̀rọ̀ bá di ọ̀wọ̀, orúkọ rere sàn ju wúrà àti fàdákà lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_021",
+    "text": "Ohun tí àwọn ènìyàn kò fojú sí lónìí lè di àṣeyọrí ńlá nígbà tí àkókò bá tọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_024",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_yo_022",
+    "text": "Ẹni tí ó mọ bí a ṣe ń kọ́ ilé díẹ̀díẹ̀ kò ní ní ìfòyà ìjì.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_023",
+    "text": "Ìṣẹ́ kì í paniyan, àìṣiṣẹ́ ló ń ṣẹgun ènìyàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_024",
+    "text": "Olúwa iṣẹ́ rẹ̀ ló máa ń jẹ èrè ìsapá rẹ̀ ní pẹ̀lẹ́pẹ̀lẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_025",
+    "text": "Ayé kì í ṣe ìrọ̀rùn nìkan; bí a bá rí ìṣòro, ó ń kọ́ni ní ọgbọ́n.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_026",
+    "text": "Àjòjì làwa lórí ilẹ̀ ayé; ohun tí ó máa kù sílẹ̀ ni oore tí a bá ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_027",
+    "text": "Ayé kì í ṣe eré ìsáré; ìrìnàjò tí ó nílò ìfarabalẹ̀ àti ìwòye ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_028",
+    "text": "Ìgbà kò dúró sójú kan; ẹni tí òòrùn ràn fún lónìí yóò rí òjò lọ́la.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_029",
+    "text": "Bí ayé bá fẹ́ yà ọ́ lẹ́nu, mú sùúrù kí o sì máa wo òpin ọ̀rọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_030",
+    "text": "Kò sí ẹni tí yóò gbé ayé lẹ́ẹ̀mejì; gbé ti òní pẹ̀lú ìtẹ́lọ́rùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_031",
+    "text": "Ọ̀run kì í kùn dòòro láìrọ̀jò; bákan náà ni ayé ń ṣí àṣírí rẹ̀ ní àkókò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_032",
+    "text": "Nígbà tí afẹ́fẹ́ bá ń fẹ́, igi líle a máa tẹ̀ kí ó má bà á ṣẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_033",
+    "text": "Àkókò bí odò ni; omi tó bá ṣàn kọjá kì í tún padà sí òkè rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_034",
+    "text": "Ìgbésí ayé tí ó ní ìtumọ̀ ni èyí tí a lò láti gbẹ́ ẹrù ẹlòmíràn lẹ́yìn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_035",
+    "text": "Bí o bá ń kọ́ orin ayọ̀ lóòwúrọ̀, má gbàgbé láti pa á mọ́ fún àṣálẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_036",
+    "text": "Ọmọdé ò mọ oògùn, ó ń pè é lẹ́fọ̀ọ́; ìrírí ni ń ṣí ojú ènìyàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_037",
+    "text": "Ìfẹ́ tòótọ́ dà bí omi odò tí ń ṣàn lẹ́sọ̀lẹ́sọ̀ láìdáwọ́ dúró.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_038",
+    "text": "Níbi tí ìfẹ́ bá wà, ọ̀rọ̀ díẹ̀ ti tó láti gba ọkàn lórí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_039",
+    "text": "Ìfẹ́ kì í wá èrè; ó máa ń fúnni pẹ̀lú inú dídùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_040",
+    "text": "Ẹni tí ó fẹ́ràn rẹ yóò sọ òtítọ́ fún ọ pẹ̀lú pẹ̀lẹ́pẹ̀lẹ́, kì í ṣe pẹ̀lú ìtànjẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_041",
+    "text": "Ilé tí a kọ́ sórí ìfẹ́ kì í wó nígbà tí ìjì bá dé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_042",
+    "text": "Ìfẹ́ àti ìrẹ̀lẹ̀ ló máa ń mú kí ìbáṣepọ̀ pẹ́ títí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_043",
+    "text": "Ọ̀rọ̀ jẹ́jẹ́ ló ń tú ìbínú, ìfẹ́ gidi ló ń mú ọkàn balẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_044",
+    "text": "Má fi ojú dúdú wo ẹni tí ó ṣìṣẹ́ àṣìṣe; ìfẹ́ mọ̀ pé ènìyàn kò pé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_yo_045",
+    "text": "Bí a bá gbin irúgbìn ìfẹ́ sí àárín ènìyàn, àlàáfíà ni yóò hù jade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_046",
+    "text": "Ìfẹ́ kì í wò ìwọ̀ntunwọ̀nsì nìkan; ó ń gba àìlera ẹlòmíràn pẹ̀lú àánú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_047",
+    "text": "Nínú ọgbà ọkàn ènìyàn, ìfẹ́ ni oòrùn tí ń mú gbogbo òdòdó yọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_048",
+    "text": "Ìfẹ́ tí kò ní òwọ̀ dà bí òdòdó tí kò ní gbòǹgbò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_049",
+    "text": "Ọ̀rẹ́ tòótọ́ ni àṣọ tí ń bo ènìyàn nígbà òtútù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_050",
+    "text": "A kì í mọ ọ̀rẹ́ gidi lórí àtẹ oúnjẹ; ìgbà ìṣòro ni ń fi òtítọ́ hàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_051",
+    "text": "Ọ̀rẹ́ kan tó ṣeé gbẹ́kẹ̀lé sàn ju ogún alárékérekè lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_052",
+    "text": "Ọ̀rẹ́ tí ń fi ọ̀nà títọ́ han ọ́ ló nífẹ̀ẹ́ rẹ dénú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_yo_053",
+    "text": "Bí ọwọ́ ọ̀tún bá wẹ òsì, tí òsì wẹ ọ̀tún, ni ọwọ́ méjèèjì fi ń mọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_054",
+    "text": "Ìṣọ̀rẹ́ rere kì í pọ́jú sẹ́yìn nígbà tí àkòró bá dé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_055",
+    "text": "Tọ́jú ọ̀rẹ́ rẹ bí igbá oyin; bí o bá sì pàdánù rẹ̀, ìròyìn adùn rẹ̀ á sọ́ ọ́ lọ́kàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_056",
+    "text": "Ọ̀rẹ́ búburú dà bí àjọ̀ tó ń jó aṣọ lẹ́yìn tí kò jẹ́ kó o mọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_057",
+    "text": "Ẹni tí kò lè gbọ́ òtítọ́ látẹnu ọ̀rẹ́ rẹ̀ yóò gba ìyọnu látọwọ́ ọ̀tá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_058",
+    "text": "Níbi tí ìgbẹ́kẹ̀lé bá wà, ẹ̀rín ọ̀rẹ́ kò ní lọ́wọ́ ìbẹ̀rù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_059",
+    "text": "Ọ̀rẹ́ àtijọ́ dà bí igi ọ̀pẹ ìgbà pípẹ́; bí ọjọ́ ṣe ń lọ ló ń ní gbòǹgbò tó jinlẹ̀ sí i.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_060",
+    "text": "A kì í dá ọ̀rẹ́ mọ́ ibi ọlà nìkan; ìbánikẹ́dùn ni ọ̀pọ̀ ìṣọ̀rẹ́ dúró lé lórí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_061",
+    "text": "Ayọ̀ kì í ṣe ọjà tí a ń rà lówó; ìtẹ́lọ́rùn ọkàn ni orísun rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_062",
+    "text": "Ẹni tí ó mọ rírì ohun tí ó ní ló ń rí ayọ̀ lóòjọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_063",
+    "text": "Ẹ̀rín kékeré lè tan ìmọ́lẹ̀ sí inú òru ẹlòmíràn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_064",
+    "text": "Ayọ̀ tòótọ́ máa ń pọ̀ sí i nígbà tí a bá pín in pẹ̀lú àwọn mìíràn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_yo_065",
+    "text": "Má fi ayọ̀ rẹ gbé àpò òdodo ẹlòmíràn; kọ́ ìdùnnú rẹ sínú ọkàn ara rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_066",
+    "text": "Ọkàn tí kò ní ìlara máa ń sun oorun àlàáfíà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_067",
+    "text": "Ohun kékeré nígbésí ayé ni àwọn òdòdó ayọ̀ tó dájú jù lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_068",
+    "text": "Bí o bá ń wá ìdùnnú níbi gíga jù, má ṣàì rí ìyìn tó wà lẹ́sẹ̀ rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_069",
+    "text": "Ìdùnnú tó wá láti inú iṣẹ́ rere kò ní ìbẹ̀rù lẹ́yìn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_070",
+    "text": "Ọjọ́ kọ̀ọ̀kan ni àǹfààní láti yan ìṣẹ̀dá ayọ̀ dípò kíkùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_071",
+    "text": "Inú dídùn dà bí oòrùn òwúrọ̀; ó ń mú gbogbo ojú tàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_072",
+    "text": "Ẹni tí kò gbàgbé láti ṣe eré àti láti dúpẹ́ kì í gbó lọ́kàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_073",
+    "text": "Omijé ò kì í ṣe àmì àìlágbára; òjò tí ń fọ ọkàn kúrò nínú eruku ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_074",
+    "text": "Kò sí òru tí kò ní ní òwúrọ̀; bákan náà ni ìbànújẹ́ kò ní pẹ́ títí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_075",
+    "text": "Ìgbà ẹ̀dùn ọkàn ń kọ́ni ní àánú fún àwọn tí ń rìn nínú òkùnkùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_076",
+    "text": "Bí ọkàn bá bà jẹ́, dúró pẹ̀lẹ́pẹ̀lẹ́; ìwòsàn kì í sáré.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_077",
+    "text": "Àpò ìbànújẹ́ kò lè gbẹ̀rùn tí a bá ń kó sọ fún ọ̀rẹ́ tó mọ àánú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_yo_078",
+    "text": "Nígbà míràn, ìdákẹ́jẹ́ẹ́ ni òrùlé tí ọkàn tó rẹ̀ ń nílò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_079",
+    "text": "Igbí tí ó fọ́ igbá lè fi òkun tuntun han ojú ènìyàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_080",
+    "text": "Má tìjú fún ìrora rẹ; ìṣẹ̀lẹ̀ lè tẹ̀ ọ́, ṣùgbọ́n kò lè pa ẹ̀mí rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_081",
+    "text": "Àkókò ni oníṣègùn ìdákẹ́jẹ́ẹ́ tí ń wó gbogbo ọgbẹ́ ọkàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_082",
+    "text": "Bí o bá pàdánù ohun kan tí o fẹ́ràn, ìrántí rere rẹ̀ yóò dúró bí ìmọ́lẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_yo_083",
+    "text": "Àfẹ̀mọ́júmọ́ máa ń tú òkùnkùn òru; bákan náà ni àdánwò ń yọ́ lẹ́yìn àkókò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_084",
+    "text": "Ẹni tí ò rí òtútù kò ní mọ ìyì ooru iná; ìbànújẹ́ ń jẹ́ ká mọ rírì ayọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_006",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_085",
+    "text": "Àtùpà kékeré kan tó láti lé òkùnkùn inú iyàrá ńlá jáde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_086",
+    "text": "Má fojú dí ìran rẹ; gbogbo odò ńlá bẹ̀rẹ̀ gẹ́gẹ́ bí orísun omi kékeré.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_yo_087",
+    "text": "Agbára tí o ń wá níta wà nínú ìpinnu ọkàn rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_088",
+    "text": "Ìtàn ayé rẹ kò tíì parí; ìwọ gan-an ló ń kọ ìbẹ̀rẹ̀ tuntun lónìí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_089",
+    "text": "Bí ìgbà bá ṣókùnkùn, dúró bí ìràwọ̀ fún àwọn tí ń rìn lẹ́yìn rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_yo_090",
+    "text": "Ohun tí a rò pé kò ṣeé ṣe jẹ́ ìlù tó ń pe alágbára láti dìde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_091",
+    "text": "Gbìyànjú láti jẹ́ òdòdó tó ń hù níbi tí eruku wà; ìwà rẹ yóò ru ẹlòmíràn sókè.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_092",
+    "text": "Ọ̀rọ̀ kan tí a sọ pẹ̀lú ìwúrí lè gba ìran kan lórí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_093",
+    "text": "Oòrùn kì í bẹ̀rù sánmà; ó mọ̀ pé òun máa padà tàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_094",
+    "text": "Ìmísí tòótọ́ kì í gbé inú ọ̀lẹ; ó ń bẹ níbi ìgboyà àti àtinúdá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_yo_095",
+    "text": "Kọ́ ilé ìrètí rẹ sínú ìmọ́lẹ̀; ibi tí èrò bá dúró ni ìgbésẹ̀ ń tẹ̀lé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_yo_096",
+    "text": "Bí ìjì bá dé, a kò lè dá a dúró, ṣùgbọ́n ọlọ́gbọ́n mọ bí a ṣe ń darí ọkọ̀ rẹ̀ dé èbúté.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_097",
+    "text": "Èrò rere dà bí irúgbìn tí a gbìn sí ilẹ̀ ọlọ́ràá; èso ayọ̀ ni yóò mú jáde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_098",
+    "text": "Bí o bá ń fi ojú rere wo àdánwò, wàá rí ẹ̀kọ́ níbi tí ẹlòmíràn rí ìbẹ̀rù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_yo_099",
+    "text": "Ọ̀rọ̀ ẹnu rẹ lè dá òwúrọ̀ tàbí òru sínú ọkàn ara rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_100",
+    "text": "Dípò kí o máa kùn nípa òjò, rántí pé oko yóò tutù fún ìkórè.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_101",
+    "text": "Èrò tí ó ní ìrètí ń ṣí àwọn ilẹ̀kùn tí ìfòyà ti tì pa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_102",
+    "text": "Inú tí ó mọ́ kò ní bẹ̀rù òjìji tí ń kọjá lẹ́yìn ọ̀rọ̀ àbùkù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_103",
+    "text": "Nínú gbogbo ìṣòro, ìpín kan wà tí a lè tún ṣe; dojúkọ ibẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_yo_104",
+    "text": "Ìrètí rere kì í gbójú fò òtítọ́ kọjá; ó ń rí ọ̀nà àbáyọ nínú òtítọ́ náà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_105",
+    "text": "Àpọ̀ ọkàn tí ń ronú nípa oore máa ń sọ ìwà ènìyàn di ẹlẹ́wà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_106",
+    "text": "Bí o bá bẹ̀rẹ̀ ọjọ́ rẹ pẹ̀lú ìyìn àti èrò rere, ìṣẹ́ ọjọ́ náà yóò fúyẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_107",
+    "text": "Ìbànújẹ́ ọjọ́ àná kò gbọ́dọ̀ ba oore ọjọ́ òní jẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_108",
+    "text": "Ẹni tí ó gbà pé àtúnṣe ṣeé ṣe kò ní rẹ̀wẹ̀sì lójú ogun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_109",
+    "text": "Gbẹ́kẹ̀lé ara rẹ; kì í ṣe gbogbo ènìyàn ni yóò rí ìran tí o rí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_yo_110",
+    "text": "A kì í fi ojú ẹlòmíràn wọn ìwọ̀n iyì ara ẹni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_111",
+    "text": "Ìbẹ̀rù kì í dá ènìyàn dúró bí ìṣiyèméjì nínú ara rẹ ṣe ń ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_112",
+    "text": "Kò sí ẹni tí ó dà bí rẹ; ọ̀tọ̀ ni ohùn rẹ àti iṣẹ́ tí o wá ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_yo_113",
+    "text": "Bí o bá mọ ibi tí o ń lọ, àríwísí aráyé kò ní dẹ́rù bà ọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_yo_114",
+    "text": "Ìgbẹ́kẹ̀lé ara ẹni kì í ṣe ìgbéraga; mímọ agbára àti àìlágbára rẹ pẹ̀lú òtítọ́ ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_115",
+    "text": "Bí igi bá ní gbòǹgbò jíjinlẹ̀, afẹ́fẹ́ òní kò ní lè fà á tu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_116",
+    "text": "Má fi ara rẹ wé ìrìnàjò ẹlòmíràn; ọ̀nà kọ̀ọ̀kan ní ìpèníjà àti ẹ̀wà rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_yo_117",
+    "text": "Ohùn rẹ ní ìjìnlẹ̀ nígbà tí o bá sọ ọ́ láti inú ìdánilójú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_118",
+    "text": "Tí ìwọ kò bá gba ara rẹ gbọ́, ta ni yóò gbẹ́kẹ̀lé ọ?",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_yo_119",
+    "text": "Ẹni tí ó ti dá ara rẹ lẹ́bi ṣáájú ìjà ti pàdánù ṣáájú ìbẹ̀rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_120",
+    "text": "Ìgbìyànjú ojoojúmọ́ ni ń kọ́ ilé ìgbẹ́kẹ̀lé ara ẹni ní ìpìlẹ̀ líle.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_121",
+    "text": "Ọgbọ́n kì í wá nípa ọjọ́ orí nìkan; ìwòye àti ìfarabalẹ̀ ni ń gbé e dé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_122",
+    "text": "Àgbàlagbà tó bá ṣe òtítọ́ ni ìlú ń bọ̀wọ̀ fún.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_123",
+    "text": "Ẹni tí ó bá mọ́ ọ̀rọ̀ sọ á tún mọ ìgbà tí ìdákẹ́jẹ́ẹ́ ṣe pàtàkì.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_124",
+    "text": "Omi tí ó jìn jù kì í ṣe ariwo; bákan náà ni ọlọ́gbọ́n kì í hò jáde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_125",
+    "text": "Ìbéèrè ọlọ́gbọ́n ṣí ọ̀nà ìmọ̀ sílẹ̀ ju ìdáhùn àìròtẹ́lẹ̀ lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_126",
+    "text": "A kì í fi ojú ọ̀ṣọ́ wo òkúta iyebíye; inú rẹ̀ ni ìníyelórí wà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_127",
+    "text": "Bí ọmọdé bá mọwọ́ wẹ̀, á bá àgbà jẹun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_128",
+    "text": "Ọgbọ́n òní ni ìmọ́lẹ̀ tí ń tan ọ̀nà ọ̀la.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_129",
+    "text": "Ẹni tí ó bá kọ́ láti gbọ́ ti ẹlòmíràn yóò nímọ̀ ju ẹni tí ń sọ̀rọ̀ nìkan lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_130",
+    "text": "A kì í rìn lọ́dọ̀ ènìyàn pẹ̀lú ìfòyà tí ọgbọ́n bá wà ní ààrín.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_131",
+    "text": "Òwe ni ẹṣin ọ̀rọ̀; ọ̀rọ̀ ni ẹṣin òwe; bí ọ̀rọ̀ bá sọ nù, òwe la fi ń wá a.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_yo_132",
+    "text": "Bí ènìyàn bá ṣáájú ọ̀rọ̀ rẹ̀ láìronú, á padà tọrọ ìdáríjì lẹ́yìn rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_020",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_133",
+    "text": "Ẹ̀kọ́ ni àtùpà tí kò ní kú lọ́wọ́ ẹni tí ó bá mú un ṣinṣin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_134",
+    "text": "Olùkọ́ rere ń ṣí ojú akẹ́kọ̀ọ́ sí òkun ìmọ̀, kì í kàn fi omi ṣókí sí i lẹ́nu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_yo_135",
+    "text": "Ẹni tí ó kọ́ èdè àti ìwà ọmọlúàbí ti fún un lóògùn ìgbésí ayé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_136",
+    "text": "Ìwé kíkà ń fúnni ní ìyẹ́ apá láti rìn kọjá ààlà ìlú ẹni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_137",
+    "text": "Ẹ̀kọ́ kò ní òpin; gbogbo ọjọ́ tí o bá gbé jẹ́ ìpele ẹ̀kọ́ tuntun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_138",
+    "text": "Ọmọ tí a kọ́ dáradára yóò di òrò fún ilé àti fún orílẹ̀-èdè.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_139",
+    "text": "Ìtọ́jú ọkàn pẹ̀lú ẹ̀kọ́ pàtàkì bí ìtọ́jú oko pẹ̀lú irúgbìn rere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_140",
+    "text": "Bí a bá kọ́ ọmọdé ní iṣẹ́ ọwọ́, kò ní rẹ́lẹ̀ nígbà ìṣòro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_141",
+    "text": "Ẹ̀kọ́ láìsí ìwà rere dà bí ilé ńlá tí kò ní òrùlé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_142",
+    "text": "Ìbéèrè kì í ṣe àmì àìmọ̀; orísun òye tó jinlẹ̀ ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_143",
+    "text": "Ìdánwò ọ̀rọ̀ ní ilé-ẹ̀kọ́ ń kọ́ni, ṣùgbọ́n ìdánwò ìgbésí ayé ń múni gbó.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_144",
+    "text": "Ẹ̀kọ́ tí a pín fún ẹlòmíràn kò ní dín kù nínú àpò rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_145",
+    "text": "Ìmọ̀ jẹ́ ọrọ̀ tí olè kò lè jí àti tí òjò kò lè ba jẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_yo_146",
+    "text": "Ẹni tí ó bá rò pé òun mọ gbogbo nǹkan ti di ìlẹ̀kùn ìmọ̀ pa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_147",
+    "text": "Ìwé òtítọ́ ni ọ̀rẹ́ tí kò ní dalẹ̀ rẹ láyé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_yo_148",
+    "text": "Ìmọ̀ pọ̀; òwọ̀ àti ìwádìí déédéé ni àṣírí sí òye tó jinlẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_149",
+    "text": "Bí o bá ń fi ìmọ̀ ṣe ìwà rere, ó ń di ìmọ́lẹ̀ fún gbogbo àwùjọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_150",
+    "text": "Òkun kò kún rí fún odò tí ń ṣàn sínú rẹ̀; bákan náà ni ọkàn tó ní ìfẹ́ sí ìmọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_151",
+    "text": "Ohun tí a kò kà, a kò mọ̀; ohun tí a kò dán wò, a kò ní ìdánilójú rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_152",
+    "text": "Ìmọ̀ láìlo dà bí epo tí a fi pamọ́ sínú ìgò láìtan àtùpà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_153",
+    "text": "Ẹ̀kọ́ tó ṣe pàtàkì jù ni mímọ ara rẹ àti ìwà títọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_154",
+    "text": "Ìtàn àtijọ́ jẹ́ dígí tí ń fi ọ̀nà ọjọ́ òní àti ti ọ̀la hàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_155",
+    "text": "Àpò ìmọ̀ kò ní ìwọ̀n; bí o bá gbé e púpọ̀, ọwọ́ rẹ yóò fúyẹ́ sí i.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_yo_156",
+    "text": "Bí o bá fi etí méjèèjì gbọ́ òtítọ́, ìpín ìyàrá ìmọ̀ yóò gbooro.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_157",
+    "text": "Ẹbí ni gbòǹgbò igi; bí gbòǹgbò bá le, ẹ̀ka kì í rọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_158",
+    "text": "Ìrọ̀rùn ilé ẹni ló ń fún ọkàn ní àbò nígbà tí òde bá le.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_159",
+    "text": "Àánú òbí dà bí òjò ọ̀dàn tí kì í gbẹ rí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_yo_160",
+    "text": "Ìṣọ̀kan nínú ẹbí ló ń mú kí ilé dúró bí òkúta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_161",
+    "text": "Ohun tí a bá gbin sí ọkàn ọmọ láti kékeré ni yóò mú jáde nígbà àgbà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_yo_162",
+    "text": "Bí o bá ṣe bí ẹni pé ò ń bá àgbà jiyàn, rántí ọwọ́ tó tọ́ ọ dàgbà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_163",
+    "text": "Ilé tí ọ̀wọ̀ àti ẹ̀rín bá ń gbé ni ọ̀pọ̀ ìbùkún ń rọ̀ sí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_164",
+    "text": "Òwe ni pé ọmọ tó ṣe dáadáa á jẹ́ adé fún àwọn òbí rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_165",
+    "text": "Ìdáríjì láàrin ẹ̀gbọ́n àti àbúrò ló ń pa òdòdó ìdílé mọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_yo_166",
+    "text": "A kì í ra ìbátan lọ́jà; ìtọ́jú àti ìfarabalẹ̀ la fi ń pa á mọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_167",
+    "text": "Ẹni tí kò rántí ilé ìbẹ̀rẹ̀ rẹ̀ yóò sọ ìtọ́sọ́nà rẹ̀ nù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_168",
+    "text": "Ọ̀rọ̀ ìṣírí nínú ilé ló ń dà bí epo inú àtùpà fún ọmọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_169",
+    "text": "Ìbáṣepọ̀ tó dán mọ́rán kò dá lórí àìṣìṣẹ́ àṣìṣe, ṣùgbọ́n lórí ìfọkànsìn láti tún ara ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_yo_170",
+    "text": "Ọ̀wọ̀ jẹ́ òpó ilé ìbáṣepọ̀; tí ó bá wó, gbogbo nǹkan á fọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_171",
+    "text": "Gbọ́ púpọ̀, sọ díẹ̀; ìmọ̀ ìbáṣepọ̀ wà nínú fífi etí sí ọkàn ẹlòmíràn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_172",
+    "text": "Bí ènìyàn bá mọ bí a ṣe ń sọ̀rọ̀ pẹ̀lẹ́pẹ̀lẹ́, á pa ọ̀tá di ọ̀rẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_173",
+    "text": "A kì í dá ìbáṣepọ̀ dúró pẹ̀lú ìbínú; omi tútù ló ń pa iná.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_174",
+    "text": "Ìbánikẹ́dùn ni afárá tí ń so ọkàn méjì pọ̀ láìwo ìjìnnà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_175",
+    "text": "Má fi ọ̀rọ̀ gbóná ba ìbáṣepọ̀ ọdún pípẹ́ jẹ́ nítorí ìbínú ìṣẹ́jú kan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_176",
+    "text": "Ìṣọ̀kan ń mú agbára dé; ìkákó pọ̀ ìka ọwọ́ ló ń gbé ẹrù wúwo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_177",
+    "text": "Ẹni tí ó bá mọ bí a ṣe ń dúpẹ́ ló ń pa ọ̀rọ̀ àlùmọ́ọ́nì mọ́ láàrin àwọn ènìyàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_178",
+    "text": "Ìbáṣepọ̀ gidi kì í fọwọ́ bo àṣìṣe; ó ń fi òtítọ́ àti ìrẹ̀lẹ̀ tọ́ni sí ọ̀nà títọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_179",
+    "text": "Kò sí igi kan tí ó lè dá igbó ṣe; ènìyàn ni aṣọ ènìyàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_yo_180",
+    "text": "Tí o bá fẹ́ kí àwọn ènìyàn tẹ́wọ́ gbà ọ́, kọ́kọ́ tẹ́wọ́ gba àwọn náà pẹ̀lú inú rere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_181",
+    "text": "Iṣẹ́ ni oògùn ìṣẹ́; múra sí iṣẹ́ ọ̀rẹ́ mi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_182",
+    "text": "Alákitiyan kì í ní àkókò fún ariwo ọ̀lẹ; àbájáde iṣẹ́ rẹ̀ ló ń sọ̀rọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_183",
+    "text": "Kò sí oyin lórí igi láìní ìlù ọ̀pẹ; bẹ́ẹ̀ ni kò sí èrè láìní àpọ́n.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_184",
+    "text": "Òògùn ìṣẹ́ ni àpọ́n òwúrọ̀ àti ìforítì àṣálẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_185",
+    "text": "Ọwọ́ alákitiyan kì í fòfó; bí ó bá dàgbà, á rí èso òdodo jẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_186",
+    "text": "Àgbẹ̀ tó sùn lóòwúrọ̀ yóò rí ẹyẹ tó ń kó irúgbìn rẹ̀ jẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_187",
+    "text": "Iṣẹ́ ọwọ́ ẹni kì í jẹ́ kí ènìyàn ṣàìgbádùn ọlá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_188",
+    "text": "Làálàá iṣẹ́ tòótọ́ ni àtẹ̀gùn tí ń gbé ènìyàn dé òkè iyì.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_189",
+    "text": "Dípò kí o máa kùn nípa iṣẹ́ tó pọ̀, pín in sí apá kékeré kí o sì ṣe ọ̀kọ̀ọ̀kan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_yo_190",
+    "text": "Ẹni tí ó bá fọwọ́ ra ilẹ̀ òtítọ́ kò ní ní ìfòyà ìtìjú lọ́jà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_191",
+    "text": "Oore àṣeyọrí kì í ṣí ilẹ̀kùn fún ẹni tí ń jókòó gbogbo ọjọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_192",
+    "text": "Bí iṣẹ́ bá le, ọ̀wọ̀ rẹ̀ á pọ̀; gbogbo ohun iyebíye ló ń béèrè làálàá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_193",
+    "text": "Àlá tó gbòòrò ló ń mú ọkàn ènìyàn jí pẹ̀lú ète.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_194",
+    "text": "Má jẹ́ kí ìbẹ̀rù ẹlòmíràn di àwòrán àlá rẹ kúrú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_195",
+    "text": "Àlá láìsí ìgbésẹ̀ dà bí ọkọ̀ tí a kọ́ sórí ilẹ̀ gbígbẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_yo_196",
+    "text": "Òpópónà sí àlá rẹ lè gùn, ṣùgbọ́n ìgbésẹ̀ kọ̀ọ̀kan ń sún ọ mọ́ ibi ìbàlẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_197",
+    "text": "Gbogbo àtùpà ńlá bẹ̀rẹ̀ láti inú iná kékeré; tọ́jú àlá rẹ pẹ̀lú ìdúróṣinṣin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_198",
+    "text": "Ẹni tí kò ní àlá kò ní ní òtítọ́ tó ń darí ìgbòkègbodò rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_yo_199",
+    "text": "Nínú òru àìdánilójú, àlá rere ló ń jẹ́ ìràwọ̀ ìtọ́sọ́nà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_200",
+    "text": "Ìran ọkàn rẹ kì í ṣe àròsọ; ìbẹ̀rẹ̀ ohun tí ò ń lọ kọ́ ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_yo_201",
+    "text": "Má fẹ̀mí rẹ fún àwáwí; dáàbò bo àlá rẹ bí ẹyin iyebíye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_202",
+    "text": "Àlá tó dájú ń bẹ níbi tí ìpinnu àti ìṣe bá ti pàdé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_203",
+    "text": "Bí ọjọ́ orí bá ń dàgbà, má ṣe jẹ́ kí àlá rere kú sínú ọkàn rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_204",
+    "text": "Ìgbà mìíràn, ẹni kan ṣoṣo tí ó ní àlá tuntun ló ń tan ìmọ́lẹ̀ fún ìlú kan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_yo_205",
+    "text": "Ọkọ̀ tí kò mọ èbúté tí ó ń lọ kì í rí afẹ́fẹ́ tó dára.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_206",
+    "text": "Àfojúsùn ṣókí tí ó ṣe kedere sàn ju ètò mẹ́wàá tí kò ní ìtọ́sọ́nà lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_207",
+    "text": "Bí o bá fi gbogbo ìdojúkọ rẹ sí àfojúsùn kan, òkè gíga yóò di pẹ̀tẹ́lẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_208",
+    "text": "Àtẹ̀gùn àṣeyọrí kì í fọ̀; òpó kọ̀ọ̀kan ni àfojúsùn kékeré tí a ti múṣẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_209",
+    "text": "Ṣàtúnṣe ọ̀nà rẹ bí ìgbà bá yí padà, ṣùgbọ́n má ṣe pàdánù àfojúsùn rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_210",
+    "text": "Ètò tí a kò fi sí ìṣe dà bí ìwé orin tí ẹnikẹ́ni kò kọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_211",
+    "text": "Ìrìnàjò tó ní ibi ìbàlẹ̀ kì í rẹ ènìyàn bí rírìn lásán láìní ète.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_yo_212",
+    "text": "Kọ àfojúsùn rẹ sí ọkàn rẹ, kí o sì ṣe iṣẹ́ díẹ̀ lórí rẹ̀ lójoojúmọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_213",
+    "text": "Nígbà tí o bá mọ ohun tí o ń wá, ariwo òde kò ní darú ètò rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_214",
+    "text": "Olúwa àfojúsùn máa ń mọ̀ ìgbà tí yóò yẹra fún ohun tí ń mú àkókò ṣòfò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_215",
+    "text": "Má dúró láti parí gbogbo rẹ̀ ní ọjọ́ kan; tọ́pa ìtẹ̀síwájú rẹ lọ́sẹ̀ọ̀sẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_216",
+    "text": "Àfojúsùn rere ń fúnni ní agbára láti dìde nígbà tí àwọn mìíràn bá rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_217",
+    "text": "Olórí tòótọ́ ń fi àpẹẹrẹ ṣáájú, kì í kàn fi ọ̀rọ̀ pàṣẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_218",
+    "text": "Ìrẹ̀lẹ̀ ni àmì olùdarí tó ní agbára gidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_219",
+    "text": "Olórí rere máa ń gbọ́ ohùn kékeré jù lọ nínú àwùjọ rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_220",
+    "text": "Ìdarí kì í ṣe ọlá lásán; ojúṣe láti gbé ẹlòmíràn sókè ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_221",
+    "text": "Bí ọ̀pá ìdarí bá tọ́, gbogbo àwùjọ yóò rìn lórí òdodo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_222",
+    "text": "Ìṣọ̀kan ni ẹ̀jẹ̀ olùdarí; pínpín ìyàrá kò lè gbé ìlú ró.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_223",
+    "text": "Ọba tó mọ rírì àwọn ará ìlú rẹ̀ kì í fòyà ìjì.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_224",
+    "text": "Olùdarí ọlọ́gbọ́n ń kọ́ àwọn mìíràn láti di alágbára, kì í pa wọ́n mọ́ ní ìbẹ̀rù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_yo_225",
+    "text": "Bí àwòkọ́ṣe rẹ bá mọ́, ọ̀rọ̀ díẹ̀ yóò tó láti darí ọ̀pọ̀lọpọ̀ ènìyàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_226",
+    "text": "Ìpinnu olórí gbọ́dọ̀ dá lórí oore gbogbo ènìyàn, kì í ṣe èrè ara rẹ̀ nìkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_227",
+    "text": "Olórí tí kò ní ìtẹ́wọ́gba àríwísí yóò sọ òtítọ́ nù ní ààfin rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_228",
+    "text": "Nígbà ìṣòro, ojú olùdarí gidi kì í ṣá lọ; ó ń mú ìgboyà wá fún àwùjọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_229",
+    "text": "Ìṣẹ́gun tó ga jù lọ ni ṣíṣẹ́gun ìfẹ́-inú aláìníjàánu ara ẹni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_230",
+    "text": "Àṣà kékeré tí o ń ṣe lójoojúmọ́ ni yóò mọ́ ọ̀la rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_231",
+    "text": "Ìkóra-ẹni-níjàánu ló ń jẹ́ kí a yan èrè ọ̀la dípò ìdùnnú ìṣẹ́jú kan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_yo_232",
+    "text": "Ẹni tí kò lè darí ara rẹ̀ kò ní lè darí àwọn mìíràn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_yo_233",
+    "text": "Bí o bá fi òfin títọ́ dá ara rẹ sílẹ̀, àṣeyọrí yóò di ẹlẹgbẹ́ rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_234",
+    "text": "Ìkóra-ẹni-níjàánu kì í ṣe ẹ̀wọ̀n; ìyẹ́ apá sí òmìnira tòótọ́ ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_235",
+    "text": "Pa ohun tí ó tọ́ mọ́ nígbà tí ẹnikẹ́ni kò bá rí ọ; ìyẹn ni ìwà rere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_236",
+    "text": "Ọ̀rọ̀ ẹni tí ó bá ní ìṣàkóso lórí ìbínú rẹ̀ ní òdodo àti òwọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_237",
+    "text": "Àkókò tí a fi sí ìtòlẹ́sẹẹsẹ máa ń bí èso ìbàlẹ̀ ọkàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_238",
+    "text": "Ìdúróṣinṣin lóòjọ́ ló ń sọ àìdánilójú di òye tó jinlẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_239",
+    "text": "Má jẹ́ kí ojúkòkòrò sọ ọ́ di ẹrú; ìwọ̀n títọ́ ni ọ̀nà ọlọ́gbọ́n.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_240",
+    "text": "Èso ìkóra-ẹni-níjàánu lè pẹ́ láti pọ́n, ṣùgbọ́n adùn rẹ̀ kì í parí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_241",
+    "text": "Àkókò kì í dúró de ọba tàbí talákà; lo òní pẹ̀lú ọgbọ́n.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_242",
+    "text": "Ìṣẹ́jú tí ó ti kọjá dà bí ẹyẹ tó fò lọ; kò sí ìpè tó lè dá a padà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_243",
+    "text": "Ohun tí o lè ṣe lónìí, má ṣe tì í sí ọ̀la.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_244",
+    "text": "Àkókò ló ń ṣí àṣírí gbogbo ọ̀rọ̀ tí a kò yé ni ní àkọ́kọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_245",
+    "text": "Tí o bá mọ bí a ṣe ń pín àkókò rẹ sí ohun tó ṣe pàtàkì, ọjọ́ rẹ yóò ní ìṣàkóso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_246",
+    "text": "Gbogbo igi ní àkókò tí ó máa ń rọ̀ ìtàkùn, àti àkókò tí ó máa ń so èso.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_247",
+    "text": "Ẹni tí ó fi àkókò rẹ̀ ṣe ìwà rere kò ní pàdánù láyé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_248",
+    "text": "Àkókò ni ẹ̀bùn kan ṣoṣo tí gbogbo ènìyàn gbà ní ìwọ̀n kan náà lójoojúmọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_yo_249",
+    "text": "Má fi àkókò iyebíye rẹ ránsẹ́ fún ariwo tí kò ní ìtumọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_250",
+    "text": "Ìdúró díẹ̀ láti ronú ṣáájú ìpinnu kì í ṣe ìṣòfò àkókò; ìfipamọ́ ọgbọ́n ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_251",
+    "text": "Àwọn ọdún ń sáré; tọ́jú àwọn ènìyàn tí o fẹ́ràn nígbà tí o bá ṣì wà pẹ̀lú wọn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_252",
+    "text": "Bí ọjọ́ ṣe ń lọ, àkókò ń mú gbogbo òtítọ́ jáde sí gbangba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_253",
+    "text": "Sùúrù ni baba ìwà; ẹni tí ó bá ní sùúrù ló ní ohun gbogbo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_254",
+    "text": "Bí a bá fi sùúrù gbìn irúgbìn, a ó kórè pẹ̀lú ayọ̀ ní ìgbà rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_255",
+    "text": "Díẹ̀díẹ̀ la ń rìn dé ọ̀nà jíjìn; kì í ṣe gbogbo ohun rere la ń rí ní kánkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_256",
+    "text": "Onísùúrù ló ń jẹ ọbẹ̀ tó jiná; aláìsùúrù ló ń gbóná ẹnu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_257",
+    "text": "Ìgbì òkun kò lè fọ́ àpáta ní ọjọ́ kan, ṣùgbọ́n pẹ̀lú sùúrù, ó ń dá a láwọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_258",
+    "text": "Sùúrù kì í ṣe àìlágbára; agbára láti dúró fún ìgbà títọ́ ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_259",
+    "text": "Ọ̀rọ̀ tó le lè di àlàáfíà tí a bá fi sùúrù gbọ́ ọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_260",
+    "text": "Bí ìgbà bá fẹ́ tẹ̀ ọ́, mú sùúrù; kò sí ìgbà tí kò ní kọjá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_261",
+    "text": "Ẹni tí ó bá ní sùúrù nínú ìkọ́ni yóò mú ìmọ̀ tó jinlẹ̀ jáde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_yo_262",
+    "text": "Ìmọ́lẹ̀ òwúrọ̀ kì í yára bí a ṣe fẹ́, ṣùgbọ́n ó ń dé déédéé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_263",
+    "text": "A kì í fi ìkánjú sáré lé ọ̀rọ̀ pàtàkì; sùúrù ni ń dènà àṣìṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_264",
+    "text": "Ìfọkànbalẹ̀ àti sùúrù ló ń mú kí ilé tútù nígbà ooru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_265",
+    "text": "Ìgboyà kì í ṣe àìní ẹ̀rù; gbígbé ìgbésẹ̀ pẹ̀lú ẹ̀rù náà ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_266",
+    "text": "Ẹni tí kò gbìyànjú láti wọ̀ omi kò ní mọ̀ bóyá odò jìn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_267",
+    "text": "Sọ òtítọ́ nígbà tí àwọn mìíràn bá pa ẹnu mọ́; ìyẹn ni ìgboyà òdodo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_268",
+    "text": "Ìbẹ̀rù ló ń ṣẹ̀dá òjìji ńlá; nígbà tí o bá sún mọ́ ọn, ó máa ń dín kù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_269",
+    "text": "Má jẹ́ kí àṣìṣe àná pa ìgboyà òní rẹ run.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_yo_270",
+    "text": "Òkè gíga kì í dẹ́rù ba ẹni tí ó ti pinnu láti dé orí rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_271",
+    "text": "Àpò ìgboyà kún fún àǹfààní tí alábẹ̀rù kò lè fojú rí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_yo_272",
+    "text": "Ìgboyà tòótọ́ máa ń dáàbò bo aláìlágbára, kì í ni àwọn míràn lára.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_273",
+    "text": "Bí ọ̀nà tuntun bá bẹ̀rù ọ́, mú ìgbésẹ̀ kan ṣoṣo lẹ́ẹ̀kọ̀ọ̀kan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_274",
+    "text": "Ìṣòro ló ń dán ìgboyà wò; nígbà àlàáfíà, gbogbo ènìyàn dà bí akínkanjú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_275",
+    "text": "Dìde lẹ́yìn ìṣubú pẹ̀lú orí títọ́; èyí jẹ́ ìgboyà tó ga jù lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_yo_276",
+    "text": "Ẹni tí ó dúró lórí òtítọ́ kì í ṣe nìkan, kódà bí ó bá dà bí ẹni pé òun nìkan wà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_277",
+    "text": "Ìrètí ni ìpìlẹ̀ àtùpà tí ń tan iná sínú òru tí ó dúdú jù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_278",
+    "text": "Bí òjò bá rọ̀ púpọ̀, òṣùmàrè máa ń yọ lẹ́yìn rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_279",
+    "text": "Má pa ìrètí rẹ; bí ìgbà bá ṣókùnkùn, òwúrọ̀ ń bọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_280",
+    "text": "Igi tí a gé dànù lè tún rúwé sílẹ̀ tí òjò bá rọ̀ sí gbòǹgbò rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_281",
+    "text": "Níbi tí ìrètí bá wà, ọ̀nà àbáyọ máa ń ṣí sílẹ̀ díẹ̀díẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_282",
+    "text": "Ìrètí ń jẹ́ kí ọkàn má rẹ̀wẹ̀sì lórí ọ̀nà gígùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_283",
+    "text": "Ẹni tí ó gbìn irúgbìn pẹ̀lú ìrètí yóò kórè pẹ̀lú orin ìdùnnú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_284",
+    "text": "Kò sí ìbẹ̀rẹ̀ búburú tí kò lè ní òpin rere nígbà tí ìrètí bá wà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_285",
+    "text": "Ìrètí dà bí ẹyẹ tí ń kọrin nínú igbó nígbà tí ojú ọ̀run bá ṣì ṣú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_286",
+    "text": "Dá ìtọ́jú ọ̀la rẹ lé ìrètí àti iṣẹ́ rere, kì í ṣe lé ìfòyà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_287",
+    "text": "Lẹ́yìn òdòdó tó rọ, òdòdó tuntun ń yọ; bẹ́ẹ̀ ni ìrètí kì í gbẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_288",
+    "text": "Ìrètí tí a pín pẹ̀lú ẹni tí ọkàn rẹ̀ rẹ̀ jẹ́ oògùn tó lágbára.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_289",
+    "text": "Ìgbàgbọ́ ni agbára tí ń múni rìn lórí afárá tí a kò tíì rí òpin rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_290",
+    "text": "Bí ọkàn bá ní ìgbàgbọ́, ìjì líle kò ní mú kí ó mì.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_291",
+    "text": "Ìgbàgbọ́ láìsí ìṣe dà bí oko tí kò ní irúgbìn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_292",
+    "text": "Nígbà tí agbára ènìyàn bá dé òpin, ìgbàgbọ́ ń mú ìrètí wá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_293",
+    "text": "Gbẹ́kẹ̀lé pé gbogbo ìrìnàjò òdodo yóò ní èrè tó yẹ ní ìgbà rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_294",
+    "text": "Ìgbàgbọ́ tó jinlẹ̀ ń kọ́ ènìyàn láti rí oore nínú ìṣòro tí kò tíì ṣe kedere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_295",
+    "text": "Dúró ṣinṣin nínú ìgbàgbọ́ rẹ; oòrùn kì í gbàgbé ọ̀nà rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_296",
+    "text": "Ìgbàgbọ́ inú ló ń fúnni ní ìbàlẹ̀ ọkàn nígbà tí ariwo òde bá pọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_297",
+    "text": "A kì í fọwọ́ sánmà mọ́ òrùlé; ìgbàgbọ́ ló ń mú ohun àìrí ṣe kedere lọ́kàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_yo_298",
+    "text": "Ìdúróṣinṣin lórí ìgbàgbọ́ rere ń dá àbò bo ẹ̀mí nígbà ìdánwò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_yo_299",
+    "text": "Bí o bá fi ìgbàgbọ́ àti ìsapá ṣiṣẹ́ pọ̀, òkè gíga yóò ṣí ọ̀nà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_300",
+    "text": "Ìgbàgbọ́ tòótọ́ máa ń sọ ènìyàn di olóore, kì í ṣe oníjàgídíjàgan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_301",
+    "text": "Ìdáríjì ni kọ́kọ́rọ́ tí ń tú ẹni tí ó dáríjì sílẹ̀ kúrò nínú ẹ̀wọ̀n ìbínú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_302",
+    "text": "Ìbínú tí a kò tú sílẹ̀ dà bí iná lábẹ́ igi; ó ń jó ilé ẹni tí ó fi pamọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_303",
+    "text": "Ẹni tí ó kọ̀ láti dáríjì òní ń di ojú ọ̀nà àlàáfíà ara rẹ̀ ní ọ̀la.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_304",
+    "text": "Ìdáríjì kì í túmọ̀ sí ìgbàgbé àṣìṣe; ó túmọ̀ sí yíyan àlàáfíà dípò ẹ̀san.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_305",
+    "text": "Ọkàn alágbára ló lè dáríjì; ọkàn aláìlágbára ló ń di ìbínú mú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_306",
+    "text": "Tí o bá fi omi tútù ìdáríjì wẹ inú rẹ, oorun rẹ yóò dùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_yo_307",
+    "text": "Ìṣe àánú tó ṣòro jù ṣùgbọ́n tó lóore jù ni dídáríjì ẹni tí ó ṣẹ̀ ọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_308",
+    "text": "A kì í dá iná pa pẹ̀lú iná míràn; ìdáríjì ni ń mú òkùnkùn ìjà kúrò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_309",
+    "text": "Dáríjì ara rẹ náà fún àṣìṣe àtijọ́; gbogbo ènìyàn ló ń kọ́ ẹ̀kọ́ nípa ìrírí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_310",
+    "text": "Bí o bá ń pa àkọsílẹ̀ àṣìṣe mọ́, ọkàn rẹ kò ní ní ààyè fún ayọ̀ tuntun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_311",
+    "text": "Ìdáríjì ń mú ìwòsàn wá síbi tí ìjà ti fọ́ ìbáṣepọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_312",
+    "text": "Má jẹ́ kí ìgbéraga dí ọ lọ́wọ́ láti sọ pé: Mo ti dáríjì ọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_yo_313",
+    "text": "Ọpẹ́ ni òdòdó tí ń pẹ́ láìrọ nínú ọkàn tí ó mọ rírì oore.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_314",
+    "text": "Ẹni tí ó bá dúpẹ́ oore àná yóò rí oore míràn gbà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_315",
+    "text": "Dípò kí o máa ka ohun tí kò sí, ka àwọn ìbùkún tí ó wà lọ́wọ́ rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_316",
+    "text": "Ọkàn tí ó kún fún ọpẹ́ kò ní ààyè fún ojúkòkòrò àti ìlara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_317",
+    "text": "Ìdúpẹ́ máa ń sọ ohun díẹ̀ di ọ̀pọ̀ nínú ojú aláyọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_318",
+    "text": "A kì í ra ìdúpẹ́ lọ́jà; ìwà ọmọlúàbí ló ń gbé e jáde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_319",
+    "text": "Ọpẹ́ fún òòrùn òwúrọ̀, omi mímu, àti ìfẹ́ ẹbí jẹ́ ọrọ̀ tó ga jù lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_320",
+    "text": "Bí o bá rántí ibi tí o ti bẹ̀rẹ̀, wàá dúpẹ́ fún ibi tí o wà lónìí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_321",
+    "text": "Ọ̀rọ̀ dúpẹ́ kékeré lè fún ọkàn tó rẹ̀ ní agbára tuntun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_322",
+    "text": "Ẹni tí ó mọ̀ rírì ohun tí àwọn míràn ṣe fún un kì í jẹ́ aláìní.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_323",
+    "text": "Ìmoore jẹ́ àpò iyebíye tí kì í fọ́ láyé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_yo_324",
+    "text": "Dúpẹ́ nígbà ìrọ̀rùn, kí o sì tún dúpẹ́ fún ọgbọ́n tí ìṣòro kọ́ ọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_325",
+    "text": "Àlàáfíà ọkàn sàn ju ọrọ̀ tí kò ní ìsimi lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_326",
+    "text": "Ìbàlẹ̀ ọkàn kì í bẹ̀rẹ̀ ní òde; inú ara ẹni ni orísun rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_327",
+    "text": "Bí ariwo ayé bá pọ̀ jù, wá ibi ìdákẹ́jẹ́ẹ́ láti gbọ́ ohùn ọkàn ara rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_328",
+    "text": "Àlàáfíà ní ilé ẹni ni òrùlé tó dára jù lọ nígbà ìjì.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_329",
+    "text": "Ọ̀rọ̀ jẹ́jẹ́ ló ń tú ìjà, ọ̀rọ̀ gbóná ló ń dán iná.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_330",
+    "text": "Ẹni tí ó bá fẹ́ àlàáfíà gbọ́dọ̀ kọ́kọ́ mú ìṣọ̀kan wọ ọkàn rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_yo_331",
+    "text": "Ìdákẹ́jẹ́ẹ́ tí ó kún fún òtítọ́ lágbára ju ariwo ọ̀rọ̀ lásán lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_332",
+    "text": "Àlàáfíà kì í ṣe àìsí ìṣòro; ìwà ìfarabalẹ̀ láàrin ìṣòro náà ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_333",
+    "text": "Má fi àlàáfíà rẹ ra ìjà tí kò ní èso rere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_334",
+    "text": "Ìṣọ̀kan láàrin aládùúgbò ló ń sọ ìlú di ilé ayọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_335",
+    "text": "Àlàáfíà inú dà bí odò tí ń ṣàn jẹ́jẹ́ lábẹ́ òjìji igi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_336",
+    "text": "Fífọwọ́ rọ́ ohun tí o kò lè yí padà sẹ́yìn ni ìbẹ̀rẹ̀ àlàáfíà gidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_337",
+    "text": "Ẹ̀mí tí ó bá ní ìrẹ̀lẹ̀ ló máa ń rí ìmọ́lẹ̀ níbi tí ojú àìrí kò dé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_338",
+    "text": "Ìdákẹ́jẹ́ẹ́ inú ni ilé ìjọsìn tí kò ní ògiri; ibẹ̀ ni ọkàn ti ń sinmi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_339",
+    "text": "Ọ̀run kò jìnnà sí ọkàn tí ó mọ́; ìfẹ́ àti òtítọ́ ni ọ̀nà rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_340",
+    "text": "Bí a ṣe ń tọ́jú ara fún ìlera, bákan náà la gbọ́dọ̀ tọ́jú ẹ̀mí pẹ̀lú oore.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_yo_341",
+    "text": "Ète ìgbésí ayé kì í ṣe kí a kó ọrọ̀ jọ nìkan, ṣùgbọ́n kí a fi oore ṣe ìrántí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_342",
+    "text": "Ọkàn tí ó dúpẹ́ máa ń sọ ọ̀pọ̀ ìṣẹ̀lẹ̀ lásán di ìbùkún.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_343",
+    "text": "Òtítọ́ ẹ̀mí kì í hò jáde ní òpópónà; ó ń hàn nínú ìṣe ojoojúmọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_344",
+    "text": "Nígbà tí o bá bọ́ ìgbéraga sílẹ̀, àlàáfíà ẹ̀mí yóò wọ inú rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_345",
+    "text": "Gbogbo ènìyàn ló ní iná kékeré kan nínú ọkàn; má ṣe jẹ́ kí ìbínú pa á.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_yo_346",
+    "text": "Ìfọkànsìn sí oore ló ń mú ènìyàn rìnrìn-àjò láìfòyà òkùnkùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_yo_347",
+    "text": "Ìmọ̀ nípa àdánidá ń ṣí ojú ẹ̀mí sí ìyanu ohun tí a dá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_348",
+    "text": "Ìbáṣepọ̀ rere pẹ̀lú ẹlòmíràn jẹ́ ìjìnlẹ̀ ìjọsìn tí ó dájú jù lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_349",
+    "text": "Dúró díẹ̀, mí sínu dáradára, kí o sì kọ́kọ́ mọ rírì ìṣẹ́jú tí o wà yìí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_350",
+    "text": "Ọkàn tó ń sáré sí àná àti ọ̀la kì í rí ẹ̀wà ọjọ́ òní.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_351",
+    "text": "Ìfarabalẹ̀ ló ń jẹ́ kí a rí àṣìṣe kékeré kí ó tó di ńlá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_352",
+    "text": "Fi ọkàn rẹ sí ohun tí ọwọ́ rẹ ń ṣe báyìí; ọkàn tí a pín sí méjì kì í rí òtítọ́ òní.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_353",
+    "text": "Àṣàrò díẹ̀ lóòwúrọ̀ lè tún gbogbo ìrìnàjò ọjọ́ rẹ ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_354",
+    "text": "Kíyèsí èrò inú rẹ bí olùṣọ́ àgbà; má jẹ́ kí èrò búburú gba ilé rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_355",
+    "text": "Ariwo òde kì í pa ọkàn jẹ́ bí ariwo àìfarabalẹ̀ inú ṣe ń ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_356",
+    "text": "Ṣe àkíyèsí ọ̀rọ̀ àti ìṣe rẹ; àgbà tí kò fiyè sí ìrìn rẹ̀ yóò kọsẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_357",
+    "text": "Ìmímọ̀ ìwòye ló ń yàgò fún ìbínú kí ó tó bú jáde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_358",
+    "text": "Gba ìgbà òní pẹ̀lú ọwọ́ méjèèjì; òní nìkan ni ó wà ní àká rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_359",
+    "text": "Ìfarabalẹ̀ nínú sísọ̀rọ̀ ń dènà ọgbẹ́ tí kò ní òògùn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_360",
+    "text": "Dá ìdúró kékeré sílẹ̀ láàrin iṣẹ́ rẹ; ọkàn tí ó sinmi máa ń ronú jìnlẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_yo_361",
+    "text": "Ìṣubú kì í ṣe òpin ìrìnàjò; kí a máà tún dìde ló jẹ́ ìkùnà gidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_362",
+    "text": "Gbogbo àṣìṣe tí a bá fi òtítọ́ kọ́ ẹ̀kọ́ nípa rẹ̀ máa ń di òpó àṣeyọrí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_363",
+    "text": "Òní lè gbọ̀n ọ́, ṣùgbọ́n ìkùnà ló ń fi ọgbọ́n tí ìwé kò lè kọ́ni hàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_yo_364",
+    "text": "Àgbẹ̀ kò ní pa oko rẹ̀ tì nítorí pé òjò ọdún kan kò rọ̀ déédéé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_365",
+    "text": "Ẹni tí kò kọsẹ̀ rí kì í mọ bí ilẹ̀ ṣe ń yọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_366",
+    "text": "Ìkùnà kì í sọ ọ́ di aláìníyì; ó ń kọ́ ọ ní ọ̀nà míràn tí ó ṣeé gbà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_367",
+    "text": "Má fi ojú ìtìjú wo àtúnṣe; alágbára máa ń bẹ̀rẹ̀ lẹ́ẹ̀kan sí i láìfòyà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_368",
+    "text": "Iná ló ń dán wúrà wò; ìdènà ló ń sọ ìpinnu ènìyàn di líle.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_yo_369",
+    "text": "Ìdáhùn kì í wá ní ìgbà àkọ́kọ́ nígbà gbogbo; àyẹ̀wò déédéé ló ń mú ìmọ̀ wá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_370",
+    "text": "Fi àṣìṣe rẹ ṣe àtẹ̀gùn, kì í ṣe òkúta tí ó máa dì ọ́ mọ́lẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_371",
+    "text": "Ọ̀pọ̀ ìṣẹ́gun ńlá ni ó bẹ̀rẹ̀ pẹ̀lú ìdàrúdàpọ̀ àkọ́kọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_372",
+    "text": "Tí ìgbésẹ̀ kan bá kùnà, ṣàtúnṣe ètò rẹ, ṣùgbọ́n má pa àlá rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_yo_373",
+    "text": "Igi tó fẹ́ dàgbà sókè gbọ́dọ̀ gbọ̀ gbòǹgbò rẹ̀ sínú ilẹ̀ díẹ̀díẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_374",
+    "text": "Má ṣe bẹ̀rù ìdánwò tuntun; níbi ìrọ̀rùn ni ìdàgbàsókè ti ń dúró.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_375",
+    "text": "Ìdàgbàsókè tòótọ́ ni kí o dára lónìí ju bí o ti rí lánàá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_376",
+    "text": "Bí ọmọdé bá ń ràgbà, aṣọ àtijọ́ kì í bá a mu mọ́; bákan náà ni èrò ènìyàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_377",
+    "text": "Ẹni tí kò fẹ́ kọ́ ohun tuntun yóò máa gbé inú ayé tí ó ti kọjá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_yo_378",
+    "text": "Ìtẹ̀síwájú díẹ̀ lójoojúmọ́ yóò di òkè ńlá nígbà tí ọdún bá pé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_379",
+    "text": "Gbogbo àtúnṣe kékeré tí o bá ṣe lórí ara rẹ ń mú èso ọ̀la wá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_380",
+    "text": "Àríwísí tòótọ́ bí òjò ló rí; ó lè tutù, ṣùgbọ́n ó ń mú irúgbìn dàgbà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_381",
+    "text": "A kì í dàgbà ní ìṣẹ́jú kan; ìrìnàjò gígùn ni títú ara ẹni ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_382",
+    "text": "Ṣí ọkàn rẹ sí ẹ̀kọ́ níbi gbogbo; kódà lẹ́nu ọmọdé, ọgbọ́n lè wà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_383",
+    "text": "Ìgboyà láti jáde kúrò níbi ààbò àtijọ́ ni ìlẹ̀kùn sí àgbà tuntun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_384",
+    "text": "Bí o bá ń wo èso tí kò tíì pọ́n pẹ̀lú sùúrù, yóò dùn ní ìgbà ìkórè.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_385",
+    "text": "Ìwà lẹ́wà ọmọ-ènìyàn; ohun tí o wọ̀ kì í bo ìṣe rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_386",
+    "text": "Kọ́ ilé ìwà rẹ lórí òtítọ́, ìrẹ̀lẹ̀, àti ìbọ̀wọ̀ fún gbogbo ènìyàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_387",
+    "text": "Ẹni tí ó bá mọ àṣìṣe ara rẹ̀ tí ó sì ṣàtúnṣe rẹ̀ ni ọlọ́gbọ́n tòótọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_388",
+    "text": "Ìdánimọ̀ ara ẹni ni ìpìlẹ̀ gbogbo àtúnṣe tó ní ìtumọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_389",
+    "text": "Àwọn àṣà tí o yan lónìí ni yóò kọ́ ìtàn ọjọ́ ọ̀la rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_390",
+    "text": "Dípò kí o máa wá àbùkù ẹlòmíràn, fọ àwọ̀ dígí ara rẹ mọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_391",
+    "text": "Ọ̀wọ̀ fún ara ẹni máa ń bẹ̀rẹ̀ nígbà tí o bá pa ìlérí tí o ṣe fún ara rẹ mọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_392",
+    "text": "Kọ́ bí a ṣe ń sọ ọ̀rọ̀ ní ìwọ̀n; ẹnu ọmọlúàbí kì í sọ ọ̀rọ̀ ìbínú lásán.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_393",
+    "text": "Fi ara rẹ sí àárín àwọn ènìyàn tí ó ń ru èrò rere àti ìlọsíwájú rẹ sókè.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_yo_394",
+    "text": "Ìwà rere kì í ṣe ògùn ọ̀rọ̀ àfihàn; ó ń hàn nígbà tí àwọn míràn bá nílò rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_395",
+    "text": "Tọ́jú èrò rẹ bí a ṣe ń tọ́jú ọgbà; fa ewé ìlara tu kí òdòdó oore lè yọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_396",
+    "text": "Ìdánilẹ́kọ̀ọ́ ara ẹni kì í parí; gbogbo ìgbà ni àǹfààní láti di ẹni tó dára jù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_397",
+    "text": "Àtinúdá máa ń ṣí ilẹ̀kùn níbi tí àṣà àtijọ́ ti rò pé ògiri wà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_398",
+    "text": "Má bẹ̀rù láti kọ orin tuntun; ìmọ́lẹ̀ ọkàn rẹ kì í jọ ti ẹlòmíràn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_399",
+    "text": "Iṣẹ́ ọnà tòótọ́ ń sọ ohun tí ènìyàn ń rò nínú ọkàn láìlo ọ̀rọ̀ púpọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_yo_400",
+    "text": "Ìwòye tuntun ń wá nígbà tí a bá fi ìbéèrè yẹ àṣà wò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_yo_401",
+    "text": "Ọwọ́ alátinúdá lè sọ ìkòkò amọ̀ lásán di ohun iyebíye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_402",
+    "text": "Ìṣàfihàn èrò rẹ kì í nílò àfọwọ́ṣe pípé; ó nílò ìgboyà láti bẹ̀rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_403",
+    "text": "Àṣìṣe nínú àtinúdá kì í ṣe òfò; ọ̀nà ìṣàwárí tuntun ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_yo_404",
+    "text": "Bí ọkàn bá ní òmìnira láti ronú, yóò dá àwọn àwòrán tí ayé kò tíì rí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_yo_405",
+    "text": "Àtinúdá dà bí odò tí ń ṣàn; bí o bá lò ó púpọ̀, omi tuntun yóò máa dé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_406",
+    "text": "Ìdákẹ́jẹ́ẹ́ àti àṣàrò nígbà míràn ni orísun ìwé àti orin tó dára jù lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_407",
+    "text": "Má kọ èrò tuntun rẹ sílẹ̀ nítorí pé àwọn míràn kò tíì yé wọn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_408",
+    "text": "Aṣọ àdìrẹ àti ìlù ìbílẹ̀ kọ́ wa pé ẹ̀wà wà nínú ìtọ́jú àwòkọ́ṣe ọ̀tọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_yo_409",
+    "text": "Àdánidá kì í kánjú, síbẹ̀ gbogbo ohun tí ó ní àkókò rẹ̀ máa ń pé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_410",
+    "text": "Òjò ń rọ̀ sí orí oko olódodo àti aláìṣòdodo; ilẹ̀ ayé kọ́ wa ní ọ̀làwọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_411",
+    "text": "Ìgbésí ayé igi àti odò ń kọ́ wa pé ìbùkún tòótọ́ ni kí a ṣe oore fún àwọn tí ń kọjá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_412",
+    "text": "Wò bí igi ṣe ń tú ewé àtijọ́ sílẹ̀ kí ewé tuntun lè yọ; bẹ́ẹ̀ ni ìgbà ayé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_yo_413",
+    "text": "Ìdákẹ́jẹ́ẹ́ igbó àti ṣíṣàn omi odò lè mú ọkàn tó rẹ̀ padà bọ̀ sípò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_414",
+    "text": "Ilẹ̀ tí a tọ́jú dáradára yóò fúnni ní èso fún ọ̀pọ̀ ìran.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_yo_415",
+    "text": "Oṣùpá kì í bẹ̀rù òru; ó ń tàn pẹ̀lú ìmọ́lẹ̀ díẹ̀ tí ó ní.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_416",
+    "text": "Àwọn ẹyẹ ojú ọ̀run kì í gbin, ṣùgbọ́n wọ́n ń kọrin ọpẹ́ lóòwúrọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_417",
+    "text": "Gbòǹgbò ìgi tó farapamọ́ sábẹ́ ilẹ̀ ló ń gbé òpó gíga rẹ̀ dúró.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_418",
+    "text": "Tí a bá bọ̀wọ̀ fún ilẹ̀ àti odò, àdánidá náà yóò tọ́jú wa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_yo_419",
+    "text": "Afẹ́fẹ́ ìjì àti òòrùn ọ̀sán ń ṣiṣẹ́ pọ̀ láti mú oko pọ́n.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_yo_420",
+    "text": "Òdòdó kì í bá òdòdó míràn díje; ó kàn ń tàn pẹ̀lú ẹ̀wà ara rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_421",
+    "text": "Ìlera ni ọrọ̀ tó ga jù lọ; ẹni tí ó bá ní ìlera ló lè gbádùn gbogbo nǹkan míràn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_yo_422",
+    "text": "Ààbò ara ẹni bẹ̀rẹ̀ láti oúnjẹ rere, omi mímọ́, àti ìsimi títọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_423",
+    "text": "Má fi ìlera rẹ ra owó; tí ara bá ṣubú, owó kò lè ra ọdún tó ti lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_424",
+    "text": "Ìrìn díẹ̀ lójoojúmọ́ àti ẹ̀rín inú dáradára ń jẹ́ oògùn tó lágbára.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_425",
+    "text": "Ara tó sinmi dáradára ló ń mú ọkàn ṣiṣẹ́ pẹ̀lú òye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_426",
+    "text": "Ìbínú àti àníyàn ń jẹ agbára ara bí eèrà ṣe ń jẹ igi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_427",
+    "text": "Àìlera lè mú ènìyàn rẹ̀lẹ̀, ṣùgbọ́n ìtọ́jú ara ṣáájú àìsàn ni ọgbọ́n gidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_428",
+    "text": "Oorun alẹ́ tó dára ni ìtúndá ara tí ìṣẹ́ ọjọ́ náà ti rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_429",
+    "text": "Ìwọ̀ntunwọ̀nsì nínú jíjẹ, mímu, àti ìṣiṣẹ́ ni ọ̀nà sí ìlera pípẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_430",
+    "text": "Mọ rírì ara rẹ bí ilé kan ṣoṣo tí ẹ̀mí rẹ ń gbé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_431",
+    "text": "Omi mímọ́ àti afẹ́fẹ́ òwúrọ̀ jẹ́ ẹ̀bùn àdánidá fún agbára ara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_432",
+    "text": "Dá ìṣẹ́ rẹ dúró nígbà tí ara bá béèrè ìsimi; àpọ́n kì í ṣẹ́gun àìlera.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_433",
+    "text": "Òwò tó pẹ́ títí dúró lórí ìgbẹ́kẹ̀lé oníbàárà, kì í ṣe èrè ojú kan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_434",
+    "text": "Gbogbo ilé-iṣẹ́ ńlá bẹ̀rẹ̀ gẹ́gẹ́ bí èrò kékeré tí a fi ìdúróṣinṣin tọ́jú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_435",
+    "text": "Oníṣòwò ọlọ́gbọ́n ń wá ìṣòro tí òun lè yanjú fún àwùjọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_436",
+    "text": "Ìṣòro lọ́jà kì í ṣe òpin; ó ń kọ́ni ní ọ̀nà míràn láti pín ìníyelórí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_yo_437",
+    "text": "Orúkọ rere ló ń ṣiṣẹ́ bí ìpìlẹ̀ ilé òwò; má ṣe tà á fún èrè kékeré.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_438",
+    "text": "Ìṣòwò nílò ìgboyà láti bẹ̀rẹ̀ àti ìṣàkóso láti dúró ṣinṣin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_439",
+    "text": "Olówò ọlọ́gbọ́n kì í gbẹ́kẹ̀lé ọ̀nà èrè kan ṣoṣo; ó ń pín ewu rẹ̀ pẹ̀lú òye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_440",
+    "text": "Ìtọ́jú owó pẹ̀lú òye ló ń mú kí ilé-iṣẹ́ dàgbà nígbà ọ̀dá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_441",
+    "text": "Bí o bá fi òtítọ́ àti ẹ̀rín bá oníbàárà sọ̀rọ̀, á tún padà wá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_442",
+    "text": "Àtinúdá nínú iṣẹ́ òwò ń yọ́ ààlà tí ìdíje gbé kalẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_yo_443",
+    "text": "Ẹni tí kò bẹ̀rù láti gbé ìgbésẹ̀ kékeré yóò kọ́ ìtàn ńlá pẹ̀lú àkókò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_444",
+    "text": "Ìṣọ̀kan ẹgbẹ́ iṣẹ́ lágbára ju ọgbọ́n ẹnì kan ṣoṣo lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_yo_445",
+    "text": "Bí ọkàn bá pinnu, òkè gíga kò ní lè dúró bí ìdènà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_446",
+    "text": "Ìforítì máa ń dé ibi tí agbára lásán kò lè dé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_yo_447",
+    "text": "Má fi àbájáde ọjọ́ kan dán ìpinnu ọdún pípẹ́ wò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_448",
+    "text": "Odò kékeré kì í ṣẹ̀gún òkúta nípa agbára, ṣùgbọ́n nípa ṣíṣàn déédéé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_449",
+    "text": "Ìpinnu tòótọ́ kì í yẹ̀ nígbà tí afẹ́fẹ́ ìṣòro bá bẹ̀rẹ̀ sí í fẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_450",
+    "text": "Ẹni tí ó bá fẹ́ òkè yóò mú ẹsẹ̀ rẹ̀ le, kì í wo bí òkè ṣe rí lókè.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_yo_451",
+    "text": "Gbogbo ìgbà tí o bá dìde lẹ́yìn ìkọsẹ̀, o ń sọ ìpinnu rẹ di alágbára sí i.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_yo_452",
+    "text": "Rẹ̀wẹ̀sì lè kànkùn sí ọkàn, ṣùgbọ́n má ṣe ṣí ilẹ̀kùn fún un láti gbé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_yo_453",
+    "text": "Ìpinnu ẹni ń hàn nínú ìṣe; ohun tí o ń ṣe ni yóò fi í hàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_454",
+    "text": "Bí ọ̀nà kan bá dí, onípinnu máa ń wá ọ̀nà míràn, kì í wá àwáwí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_455",
+    "text": "Ìṣe tí a fi ìdúróṣinṣin ṣe lè ṣẹ́gun ìṣòro tí ó ga ju ilé lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_yo_456",
+    "text": "Má fẹ̀mí rẹ fún ìdàrúdàpọ̀; sọ̀rọ̀ nípa ìpinnu rẹ pẹ̀lú ìṣe ojoojúmọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_457",
+    "text": "A kì í mọ bí ilé ṣe jìn sí lọ́nà jíjìn; ìrírí ni olùkọ́ tó dára jù.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_458",
+    "text": "Ìṣòro ló ń fi àwọ̀ gidi ọ̀rẹ́ àti ọ̀tá hàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_yo_459",
+    "text": "Ohun tí o bá fi sílẹ̀ nínú òkùnkùn á padà wá sí gbangba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_yo_460",
+    "text": "Kò sí ẹni tí ó pé; ẹni tí ó mọ ìdáwọ́ dúró níbi àṣìṣe ni ọlọ́gbọ́n.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_461",
+    "text": "Àdánwò ọ̀rọ̀ kò tó ìrírí ojoojúmọ́ láti kọ́ ènìyàn ní òye ayé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_yo_462",
+    "text": "Bí o bá ń fọwọ́ yọ ojú ẹlòmíràn, rántí pé ojú tirẹ náà ṣeé fọwọ́ yọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_463",
+    "text": "Ọ̀rọ̀ tí a sọ jáde dà bí ọfà tí a ta; kò ṣeé dá padà mọ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_464",
+    "text": "Ohun tí a gbà lọ́fẹ̀ẹ́ kì í pẹ́ lọ́kàn bí ohun tí a fi làálàá ṣe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_yo_465",
+    "text": "Ìgbésí ayé ń kọ́ni pé bí o bá ṣe fún àwọn míràn, bẹ́ẹ̀ ni ayé yóò ṣe fún ọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_466",
+    "text": "Ẹni tí ò gbọ́ ìkìlọ̀ àgbà yóò kọ́ ẹ̀kọ́ nípa ìyà tirẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_467",
+    "text": "Má fi gbogbo ìrètí rẹ sí àyíká ènìyàn nìkan; kọ́ bí a ṣe ń dúró lórí ẹsẹ̀ rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_yo_468",
+    "text": "Oore kì í gbé; bí ẹni tí o ṣe é fún kò bá rántí, àkókò yóò rántí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_469",
+    "text": "Ọ̀rọ̀ ìbànújẹ́ fọ́ ọkàn, ṣùgbọ́n ọ̀rọ̀ inú rere ń mú ìwòsàn wá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_yo_470",
+    "text": "Ìfọwọ́ṣowọ́pọ̀ àti àánú kì í dín ọrọ̀ ènìyàn kù; wọ́n ń pọ̀ sí i ni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_yo_471",
+    "text": "Má fojú dí oore kékeré; ìṣe àánú kan lè yí ọjọ́ ẹlòmíràn padà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_yo_472",
+    "text": "Ọ̀làwọ́ ọkàn sàn ju ọrọ̀ tí a fi ìgbéraga kó jọ lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_473",
+    "text": "Ẹni tí ó bá ràn aláìní lọ́wọ́ ń kọ́ afárá ayọ̀ fún ara rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_474",
+    "text": "Inú rere ni èdè tí gbogbo ọkàn lè gbọ́ láìka ìyàtọ̀ ènìyàn sí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_475",
+    "text": "Bí o bá ní agbára láti ṣe oore lónìí, má ṣe dúró de ọ̀la.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_yo_476",
+    "text": "Ọ̀rọ̀ àánú nígbà òtútù dà bí aṣọ tó gbóná fún ọkàn alárè.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_yo_477",
+    "text": "Rántí pé gbogbo ènìyàn ló ń ru ẹrù tí ojú rẹ kò lè rí; ṣe pẹ̀lẹ́pẹ̀lẹ́.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_478",
+    "text": "Bí a bá fi inú rere tọ́jú àwùjọ, àlàáfíà yóò jẹ́ adé ìlú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_479",
+    "text": "Gbogbo òdòdó ní àkókò tí ó máa ń yọ àti àkókò tí ó máa ń rọ; ìyípadà jẹ́ òfin ayé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_yo_480",
+    "text": "Má bẹ̀rù láti ṣí ìwé tuntun; gbogbo ìbẹ̀rẹ̀ ní ìmọ́lẹ̀ tirẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_yo_481",
+    "text": "Bí afẹ́fẹ́ bá yí ọ̀nà, ọ̀pọ̀ ìṣe ni a lè ṣàtúnṣe láti tẹ̀lé ọ̀nà rere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_482",
+    "text": "Ìyípadà àgbáyé ń bẹ̀rẹ̀ pẹ̀lú ìyípadà kékeré nínú èrò àti ìṣe ara rẹ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_483",
+    "text": "Àtijọ́ ń kọ́ni, ṣùgbọ́n kò gbọ́dọ̀ dènà wá láti gba tuntun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_yo_484",
+    "text": "Bí o bá di ìrìn àtijọ́ mú ṣinṣin, o kò ní ní ọwọ́ láti gba ohun tuntun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_yo_485",
+    "text": "Ìgbà òjò àti ìgbà ẹ̀ẹ̀rùn ló ń mú ọdún pé; gba àwọn ìyípadà rẹ pẹ̀lú òye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_yo_486",
+    "text": "Ìyípadà kì í rọrùn ní àkọ́kọ́, ṣùgbọ́n ó máa ń mú òpópónà tuntun wá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_487",
+    "text": "Ẹni tí ó bá fẹ́ àtúnṣe gbọ́dọ̀ kọ́kọ́ fún àtúnṣe ní ààyè nínú ọkàn rẹ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_yo_488",
+    "text": "Àtijọ́ ti kọjá, tuntun ti dé; lo àǹfààní òní pẹ̀lú ìgboyà.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_489",
+    "text": "Àyípadà tí a fi ọgbọ́n ṣe ló ń gbé ènìyàn kúrò ní ìbànújẹ́ sí ayọ̀.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_yo_490",
+    "text": "Òtítọ́ kò ní bẹ̀rù òkùnkùn; bí a bá fi í pamọ́, á padà tàn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_yo_491",
+    "text": "Irọ́ lè sáré fún ogún ọdún, òtítọ́ á dé lọ́jọ́ kan á sì bá a.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_yo_492",
+    "text": "Ọ̀rọ̀ òtítọ́ lè korò ní àkọ́kọ́, ṣùgbọ́n ó máa ń gba ọkàn lórí lẹ́yìn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_yo_493",
+    "text": "Ìwà òdodo ni aṣọ àlàyé tí kì í gbó níwájú àgbáyé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_yo_494",
+    "text": "Sọ òtítọ́ lọ́nà pẹ̀lẹ́pẹ̀lẹ́; òtítọ́ láìsí àánú lè mú ọgbẹ́ wá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_yo_495",
+    "text": "Ìgbésí ayé òtítọ́ máa ń fúyẹ́; èké nìkan ló ń béèrè àpò ẹrù wúwo nígbà gbogbo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_yo_496",
+    "text": "Òtítọ́ ní ìníyelórí tó ju ọ̀rọ̀ àpọ́nlé lásán lọ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_yo_497",
+    "text": "Ọkàn tí ó nífẹ̀ẹ́ òdodo kì í bẹ̀rù ìdájọ́ àkókò.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_yo_498",
+    "text": "Ìṣe òtítọ́ ní ìkọ̀kọ̀ ni ìpìlẹ̀ orúkọ rere ní gbangba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_yo_499",
+    "text": "Àgbàlagbà tí ó bá sọ òtítọ́ fún àwọn ènìyàn kò ní ní ìtìjú.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_yo_500",
+    "text": "Bí òtítọ́ bá dúró ṣinṣin, gbogbo irọ́ yóò fọ́ bí ìgbì lórí àpáta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_038"
+    ]
+  }
+]

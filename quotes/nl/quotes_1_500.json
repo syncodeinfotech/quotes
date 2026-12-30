@@ -1,0 +1,4508 @@
+[
+  {
+    "id": "quote_nl_001",
+    "text": "Wie wacht tot de wind gaat liggen, blijft eeuwig aan de wal staan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_002",
+    "text": "Een kleine duw aan het wiel zet soms de hele wagen in beweging.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_003",
+    "text": "De eerste schep aarde lijkt weinig, maar zonder die ene schep komt er geen sloot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_004",
+    "text": "Zin komt zelden vanzelf aanwaaien; meestal klopt ze aan zodra je begint.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_005",
+    "text": "Laat je dag niet regeren door wat je uitstelt, maar door wat je vandaag aanpakt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_006",
+    "text": "Geen enkele trap wordt bovenin beklommen; je wint altijd op de eerste trede.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_007",
+    "text": "Een vlammetje in de hand is meer waard dan een groot vuur in gedachten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_nl_008",
+    "text": "Wie zijn laarzen alvast aantrekt, heeft de helft van de modder al overwonnen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_009",
+    "text": "Je hoeft de hele dijk niet in één keer te leggen; begin met één zak zand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_010",
+    "text": "Twijfel praat graag lang, maar daadkracht spreekt in één zin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_011",
+    "text": "Elke ochtend legt een leeg vel papier voor je klaar; vul het met iets dat telt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_nl_012",
+    "text": "Wie stil blijft zitten uit angst voor tegenwind, voelt nooit hoe lekker fietsen voor de wind is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_013",
+    "text": "Echte winst zit zelden in het lawaai van het podium, maar in de stilte van de voorbereiding.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_014",
+    "text": "De aanhouder wint, maar alleen als hij onderweg ook luistert naar het veld.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_015",
+    "text": "Rijkdom die je rust kost, is eigenlijk een verkapte rekening.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_016",
+    "text": "Hoge bomen vangen veel wind, dus zorg eerst dat je wortels diep zitten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_017",
+    "text": "Een mooie oogst begint altijd maanden eerder met vuile handen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_018",
+    "text": "Wie alleen de finish bekijkt, vergeet hoeveel kilometer er in het zweet zat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_019",
+    "text": "Het mooiste resultaat is een prestatie waar je 's avonds met een gerust geweten op terugkijkt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_020",
+    "text": "Geef je ambitie vleugels, maar zet je voeten stevig op de klei.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_nl_021",
+    "text": "Vooruitgang meet je niet aan het applaus van anderen, maar aan je eigen groei.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_022",
+    "text": "Een vakman herkent men niet aan zijn gereedschap, maar aan de afwerking van zijn werk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_023",
+    "text": "Soms is niet meedoen met de haast van iedereen de grootste overwinning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_024",
+    "text": "Wie de kleine klusjes met liefde doet, krijgt vanzelf de grote toevertrouwd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_025",
+    "text": "Het leven is geen rechte snelweg, maar een kronkelende dijk vol uitzichten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_026",
+    "text": "Tussen werken en zorgen door moet er ook nog ruimte blijven om gewoon te leven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_027",
+    "text": "Geen enkele dag is precies hetzelfde, zelfs niet als het brood en de koffie dat wel zijn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_028",
+    "text": "Wie alles wil vasthouden, heeft zijn handen te vol om iets nieuws te ontvangen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_029",
+    "text": "Een goed leven smaakt als zelfgebakken brood: eenvoudig, eerlijk en warm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_030",
+    "text": "Laat de dagen niet alleen tellen; geef ze een verhaal dat je wilt onthouden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_031",
+    "text": "Soms brengt de regen juist het groen dat we al weken missen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_032",
+    "text": "Leven is leren fietsen in zowel zonneschijn als Hollandse buien.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_033",
+    "text": "Je ontdekt pas hoe licht de rugzak kan zijn als je stopt met oude stenen meedragen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_nl_034",
+    "text": "De kunst is niet om altijd overeind te blijven, maar om soepel mee te veren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_035",
+    "text": "Het leven fluistert vaker dan het schreeuwt; wie haast heeft, mist de mooiste zinnen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_036",
+    "text": "Elke leeftijd heeft haar eigen muziek, zolang je maar blijft luisteren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_037",
+    "text": "Oprechte liefde zit niet in grote beloften, maar in het onthouden hoe iemand zijn thee drinkt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_038",
+    "text": "Liefhebben is een stoel bijschuiven zonder dat de ander hoeft te vragen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_039",
+    "text": "Waar vertrouwen woont, hoeft de deur niet op slot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_nl_040",
+    "text": "Tederheid maakt zelfs een stugge dag nog bewoonbaar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_041",
+    "text": "Liefde is elkaars stilte verdragen zonder die meteen te willen opvullen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_042",
+    "text": "Wie iemand echt ziet, geeft een mooier geschenk dan goud kan kopen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_043",
+    "text": "In een goed huwelijk telt men geen gelijken, maar draagt men samen de last.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_044",
+    "text": "Een warm woord in de winter blijft langer hangen dan een hele zomer zon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_045",
+    "text": "Liefde dwingt niet; ze houdt de hand losjes vast zodat blijven een keuze blijft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_046",
+    "text": "Soms zegt een hand op een schouder meer dan een uur vol wijze raad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_nl_047",
+    "text": "Wie leert liefhebben zonder eisen, ontdekt pas hoe ruim een hart kan zijn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_nl_048",
+    "text": "Kleine attenties zijn de stille hechtingen waarmee een leven samen blijft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_049",
+    "text": "Een echte vriend kent je gekkigheid en gaat toch naast je zitten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_050",
+    "text": "Op een lange regenachtige zondag blijkt wie er werkelijk bij je hoort.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_051",
+    "text": "Oude vrienden zijn als goede boeken: je pakt ze na jaren weer op en voelt je direct thuis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_052",
+    "text": "Vriendschap groeit niet van grote feesten, maar van samen een bak koffie aan de keukentafel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_nl_053",
+    "text": "Een vriend zegt niet wat je wilt horen, maar wel wat je moet weten — met zachte stem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_054",
+    "text": "Gedeelde lach halveert de zwaarte van elke doordeweekse week.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_055",
+    "text": "Trouw herken je niet aan hoeveel iemand praat in goede tijden, maar aan zijn komst in slechte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_056",
+    "text": "Bij ware vrienden hoef je je beste kleren niet aan te trekken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_057",
+    "text": "Goede vriendschap heeft geen vaste agenda nodig, alleen open oren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_058",
+    "text": "Een vriend die eerlijk tegen je durft te zijn, is zeldzamer dan een mooie zomer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_059",
+    "text": "Samen zwijgen zonder ongemak is het mooiste bewijs van vertrouwen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_060",
+    "text": "Wie altijd op zoek is naar nieuwe bekenden, vergeet soms de oude goudmijn te onderhouden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_061",
+    "text": "Geluk zit vaak in een droog fietszadel na een dag vol buien.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_062",
+    "text": "Tevredenheid is de kunst om genoeg te noemen wat er al op tafel staat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_063",
+    "text": "Wie steeds verder kijkt voor blijdschap, loopt er meestal dwars aan voorbij.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_064",
+    "text": "Een licht hart reist sneller dan een dikke portemonnee.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_065",
+    "text": "Geluk schuilt zelden in de jackpot, maar wel in een goede nachtrust en aardige buren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_066",
+    "text": "Ochtendzon op een vers kopje koffie kan een hele week goedmaken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_067",
+    "text": "Wie leert genieten van gewone dingen, is vaker blij dan hij denkt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_068",
+    "text": "Echte vrolijkheid dwing je niet af; je maakt er ruimte voor door minder te vergelijken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_nl_069",
+    "text": "Zelfs een kleine lach laat een zware kamer meteen wat lichter lijken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_070",
+    "text": "Geluk is geen bestemming met een bordje langs de weg, maar de manier waarop je loopt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_nl_071",
+    "text": "Een opgeruimd hoofd geeft meer rust dan een opgeruimde schuur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_072",
+    "text": "Wie blij wordt van het geluk van een ander, heeft dubbel zoveel om te vieren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_073",
+    "text": "Verdriet is de schaduw van liefde die ergens heeft gewoond.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_nl_074",
+    "text": "Tranen zijn geen bewijs van zwakte, maar van een hart dat niet is verhard.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_075",
+    "text": "Sommige stiltes wegen zwaar; geef ze tijd in plaats van ze weg te praten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_076",
+    "text": "Gemis houdt zich niet aan de kalender, maar het wordt op den duur wel draaglijker.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_077",
+    "text": "Ook na de somberste novembermaand komt uiteindelijk de lente terug.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_078",
+    "text": "Pijn mag er even zijn; pas als je haar verstopt, gaat ze onderhuids woekeren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_079",
+    "text": "Een gebroken dag betekent nog geen gebroken leven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_080",
+    "text": "Rouw is leren ademen in een kamer waarin een vertrouwde stoel leeg staat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_081",
+    "text": "Wie een ander troost zonder haast, maakt het donker net een beetje kleiner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_082",
+    "text": "Zachte woorden helpen niet alles weg, maar ze houden de kou wel even buiten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_083",
+    "text": "Zelfs als je stem breekt, mag je verhaal gehoord worden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_084",
+    "text": "Na een lange storm blijft het water nog een tijdje onrustig voordat het weer helder wordt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_085",
+    "text": "Een enkel eerlijk boek kan een deur openen waarvan je niet wist dat hij er zat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_086",
+    "text": "Wie met open ogen door de wijk loopt, ziet overal verhalen wachten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_087",
+    "text": "De mooiste vonken springen over tijdens een onverwacht gesprek aan de bar of in de trein.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_088",
+    "text": "Geef je nieuwsgierigheid de vrije loop; ze vindt de paadjes die kaarten overslaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_nl_089",
+    "text": "Soms heb je maar één goed voorbeeld nodig om te geloven dat het anders kan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_nl_090",
+    "text": "Laat je verwondering niet wegsnijden door de nuchterheid van alledag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_091",
+    "text": "Nieuwe ideeën kloppen meestal aan wanneer je handen iets simpels doen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_092",
+    "text": "Kijk af en toe omhoog naar de wolkenluchten; dat zet kleine zorgen weer in verhouding.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_093",
+    "text": "Wie zelf licht verspreidt, hoeft niet te klagen dat de avond vroeg valt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_094",
+    "text": "Een moedige keuze van één mens kan een hele omgeving wakker schudden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_095",
+    "text": "Verwondering is het stille begin van elk mooi kunstwerk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_096",
+    "text": "Laat je niet alleen inspireren door grote namen, maar ook door stille volhouders om je heen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_097",
+    "text": "Een optimistische blik ontkent de regen niet, maar vergeet ook niet een paraplu mee te nemen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_098",
+    "text": "Hoe je naar een tegenslag kijkt, bepaalt of het een muur wordt of een opstapje.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_nl_099",
+    "text": "Wie steeds naar onkruid speurt, ziet de rozen in de border over het hoofd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_100",
+    "text": "Geef goede gedachten net zoveel aandacht als je zorgen; ze groeien waar je water geeft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_101",
+    "text": "Zelfs bij tegenwind leer je beter sturen en sterkere benen krijgen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_102",
+    "text": "Eén lichtpuntje aan de horizon is al genoeg om de koers te bepalen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_103",
+    "text": "Een vriendelijk woord tegen jezelf zet de hele ochtend in een andere toon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_nl_104",
+    "text": "Geen enkele grauwe maandag houdt eeuwig stand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_105",
+    "text": "Wie vandaag zoekt wat wél werkt, vindt morgen makkelijker een oplossing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_106",
+    "text": "Houd je zorgen klein en je vertrouwen ruim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_nl_107",
+    "text": "Veerkracht is niet nooit somber zijn, maar steeds weer het gordijn openschuiven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_108",
+    "text": "Achter elk dichtgeslagen raam zit meestal nog een achterdeur op een kier.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_109",
+    "text": "Wie altijd op andermans oordeel wacht, vaart met andermans kompas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_110",
+    "text": "Je hoeft niet te schreeuwen om gehoord te worden; sta gewoon rustig in je eigen schoenen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_111",
+    "text": "Vergelijk jouw begin niet met iemand anders zijn twintigste jaar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_112",
+    "text": "Zelfvertrouwen groeit niet uit mooie praatjes, maar uit beloften aan jezelf die je nakomt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_113",
+    "text": "Laat een enkel onhandig antwoord niet bepalen wat je waard bent.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_nl_114",
+    "text": "Je eigen stem klinkt het zuiverst wanneer je stopt met imiteren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_115",
+    "text": "Durf 'nee' te zeggen zonder een hele verdediging op tafel te leggen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_116",
+    "text": "Wie zijn zwakke plekken kent en accepteert, is moeilijk uit het veld te slaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_117",
+    "text": "Steun op je eigen ervaring; je hebt al vaker moeilijke bochten gehaald dan je nu beseft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_118",
+    "text": "Bescheidenheid is mooi, maar jezelf voortdurend wegcijferen helpt niemand vooruit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_119",
+    "text": "Een stevige boom buigt niet bij elk fluitje van de buren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_120",
+    "text": "Vertrouw op het vakmanschap dat je in stilte hebt opgebouwd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_121",
+    "text": "Het enige wat ik weet, is dat ik niets weet.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_122",
+    "text": "Eén zwaluw maakt nog geen zomer.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_123",
+    "text": "Wie veel praat, hoort weinig; wie rustig luistert, leert twee keer zo snel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_124",
+    "text": "Beter laat gekeerd dan half verdwaald doorgefietst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_125",
+    "text": "Gelijk hebben is soms minder waard dan de rust bewaren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_126",
+    "text": "Wie het hele plaatje wil zien, moet af en toe een stap achteruit doen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_127",
+    "text": "Stille waters hebben diepe gronden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_128",
+    "text": "Geef geen raad aan iemand die alleen maar even zijn verhaal kwijt wil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_129",
+    "text": "Een goed oordeel vraagt om koel water op hete emoties.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_130",
+    "text": "Slimme woorden winnen discussies, maar wijze woorden voorkomen ze.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_131",
+    "text": "Kennis vertelt je hoe iets werkt; wijsheid vertelt je wanneer je het beter laat liggen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_132",
+    "text": "Wie de wind ziet draaien, schreeuwt niet tegen de lucht, maar zet zijn zeil bij.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_133",
+    "text": "Een goede leraar geeft geen kant-en-klare antwoorden, maar wakkert vragen aan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_134",
+    "text": "Leren stopt niet bij het diploma; de beste lessen komen pas in het echte werk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_135",
+    "text": "Wie een kind nieuwsgierig houdt, geeft het een kompas voor de rest van zijn leven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_nl_136",
+    "text": "Een fout in het schrift is geen ramp, maar een aanwijzing waar aandacht nodig is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_nl_137",
+    "text": "Onderwijs dat alleen het hoofd vult en het hart overslaat, is maar half werk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_138",
+    "text": "De moed om 'ik snap het niet' te zeggen, opent de deur naar echt begrip.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_139",
+    "text": "Wie zelf blijft leren, blijft altijd een betere docent.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_140",
+    "text": "Oefening baart kunst, zeker wanneer het geduld soms op de proef wordt gesteld.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_141",
+    "text": "Goede vragen blijven hangen lang nadat het antwoord is vergeten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_142",
+    "text": "School leert je rekenen; het leven leert je wat echt telt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_143",
+    "text": "Geduld aan de leestafel betaalt zich later dubbel terug.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_144",
+    "text": "Wie zijn kennis begrijpelijk deelt, laat anderen twee keer zo hoog klimmen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_nl_145",
+    "text": "Lezen is reizen zonder je jas van de kapstok te halen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_nl_146",
+    "text": "Een boek op de plank is mooi, maar een boek in je hoofd werkt voor je.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_nl_147",
+    "text": "Wie denkt alles al te weten, sluit de ramen terwijl er frisse lucht waait.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_148",
+    "text": "Feiten zijn losse stenen; pas met inzicht bouw je er een stevig huis van.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_149",
+    "text": "Echte deskundigheid herken je aan iemand die moeilijke dingen eenvoudig uitlegt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_nl_150",
+    "text": "Wie zich door één bron laat voeden, krijgt al snel een eenzijdige kijk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_151",
+    "text": "Nieuwsgierigheid houdt de geest scherper dan welk raadsel dan ook.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_152",
+    "text": "De waarde van kennis groeit zodra je haar deelt met een ander.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_153",
+    "text": "Luisteren naar iemand die heel anders denkt, leert je meer dan drie keer knikken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_154",
+    "text": "Achter elke snelle mening schuilt vaak een gemiste bladzijde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_155",
+    "text": "Wie onderzoekt met een open blik, komt verder dan wie slechts zijn gelijk zoekt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_156",
+    "text": "Een goed bewaarde notitie redt soms een idee van de vergetelheid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_157",
+    "text": "Thuis is geen postcode, maar het adres waar ze weten hoe je lacht als je moe bent.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_nl_158",
+    "text": "Een gezin vormt geen perfect schilderij, maar een deken met herinneringen en naden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_159",
+    "text": "Ouders geven je stevige wortels en leren je daarna je eigen koers varen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_160",
+    "text": "Samen aan tafel eten heelt meer kleine breuken dan de meeste mensen vermoeden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_161",
+    "text": "Familie is weten dat je zelfs na lange stilte nog gewoon mag binnenlopen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_nl_162",
+    "text": "De verhalen van opa en oma zijn bruggen die verdwijnen als niemand ze opschrijft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_163",
+    "text": "Broers en zussen zijn de eerste getuigen van wie we waren voordat de wereld meekeek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_nl_164",
+    "text": "In elk gezin klinkt wel eens een harde toon; echte liefde zoekt daarna de melodie weer op.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_nl_165",
+    "text": "Een kind onthoudt niet wat je kocht, maar of je naast hem zat op de rand van het bed.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_166",
+    "text": "Wie respect toont aan ouderen, geeft jongeren een les zonder één woord te zeggen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_nl_167",
+    "text": "Een stevig ouderlijk huis is als een goede dijk: je merkt pas hoe belangrijk die is bij storm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_168",
+    "text": "Zoals het klokje thuis tikt, tikt het nergens.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_169",
+    "text": "Goed luisteren betekent dat je niet ondertussen alvast je eigen antwoord klaarzet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_170",
+    "text": "Respect zie je niet in grote woorden, maar in hoe iemand reageert als hij geïrriteerd is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_171",
+    "text": "Een relatie groeit wanneer twee mensen nieuwsgierig blijven naar elkaars binnenwereld.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_nl_172",
+    "text": "Kleine misverstanden worden pas muren als niemand er overheen durft te kijken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_nl_173",
+    "text": "Eerlijkheid zonder zachtheid kan snijden; zachtheid zonder eerlijkheid blijft leeg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_174",
+    "text": "Wie altijd de maat neemt van de ander, vergeet zelf het eigen huis te meten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_175",
+    "text": "Een oprecht 'sorry' legt soms in één minuut bij wat trots maanden laat rotten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_nl_176",
+    "text": "Mensen gaan vaak niet weg om één grote ruzie, maar om honderd onuitgesproken dingen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_177",
+    "text": "Geef anderen de ruimte om te veranderen; niemand blijft tien jaar dezelfde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_178",
+    "text": "Wie betrouwbaar is in kleine afspraken, wint vertrouwen voor de grote keuzes.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_179",
+    "text": "Praat mét mensen in plaats van over ze; dat maakt elke buurt een stuk warmer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_180",
+    "text": "Een goed gesprek laat allebei de kanten iets wijzer en iets lichter achter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_181",
+    "text": "Geen graan komt in de schuur zonder dat iemand eerst het land omploegt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_nl_182",
+    "text": "Eerlijke arbeid geeft een rust die door niets nagemaakt kan worden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_183",
+    "text": "Talent opent soms de deur, maar toewijding zorgt dat je er mag blijven werken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_184",
+    "text": "Vele kleintjes maken één grote.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_185",
+    "text": "De smid klopt niet één keer op het ijzer; hij weet dat hitte en herhaling vormen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_186",
+    "text": "Wie alleen werkt als het zonnetje schijnt, blijft lang met lege handen staan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_187",
+    "text": "Goed gereedschap scheelt de helft, maar de hand die het stuurt blijft beslissend.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_nl_188",
+    "text": "Zweet op het voorhoofd is vaak het eerlijkste bewijs van vakliefde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_nl_189",
+    "text": "Wie zorg draagt voor de details, hoeft minder tijd te verspillen aan herstelwerk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_190",
+    "text": "Van praten over een brug ligt er nog geen plank over de sloot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_191",
+    "text": "Stille inzet krijgt zelden meteen applaus, maar de resultaten spreken vanzelf.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_nl_192",
+    "text": "Hard werken is pas echt wijs als je ook weet wanneer het tijd is om de bezem weg te zetten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_193",
+    "text": "Durf groot te dromen, maar teken het plan met een scherp potlood.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_194",
+    "text": "Een droom die je nooit deelt of toetst, blijft een luchtkasteel zonder voordeur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_195",
+    "text": "Zelfs een kleine tuin begon ooit als een schets op de achterkant van een envelop.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_196",
+    "text": "Geef je dromen geen einddatum van een ander; jouw ritme is van jou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_197",
+    "text": "Wie nooit iets onmogelijks durft te verbeelden, herhaalt alleen het verleden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_198",
+    "text": "Bescherm een pril idee tegen mensen die alles meteen te klein rekenen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_nl_199",
+    "text": "Verbeelding geeft richting, maar volharding levert het bouwmateriaal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_200",
+    "text": "Sommige dromen vragen niet om meer moed, maar om minder uitstel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_201",
+    "text": "Houd je oog op de horizon en je vingers aan het werk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_202",
+    "text": "Wat vandaag nog vergezocht klinkt, kan over vijf jaar gewoon normaal lijken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_203",
+    "text": "Laat een oude teleurstelling niet bepalen hoe groot je nu nog durft te denken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_204",
+    "text": "Een droom krijgt pas gewicht wanneer je er tijd in je agenda voor vrijmaakt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_205",
+    "text": "Een doel zonder duidelijke richting is als zeilen zonder roer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_206",
+    "text": "Wie op tien konijnen tegelijk jaagt, komt met lege handen thuis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_207",
+    "text": "Zet één haalbare stap per dag; dat brengt je verder dan een groots plan in een la.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_208",
+    "text": "Soms is schrappen van onnodige plannen de snelste weg naar het echte doel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_209",
+    "text": "Meet je vooruitgang regelmatig, zodat je merkt wanneer je afdrijft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_210",
+    "text": "Een lijstje van drie heldere zaken verslaat altijd een hoofd vol twintig vage ideeën.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_211",
+    "text": "Verwar drukte niet met richting; snel rondjes rennen is nog geen vooruitgang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_212",
+    "text": "Kies doelen waar je hart ook op een regenachtige dinsdag nog achter staat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_213",
+    "text": "Wie zijn koers bijstelt bij storm, verliest het doel niet uit het oog.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_214",
+    "text": "Een duidelijk eindpunt maakt elke tussenstap overzichtelijker.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_nl_215",
+    "text": "Begin vandaag met wat binnen handbereik ligt; de rest volgt stap voor stap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_216",
+    "text": "Schrijf je voornemen op en laat je daden het nakomen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_217",
+    "text": "Een goede leider loopt niet altijd voorop om gezien te worden, maar om de modder te verkennen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_218",
+    "text": "Gezag koop je niet met een luide stem, maar verdien je met eerlijke daden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_219",
+    "text": "Wie anderen laat groeien, maakt zijn eigen schouder alleen maar steviger.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_220",
+    "text": "Echt leiderschap merk je pas wanneer de leider even niet in de kamer is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_221",
+    "text": "Neem bij mislukking de wind op de borst en deel bij winst de zon met de ploeg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_222",
+    "text": "Luisteren naar het kleinste lid van de groep voorkomt vaak de grootste vergissing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_223",
+    "text": "Een stuurman die in paniek raakt, zet het hele schip aan het wankelen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_224",
+    "text": "Goede voorbeelden zeggen tien keer meer dan dikke beleidsstukken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_225",
+    "text": "Durf 'ik had het mis' te zeggen; dat kost even trots maar levert jaren respect op.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_226",
+    "text": "Wie leiding geeft met aandacht voor de mens, krijgt werk dat verder gaat dan plicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_227",
+    "text": "Duidelijkheid geven is een daad van zorg, niet van strengheid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_228",
+    "text": "De beste leiders zijn vaak mensen die eerst goed geleerd hebben om te dienen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_229",
+    "text": "Regelmaat doet in stilte wat losse sprintjes nooit voor elkaar krijgen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_230",
+    "text": "Kleine gewoonten zijn de onzichtbare balken die het hele dak dragen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_231",
+    "text": "Wie op zijn zin wacht om te beginnen, oefent vooral in uitstellen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_232",
+    "text": "Zelfbeheersing is vandaag een klein offer brengen voor rust morgen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_233",
+    "text": "Begin vroeg met het moeilijkste; de rest van de dag voelt daarna als meewind.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_234",
+    "text": "Een goede gewoonte kost een paar weken moeite en schenkt jaren gemak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_235",
+    "text": "Richting houden lukt beter met vaste routines dan met grote voornemens in januari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_236",
+    "text": "Wie 's avonds zijn spullen klaarlegt, begint de ochtend met voorsprong.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_237",
+    "text": "Discipline is jezelf trouw blijven ook wanneer niemand kijkt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_238",
+    "text": "Liever elke dag twintig minuten aandacht dan eens per maand een uitgeputte marathon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_239",
+    "text": "Orde in de kleine dingen schept lucht voor de grote.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_240",
+    "text": "Wie zijn eigen afspraken serieus neemt, merkt dat anderen dat vanzelf ook doen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_nl_241",
+    "text": "Tijd glipt geruisloos tussen je vingers als zand uit de duinen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_242",
+    "text": "Geen enkele wekker geeft een verloren uur terug.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_243",
+    "text": "Wie altijd zegt 'ik heb geen tijd', bedoelt meestal dat iets anders voorrang kreeg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_244",
+    "text": "Besteed je aandacht daar waar je over vijf jaar nog blij mee bent.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_245",
+    "text": "Een halfuur echte aandacht is meer waard dan een hele avond half aanwezig zijn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_246",
+    "text": "Uitstellen maakt kleine taken zwaar en mooie plannen grijs.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_247",
+    "text": "Haast heeft al menige mooie kans voorbijgelopen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_248",
+    "text": "De juiste timing maakt soms meer verschil dan dubbele kracht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_249",
+    "text": "Wie vandaag goed gebruikt, kijkt morgen rustiger vooruit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_250",
+    "text": "Oude uren kun je niet opnieuw spinnen; je kunt alleen het volgende klosje netter opwinden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_251",
+    "text": "Elke generatie denkt dat ze haast heeft, en ontdekt te laat dat de mooiste momenten traag waren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_252",
+    "text": "Soms is een uurtje niets doen de snelste manier om je gedachten in te halen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_253",
+    "text": "Gras groeit niet harder als je eraan trekt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_254",
+    "text": "Goede soep, goede kaas en echte vriendschap vragen allemaal om tijd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_nl_255",
+    "text": "Wie zaait in de ochtend, graaft het zaad 's middags niet op om te kijken of het werkt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_nl_256",
+    "text": "Geduld is niet stilletjes wachten tot het voorbij is, maar rustig blijven terwijl je bouwt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_257",
+    "text": "Langzaam en stevig komt vaker aan dan gehaast en onzorgvuldig.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_258",
+    "text": "Een eik staat er niet na één regenbui; geef ook je eigen groei de seizoenen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_259",
+    "text": "Haastig werk wordt vaak twee keer gedaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_260",
+    "text": "Soms lost een probleem zich op als je het één nacht rustig laat bezinken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_261",
+    "text": "Wie zijn boosheid even laat afkoelen, bespaart zichzelf dagen van spijt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_262",
+    "text": "Zelfs de winter gaat voorbij voor wie de kachel rustig brandende houdt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_263",
+    "text": "Geef anderen de tijd om te leren wat jij zelf ook niet in één dag kon.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_264",
+    "text": "De druppel holt de steen niet door kracht, maar door steeds weer te vallen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_265",
+    "text": "Niet omdat de dingen moeilijk zijn durven wij ze niet, maar omdat wij ze niet durven zijn ze moeilijk.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_266",
+    "text": "Moed is niet de afwezigheid van bibberende knieën, maar toch de stap naar voren zetten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_267",
+    "text": "Soms is de moedigste daad van de dag gewoon eerlijk zeggen wat je voelt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_268",
+    "text": "Wie nooit een grens oversteekt, leert nooit hoe groot de wereld achter het hek is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_269",
+    "text": "Echte dapperheid toont zich niet in grootspraak, maar in rustige standvastigheid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_270",
+    "text": "Durf hulp te vragen wanneer de last te zwaar wordt; dat is wijsheid, geen zwakte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_271",
+    "text": "Breek de gewoonte die je klein houdt, ook als dat even onwennig voelt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_272",
+    "text": "Zachte mensen met een rechte rug veranderen meer dan harde schreeuwers.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_273",
+    "text": "Springen in het diepe wordt makkelijker zodra je stopt met alleen maar naar de rand te staren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_274",
+    "text": "Opkomen voor wie geen stem heeft, vraagt om ruggengraat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_275",
+    "text": "Soms heb je moed nodig om te blijven, en soms nog meer om weg te lopen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_276",
+    "text": "Nieuwe paden ontstaan pas wanneer iemand als eerste het hoge gras instapt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_nl_277",
+    "text": "Zelfs na de langste winternacht breekt ergens toch weer het eerste ochtendlicht door.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_278",
+    "text": "Hoop is het kleine lampje dat je laat branden zodat je het pad blijft zien.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_nl_279",
+    "text": "Achter de wolken schijnt de zon, ook als het hier nog even giet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_280",
+    "text": "Waar nog een kiem onder de sneeuw zit, heeft de lente het laatste woord.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_281",
+    "text": "Geef een slecht seizoen niet de macht om het hele verhaal te herschrijven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_nl_282",
+    "text": "Soms is een enkel aardig bericht genoeg om een zware dag om te kantelen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_283",
+    "text": "Blijf ramen op een kier zetten; frisse lucht weet de weg naar binnen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_284",
+    "text": "Hoop wacht niet op zekerheid; ze bouwt verder met vertrouwen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_nl_285",
+    "text": "Elke nieuwe morgen geeft een kans om het iets lichter aan te pakken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_286",
+    "text": "Zelfs uit scherven kan soms een mooier mozaïek groeien.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_nl_287",
+    "text": "Wie met hoop zaait, houdt zelfs tijdens de droogte de moed erin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_288",
+    "text": "Geen storm is zo sterk dat de vogels daarna niet weer gaan zingen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_289",
+    "text": "Vertrouwen is een brug bewandelen terwijl de mist het andere einde nog verbergt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_290",
+    "text": "Stil geloof in het goede geeft rust waar cijfers en plannen ophouden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_291",
+    "text": "Wie steeds alle zekerheden op papier wil, mist de kracht van overgave.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_nl_292",
+    "text": "Een vaste kern vanbinnen houdt je recht wanneer buiten alles draait.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_293",
+    "text": "Overtuiging zonder zachtheid wordt star; overtuiging met mededogen wordt een anker.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_294",
+    "text": "Soms weet het hart eerder wat klopt dan het hoofd het kan uitleggen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_295",
+    "text": "Geloof in kleine wonderen maakt het gewone leven rijker.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_296",
+    "text": "Vertrouwen opbouwen duurt jaren, maar het draagt ook in donkere uren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_297",
+    "text": "Je hoeft het hele pad vooruit niet te verlichten om de volgende stap te vertrouwen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_298",
+    "text": "Een open hart vindt houvast waar een gesloten geest alleen muren ziet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_nl_299",
+    "text": "Laat je vertrouwen in mensen niet bepalen door één enkele teleurstelling.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_300",
+    "text": "Waar oprecht vertrouwen groeit, verdwijnt de angst langzaam naar de achtergrond.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_301",
+    "text": "Wrok koesteren is zelf het zoute water drinken en hopen dat de ander dorst krijgt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_302",
+    "text": "Vergeven betekent niet goedpraten; het betekent jezelf weer vrijheid geven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_303",
+    "text": "Wie steeds oude rekeningen ophaalt, maakt vandaag alleen maar armer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_304",
+    "text": "Een open wond geneest slecht als je er elke avond opnieuw aan krabt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_nl_305",
+    "text": "Zand erover gooien vraagt soms meer kracht dan het laatste woord halen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_306",
+    "text": "Geef ook jezelf af en toe pardon voor de dagen dat je het even niet beter wist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_307",
+    "text": "Verzoening begint vaak met één mens die zijn trots even op de kast zet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_308",
+    "text": "Loslaten is de deur dichtdoen achter de wind die je huis koud maakte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_309",
+    "text": "Wie kan vergeven, loopt lichter naar het volgende hoofdstuk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_310",
+    "text": "Wraak vult even het ego, maar laat de ziel daarna hongerig achter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_311",
+    "text": "Soms komt begrip pas jaren later, maar rust kun je vandaag al kiezen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_312",
+    "text": "Echte mildheid begint bij beseffen dat niemand foutloos door de wereld loopt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_313",
+    "text": "Wie telt wat er al is, merkt hoe vaak het genoeg blijkt te zijn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_314",
+    "text": "Een simpele 'dank je wel' kost niets en verandert vaak iemands hele middag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_315",
+    "text": "Schoon drinkwater, een warm bed en een goede lach zijn grotere rijkdom dan menigeen beseft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_316",
+    "text": "Dankbaarheid verandert een gewone maaltijd in een klein feest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_317",
+    "text": "Pas als de fietsband lek is, waardeer je alle duizenden kilometers dat die heel bleef.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_318",
+    "text": "Wie dankbaar terugkijkt, stapt steviger de toekomst in.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_319",
+    "text": "Zeg het vaker wanneer je iemand waardeert; bloemen komen beter aan als ze nog te ruiken zijn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_320",
+    "text": "Een dankbaar hart vindt zelfs in een druk jaar genoeg reden om te glimlachen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_321",
+    "text": "Aandacht voor het kleine voorkomt dat je blind wordt voor het grote.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_322",
+    "text": "Genoeg is een rijke maat die veel mensen te laat leren kennen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_323",
+    "text": "Elke goede ontmoeting verdient even een stil moment van waardering.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_nl_324",
+    "text": "Wie de kleine zegeningen benoemt, geeft zijn zorgen minder plaats.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_325",
+    "text": "Innerlijke rust vind je niet door elke storm te stoppen, maar door te leren vertragen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_326",
+    "text": "Wie niet overal op reageert, bewaart zijn energie voor wat echt telt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_327",
+    "text": "Een stil uur zonder scherm geeft soms meer herstel dan een hele vrije dag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_328",
+    "text": "Vrede begint vaak in je eigen woonkamer, met een kalme toon en open oren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_nl_329",
+    "text": "Niet elke uitnodiging voor een ruzie hoeft te worden aangenomen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_330",
+    "text": "Stilte is geen leegte; het is ruimte waarin je je eigen gedachten weer hoort.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_331",
+    "text": "Een oprecht geweten is het zachtste hoofdkussen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_332",
+    "text": "Kalmte win je niet door de buitenwereld te temmen, maar door je eigen adem te volgen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_333",
+    "text": "Harmonie vraagt niet om dezelfde stemmen, maar om mensen die naar elkaar luisteren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_334",
+    "text": "Laat de ruis van de wereld af en toe buiten bij de voordeur staan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_nl_335",
+    "text": "Wie tevreden is met eenvoud, is veel moeilijker op te jagen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_336",
+    "text": "Zelfs een kort rondje door het park spoelt veel onrust van de dag weg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_337",
+    "text": "Een reis van duizend mijl begint met één enkele stap.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_029",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_338",
+    "text": "In de stilte tussen twee gedachten merk je soms hoe weinig je echt mist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_339",
+    "text": "Wie zijn diepste zelf leert kennen, zoekt minder bevestiging bij voorbijgangers.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_nl_340",
+    "text": "De ziel groeit niet van drukte, maar van aandacht, eenvoud en verwondering.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_341",
+    "text": "Wat je vanbinnen koestert, straalt uiteindelijk door je hele manier van doen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_342",
+    "text": "Echte diepgang spreekt zacht en hoeft niemand te overtuigen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_343",
+    "text": "Leef zodat het gewone weer iets bijzonders wordt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_344",
+    "text": "Wie het licht buiten blijft zoeken, vergeet soms het luik naar binnen open te zetten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_345",
+    "text": "Zorgzaamheid voor al wat leeft is de meest tastbare vorm van bezinning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_346",
+    "text": "Soms is een stille wandeling langs het water het beste gebed.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_347",
+    "text": "Niet alles wat waardevol is, laat zich in euro's of cijfers meten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_348",
+    "text": "Loslaten wat niet bij je hoort, geeft ruimte aan wat echt voor jou bedoeld is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_349",
+    "text": "Wees daar waar je schoenen staan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_350",
+    "text": "Eén bewuste ademhaling zet een hectische gedachte soms meteen een tandje lager.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_351",
+    "text": "Wie al bij morgen zit, mist de zon die vandaag door het raam valt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_352",
+    "text": "Doe één ding tegelijk en doe het met je volle aandacht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_353",
+    "text": "Proef je koffie, hoor de vogels, voel de wind — het leven speelt zich nu af.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_354",
+    "text": "Tussen prikkel en reactie zit een kleine pauze; daarin woont je vrijheid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_355",
+    "text": "Aandachtig leven is kijken zonder meteen een oordeel klaar te hebben.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_356",
+    "text": "De meeste zorgen bestaan alleen in het hoofd; het moment zelf is vaak rustiger.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_357",
+    "text": "Wie steeds drie dingen tegelijk doet, beleeft er meestal geen één echt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_358",
+    "text": "Merk op hoe je schouders zakken zodra je even stilstaat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_359",
+    "text": "Echte aandacht is het mooiste compliment dat je een ander kunt geven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_360",
+    "text": "Luisteren naar het ritselen van de bladeren kost niets en geeft veel terug.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_361",
+    "text": "Wie nooit een fout maakt, maakt meestal ook niets nieuws.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_362",
+    "text": "Struikelen is menselijk; blijven liggen uit schaamte is pas echt zonde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_363",
+    "text": "Een mislukte poging is geen eindstreep, maar een proefstuk vol aanwijzingen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_364",
+    "text": "Van een misser op het veld leer je meer dan van tien makkelijke doelpunten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_365",
+    "text": "De schrammen op je knieën vertellen dat je tenminste geprobeerd hebt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_366",
+    "text": "Schuif je trots opzij en kijk eerlijk wat er de volgende keer beter kan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_367",
+    "text": "Zelfs de beste bakker heeft ooit een brood laten aanbranden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_368",
+    "text": "Falen doet even pijn, maar spijt van nooit proberen blijft veel langer hangen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_369",
+    "text": "Wie een mislukking gebruikt als spiegel, loopt daarna steviger door.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_370",
+    "text": "Laat een verkeerde afslag niet je hele reis verpesten; keer om en rijd verder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_371",
+    "text": "Eén verloren spel zegt nog niets over het hele seizoen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_372",
+    "text": "Fouten zijn de stille leergelden van elk echt vakmanschap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_nl_373",
+    "text": "Een plant die nooit verpot wordt, stopt op den duur met groeien.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_374",
+    "text": "Groeien voelt zelden gemakkelijk; pas achteraf zie je hoe ruim je bent geworden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_375",
+    "text": "Vergelijk jezelf vooral met wie je een jaar geleden was.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_nl_376",
+    "text": "Wie elke dag een beetje bijleert, bouwt ongemerkt een groot verschil op.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_377",
+    "text": "Nieuwe kennis zet oude overtuigingen soms heerlijk op losse schroeven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_378",
+    "text": "Soms moet je eerst een oude jas uittrekken om in een nieuwe te passen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_379",
+    "text": "Elke uitdaging vraagt om een nieuwe spier die je daarvoor nog niet kende.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_380",
+    "text": "Stille groei onder de grond bepaalt hoe hoog de stam later kan reiken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_381",
+    "text": "Wie openstaat voor eerlijke terugkoppeling, gaat twee keer zo snel vooruit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_382",
+    "text": "Blijf nieuwsgierig; zodra je denkt dat je klaar bent, stopt de ontwikkeling.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_nl_383",
+    "text": "Kleine verbeteringen stapelen zich sneller op dan mensen verwachten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_384",
+    "text": "Groei vraagt niet om haast, wel om trouw aan de goede richting.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_385",
+    "text": "Karakter bouw je op de dagen dat niemand klapt en de taak toch af moet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_386",
+    "text": "Wie zijn eigen patronen durft te zien, houdt het stuur in eigen handen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_387",
+    "text": "Kies gezelschap dat je uitdaagt om een beetje eerlijker en wijzer te worden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_nl_388",
+    "text": "Zelfrespect groeit zodra je ophoudt met beloftes aan jezelf te breken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_nl_389",
+    "text": "Leer net zo goed van je irritaties als van je complimenten; ze wijzen beide iets aan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_390",
+    "text": "Echte verandering begint zelden op maandagmorgen in een boek, maar bij één andere keuze vandaag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_391",
+    "text": "Blijf vriendelijk voor de mens die je aan het worden bent.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_392",
+    "text": "Geef je geest goede voeding; wat je dagelijks kijkt en leest, kleurt je kijk op de wereld.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_393",
+    "text": "Een heldere grens beschermt zowel je rust als je relaties.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_394",
+    "text": "Neem af en toe een halfuur voor jezelf met een pen en een eerlijke vraag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_395",
+    "text": "Wie verantwoordelijkheid neemt voor zijn aandeel, wint direct aan kracht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_nl_396",
+    "text": "De beste investering is de tijd die je stopt in een helderder hoofd en een warmer hart.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_397",
+    "text": "Creativiteit is oude stukjes op een manier leggen die niemand eerder probeerde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_nl_398",
+    "text": "Wacht niet op een geniale inval; ga zitten en laat de vingers het werk losmaken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_399",
+    "text": "Een leeg vel is geen bedreiging, maar een uitnodiging om te spelen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_400",
+    "text": "Soms komt het beste idee precies tijdens een rondje fietsen zonder doel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_401",
+    "text": "Maak eerst iets scheefs en maak het daarna pas mooi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_nl_402",
+    "text": "Wie altijd binnen de lijntjes kleurt, ontdekt nooit welke kleuren er buiten bestaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_nl_403",
+    "text": "Beperkingen dwingen vaker tot vindingrijkheid dan oneindige middelen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_nl_404",
+    "text": "Verveling is vaak het stille voorportaal van een nieuw idee.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_405",
+    "text": "Een schetsboek vol gekke probeersels is waardevoller dan één ongeboren meesterwerk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_406",
+    "text": "Kopieer niet om indruk te maken; onderzoek wat jou echt aan het hart gaat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_407",
+    "text": "Echte verbeelding laat een gewone kamer groter lijken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_nl_408",
+    "text": "Deel je werk ook als het nog niet perfect is; licht helpt dingen groeien.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_409",
+    "text": "De natuur kent geen haast en toch is alles altijd precies op tijd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_410",
+    "text": "Bomen verliezen zonder paniek hun bladeren omdat ze weten dat de lente terugkomt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_411",
+    "text": "Een stevige wandeling door het bos lost meer knopen op dan uren piekeren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_412",
+    "text": "De zee luistert nooit naar onze planning, en dat houdt ons heerlijk bescheiden.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_413",
+    "text": "Zelfs het kleinste madeliefje doorbreekt stoepklinkers als het zijn tijd is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_nl_414",
+    "text": "Wie de seizoenen volgt, snapt beter dat rust net zo nodig is als bloei.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_nl_415",
+    "text": "Een Nederlandse wolkenlucht laat elke middag zien dat verandering mooi kan zijn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_416",
+    "text": "De aarde geeft gul aan wie haar met zorg behandelt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_417",
+    "text": "In het riet langs de vaart hoor je dat buigen sterker is dan breken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_418",
+    "text": "Soms leert een vogel je meer over licht leven dan een plank vol dikke boeken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_419",
+    "text": "Verse regenlucht op het land doet zelfs een druk hoofd weer ademen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_420",
+    "text": "Zorg voor het groen om je hoek; dat is zorgen voor het huis dat we allemaal delen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_421",
+    "text": "Wie zijn gezondheid vandaag spaart, plukt er later de mooiste jaren van.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_422",
+    "text": "Een goede nachtrust is het beste medicijn waar geen recept voor nodig is.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_423",
+    "text": "Rust nemen is geen luiheid, maar het slijpen van je gereedschap voor morgen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_424",
+    "text": "Een lichaam dat je goed verzorgt, brengt je veel verder dan een volle agenda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_nl_425",
+    "text": "Frisse lucht en een flinke wandeling doen wonderen voor een vol hoofd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_426",
+    "text": "Luister naar de zachte signalen van moeheid voordat ze moeten schreeuwen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_427",
+    "text": "Gezonde gewoonten smaken misschien niet spectaculair, maar ze dragen een heel leven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_428",
+    "text": "Goed eten, genoeg water en af en toe flink lachen houden de geest soepel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_429",
+    "text": "Wie altijd voor anderen zorgt en zichzelf vergeet, raakt uiteindelijk leeg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_430",
+    "text": "Elke trap die je neemt in plaats van de lift is een klein cadeau aan je eigen kracht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_431",
+    "text": "Beter op tijd remmen dan te laat uitvallen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_432",
+    "text": "Bewegen voor plezier gaat veel langer mee dan bewegen uit schuldgevoel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_433",
+    "text": "Een goede ondernemer verkoopt geen lucht, maar lost een echt probleem netjes op.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_434",
+    "text": "Wie eerst waarde levert aan de klant, hoeft minder hard te roepen om aandacht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_nl_435",
+    "text": "Klein beginnen en scherp blijven voorkomt grote fouten met duur geld.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_436",
+    "text": "Durf te bouwen voordat iedereen het erover eens is dat het lukt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_437",
+    "text": "Een betrouwbare naam bouw je in jaren op en verlies je in één onhandige beslissing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_438",
+    "text": "Luister beter naar een eerlijke klacht dan naar tien beleefde complimenten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_439",
+    "text": "Gezonde handel maakt beide kanten aan tafel blij met de afspraak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_440",
+    "text": "Ondernemen is goed kunnen rekenen én stevig blijven slapen als het even waait.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_441",
+    "text": "Maak het simpel voor de gebruiker; ingewikkeld maken kan iedereen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_nl_442",
+    "text": "Wie al zijn tijd kwijt is aan brandjes blussen, vergeet het huis te verbeteren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_443",
+    "text": "Een goed plan op papier is het begin, maar pas buiten op de markt weet je wat werkt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_nl_444",
+    "text": "Samenwerken met mensen die jouw blinde vlekken aanvullen, maakt elk bedrijf sterker.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_nl_445",
+    "text": "De aanhouder wint.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_nl_446",
+    "text": "Wie met vaste tred doorloopt, haalt zelfs de snelle sprinters uiteindelijk in.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_447",
+    "text": "Tegenwind maakt een vlieger niet stuk, hij tilt haar juist hoger.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_448",
+    "text": "Stoppen is pas definitief als je zelf de sleutel van het slot haalt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_nl_449",
+    "text": "Een stevige wil zoekt niet naar excuses, maar naar een smalle doorgang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_450",
+    "text": "Laat de zware kilometers je niet verblinden voor de korte afstand die nog rest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_451",
+    "text": "Zeven keer vallen en acht keer opstaan is geen pech, maar karakter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_nl_452",
+    "text": "Wie zijn doel voor ogen houdt, laat zich niet van de dijk blazen door een bui.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_nl_453",
+    "text": "Volhouden vraagt soms niet om grote heldendaden, maar om nog één keer proberen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_nl_454",
+    "text": "Een diepgewortelde boom gaat niet om bij de eerste najaarsstorm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_455",
+    "text": "Blijf trouw aan de inzet, ook wanneer de uitkomst nog even op zich laat wachten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_456",
+    "text": "Stugge inzet wint het negen van de tien keer van grillige bevliegingen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_457",
+    "text": "Wie een kuil graaft voor een ander, valt er zelf in.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_458",
+    "text": "De beste leermeester is de ervaring, al stuurt ze soms stevige rekeningen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_459",
+    "text": "Hoge verwachtingen zonder open gesprek zijn de snelste weg naar teleurstelling.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_460",
+    "text": "Niet alles wat glimt is goud.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_461",
+    "text": "Wie overal een geheim achter zoekt, vergeet dat veel dingen gewoon eenvoudig zijn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_462",
+    "text": "Je leert mensen het best kennen in hoe ze omgaan met iemand die niets voor ze kan doen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_nl_463",
+    "text": "Van klagen wordt de lading op je rug niet één ons lichter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_464",
+    "text": "Oost west, thuis best.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_nl_465",
+    "text": "Soms is zwijgen een stuk wijzer dan het slimste weerwoord.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_466",
+    "text": "Wie spaarzaam is met beloftes, komt zijn woord makkelijker na.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_467",
+    "text": "Het verleden geeft lessen, geen verblijfsvergunning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_nl_468",
+    "text": "Een vriendelijk gebaar kost nauwelijks moeite en blijft soms jaren hangen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_469",
+    "text": "Wie goed doet, goed ontmoet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_470",
+    "text": "Zachtheid is geen zwakte, maar kracht die goed beheerst wordt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_471",
+    "text": "Iedereen draagt wel een zorg die je aan de buitenkant niet ziet; wees daarom mild.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_472",
+    "text": "Een glimlach op straat is een kleine gift die nooit uitverkocht raakt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_473",
+    "text": "Vrijgevigheid begint niet bij een volle bankrekening, maar bij een open hand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_nl_474",
+    "text": "Spreek ook achter iemands rug met dezelfde warmte als in zijn gezicht.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_475",
+    "text": "Hulp aanbieden zonder er iets voor terug te verwachten geeft de zuiverste vreugde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_nl_476",
+    "text": "Een warm woord kan een koude dag voor een vreemde draaglijk maken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_nl_477",
+    "text": "Wie tijd maakt voor een ander, geeft eigenlijk een stukje van zijn eigen leven weg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_nl_478",
+    "text": "Mededogen begint al met de moeite om even echt te kijken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_nl_479",
+    "text": "Wie niet meebeweegt met het getij, loopt vroeg of laat vast op het zand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_480",
+    "text": "Nieuwe tijden vragen om nieuwe zeilen, niet om luider klagen over de wind.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_nl_481",
+    "text": "Elk afscheid draagt ergens ook het zaad van een nieuw begin in zich.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_nl_482",
+    "text": "Verandering voelt in het begin vaak als verlies, totdat je ziet wat er voor terugkomt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_483",
+    "text": "Niets blijft precies zoals het was; zelfs de stevigste steen wordt glad in de rivier.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_nl_484",
+    "text": "Een deur die dichtgaat maakt soms ruimte om eindelijk het raam open te zetten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_nl_485",
+    "text": "Houd vast aan je waarden, maar wees soepel met je gewoonten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_nl_486",
+    "text": "Grote omslagen beginnen vaak geruisloos bij een kleine verandering in de dag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_487",
+    "text": "Wie afscheid durft te nemen van wat niet meer past, geeft het heden ademruimte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_nl_488",
+    "text": "Ook de mooiste rups moet even het donker in voordat hij kan vliegen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_nl_489",
+    "text": "Aanpassen is geen toegeven, maar slim omgaan met een wereld in beweging.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_490",
+    "text": "Eerlijk duurt het langst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_nl_491",
+    "text": "Een halve waarheid weegt vaak zwaarder op het geweten dan een hele stilte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_nl_492",
+    "text": "Wie altijd rechtuit spreekt, hoeft nooit te onthouden welk verhaal hij gisteren vertelde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_nl_493",
+    "text": "De waarheid heeft weinig versiering nodig; een heldere zin staat op eigen benen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_494",
+    "text": "Zelfs als de leugen snel loopt, haalt de waarheid haar uiteindelijk in.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_nl_495",
+    "text": "Integriteit betekent precies hetzelfde doen wanneer de gordijnen dicht zijn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_nl_496",
+    "text": "Eerlijkheid tegen jezelf is de moeilijkste, maar ook de meest bevrijdende vorm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_nl_497",
+    "text": "Een zuiver woord schept vertrouwen sneller dan tien handtekeningen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_498",
+    "text": "Durf te twijfelen aan mooie verhalen die net iets te makkelijk klinken.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_nl_499",
+    "text": "De waarheid kan even schuren, maar ze houdt de relatie wel gezond.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_nl_500",
+    "text": "Wie zonder opsmuk leeft, slaapt elke nacht een stuk geruster.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  }
+]

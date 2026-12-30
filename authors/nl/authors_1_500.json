@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Theoretisch natuurkundige, beroemd om zijn bijdrage aan de moderne natuurkunde."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Engels toneelschrijver en dichter, geroemd om zijn tijdloze drama's en poëzie."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristoteles",
+    "description": "Oud-Griekse filosoof die veel schreef over ethiek, logica en de natuur."
+  },
+  {
+    "id": "author_004",
+    "name": "Socrates",
+    "description": "Klassieke Griekse filosoof, bekend om het bevragen van aannames en zijn zoektocht naar waarheid."
+  },
+  {
+    "id": "author_005",
+    "name": "Plato",
+    "description": "Griekse filosoof en grondlegger van de Academie in Athene."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Indiase onafhankelijkheidsleider, bekend om waarheid en geweldloos verzet."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Indiase monnik en filosoof die de Vedanta wereldwijd bekendmaakte."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Lucht- en ruimtevaartwetenschapper en voormalig president van India die miljoenen jongeren inspireerde."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Bengaalse dichter, schrijver, componist, pedagoog en Nobelprijswinnaar."
+  },
+  {
+    "id": "author_010",
+    "name": "Confucius",
+    "description": "Oud-Chinese filosoof wiens leer de nadruk legde op deugd en harmonie."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Dertiende-eeuwse Perzische dichter en soefimysticus."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Zi",
+    "description": "Oud-Chinese wijze aan wie traditioneel de Tao Te Ching wordt toegeschreven."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Romeinse keizer en stoïcijnse filosoof, schrijver van de Overpeinzingen."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Romeinse stoïcijnse filosoof, staatsman en toneelschrijver."
+  },
+  {
+    "id": "author_015",
+    "name": "Epictetus",
+    "description": "Griekse stoïcijnse filosoof die innerlijke vrijheid en zelfbeheersing onderwees."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Amerikaanse essayist, spreker en transcendentalistische filosoof."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Amerikaanse natuuronderzoeker, essayist en schrijver van Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Amerikaanse humorist en romanschrijver, geroemd om zijn scherpe geest en vertelkunst."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Ierse dichter, toneelschrijver en meester van het aforisme."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Amerikaanse schrijfster, spreekster en voorvechtster die doofblindheid overwon."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Duitse filosoof en schrijver, bekend om zijn scherpe cultuurkritiek."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Amerikaanse alleskunner, schrijver, uitvinder en staatsman."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Zestiende president van de Verenigde Staten, bekend om zijn morele helderheid."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Zesentwintigste president van de Verenigde Staten, schrijver en natuurbeschermer."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Engelse romanschrijfster, geroemd om haar scherpe maatschappelijke observaties."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Italiaanse renaissancekunstenaar, wetenschapper, ingenieur en uitvinder."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Engelse romanschrijver, herinnerd om zijn meelevende portretten van de samenleving."
+  },
+  {
+    "id": "author_028",
+    "name": "Lev Tolstoj",
+    "description": "Russische romanschrijver en moreel denker, bekend om zijn diepe levensbeschouwingen."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Libanees-Amerikaanse dichter, filosoof en schrijver van De Profeet."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Oostenrijkse dichter, bewonderd om zijn lyrische introspectie en diepgang."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Amerikaanse dichter, bekend om vrije verzen waarin mensheid en natuur centraal staan."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Amerikaanse dichteres, geroemd om haar beknopte, meditatieve poëzie."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Engelse modernistische schrijfster en essayiste."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Amerikaanse uitvinder en ondernemer, bekend om zijn volhardend experimenteren."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Boeddha",
+    "description": "Spiritueel leraar wiens leer de basis vormde voor het boeddhisme."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Oud-Indiase leraar, strateeg en schrijver van de Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Vijftiende-eeuwse Indiase mystieke dichter en heilige, bekend om zijn openhartige verzen."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Zestiende-eeuwse Indiase heilige en dichter die de Ramcharitmanas schreef."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Zestiende-eeuwse mystieke dichteres, bekend om haar devotionele liederen."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Klassieke Tamil dichter-filosoof en schrijver van de Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Middeleeuwse Indiase dichter, geëerd om zijn bondige morele verzen."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Pionier van de moderne Hindi- en Urdu-literatuur met aandacht voor het plattelandsleven."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Indiase staatsman, herinnerd om het verenigen van de vorstenstaten tot één natie."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Indiase jurist, sociaal hervormer en hoofdarchitect van de grondwet."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Indiase filosoof, dichter en yogi, gericht op spirituele evolutie."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Vijftiende-eeuwse Gujarati heilige en dichter, beroemd om zijn devotionele hymnen."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Zeventiende-eeuwse Gujarati dichter, bekend om zijn scherpe filosofische verzen."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Gujarati dichter, folklorist en schrijver, geëerd als Rashtriya Shayar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Negentiende-eeuwse Gujarati dichter, hervormer en pionier van het moderne proza."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Geroemde Gujarati dichter, herinnerd om zijn lyrische en diep emotionele poëzie."
+  }
+]

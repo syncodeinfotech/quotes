@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivace",
+    "description": "Citáty, které podněcují k činu, odhodlání a vnitřnímu pohybu vpřed."
+  },
+  {
+    "id": "cat_002",
+    "name": "Úspěch",
+    "description": "Úvahy o dosahování cílů, vytrvalém úsilí a smysluplných výsledcích."
+  },
+  {
+    "id": "cat_003",
+    "name": "Život",
+    "description": "Podnětné pohledy na to, jak žít naplno v každém období."
+  },
+  {
+    "id": "cat_004",
+    "name": "Láska",
+    "description": "Slova o náklonnosti, oddanosti, něze a hluboké péči."
+  },
+  {
+    "id": "cat_005",
+    "name": "Přátelství",
+    "description": "Myšlenky oslavující věrnost, důvěru, smích a opravdové souputnictví."
+  },
+  {
+    "id": "cat_006",
+    "name": "Štěstí",
+    "description": "Postřehy o spokojenosti, všedních radostech a veselém srdci."
+  },
+  {
+    "id": "cat_007",
+    "name": "Smutek",
+    "description": "Upřímná zamyšlení nad žalem, ztrátou, steskem a tichým uzdravováním."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspirace",
+    "description": "Povzbudivá slova, která otevírají nový pohled a probouzejí vnitřní sílu."
+  },
+  {
+    "id": "cat_009",
+    "name": "Pozitivní myšlení",
+    "description": "Připomínky, jak pěstovat optimismus, odolnost a tvůrčí přístup k životu."
+  },
+  {
+    "id": "cat_010",
+    "name": "Sebevědomí",
+    "description": "Povzbuzení věřit ve vlastní hodnotu, hlas a úsudek."
+  },
+  {
+    "id": "cat_011",
+    "name": "Moudrost",
+    "description": "Nadčasové postřehy o porozumění, rozvaze a jasnosti mysli."
+  },
+  {
+    "id": "cat_012",
+    "name": "Vzdělání",
+    "description": "Myšlenky o učení, zvídavosti a celoživotní škole života."
+  },
+  {
+    "id": "cat_013",
+    "name": "Poznání",
+    "description": "Citáty oslavující bádání, četbu, vhled a sdílené vědění."
+  },
+  {
+    "id": "cat_014",
+    "name": "Rodina",
+    "description": "Vřelá slova o rodičích, sourozencích, domově a pevných kořenech."
+  },
+  {
+    "id": "cat_015",
+    "name": "Vztahy",
+    "description": "Úvahy o empatii, komunikaci, úctě a lidských poutech."
+  },
+  {
+    "id": "cat_016",
+    "name": "Tvrdá práce",
+    "description": "Citáty vyzdvihující píli, vytrvalost, řemeslo a poctivou práci."
+  },
+  {
+    "id": "cat_017",
+    "name": "Sny",
+    "description": "Povzbuzení k odvážné představivosti a věrnosti vlastní vizi."
+  },
+  {
+    "id": "cat_018",
+    "name": "Cíle",
+    "description": "Praktické rady pro soustředění, směr a proměnu plánů v činy."
+  },
+  {
+    "id": "cat_019",
+    "name": "Vedení",
+    "description": "Poučení o službě, odpovědnosti, pokoře a vedení vlastním příkladem."
+  },
+  {
+    "id": "cat_020",
+    "name": "Disciplína",
+    "description": "Zásady pro důslednost, sebeovládání a každodenní návyky."
+  },
+  {
+    "id": "cat_021",
+    "name": "Čas",
+    "description": "Zamyšlení nad pomíjivostí, správným okamžikem a cenou každé hodiny."
+  },
+  {
+    "id": "cat_022",
+    "name": "Trpělivost",
+    "description": "Připomínky, že trvalý růst přichází pomalu a krok za krokem."
+  },
+  {
+    "id": "cat_023",
+    "name": "Odvaha",
+    "description": "Slova pro chvíle, kdy čelíme strachu, nejistotě a těžkým rozhodnutím."
+  },
+  {
+    "id": "cat_024",
+    "name": "Naděje",
+    "description": "Laskavé ujištění, že světlo se vrací i po dlouhé noci."
+  },
+  {
+    "id": "cat_025",
+    "name": "Víra",
+    "description": "Úvahy o tiché důvěře, přesvědčení a neviditelné vnitřní opoře."
+  },
+  {
+    "id": "cat_026",
+    "name": "Odpuštění",
+    "description": "Citáty o opouštění zášti a volbě pokoje místo pýchy."
+  },
+  {
+    "id": "cat_027",
+    "name": "Vděčnost",
+    "description": "Myšlenky o tom, jak si vážit drobných darů a každodenní hojnosti."
+  },
+  {
+    "id": "cat_028",
+    "name": "Klid",
+    "description": "Pozvání k tichu, harmonii a vyrovnanosti v srdci."
+  },
+  {
+    "id": "cat_029",
+    "name": "Spiritualita",
+    "description": "Rozjímání o duši, vnitřním probuzení a hlubším smyslu života."
+  },
+  {
+    "id": "cat_030",
+    "name": "Všímavost",
+    "description": "Podněty k zastavení, dechu, pozorování a prožívání přítomného okamžiku."
+  },
+  {
+    "id": "cat_031",
+    "name": "Neúspěch",
+    "description": "Upřímná poučení o překážkách, pádech a moudřejším vstávání."
+  },
+  {
+    "id": "cat_032",
+    "name": "Růst",
+    "description": "Myšlenky o proměně, překračování pohodlí a zrání osobnosti."
+  },
+  {
+    "id": "cat_033",
+    "name": "Osobní rozvoj",
+    "description": "Průvodce budováním charakteru, dobrých návyků a zdravé sebeúcty."
+  },
+  {
+    "id": "cat_034",
+    "name": "Kreativita",
+    "description": "Jiskry pro představivost, umělecké vyjádření a vlastní pohled."
+  },
+  {
+    "id": "cat_035",
+    "name": "Příroda",
+    "description": "Úvahy o ročních obdobích, obloze, řekách a tiché moudrosti země."
+  },
+  {
+    "id": "cat_036",
+    "name": "Zdraví",
+    "description": "Připomínky péče o tělo, kvalitního odpočinku a ochrany životní síly."
+  },
+  {
+    "id": "cat_037",
+    "name": "Podnikání",
+    "description": "Postřehy o budování projektů, rozumném riziku a vytváření hodnoty."
+  },
+  {
+    "id": "cat_038",
+    "name": "Odhodlání",
+    "description": "Slova oslavující houževnatost, pevnou vůli a vytrvalost do konce."
+  },
+  {
+    "id": "cat_039",
+    "name": "Životní lekce",
+    "description": "Zkušeností prověřené pravdy získané díky chybám a zamyšlení."
+  },
+  {
+    "id": "cat_040",
+    "name": "Laskavost",
+    "description": "Jednoduché připomínky soucitu, vlídnosti a velkorysosti."
+  },
+  {
+    "id": "cat_041",
+    "name": "Změna",
+    "description": "Úvahy o pomíjivosti, přizpůsobení a otevírání nových kapitol."
+  },
+  {
+    "id": "cat_042",
+    "name": "Pravda",
+    "description": "Citáty oslavující čestnost, upřímnost a pevnost charakteru."
+  }
+]

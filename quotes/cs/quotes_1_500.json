@@ -1,0 +1,4999 @@
+[
+  {
+    "id": "quote_cs_001",
+    "text": "Začni i s tím málem, co máš dnes v rukou; pohyb si cestu najde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_002",
+    "text": "Chuť do práce roste až u rozdělaného stolu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_003",
+    "text": "Počátek je nejdůležitější částí každého díla.",
+    "author_id": "author_005",
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_004",
+    "text": "Nejvíc nás unavují věci, které jsme jen odložili na zítra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_005",
+    "text": "Rozhoupat se bývá těžší než pak urazit půl cesty.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_006",
+    "text": "Nehledáš ideální chvíli, hledáš jen omluvu, proč ještě chvíli sedět.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_007",
+    "text": "Malý krok po ránu zachrání celý večer od výčitek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_008",
+    "text": "Když ti chybí vítr do plachet, chop se vesel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_009",
+    "text": "Plán na papíře nehřeje; až první čin zapálí oheň.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_cs_010",
+    "text": "Ranní ptáče dál doskáče, ale jen když ví, kam letí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_011",
+    "text": "Pochyby utichnou nejrychleji tehdy, když jim ukážeš hotovou práci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_cs_012",
+    "text": "Zázraky málokdy klepou na dveře tomu, kdo nevstal od stolu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_cs_013",
+    "text": "Skutečný úspěch nepotřebuje fanfáry, stačí mu klidný spánek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_014",
+    "text": "Bez práce nejsou koláče.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_015",
+    "text": "Vítězství chutná nejlíp tomu, kdo zná i příchuť prohry.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_031",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_016",
+    "text": "Co si člověk poctivě vydře, to mu nikdo nevezme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_017",
+    "text": "Největší odměnou za dobře odvedené dílo je schopnost dělat ještě lepší.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_018",
+    "text": "Cesta vzhůru nebývá rovná, ale výhled stojí za námahu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_cs_019",
+    "text": "Málokdo vidí roky v dílně, každý tleská až první výstavě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_020",
+    "text": "Úspěch, při kterém ztratíš sám sebe, je jen drahý omyl.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_021",
+    "text": "Pochvala tě zahřeje na chvíli, dobře postavená zeď vydrží generace.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_022",
+    "text": "Když měříš vlastní postup podle sousedova plotu, snadno zabloudíš.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_023",
+    "text": "Štěstí přeje připraveným rukám a bdělým očím.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_024",
+    "text": "Život není zkouška nanečisto; každý obyčejný den je premiéra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_025",
+    "text": "Mezi dvěma velkými událostmi se odehrává to podstatné.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_026",
+    "text": "Jak žít, se musíme učit po celý život.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_cs_027",
+    "text": "Kdo čeká, až bude po všem shonu, často prošvihne vlastní mládí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_028",
+    "text": "Jednoduchost na stole i v mysli dává životu chuť.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_029",
+    "text": "Občas stačí otevřít okno dokořán a nechat průvan vynést starosti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_030",
+    "text": "Ne všechno, co se leskne v cizích rukou, by ti doma dělalo radost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_031",
+    "text": "Někdy se nejlepší kapitoly narodí z roztrženého plánu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_032",
+    "text": "Tak dlouho chodíme pro štěstí daleko, až zapomeneme na lavičku před domem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_033",
+    "text": "Vůně čerstvého chleba a čisté svědomí jsou víc než velký palác.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_034",
+    "text": "Člověk pozná šířku života až ve chvíli, kdy přestane počítat každou minutu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_035",
+    "text": "Vrásky vyprávějí, že jsme se nebáli smát ani brečet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_036",
+    "text": "Láska se nepozná podle velkých přísah, ale podle tichého čaje při nemoci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_037",
+    "text": "Koho máš opravdu rád, tomu dopřeješ i jeho vlastní ticho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_038",
+    "text": "Vřelý pohled dokáže zahřát dřív než nejlepší kamna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_039",
+    "text": "Láska není klec ze zlata, ale otevřený dvůr, kam se rádi vracíme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_040",
+    "text": "I po dvaceti letech umí dvě ruce v kuchyni říct víc než báseň.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_041",
+    "text": "Kdo miluje jen tehdy, když je hezky, drží místo srdce deštník.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_042",
+    "text": "Něha se neopotřebuje; čím víc ji rozdáš, tím víc jí doma zůstane.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_043",
+    "text": "Odpustit milovanému člověku neznamená zapomenout, ale dát budoucnosti přednost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_044",
+    "text": "Dvě duše se potkají i uprostřed davu, když spolu dokážou mlčet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_045",
+    "text": "Když si někoho vážíš, nepospícháš ho předělat k obrazu svému.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_046",
+    "text": "Stará láska nerezaví, pokud se o ni oba starají jako o zahradu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_047",
+    "text": "Hluboký cit neřve do ulic; žije v drobných pozornostech každý den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_048",
+    "text": "Jediný způsob, jak mít přítele, je být přítelem.",
+    "author_id": "author_016",
+    "category_ids": [
+      "cat_005",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_049",
+    "text": "V nouzi poznáš přítele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_050",
+    "text": "Opravdový kamarád ti řekne nepříjemnou pravdu dřív než soused.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_051",
+    "text": "Stůl, kolem kterého sedí dobří přátelé, nikdy nepůsobí prázdně.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_052",
+    "text": "Někteří lidé s tebou oslaví sklizeň, málokdo pomůže vláčet pole.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_053",
+    "text": "Dobré přátelství přežije i dlouhou zimu bez jediné zprávy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_022",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_054",
+    "text": "Sdílená radost se zdvojnásobí a sdílená starost zmenší na polovinu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_055",
+    "text": "Něco ti prozradí víc než tisíc slov: jak se přítel chová k těm, od nichž nic nepotřebuje.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_056",
+    "text": "Kamaráda, kterému můžeš zavolat o půlnoci, nevyměníš za plnou adresu v telefonu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_057",
+    "text": "U dobrého kafe s věrným přítelem i těžký rok trochu změkne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_024",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_058",
+    "text": "Měj málo lidí na tajemství, ale srdce otevřené pro slušné sousedy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_059",
+    "text": "Zdraví je největší dar, spokojenost největší bohatství.",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_006",
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_060",
+    "text": "Štěstí často přichází v obyčejných botách, takže ho přehlédneme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_061",
+    "text": "Radost ze slunce na parapetu nic nestojí a vydrží celé odpoledne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_062",
+    "text": "Kdo si umí pochválit i všední úterý, má polovinu roku vyhranou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_063",
+    "text": "Hluk bývá často jen maskou, pod kterou se schovává nuda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_064",
+    "text": "Smích u kuchyňského stolu léčí líp než dlouhé kázání.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_014",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_065",
+    "text": "Člověk bohatne chvílemi, ne počtem krabic na půdě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_066",
+    "text": "Když přestaneš závidět, v duši se najednou udělá místo pro vlastní radost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_067",
+    "text": "Dobrá nálada není slepá k problémům; jen jim nedovolí obsadit každou židli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_068",
+    "text": "Štěstí není konečná zastávka, ale způsob, jakým se díváš z okna vlaku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_069",
+    "text": "Čistá peřina, teplá polévka a dobrý skutek: víc k lehkému večeru netřeba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_070",
+    "text": "Někdy slzy jen smývají prach z míst, kam se dlouho nepodívalo světlo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_071",
+    "text": "Smutek nepotřebuje hned radu; někdy chce jen tichou společnost na lavičce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_cs_072",
+    "text": "I zatažená obloha má svůj význam: dává očím odpočinout a polím napít.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_073",
+    "text": "Nejvíc bolí ticho v pokoji, kde dřív zněl známý hlas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_cs_074",
+    "text": "Čas ránu vždycky úplně nevymaže, ale naučí nás vedle ní znovu dýchat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_075",
+    "text": "Nemusíš se omlouvat za to, že tě něco opravdu zasáhlo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_076",
+    "text": "Stesk je důkazem, že něco stálo za to, abychom to zažili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_077",
+    "text": "Tak jako noc nekončí na povel, i těžké období potřebuje svoje ráno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_078",
+    "text": "Bolest, o které smíš mluvit nahlas, přestává být vězením.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_079",
+    "text": "Po velké ztrátě se svět nevrátí přesně tam, kde byl; učíš se stavět novou cestu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_080",
+    "text": "Když si dovolíš být smutný, rychleji se znovu potkáš s upřímnou radostí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_081",
+    "text": "I jedna svíčka dokáže prolomit tmu celého sklepa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_082",
+    "text": "Velké myšlenky se často zrodí při obyčejné procházce podél řeky.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_083",
+    "text": "Kdo si uchová zvědavost dítěte, nezestárne ani v šedinách.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_012",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_084",
+    "text": "Stačí jeden poctivý člověk a hned se v ulici dýchá líp.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_085",
+    "text": "Někdy tě nejvíc popostrčí věta z knihy, kterou jsi vzal z police náhodou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_cs_086",
+    "text": "Nečekej na dokonalý vzor; staň se o kousek lepším příkladem pro svoje okolí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_087",
+    "text": "Kde jiní vidí jen zarostlou louku, tvůrčí oko vidí budoucí sad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_cs_088",
+    "text": "Nadšení je nakažlivé: rozsvítí i místnost, kde už všichni složili ruce do klína.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_089",
+    "text": "Příklad táhne víc než sebechytřejší přednáška.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_cs_090",
+    "text": "V každé neprobádané zatáčce se může skrývat nejhezčí vyhlídka výletu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_cs_091",
+    "text": "Otevřená mysl zachytí i tiché nápady, které hluk snadno přebije.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_028",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_cs_092",
+    "text": "Po dešti voní vzduch vždycky čistěji než před ním.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_093",
+    "text": "Každý mrak má svůj konec, i když na něj zdola zrovna nevidíš.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_094",
+    "text": "Místo otázky, proč se to pokazilo právě mně, se zeptej, co z toho můžu zachránit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_095",
+    "text": "Nadějná hlava nepopírá bouři; jen si pamatuje, jak voní léto.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_096",
+    "text": "Kdo hledá na každém jablku jen červy, zapomene, jak sladce chutná.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_097",
+    "text": "S jakou náladou vykročíš ráno ze dveří, takový svět často potkáš.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_098",
+    "text": "I z rozbitého hrnku se dá udělat dobrý květináč pro rozmarýn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_cs_099",
+    "text": "Pesimismus umí vypadat chytře, ale málokdy postaví most.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_cs_100",
+    "text": "Dobré slovo pronesené ráno umí obrátit celý pošmourný den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_101",
+    "text": "Nevěš hlavu dřív, než skončí poslední dějství.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_102",
+    "text": "V klidné vodě i drobný kámen dělá jasné kruhy; zkus si víc všímat toho dobrého.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_103",
+    "text": "Kdo zná vlastní cenu, nepotřebuje snižovat cenu druhých.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_104",
+    "text": "Neporovnávej svůj začátek s něčí desátou sezónou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_105",
+    "text": "Ticho někdy dokáže říct větší sebejistotu než hlasitá hádka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_106",
+    "text": "Odvaha říct zdvořilé ne zachrání víc klidu než sto výmluv.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_107",
+    "text": "Nikdo jiný nezná všechny kopce, které jsi musel vyjít, abys stál tady.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_108",
+    "text": "Chyba neříká, že jsi k ničemu; říká jen, že jsi něco zkusil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_109",
+    "text": "Pevná páteř nepotřebuje hlasité fanfáry.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_cs_110",
+    "text": "Když si vážíš vlastního času, začnou si ho vážit i ostatní.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_021",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_111",
+    "text": "Nemusíš se líbit celému městu, stačí si být jistý sám před sebou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_112",
+    "text": "Slušná sebejistota naslouchá i kritice, aniž se rozpadne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_113",
+    "text": "Tvoje hodnota neklesá jen proto, že ji někdo jiný neumí přečíst.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_025",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_114",
+    "text": "Vím, že nic nevím.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_cs_115",
+    "text": "Kdo zná jiné, je chytrý; kdo zná sám sebe, je osvícený.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_033",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_cs_116",
+    "text": "Mlčeti zlato.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_117",
+    "text": "Dvakrát měř, jednou řež.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_118",
+    "text": "Člověka neznepokojují věci samy, ale jeho mínění o nich.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_119",
+    "text": "Jedna vlaštovka jaro nedělá.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_120",
+    "text": "Moudrost se pozná i podle otázek, na které se člověk nebojí říct, že nezná odpověď.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_cs_121",
+    "text": "Rychlá odpověď bývá líbivá, ale promyšlená ušetří roky škody.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_122",
+    "text": "Komu není rady, tomu není pomoci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_cs_123",
+    "text": "Hluboká řeka teče tiše; mělký potok si rád dělá velký hluk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_124",
+    "text": "Někdy je největší chytrostí umět včas odejít z nesmyslného sporu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_125",
+    "text": "Znalost zaplní hlavu, ale teprve zkušenost a pokora z ní udělají moudrost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_126",
+    "text": "Kořeny vzdělání jsou hořké, ale plody sladké.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_012",
+      "cat_016",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_cs_127",
+    "text": "Kdo se učí, aniž přemýšlí, je ztracen; kdo přemýšlí, aniž se učí, je v nebezpečí.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_128",
+    "text": "Škola dá základy, ale zvědavost tě učí až do stáří.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_129",
+    "text": "Dobrý učitel neplní vědro; učí tě hledat vlastní studnu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_cs_130",
+    "text": "Učení bolí jen tehdy, když ho bereme jako trest místo klíče.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_009",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_131",
+    "text": "Kdo se přestane ptát proč, začne jen opakovat cizí omyly.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_cs_132",
+    "text": "Každý cizí jazyk otevře okno do domu, o kterém jsi dřív ani nevěděl.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_cs_133",
+    "text": "Dítě si pamatuje víc z našeho chování než z našich přednášek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_cs_134",
+    "text": "Vzdělání neslouží k tomu, abys ohromil sál, ale abys nezůstal bezmocný.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_135",
+    "text": "Chytrý žák se nebojí hloupé otázky; hloupé je jen mlčet, když něčemu nerozumíš.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_023",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_cs_136",
+    "text": "Železo rezaví nečinností, stojatá voda se kazí; stejně tak zahálka ničí sílu mysli.",
+    "author_id": "author_026",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_137",
+    "text": "Nejlepší učebnice vzniká venku mezi lidmi a pod širým nebem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_035",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_138",
+    "text": "Investice do vědění přináší nejlepší úrok.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_cs_139",
+    "text": "Kniha v batohu je nejlehčí cestovka do jiných století.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_cs_140",
+    "text": "Čím víc víš, tím jasněji vidíš, kolik ostrovů ještě leží za obzorem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_141",
+    "text": "Názor křičí, důkaz mluví klidně.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_142",
+    "text": "Kdo čte jen to, co s ním souhlasí, jen leští vlastní zrcadlo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_143",
+    "text": "Poznání, které nepromění tvoje činy, je jako nářadí zamčené v šuplíku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_001",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_144",
+    "text": "Věci se lépe chápou, když je zkusíš vysvětlit vlastními slovy dítěti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_cs_145",
+    "text": "Cestování po světě i po knihách zmenšuje zbytečný strach z cizího.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_146",
+    "text": "Nejhlubší pravdy nebývají složité; jen nám chvíli trvá se k nim prořezat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_147",
+    "text": "Naslouchat někomu s opačnou zkušeností ušetří spoustu slepých uliček.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_148",
+    "text": "Světlo poznání neunese pýchu; čím víc svítí, tím pokorněji hledí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_149",
+    "text": "Všechny šťastné rodiny jsou si navzájem podobné, každá nešťastná rodina je nešťastná po svém.",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_014",
+      "cat_015",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_150",
+    "text": "Vaše děti nejsou vašimi dětmi. Jsou syny a dcerami touhy Života po sobě samém.",
+    "author_id": "author_029",
+    "category_ids": [
+      "cat_014",
+      "cat_011",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_cs_151",
+    "text": "Domov není adresa v občance, ale místo, kde na tebe někdo myslí u večeře.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_152",
+    "text": "Rodičovská láska často mluví v podobě obyčejného dotazu, jestli ses dobře oblékl.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_153",
+    "text": "Děti si nepamatují, jak čistě byla uklizená podlaha, ale jestli jsme si s nimi sedli na koberec.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_154",
+    "text": "Rodina jsou kořeny, které tě podrží, i když nahoře zrovna fouká.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_025",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_cs_155",
+    "text": "Babiččina kuchyně umí vrátit člověka do věku, kdy bylo léto nekonečné.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_156",
+    "text": "Se sourozenci se můžeš pohádat o každou maličkost, ale v nouzi drží stejný provaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_157",
+    "text": "Trpělivost u rodinného stolu je tišší druh oddanosti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_022",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_cs_158",
+    "text": "Největší dědictví, které můžeme dát dětem, je dobrá paměť na bezpečný domov.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_159",
+    "text": "Člověk pozná hodnotu rodičů naplno až tehdy, když sám začne hlídat spánek vlastního dítěte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_160",
+    "text": "Zavolej domů i ve chvíli, kdy nemáš žádné velké novinky.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_161",
+    "text": "Úcta se pozná podle tónu hlasu, ne podle hezkých frází na konci dopisu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_162",
+    "text": "Naslouchat znamená neodpovídat si v hlavě dřív, než druhý domluví.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_030",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_163",
+    "text": "Dobrý vztah není absence hádek, ale ochota vrátit se po nich k jednomu stolu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_cs_164",
+    "text": "Důvěra roste pomalu jako dub a padá jedinou neopatrnou ránou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_165",
+    "text": "Když si nevyložíš něčí mlčení hned jako útok, ušetříš polovinu nedorozumění.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_166",
+    "text": "Slova vyřčená ve vzteku mají paměť delší než omluva druhý den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_020",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_cs_167",
+    "text": "Člověk je od přírody tvor společenský.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_015",
+      "cat_005",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_168",
+    "text": "Vztah, ve kterém se musíš pořád zmenšovat, ti postupně sebere dech.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_169",
+    "text": "Pochvala mezi čtyřma očima potěší; poděkování za maličkost drží lidi pohromadě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_170",
+    "text": "Upřímné nevím budí víc důvěry než naučené výmluvy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_171",
+    "text": "S některými lidmi si porozumíš za hodinu, s jinými se míjíš celé roky.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_172",
+    "text": "Práce šlechtí člověka, pokud se jí nedává do otroctví.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_173",
+    "text": "Poctivě odvedené řemeslo nepotřebuje křiklavý štít na dveřích.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_174",
+    "text": "Kapka vody hloubí kámen ne silou, ale vytrvalostí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_175",
+    "text": "Někdy se nedělají věci rychle; dělají se pořádně, aby se nemusely dělat dvakrát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_176",
+    "text": "Kdo si v práci hlídá jen hodiny, málokdy zažije radost z mistrovství.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_177",
+    "text": "Zlaté ruce se nerodí přes noc; rostou z tisíce drobných pokusů.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_178",
+    "text": "I nejobyčejnější úkol nese otisk toho, jak se stavíš k vlastnímu slovu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_179",
+    "text": "Pot na čele vyschne dřív než hanba za odfláknutou práci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_180",
+    "text": "Nářadí, o které se staráš, ti odvděčí klidnou rukou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_181",
+    "text": "Když něco stavíš na pevné základy, nemusíš se tolik bát první vichřice.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_037",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_182",
+    "text": "Řemeslo má zlaté dno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_183",
+    "text": "Není ostuda mít špinavé ruce od poctivé dřiny; ostuda je mít prázdné sliby.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_184",
+    "text": "Fantazie je důležitější než vědění.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_017",
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_cs_185",
+    "text": "Sen bez rukávů vyhrnutých nahoru zůstane jen pěknou pohádkou na dobrou noc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_cs_186",
+    "text": "Nenech si vyčítat velké plány od lidí, kteří se bojí opustit vlastní dvorek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_187",
+    "text": "Dobrý sen ti ráno pomůže vstát dřív, než zazvoní budík.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_cs_188",
+    "text": "Když už si jednou něco vysníš, dej tomu i kousek místa v kalendáři.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_189",
+    "text": "Některé sny se změní cestou; to neznamená zradu, ale že jsi vyrostl.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_190",
+    "text": "Dívej se ke hvězdám, ale nohy měj pevně na hlíně.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_011",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_cs_191",
+    "text": "Představa je první skica domu, který můžeš jednou postavit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_cs_192",
+    "text": "Málokdo dokázal velkou věc, aniž ji předtím chvíli nosil v hlavě jako tiché přání.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_002",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_cs_193",
+    "text": "Nevyměňuj vlastní sen za cizí představu o rozumném životě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_194",
+    "text": "Čím starší jsme, tím pečlivěji si musíme hlídat právo na nové začátky.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_cs_195",
+    "text": "Cesta dlouhá tisíc mil začíná prvním krokem.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_196",
+    "text": "Kdo míří na všechno najednou, málokdy trefí střed terče.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_197",
+    "text": "Rozděl velký kopec na úseky, které ujdeš ještě před obědem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_198",
+    "text": "Směr je důležitější než rychlost; spěch v bludném kruhu jen unaví.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_199",
+    "text": "Když víš, proč někam jdeš, snáz uneseš kamení na cestě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_cs_200",
+    "text": "Jasný cíl zjednoduší i rozhodnutí, čemu dnes říct ne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_201",
+    "text": "Pravidelný kompas porazí občasný trysk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_202",
+    "text": "Nemusíš dojít na vrchol v jednom nádechu; stačí nesestoupit moc daleko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_203",
+    "text": "Zapsaný záměr se drží za slovo líp než přání ztracené v hlavě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_204",
+    "text": "Cíl je sluha, ne bůh; má ti sloužit k dobrému životu, ne tě zničit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_205",
+    "text": "Loď bez kormidla se nechá přesvědčit každým větrem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_206",
+    "text": "Samotní dokážeme tak málo; společně dokážeme tolik.",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_019",
+      "cat_005",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_207",
+    "text": "Skutečný vůdce nepočítá, kolik lidí ho poslouchá, ale kolik z nich vyrostlo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_208",
+    "text": "Respekt si nevykřičíš; získáš ho tím, že držíš slovo i v nečasu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_209",
+    "text": "Chybu týmu si dobrý vedoucí vezme na sebe, úspěch rozdělí mezi ostatní.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_210",
+    "text": "Kdo neumí nést vlastní kufr, neměl by určovat tempo celé výpravy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_211",
+    "text": "Jasná slova a klidná hlava uklidní loď i ve velké vlně.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_212",
+    "text": "Autorita, která se bojí otázek, stojí na tenkém ledě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_213",
+    "text": "Moudrý hospodář zná sílu každého koně i hranici jeho únavy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_036",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_214",
+    "text": "Nejvíc nás učí vedoucí, který umí říct: Tady jsem se spletl.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_215",
+    "text": "Když si necháš radit jen od přikyvovačů, brzo pojedeš po paměti do zdi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_cs_216",
+    "text": "Dobrý směr poznáš podle toho, že se lidé nebojí nést kus odpovědnosti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_025",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_217",
+    "text": "Malý denní návyk dokáže za rok přemístit víc než týden velkého vzepětí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_218",
+    "text": "Sebeovládání je svoboda postavit vlastní klid nad chvilkovou náladu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_219",
+    "text": "Kdo ustoupí sám sobě v maličkostech, bude těžko pevný ve velkém.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_220",
+    "text": "Pořádek na pracovním stole často ztiší i nepořádek v hlavě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_221",
+    "text": "Pravidelnost je nenápadná sestra talentu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_222",
+    "text": "Někdy stačí jen dvacet minut bez telefonu a den získá jinou hloubku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_223",
+    "text": "Mít pevnou vůli neznamená být k sobě krutý, ale spolehlivý.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_224",
+    "text": "Když si každý večer nachystáš věci na ráno, poděkuješ sám sobě dřív, než vyjde slunce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_cs_225",
+    "text": "Vynech jednou, a zítra se vrací cesta do starých kolejí sama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_226",
+    "text": "Řád v čase vytváří překvapivě hodně prostoru pro svobodu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_227",
+    "text": "Důslednost neoslňuje na první pohled, ale na konci závodu bývá první.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_228",
+    "text": "Nemáme málo času, ale mnoho ho promarníme.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_021",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_229",
+    "text": "Hodina strávená s milými lidmi uteče jinak než hodina v čekárně.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_015",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_230",
+    "text": "Včerejšek už nevrátíš a zítřek ti ještě nikdo neslíbil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_231",
+    "text": "Kdo si najde čas jen na spěch, jednou zjistí, že minul sám sebe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_232",
+    "text": "Správná chvíle málokdy nosí budík; musíš ji poznat citem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_233",
+    "text": "V některých věcech je lepší počkat týden než litovat celý rok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_234",
+    "text": "Čas je nejdražší mince, kterou rozdáváme každé odpoledne, často bez přemýšlení.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_235",
+    "text": "Děti vyrostou během tří mrknutí oka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_236",
+    "text": "Někdy ušetříš nejvíc hodin tím, že si dopřeješ pořádný odpočinek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_237",
+    "text": "Hodiny tikají všem stejně, jen naše pozornost rozhoduje, kam je dáme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_238",
+    "text": "Pozdější omluva má jinou váhu než slovo řečené včas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_239",
+    "text": "Trpělivost růže přináší.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_240",
+    "text": "I dobrý chléb potřebuje svůj čas, než vykyne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_241",
+    "text": "Strom neroste rychleji jen proto, že ho taháš za větve.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_242",
+    "text": "Kdo dokáže chvíli počkat, uvidí, jak se kalná voda sama usadí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_243",
+    "text": "Někdy nám nepřekáží nedostatek síly, ale netrpělivost před posledním kilometrem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_cs_244",
+    "text": "Zralé ovoce spadne samo; nezralé jen zlomí chuť.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_245",
+    "text": "Učit se pomalu bývá jistější než zapomenout rychle.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_cs_246",
+    "text": "Trpělivý člověk neunavuje svět spěchem tam, kde věci potřebují zrát.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_247",
+    "text": "Jaro neurychlíš křikem na zamrzlou půdu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_248",
+    "text": "Věci, které mají vydržet desetiletí, se málokdy postaví za jediný víkend.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_cs_249",
+    "text": "Vyčkat správný okamžik vyžaduje někdy víc síly než vyrazit vpřed.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_020",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_250",
+    "text": "Klidné srdce v dlouhé frontě ušetří víc energie než všechny povzdechy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_251",
+    "text": "Odvaha je odpor ke strachu, ovládnutí strachu, nikoli nepřítomnost strachu.",
+    "author_id": "author_018",
+    "category_ids": [
+      "cat_023",
+      "cat_038",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_252",
+    "text": "Neodvažujeme se mnoha věcí ne proto, že jsou těžké, ale jsou těžké proto, že se jich neodvažujeme.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_253",
+    "text": "Kdo se bojí, nesmí do lesa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_254",
+    "text": "Někdy vypadá statečnost jako obyčejný rozhovor, který už měsíc odkládáš.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_255",
+    "text": "Statečné není tvářit se bez obav, ale vykročit i s rozklepaným hlasem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_256",
+    "text": "Zůstat laskavý, když tě druzí zatlačují ke zdi, chce víc kuráže než vrátit ránu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_257",
+    "text": "V přístavu je každá loď v bezpečí, ale k tomu se lodě nestaví.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_017",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_cs_258",
+    "text": "Přiznat, že se člověk mýlil, vyžaduje silnější záda než obhajovat lež.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_cs_259",
+    "text": "Strach má velké oči, ale krátké nohy, jakmile se k němu otočíš čelem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_260",
+    "text": "První krok z vyšlapané pěšiny vždycky šustí trochu nejistě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_261",
+    "text": "Bránit slabšího, když ostatní klopí zrak, se pamatuje celý život.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_262",
+    "text": "Největší odvahu někdy potřebuješ k tomu, abys nechal odejít to, co už nefunguje.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_263",
+    "text": "Kdo čeká, až se úplně přestane bát, stráví zimu na zápraží.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_264",
+    "text": "Naděje umírá jako poslední.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_265",
+    "text": "Ani nejdelší leden nezruší příchod prvních sněženek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_266",
+    "text": "Dokud svítí aspoň jedno okno v ulici, noc ještě nevyhrála.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_267",
+    "text": "Zítřek je nepopsaný list papíru, na který nemusíš přepisovat dnešní škrtance.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_268",
+    "text": "V každé zkoušce se dá najít malá škvíra, kudy dovnitř projde čerstvý vzduch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_cs_269",
+    "text": "I po těžké vichřici začnou ptáci ráno znovu zpívat bez dlouhého váhání.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_270",
+    "text": "Pomalé zlepšení je pořád lepší než stát čelem ke zdi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_271",
+    "text": "Někdy drží člověka nad vodou jediná věta: Uvidíme ráno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_272",
+    "text": "Zasadit strom znamená věřit, že pod ním jednou někdo posedí ve stínu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_273",
+    "text": "Když si zachováš kus naděje, neprohraješ ani v zamračeném týdnu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_274",
+    "text": "Temnota vypadá nekonečně jen tehdy, když jsi zapomněl, kam jsi položil sirky.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_cs_275",
+    "text": "Hřát se dá i u malého plamínku, než dorazí ráno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_cs_276",
+    "text": "Tichá víra ve smysl vlastní cesty neunavuje tolik jako neustálé pochybování.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_277",
+    "text": "Někdy nevidíš celý most, jen nejbližší prkno; i to stačí k jednomu kroku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_278",
+    "text": "Důvěra v dobré lidi není naivita, když k ní přidáš zdravý rozum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_279",
+    "text": "Přesvědčení, které vydrží jen za dobrého počasí, je spíš přání než víra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_280",
+    "text": "Věřit v zázraky je snadné; těžší je věřit v poctivou práci, když výsledky ještě nejsou vidět.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_281",
+    "text": "Pevná kotva se pozná až ve chvíli, kdy se zvedne proud.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_cs_282",
+    "text": "Kdo si v duši chová důvěru, snáz unese nejisté zprávy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_283",
+    "text": "Důvěra v sebe sama se buduje plněním vlastních malých slibů.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_284",
+    "text": "Tam, kde končí všechny výpočty, někdy pomáhá obyčejná pokora.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_285",
+    "text": "Člověk dokáže jít dlouho proti větru, pokud věří, proč vyrazil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_cs_286",
+    "text": "Světlo uvnitř nepotřebuje potvrzení od každého kolemjdoucího.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_010",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_cs_287",
+    "text": "Věřit, že z chyb vyroste něco užitečného, dělá pády o polovinu lehčími.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_288",
+    "text": "Nejlepší způsob obrany je nebýt jako ten, kdo křivdu způsobil.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_026",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_289",
+    "text": "Držet v sobě starou zášť je jako pít hořký čaj a čekat, že to bude bolet souseda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_290",
+    "text": "Odpuštění nepřepisuje minulost; jen ti vrátí klidnou mysl pro dnešek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_291",
+    "text": "Omluva patří tomu, kdo si ji zaslouží, ale smíření osvobodí především tebe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_292",
+    "text": "Chybovat je lidské, ale držet se pýchy celý život je zbytečný luxus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_293",
+    "text": "Někdy si člověk musí odpustit především sám sobě za roky, kdy nevěděl líp.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_294",
+    "text": "Zavřít starý účet neznamená tvářit se, že se nic nestalo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_295",
+    "text": "Pomsta na chvíli zahřeje ego, ale potom po ní zůstane chladno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_296",
+    "text": "Člověk s lehkým srdcem ujde mnohem delší kus cesty než člověk s batohem křivd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_297",
+    "text": "Vlídné slovo po hádce vyžaduje víc rozumu než dokonalý závěr při sporu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_298",
+    "text": "Když přestaneš počítat cizí chyby, překvapí tě, kolik času máš na vlastní život.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_299",
+    "text": "Nechat staré uhlíky vyhasnout zachrání dům od zbytečného kouře.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_300",
+    "text": "Člověk je bohatý počtem věcí, bez kterých se dokáže obejít.",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_301",
+    "text": "Kdo si neumí vážit malé radosti, nenajde pokoj ani u plného stolu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_302",
+    "text": "Vděčnost promění obyčejnou polévku v hostinu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_303",
+    "text": "Nečekej na výročí, abys někomu řekl, jak rád ho v životě máš.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_304",
+    "text": "Každý večer se dá najít aspoň jedna věc, která se dnes povedla tiše a dobře.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_305",
+    "text": "Zdraví si většina lidí uvědomí až tehdy, když je zabolí první schod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_306",
+    "text": "Teplá voda z kohoutku a suchá střecha nad hlavou jsou zázrak, jen jsme si zvykli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_307",
+    "text": "Upřímné díky otevírá dveře líp než hlasité klepání.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_308",
+    "text": "I z těžkých let nám zůstaly zkušenosti, za které jednou poděkujeme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_309",
+    "text": "S vděčným pohledem vypadá i malá zahrada jako park.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_310",
+    "text": "Místo dlouhého seznamu toho, co chybí, zkus na chvíli přečíst, co už tu máš.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_311",
+    "text": "Lidé si často pamatují i dávnou drobnost, kterou jsi udělal mimochodem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_312",
+    "text": "Klid v duši se nedá koupit v obchodě; buduje se tichými volbami.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_313",
+    "text": "Nemusíš reagovat na každý křik na náměstí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_314",
+    "text": "Když venku fičí vichr, nejlepší je sedět u okna a neutíkat před každou zprávou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_315",
+    "text": "Méně zbytečných věcí v pokoji dává víc místa pro tichý dech.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_003",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_316",
+    "text": "Hluboký nádech před odpovědí už zachránil bezpočet vztahů.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_317",
+    "text": "Ticho v lese mluví jasněji než tisíc obrazovek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_318",
+    "text": "Kdo nehledá válku v každé maličkosti, mívá večer klidnější spánek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_026",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_319",
+    "text": "Pomalejší tempo ráno často přinese čistší práci odpoledne.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_320",
+    "text": "Vyrovnanost neznamená necítit bouři; znamená neztratit u ní kotvu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_023",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_cs_321",
+    "text": "Mír začíná v tónu, jakým mluvíš sám k sobě, když se něco nepovede.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_040",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_cs_322",
+    "text": "Ne všechno naléhavé je důležité; mnohé se do zítřka uklidní samo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_323",
+    "text": "Pustit věci, které nemáš v rukou, je nejrychlejší cesta k lehčí hlavě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_022",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_cs_324",
+    "text": "Hodina u rybníka bez jediného plánu vrátí duši zpátky do těla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_325",
+    "text": "Ticho uvnitř nás ví víc než hluk všech zpráv dohromady.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_326",
+    "text": "Duše neroste ze shonu, ale z chvil, kdy se umíš doopravdy zastavit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_327",
+    "text": "Každý člověk si v sobě nese kus světla, i když ho někdy zakryje únava.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_328",
+    "text": "Sloužit druhým bez potřeby potlesku je nejtišší druh modlitby.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_cs_329",
+    "text": "Čisté svědomí je měkčí polštář než husí peří.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_330",
+    "text": "Nejsme tu jen proto, abychom sbírali věci, ale abychom dozráli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_331",
+    "text": "Věčnost se nedá chytit do dlaně, ale občas probleskne v obyčejné laskavosti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_332",
+    "text": "Pokora otevírá oči pro věci, které pýcha přejde bez povšimnutí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_333",
+    "text": "Smysl života nenajdeš v cizím katalogu; ozve se v tom, co děláš s čistým srdcem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_334",
+    "text": "Podzimní listí připomíná, že i opouštění může být tichý a důstojný obřad.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_cs_335",
+    "text": "Čím míň hraješ divadlo pro svět, tím blíž jsi vlastní duši.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_336",
+    "text": "Úcta k životu začíná u nejmenších bytostí kolem nás.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_337",
+    "text": "Když piješ ranní čaj, jen pij ranní čaj; zbytek dne chvilku počká.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_338",
+    "text": "Vůně deště na rozpálené cestě trvá jen minutu; byla by škoda ji strávit v hlavě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_339",
+    "text": "Pozornost je nejlaskavější dar, jaký můžeš druhému člověku přinést.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_340",
+    "text": "Většina našich starostí bydlí v zítřku, který ještě vůbec nedorazil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_341",
+    "text": "Jak vypadá tvůj dech, tak často vypadá i tvoje mysl.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_342",
+    "text": "Když zpomalíš, najednou uslyšíš ptáky i uprostřed rušného města.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_343",
+    "text": "Odložit telefon na stole znamená vrátit se zpátky k těm, kteří sedí naproti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_cs_344",
+    "text": "Myšlenky jsou jako mraky na obloze; nemusíš každou z nich pozvat na návštěvu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_345",
+    "text": "Jídlo snědené v klidu chutná jinak než jídlo zhltnuté za chůze.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_346",
+    "text": "Všímej si, jak se mění světlo v pokoji mezi polednem a soumrakem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_034",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_347",
+    "text": "Být teď a tady není velká věda; jen přestat jednou nohou utíkat dopředu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_348",
+    "text": "Než někoho odsoudíš, zkus si jen všimnout vlastního spěchu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_349",
+    "text": "Drobné radosti nejsou malé; jen si je musíme dovolit zahlédnout.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_350",
+    "text": "Skutečnou chybou je udělat chybu a nenapravit ji.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_351",
+    "text": "Zkušenost je jen jméno, které dáváme svým chybám.",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_352",
+    "text": "Svoboda nemá smysl, pokud nezahrnuje svobodu dělat chyby.",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_353",
+    "text": "Překážka na cestě se stává cestou.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_354",
+    "text": "Kdo nic nedělá, nic nezkazí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_355",
+    "text": "Chyba je přísný, ale poctivý učitel: účtuje si bez přirážek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_356",
+    "text": "Zakopnout na cestě ještě neznamená, že se musíš vrátit domů.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_357",
+    "text": "Když spadneš sedmkrát a vstaneš poosmé, cesta ještě není u konce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_cs_358",
+    "text": "Nejhorší prohra není prázdný stůl, ale strach na něj znovu něco položit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_cs_359",
+    "text": "I spálený první pokus o bábovku tě naučí znát vlastní troubu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_360",
+    "text": "Lepší je jizva po poctivém pokusu než čisté ruce z věčného přihlížení.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_cs_361",
+    "text": "Někdy se dveře zabouchnou právě proto, abys přestal klepat na špatný dům.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_362",
+    "text": "Úspěšné plány bývají často jen slušně opravené omyly.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_002",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_cs_363",
+    "text": "Co mě nezabije, to mě posílí.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_032",
+      "cat_038",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_cs_364",
+    "text": "V klidném rybníku se sice dobře leží, ale proud tě naučí plavat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_cs_365",
+    "text": "Každá etapa tě něco naučila, i kdyby to mělo být jen to, kudy už příště nechodit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_366",
+    "text": "Kdo si myslí, že už všechno ví, zastavil se na půli kopce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_cs_367",
+    "text": "Změna názoru po novém důkazu není slabost, ale známka dospělosti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_368",
+    "text": "Nejvíce rosteme ve chvílích, kdy zkusíme něco, co nám ještě nejde úplně hladce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_cs_369",
+    "text": "Není třeba být dnes dokonalý; stačí být o vlas moudřejší než loni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_370",
+    "text": "Půda se musí občas zrýt, aby z ní vyrostla nová úroda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_371",
+    "text": "Nepodceňuj, co všechno se ti v hlavě a v srdci potichu urovnalo za poslední rok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_027",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_372",
+    "text": "Když přerosteš staré boty, nesnaž se do nich za každou cenu vměstnat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_373",
+    "text": "Každá dobrá vlastnost roste pomalu jako živý plot, ne jako papírová zeď.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_374",
+    "text": "Od lidí, kteří tě z ničeho nechválí jen tak, se někdy naučíš nejvíc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_375",
+    "text": "Otevřít se novému řemeslu nebo nápadu vrátí do žil mladý dech.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_cs_376",
+    "text": "Nejlepší projekt, na kterém kdy budeš pracovat, je tvůj vlastní charakter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_032",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_377",
+    "text": "Jak vypadá tvůj běžný den bez publika, tak vypadáš doopravdy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_378",
+    "text": "Neuč se jen přidávat další úkoly; uč se taky ubírat zbytečnou zátěž.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_028",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_379",
+    "text": "Staré návyky odcházejí nejlíp tehdy, když místo nich postavíš něco lepšího.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_cs_380",
+    "text": "Slušnost, která nic nestojí, často zachrání mnohem víc než ostré lokty.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_381",
+    "text": "Zapisovat si myšlenky večer čistí hlavu líp než nekonečné přemílání.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_382",
+    "text": "Každý den se učíš být buď trochu pečlivější, nebo trochu lhostejnější.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_383",
+    "text": "Když si umíš sám ze sebe udělat zdravou legraci, svět tě hned tak nerozhází.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_006",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_384",
+    "text": "Opatrnost je dobrý sluha, ale nesmí ti zamknout všechny dveře.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_385",
+    "text": "Slibuj méně, ale drž slovo pevněji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_cs_386",
+    "text": "Zvyk číst aspoň pár stránek před spaním změní celé myšlení během jediného roku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_cs_387",
+    "text": "Skutečná dospělost začíná tam, kde přestaneš svalovat vinu na okolnosti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_388",
+    "text": "Někdy si musíš vyčistit hlavně okruh lidí a témat, která ti berou klid.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_389",
+    "text": "Žena musí mít peníze a vlastní pokoj, chce-li psát beletrii.",
+    "author_id": "author_033",
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_390",
+    "text": "Nápady nepřicházejí na povel; rády se zastaví, když jim dáš trochu ticha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_028",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_cs_391",
+    "text": "Prázdný papír se nejlépe zlomí jedním nedokonalým řádkem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_392",
+    "text": "Tvořit znamená dívat se na známou věc tak, jako bys ji potkal poprvé.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_cs_393",
+    "text": "I z obyčejné tužky a kusu dřeva dokáže pozorná ruka udělat radost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_394",
+    "text": "Vlastní rukopis je cennější než bezchybná kopie cizího vzoru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_395",
+    "text": "Nuda bývá překvapivě dobrá dílna pro originální nápady.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_028",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_cs_396",
+    "text": "První verze nemá být dokonalá; má jen vůbec vzniknout.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_cs_397",
+    "text": "Učení řemesla dá tvé fantazii křídla, která se hned tak nezlomí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_cs_398",
+    "text": "Dobrá otázka často otevře víc obrazů než hotová odpověď.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_399",
+    "text": "Chceš-li vytvořit něco svěžího, vyjdi občas ven bez sluchátek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_400",
+    "text": "Kreativita se nebojí nepovedené skici; právě na ní se pozná další krok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_401",
+    "text": "Les nikdy nepospíchá, a přesto všechno stihne včas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_402",
+    "text": "Jaký les, taková ozvěna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_cs_403",
+    "text": "Zima není konec zahrady, jen hluboký nádech před jarem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_cs_404",
+    "text": "Řeka se nehádá s kameny; obteče je a stejně dojde k moři.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_405",
+    "text": "Největší učitelkou míry a střídání je obyčejná procházka v každém ročním období.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_406",
+    "text": "I po těžké noci vyjde ráno slunce bez jediné stížnosti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_407",
+    "text": "Na vrcholku kopce se starosti z města zdají mnohem menší.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_408",
+    "text": "Kdo si všímá květiny u patníku, neztratí cit pro krásu ani uprostřed šedé ulice.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_409",
+    "text": "Půda se odmění tomu, kdo se o ni stará, ne tomu, kdo z ní jen bere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_410",
+    "text": "Mlhavé ráno umí být hezké, když víš, že nad ní stále svítí nebe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_cs_411",
+    "text": "Pod starou lípou se vždycky snáz mlčí i přemýšlí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_412",
+    "text": "Hluboký kořen ustojí i vichr, který zlomí pyšnou větev.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_038",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_cs_413",
+    "text": "Tělo není stroj na jedno použití; zaslouží si pravidelnou údržbu stejně jako dům.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_414",
+    "text": "Dobrý spánek vyřeší víc starostí než třetí káva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_415",
+    "text": "Veselá mysl je půl zdraví.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_416",
+    "text": "Chůze pod otevřeným nebem je nejlevnější lék na těžkou hlavu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_417",
+    "text": "Kdo si neudělá čas na odpočinek, tomu si jednou nemoc vybere čas sama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_418",
+    "text": "Pohyb ti vrátí víc energie, než kolik si z tebe vezme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_419",
+    "text": "Jednoduché jídlo a dostatek vody dělají větší zázraky než módní pilulky.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_420",
+    "text": "Smích a čistý vzduch prodlouží nejen den, ale i chuť k životu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_cs_421",
+    "text": "Odpočinout si není lenost; je to součást dobré práce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_016",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_422",
+    "text": "Hlídat si vlastní hranice chrání tělo i vztahy kolem tebe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_015",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_423",
+    "text": "Jemná péče o sebe ráno změní náladu celého domu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_cs_424",
+    "text": "Kdo nespěchá u stolu, šetří nejen žaludek, ale i nervy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_425",
+    "text": "Dobrý obchod nekončí podpisem smlouvy; začíná důvěrou, že se zákazník vrátí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_426",
+    "text": "Největší kapitál malé firmy je její pověst na konci ulice.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_427",
+    "text": "Rozumné riziko se liší od hazardu tím, že předem znáš hloubku vody.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_428",
+    "text": "Nápady jsou levné; hodnotu má až to, co dokážeš spolehlivě doručit lidem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_429",
+    "text": "Když vyřešíš opravdový problém druhých, peníze si cestu najdou samy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_430",
+    "text": "Dobrý hospodář šetří v letech hojnosti, aby neprosil v letech sucha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_431",
+    "text": "Začít v malém ti umožní dělat chyby levněji a růst na pevném základě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_432",
+    "text": "Kvalita mluví tiše, ale mnohem déle než drahá reklama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_433",
+    "text": "Naslouchat zákazníkům je rychlejší než hádat v zasedačce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_015",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_cs_434",
+    "text": "Neúspěšný pokus ještě není bankrot pověsti, pokud jednáš rovně.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_435",
+    "text": "Některé projekty nepotřebují víc peněz, ale ostřejší soustředění.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_436",
+    "text": "Odvaha zkusit nový směr jde ruku v ruce s poctivým účetnictvím.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_437",
+    "text": "Síla nepochází z tělesné zdatnosti, ale z nezlomné vůle.",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_038",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_cs_438",
+    "text": "Vytrvalost přemůže i zimu, když se nevzdáš v půli února.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_439",
+    "text": "Kdo chce, hledá způsob; kdo nechce, hledá důvod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_cs_440",
+    "text": "Nejsilnější krok je ten, který uděláš ve chvíli, kdy se ti vůbec nechce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_cs_441",
+    "text": "Když dojde rychlost, podrží tě rytmus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_cs_442",
+    "text": "Cesta do kopce prověří boty i odhodlání; z kopce jde každý.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_443",
+    "text": "Změň plán, když je potřeba, ale neměň své rozhodnutí uspět kvůli prvnímu dešti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_cs_444",
+    "text": "Někdy stačí nepustit lano ještě o pět minut déle.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_445",
+    "text": "Tvrdohlavost bez rozumu bolí, ale pevná vůle staví města.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_011",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_446",
+    "text": "Odhodlaný člověk mluví málo o tom, co chystá, a raději přinese výsledek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_cs_447",
+    "text": "Žádný dlouhý kopec netrvá věčně; i za tím nejtěžším bývá rovinka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_448",
+    "text": "Větru a dešti neporučíš, ale směr svých kroků držíš ty.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_449",
+    "text": "Každý malý návrat po přerušení počítá víc než dokonalá šňůra na papíře.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_450",
+    "text": "Celý svět je jeviště a všichni muži i ženy jsou jen herci.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_039",
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_451",
+    "text": "Kdo jinému jámu kopá, sám do ní padá.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_452",
+    "text": "Co tě dnes bolí jako velká katastrofa, bude za pět let možná jen poznámka na okraji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_021",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_453",
+    "text": "Lidé si spíš zapamatují, jak se vedle tebe cítili, než přesné znění tvých vět.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_454",
+    "text": "Kdo se snaží zavděčit všem, nakonec ztratí i vlastní tvář.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_455",
+    "text": "Nikdy není pozdě začít opravovat dům, ve kterém ještě chceš bydlet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_456",
+    "text": "Chytrá zkušenost často přijde zabalená do situace, kterou jsme neplánovali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_457",
+    "text": "Starý pes se těžko učí novým kouskům, pokud mu nikdo nedá dobrý důvod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_012",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_cs_458",
+    "text": "Všechno, co roste příliš rychle, mívá mělké kořeny.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_459",
+    "text": "Někdy si největší službu uděláš tím, že přestaneš vysvětlovat lidem, kteří nechtějí rozumět.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_460",
+    "text": "Peníze umí vylepšit dům, ale neumí samy naplnit stůl porozuměním.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_cs_461",
+    "text": "Nejlepší odpověď na pomluvu bývá dlouhodobě čistý život.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_462",
+    "text": "Štěstí v životě závisí na maličkostech, které opakujeme každé úterý.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_006",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_cs_463",
+    "text": "Dobré slovo nic nestojí, ale dovede rozehřát zmrzlý den.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_464",
+    "text": "Skutečná velkorysost se pozná tehdy, když z ní nečekáš protislužbu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_465",
+    "text": "Podat ruku tam, kde ostatní jen kroutí hlavou, má větší cenu než chytrá rada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_023",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_cs_466",
+    "text": "Být laskavý k cizímu prodavači nebo řidiči je nejjednodušší slušnost na světě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_467",
+    "text": "Měkké srdce není slabost; je to odvaha nezatvrdnout ani po zklamání.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_023",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_cs_468",
+    "text": "Jedno pozvání na kávu dokáže člověku v těžkém týdnu vrátit pocit, že na tom záleží.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_005",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_469",
+    "text": "Chval nahlas a vytýkej tiše, mezi čtyřma očima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_470",
+    "text": "Ne každý unese velký dar, ale každý pozná upřímnou pozornost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_471",
+    "text": "Když si necháš v kapse kousek soucitu i pro nepříjemného člověka, uleví se hlavně tobě.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_cs_472",
+    "text": "Dobrý skutek udělaný bez svědků září čistěji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_473",
+    "text": "Laskavost k sobě samému je základ, z něhož roste laskavost k ostatním.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_033",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_cs_474",
+    "text": "Úsměv v tramvaji nestojí ani korunu, a přesto někdy zachrání někomu ráno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_cs_475",
+    "text": "Kde mluví lidskost, tam přestává být svět tolik chladný.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_004",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_476",
+    "text": "Když fouká vítr změny, jedni staví závětří a druzí větrné mlýny.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_037",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_477",
+    "text": "Nová kapitola se neotevře, dokud neotočíš tu předchozí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_cs_478",
+    "text": "Změna bývá nejhlasitější těsně předtím, než se všechno znovu usadí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_cs_479",
+    "text": "Neustále lpět na starém pořádku znamená unavovat se bojem s řekou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_480",
+    "text": "I krátký krok jiným směrem rozbije dlouhou bezmoc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_481",
+    "text": "Každé období má svůj čas: i listy vědí, kdy je lepší se pustit větve.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_cs_482",
+    "text": "Změnit se k lepšímu nevyžaduje velkou show, jen tichou upřímnost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_cs_483",
+    "text": "Stěhování z malého města i z malé myšlenky vždycky nejdřív trochu bolí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_484",
+    "text": "Pružný proutek přežije bouři, která zlomí tuhý kůl.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_485",
+    "text": "Kdo se učí adaptovat bez ztráty vlastních zásad, ustojí každou dobu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_042",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_486",
+    "text": "Nečekej, že zůstane všechno stejné navždy; raději si užívej dnešní odstín světla.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_cs_487",
+    "text": "Někdy si nový začátek stačí jen upřímně přiznat na obyčejné pondělí.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_001",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_488",
+    "text": "Lež má krátké nohy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_489",
+    "text": "Pravda se někdy schová pod prach, ale nikdy nevyhnije.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_cs_490",
+    "text": "Kdo mluví rovně, nemusí si pamatovat, co komu naposledy vyprávěl.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_cs_491",
+    "text": "Upřímnost bez laskavosti umí zranit jako nůž; s laskavostí umí léčit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_492",
+    "text": "Čest se nedá půjčit na víkend; buď ji nosíš pořád, nebo ji nemáš.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_cs_493",
+    "text": "Poctivé slovo má větší váhu než deset stránek s drobným písmem.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_037",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_cs_494",
+    "text": "Někdy se lidé bojí pravdy jen proto, že by pak museli něco změnit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_cs_495",
+    "text": "Ticho někdy vypadá pohodlně, ale občas se ozvat je jediná slušná věc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_cs_496",
+    "text": "Sám sebe neoklameš; vlastní svědomí ti zrcadlo neumaže.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_029",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_cs_497",
+    "text": "Pravda nepotřebuje křičet, stačí jí stát na pevných nohou.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_cs_498",
+    "text": "Skutečný charakter se ukáže ve chvíli, kdy se nikdo nedívá na ruce.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_cs_499",
+    "text": "Přátelská kritika bolí dnes, ale zachrání nás před větším pádem zítra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_005",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_cs_500",
+    "text": "Kde je v domě upřímnost, tam se i těžké věci snášejí společně.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_014",
+      "cat_015"
+    ]
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Động lực",
+    "description": "Những câu nói khơi dậy hành động, ý chí quyết tâm và đà tiến lên phía trước."
+  },
+  {
+    "id": "cat_002",
+    "name": "Thành công",
+    "description": "Những suy ngẫm về thành tựu, nỗ lực bền bỉ và chặng đường chinh phục mục tiêu ý nghĩa."
+  },
+  {
+    "id": "cat_003",
+    "name": "Cuộc sống",
+    "description": "Những góc nhìn sâu lắng về cách sống trọn vẹn qua từng giai đoạn của đời người."
+  },
+  {
+    "id": "cat_004",
+    "name": "Tình yêu",
+    "description": "Những lời hay về sự gắn bó, tận tụy, dịu dàng và nỗi thương yêu sâu nặng."
+  },
+  {
+    "id": "cat_005",
+    "name": "Tình bạn",
+    "description": "Những câu nói trân quý lòng trung thành, sự tin cậy, tiếng cười và người tri kỷ."
+  },
+  {
+    "id": "cat_006",
+    "name": "Hạnh phúc",
+    "description": "Những chiêm nghiệm về sự bằng lòng, niềm vui bình dị và tâm hồn tươi sáng."
+  },
+  {
+    "id": "cat_007",
+    "name": "Nỗi buồn",
+    "description": "Những sẻ chia chân thật về ưu tư, mất mát, nhung nhớ và sự chữa lành lặng lẽ."
+  },
+  {
+    "id": "cat_008",
+    "name": "Cảm hứng",
+    "description": "Những lời nâng đỡ tâm hồn, mở ra góc nhìn mới và khơi nguồn nội lực."
+  },
+  {
+    "id": "cat_009",
+    "name": "Suy nghĩ tích cực",
+    "description": "Những lời nhắc nuôi dưỡng sự lạc quan, vững vàng và tư duy xây dựng."
+  },
+  {
+    "id": "cat_010",
+    "name": "Tự tin",
+    "description": "Những lời khích lệ để tin vào giá trị, tiếng nói và sự phán đoán của chính mình."
+  },
+  {
+    "id": "cat_011",
+    "name": "Trí tuệ",
+    "description": "Những đúc kết vượt thời gian về sự thấu hiểu, sáng suốt và cái nhìn tinh tường."
+  },
+  {
+    "id": "cat_012",
+    "name": "Giáo dục",
+    "description": "Những tư tưởng về việc dạy và học, lòng hiếu kỳ và hành trình trau dồi suốt đời."
+  },
+  {
+    "id": "cat_013",
+    "name": "Tri thức",
+    "description": "Những câu nói đề cao việc tìm tòi, đọc sách, hiểu biết và sẻ chia kiến thức."
+  },
+  {
+    "id": "cat_014",
+    "name": "Gia đình",
+    "description": "Những lời ấm áp về cha mẹ, anh chị em, tổ ấm và cội nguồn bền chặt."
+  },
+  {
+    "id": "cat_015",
+    "name": "Mối quan hệ",
+    "description": "Những suy ngẫm về sự thấu cảm, lắng nghe, tôn trọng và sợi dây kết nối giữa người với người."
+  },
+  {
+    "id": "cat_016",
+    "name": "Chăm chỉ",
+    "description": "Những lời tôn vinh sự cần mẫn, bền chí, nghề nghiệp và lao động chân chính."
+  },
+  {
+    "id": "cat_017",
+    "name": "Ước mơ",
+    "description": "Những lời động viên hãy dám mơ lớn và giữ vững lòng tin vào khát vọng của mình."
+  },
+  {
+    "id": "cat_018",
+    "name": "Mục tiêu",
+    "description": "Những chỉ dẫn thiết thực về sự tập trung, định hướng và biến dự định thành hành động."
+  },
+  {
+    "id": "cat_019",
+    "name": "Lãnh đạo",
+    "description": "Những bài học về sự phụng sự, trách nhiệm, khiêm nhường và dẫn dắt bằng nêu gương."
+  },
+  {
+    "id": "cat_020",
+    "name": "Kỷ luật",
+    "description": "Những nguyên tắc giữ vững sự đều đặn, làm chủ bản thân và xây dựng thói quen hằng ngày."
+  },
+  {
+    "id": "cat_021",
+    "name": "Thời gian",
+    "description": "Những chiêm nghiệm về sự ngắn ngủi, đúng lúc, hiện diện và trân quý từng giờ trôi qua."
+  },
+  {
+    "id": "cat_022",
+    "name": "Kiên nhẫn",
+    "description": "Những lời nhắc rằng sự trưởng thành bền vững luôn cần thời gian bồi đắp từng chút một."
+  },
+  {
+    "id": "cat_023",
+    "name": "Dũng cảm",
+    "description": "Những lời tiếp sức khi đối diện nỗi sợ, điều bất định và những lựa chọn khó khăn."
+  },
+  {
+    "id": "cat_024",
+    "name": "Hy vọng",
+    "description": "Những lời xoa dịu dịu dàng rằng ánh sáng rồi sẽ trở lại sau đêm dài."
+  },
+  {
+    "id": "cat_025",
+    "name": "Niềm tin",
+    "description": "Những suy tư về lòng tin lặng lẽ, sự xác tín và sức mạnh bền bỉ từ bên trong."
+  },
+  {
+    "id": "cat_026",
+    "name": "Tha thứ",
+    "description": "Những câu nói về việc buông bỏ oán giận và chọn sự bình an thay vì kiêu hãnh."
+  },
+  {
+    "id": "cat_027",
+    "name": "Lòng biết ơn",
+    "description": "Những lời nhắc trân trọng những điều giản dị và sự đủ đầy trong cuộc sống thường nhật."
+  },
+  {
+    "id": "cat_028",
+    "name": "Bình an",
+    "description": "Những lời mời gọi trở về với sự tĩnh lặng, hòa hợp và an yên trong tâm hồn."
+  },
+  {
+    "id": "cat_029",
+    "name": "Tâm linh",
+    "description": "Những chiêm nghiệm về linh hồn, sự thức tỉnh nội tâm và ý nghĩa thiêng liêng của đời sống."
+  },
+  {
+    "id": "cat_030",
+    "name": "Chánh niệm",
+    "description": "Những lời nhắc dừng lại, hít thở, quan sát và sống trọn vẹn trong phút giây hiện tại."
+  },
+  {
+    "id": "cat_031",
+    "name": "Thất bại",
+    "description": "Những bài học chân thành về vấp ngã, thử thách và cách đứng dậy khôn ngoan hơn."
+  },
+  {
+    "id": "cat_032",
+    "name": "Trưởng thành",
+    "description": "Những ý niệm về sự tiến bộ, bước ra khỏi vùng an toàn và hoàn thiện bản thân."
+  },
+  {
+    "id": "cat_033",
+    "name": "Phát triển bản thân",
+    "description": "Những định hướng rèn luyện nhân cách, thói quen tốt và lòng tự trọng bền lâu."
+  },
+  {
+    "id": "cat_034",
+    "name": "Sáng tạo",
+    "description": "Những tia lửa khơi mở trí tưởng tượng, biểu đạt nghệ thuật và tư duy mới mẻ."
+  },
+  {
+    "id": "cat_035",
+    "name": "Thiên nhiên",
+    "description": "Những cảm nhận về mùa màng, mây trời, sông núi và bài học trầm tĩnh của đất trời."
+  },
+  {
+    "id": "cat_036",
+    "name": "Sức khỏe",
+    "description": "Những lời nhắc chăm sóc thân thể, nghỉ ngơi đúng mực và giữ gìn sinh lực."
+  },
+  {
+    "id": "cat_037",
+    "name": "Khởi nghiệp",
+    "description": "Những góc nhìn về gây dựng sự nghiệp, cân nhắc rủi ro và tạo ra giá trị thật."
+  },
+  {
+    "id": "cat_038",
+    "name": "Quyết tâm",
+    "description": "Những lời ngợi ca nghị lực, sự kiên định và tinh thần không sớm bỏ cuộc."
+  },
+  {
+    "id": "cat_039",
+    "name": "Bài học cuộc sống",
+    "description": "Những chân lý được chắt lọc từ trải nghiệm, sai lầm và suy ngẫm sâu sắc."
+  },
+  {
+    "id": "cat_040",
+    "name": "Lòng tốt",
+    "description": "Những lời nhắc giản dị về sự trắc ẩn, dịu dàng và tấm lòng rộng mở."
+  },
+  {
+    "id": "cat_041",
+    "name": "Thay đổi",
+    "description": "Những suy ngẫm về lẽ vô thường, khả năng thích nghi và đón nhận chương mới."
+  },
+  {
+    "id": "cat_042",
+    "name": "Sự thật",
+    "description": "Những câu nói tôn vinh lòng trung thực, sự chính trực và bản lĩnh ngay thẳng."
+  }
+]

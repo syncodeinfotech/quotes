@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Onímọ̀ físíìsì tí ó gbajúmọ̀ fún ipa rẹ̀ nínú dídá ìpìlẹ̀ ìmọ̀ físíìsì òde òní."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Òǹkọ̀wé eré onítàn àti akéwì ilẹ̀ Gẹ̀ẹ́sì tí a mọ̀ fún àwọn eré àti ewì aláyélà."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristotle",
+    "description": "Onímọ̀ ọgbọ́n orí ilẹ̀ Gíríìkì àtijọ́ tí ó kọ̀wé púpọ̀ nípa ìwà rere, èrò títọ́, àti àdánidá."
+  },
+  {
+    "id": "author_004",
+    "name": "Socrates",
+    "description": "Onímọ̀ ọgbọ́n orí ilẹ̀ Gíríìkì tí a mọ̀ fún fífi ìbéèrè ṣe àyẹ̀wò èrò àti wíwá òtítọ́."
+  },
+  {
+    "id": "author_005",
+    "name": "Plato",
+    "description": "Onímọ̀ ọgbọ́n orí ilẹ̀ Gíríìkì àti olùdásílẹ̀ Ilé-ẹ̀kọ́ gíga ní Àtẹ́nì."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Olùdarí òmìnira ilẹ̀ Íńdíà tí a rántí fún òtítọ́ àti ìjàgbara àlàáfíà láìlo ìwà ipá."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Àlùfáà àti onímọ̀ ọgbọ́n orí ilẹ̀ Íńdíà tí ó mú ẹ̀kọ́ Vedanta dé gbogbo àgbáyé."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Onímọ̀ sáyẹ́ǹsì ọkọ̀ òfuurufú àti Ààrẹ àtijọ́ ilẹ̀ Íńdíà tí ó fún ọ̀pọ̀lọpọ̀ ọ̀dọ́ ní ìwúrí."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Akéwì, òǹkọ̀wé, olùṣèdá orin, àti olùkọ́ láti ilẹ̀ Bengal tí ó gba ẹ̀bùn Nobel."
+  },
+  {
+    "id": "author_010",
+    "name": "Confucius",
+    "description": "Onímọ̀ ọgbọ́n orí ilẹ̀ Ṣáínà àtijọ́ tí ẹ̀kọ́ rẹ̀ gbé ìwà rere àti ìṣọ̀kan lárugẹ."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Akéwì ilẹ̀ Páṣíà àti onímọ̀ ìjìnlẹ̀ ẹ̀mí ti ọ̀rúndún kẹtàlá."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Tzu",
+    "description": "Amọ̀ràn ilẹ̀ Ṣáínà àtijọ́ tí àṣà sọ pé ó kọ ìwé ọgbọ́n Tao Te Ching."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Ọba Róòmù àti onímọ̀ ọgbọ́n orí Stoic, òǹkọ̀wé ìwé Àṣàrò."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Onímọ̀ ọgbọ́n orí Stoic, olóṣèlú, àti òǹkọ̀wé eré ilẹ̀ Róòmù."
+  },
+  {
+    "id": "author_015",
+    "name": "Epictetus",
+    "description": "Onímọ̀ ọgbọ́n orí Stoic ilẹ̀ Gíríìkì tí ó kọ́ni nípa òmìnira inú àti ìkóra-ẹni-níjàánu."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Òǹkọ̀wé àyọkà, olùdánilẹ́kọ̀ọ́, àti onímọ̀ ọgbọ́n orí ilẹ̀ Amẹ́ríkà."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Olùfẹ́ àdánidá, òǹkọ̀wé àyọkà ilẹ̀ Amẹ́ríkà, àti òǹkọ̀wé ìwé Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Onídàáràyá àti òǹkọ̀wé ìtàn àròsọ ilẹ̀ Amẹ́ríkà tí ó ní ọgbọ́n àwàdà àti sísọ ìtàn."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Akéwì, òǹkọ̀wé eré ilẹ̀ Írìlándì, àti ọ̀gá nínú sísọ ọ̀rọ̀ ṣókí tí ó lọ́gbọ́n."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Òǹkọ̀wé, olùdánilẹ́kọ̀ọ́, àti ajàfẹ́tọ̀ọ́ ilẹ̀ Amẹ́ríkà tí ó ṣẹ́gun ìṣòro ìfọ́jú àti ìdití."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Onímọ̀ ọgbọ́n orí àti òǹkọ̀wé ilẹ̀ Jámánì tí a mọ̀ fún àtúpalẹ̀ àṣà àwùjọ."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Onímọ̀ púpọ̀, òǹkọ̀wé, olùṣèdá, àti olóṣèlú ilẹ̀ Amẹ́ríkà."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Ààrẹ kẹrìndínlógún ilẹ̀ Amẹ́ríkà tí a mọ̀ fún ìdúróṣinṣin àti òtítọ́ inú."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Ààrẹ kẹrìndínlọ́gbọ̀n ilẹ̀ Amẹ́ríkà, òǹkọ̀wé, àti olùtọ́jú àdánidá."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Òǹkọ̀wé ìtàn àròsọ ilẹ̀ Gẹ̀ẹ́sì tí a mọ̀ fún àfiyèsí rẹ̀ nípa ìṣesí àwùjọ."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Oníṣẹ́ ọnà, onímọ̀ sáyẹ́ǹsì, ẹnjiníà, àti olùṣèdá ilẹ̀ Ítálì ní ìgbà ìtúndá."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Òǹkọ̀wé ìtàn àròsọ ilẹ̀ Gẹ̀ẹ́sì tí a rántí fún àánú nínú ìṣàpèjúwe àwùjọ."
+  },
+  {
+    "id": "author_028",
+    "name": "Leo Tolstoy",
+    "description": "Òǹkọ̀wé ìtàn àròsọ àti onímọ̀ ìwà rere ilẹ̀ Rọ́ṣíà tí ó ronú jinlẹ̀ nípa ayé."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Akéwì, onímọ̀ ọgbọ́n orí láti ilẹ̀ Lẹ́bánọ́nì àti Amẹ́ríkà, òǹkọ̀wé ìwé Wòlíì."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Akéwì ilẹ̀ Austria tí a mọ̀ fún ìrònú jinlẹ̀ àti ewì tí ó gún ọkàn."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Akéwì ilẹ̀ Amẹ́ríkà tí ó kọ ewì òmìnira láti gbé ọmọ-ènìyàn àti àdánidá lárugẹ."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Akéwì ilẹ̀ Amẹ́ríkà tí a mọ̀ fún àwọn ewì ṣókí tí ó kún fún àṣàrò."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Òǹkọ̀wé àti onkọ àyọkà òde òní láti ilẹ̀ Gẹ̀ẹ́sì."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Olùṣèdá àti oníṣòwò ilẹ̀ Amẹ́ríkà tí a rántí fún àìsáré níbi àyẹ̀wò iṣẹ́."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Olùkọ́ ẹ̀mí tí ẹ̀kọ́ rẹ̀ dá ẹ̀sìn Buddhism sílẹ̀."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Olùkọ́ ilẹ̀ Íńdíà àtijọ́, onímọ̀ ọgbọ́n ìṣèlú, àti òǹkọ̀wé ìwé Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Akéwì ẹ̀mí àti ẹni mímọ́ ilẹ̀ Íńdíà ní ọ̀rúndún kẹẹ̀ẹ́dógún tí ó kọ ọ̀rọ̀ òtítọ́ ṣókí."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Akéwì ẹ̀mí ilẹ̀ Íńdíà ní ọ̀rúndún kẹrìndínlógún tí ó kọ Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Akéwì ẹ̀mí àti olùfọkànsìn ní ọ̀rúndún kẹrìndínlógún tí ó gbajúmọ̀ fún orin ìyìn."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Akéwì àti onímọ̀ ọgbọ́n orí ilẹ̀ Tamil àtijọ́, òǹkọ̀wé ìwé Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Akéwì ilẹ̀ Íńdíà àtijọ́ tí a bọ̀wọ̀ fún nípa àwọn ewì ìwà rere ṣókí."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Aṣáájú ìtàn àròsọ Hindi àti Urdu òde òní tí ó ṣàfihàn ìgbésí ayé ìgbèríko."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Olóṣèlú ilẹ̀ Íńdíà tí a rántí fún síso àwọn ìlú ọba pọ̀ di orílẹ̀-èdè kan ṣoṣo."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Agbẹjọ́rò, olùtúnṣe àwùjọ ilẹ̀ Íńdíà, àti olórí àwọn tí ó kọ òfin ilẹ̀ náà."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Onímọ̀ ọgbọ́n orí, akéwì, àti yogi ilẹ̀ Íńdíà tí ó dojú kọ ìdàgbàsókè ẹ̀mí."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Akéwì ẹ̀mí ilẹ̀ Gujarat ní ọ̀rúndún kẹẹ̀ẹ́dógún tí ó gbajúmọ̀ fún orin ìsìn."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Akéwì ilẹ̀ Gujarat ní ọ̀rúndún kẹtàdínlógún tí ó mọ̀ nípa ewì ọgbọ́n orí tó múna."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Akéwì, onímọ̀ àṣà ìbílẹ̀, àti òǹkọ̀wé ilẹ̀ Gujarat tí a bọ̀wọ̀ fún gẹ́gẹ́ bí Rashtriya Shayar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Akéwì, olùtúnṣe, àti aṣáájú ọ̀rọ̀ òde òní ilẹ̀ Gujarat ní ọ̀rúndún kọkàndínlógún."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Akéwì ilẹ̀ Gujarat tí a rántí fún ewì olórin tí ó kún fún ìmọ̀lára jinlẹ̀."
+  }
+]

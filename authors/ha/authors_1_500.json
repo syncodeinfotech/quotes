@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Masanin kimiyyar lissafin halitta wanda ya yi fice wajen gina tushen kimiyyar zamani."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Marubucin wasan kwaikwayo kuma mawaƙin Ingila wanda aka shahara da rubuce-rubucensa da waƙoƙinsa masu ɗorewa."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristotle",
+    "description": "Masanin falsafar Girka ta dā wanda ya yi rubuce-rubuce masu faɗi kan ɗabi'a, tunani da halitta."
+  },
+  {
+    "id": "author_004",
+    "name": "Socrates",
+    "description": "Masanin falsafar Girka ta dā wanda aka sani da tambayar zato da neman gaskiya."
+  },
+  {
+    "id": "author_005",
+    "name": "Plato",
+    "description": "Masanin falsafar Girka kuma wanda ya kafa makarantar falsafa a birnin Athens."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Jagoran ƴancin ƙasar Indiya wanda aka tuna da shi saboda gaskiya da gwagwarmayar lumana."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Malami kuma masanin falsafar Indiya wanda ya yaɗa koyarwar Vedanta a faɗin duniya."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Masanin kimiyyar sararin samaniya kuma tsohon shugaban ƙasar Indiya wanda ya ƙarfafa miliyoyin matasa."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Mawaƙi, marubuci, mai kaɗe-kaɗe kuma malami daga Bengal wanda ya lashe kyautar Nobel."
+  },
+  {
+    "id": "author_010",
+    "name": "Confucius",
+    "description": "Masanin falsafar ƙasar Sin ta dā wanda koyarwarsa ta jaddada kyakkyawan hali da zaman lafiya."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Mawaƙin Farisa kuma malamin sufanci na ƙarni na sha uku."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Tzu",
+    "description": "Dattijo kuma masanin hikimar ƙasar Sin ta dā wanda aka danganta masa littafin Tao Te Ching."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Sarkin Roma kuma masanin falsafar juriya, marubucin shahararren littafin tunani kan rayuwa."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Masanin falsafar juriya na Roma, ɗan siyasa kuma marubucin wasan kwaikwayo."
+  },
+  {
+    "id": "author_015",
+    "name": "Epictetus",
+    "description": "Masanin falsafar juriya na Girka wanda ya koyar da ƴancin zuciya da kamun kai."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Marubucin maƙaloli, mai gabatar da jawabai kuma masanin falsafar ruhaniya na Amurka."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Masanin halitta kuma marubucin maƙaloli na Amurka, marubucin littafin Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Marubucin labarai masu ban dariya na Amurka wanda ya yi fice da kaifin hikima da ba da labari."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Mawaƙi kuma marubucin wasan kwaikwayo na Ireland wanda ya ƙware wajen gajerun maganganu masu hikima."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Marubuciya, mai jawabi kuma mai fafutuka ta Amurka wadda ta ci galaba kan kurmanci da makanta."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Masanin falsafa kuma marubucin Jamus wanda aka sani da suka mai kaifi kan al'adu da rayuwa."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Masanin fannoni daban-daban, marubuci, mai ƙirƙira kuma ɗan siyasa na Amurka."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Shugaban ƙasar Amurka na sha shida wanda ya yi fice da kyakkyawan hangen gaskiya da adalci."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Shugaban ƙasar Amurka na ashirin da shida, marubuci kuma mai kula da kare muhalli."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Marubuciyar littattafan labari ta Ingila wadda ta yi fice wajen nazarin halayyar al'umma."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Mai zane, masanin kimiyya, injiniya kuma mai ƙirƙira na Italiya a zamanin farfaɗowar ilimi."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Marubucin littattafan labari na Ingila wanda aka tuna da shi saboda labarai masu cike da tausayi kan al'umma."
+  },
+  {
+    "id": "author_028",
+    "name": "Leo Tolstoy",
+    "description": "Marubucin littattafan labari kuma masanin ɗabi'a na Rasha wanda ya yi zurfin tunani kan rayuwa."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Mawaƙi kuma masanin falsafa ɗan asalin Lebanon da Amurka, marubucin shahararren littafin hikima."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Mawaƙin Austria wanda ake yabawa saboda waƙoƙinsa masu cike da zurfin tunanin zuciya."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Mawaƙin Amurka wanda ya shahara da waƙoƙinsa masu ƴanci da suke yabawa ɗan Adam da halitta."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Mawaƙiyar Amurka wadda ta yi fice da gajerun waƙoƙi masu zurfin tunani."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Marubuciyar zamanin sabon salo kuma marubuciyar maƙaloli ta Ingila."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Mai ƙirƙira kuma ɗan kasuwa na Amurka wanda aka tuna da shi saboda juriya a gwaje-gwajen kimiyya."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Malamin ruhaniya wanda koyarwarsa ta kafa addinin Buddanci."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Malamin Indiya ta dā, masanin dabarun siyasa kuma marubucin littafin Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Mawaƙin sufanci kuma waliyin Indiya na ƙarni na sha biyar wanda ya shahara da waƙoƙin gaskiya."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Mawaƙi kuma waliyin Indiya na ƙarni na sha shida wanda ya rubuta littafin Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Mawaƙiyar sufanci kuma mai ibada ta ƙarni na sha shida wadda aka sani da waƙoƙin yabo."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Mawaƙi kuma masanin falsafar Tamil ta dā, marubucin littafin Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Mawaƙin Indiya na zamanin tsakiya wanda ake girmamawa saboda gajerun waƙoƙin ɗabi'a."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Jagoran rubutun labaran Hindi da Urdu na zamani wanda ya fito da rayuwar ƙauye."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Ɗan siyasan Indiya wanda aka tuna da shi saboda haɗa ƙananan masarautu zuwa ƙasa ɗaya."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Masanin shari'a, mai kawo gyaran zamantakewa kuma babban mai tsara kundin tsarin mulkin Indiya."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Masanin falsafa, mawaƙi kuma malamin ruhaniya na Indiya wanda ya mai da hankali kan cigaban ruhi."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Mawaƙi kuma waliyin Gujarat na ƙarni na sha biyar wanda ya shahara da waƙoƙin ibada."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Mawaƙin Gujarat na ƙarni na sha bakwai wanda aka sani da waƙoƙin falsafa masu kaifi."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Mawaƙi, mai tattara tatsuniyoyi kuma marubucin Gujarat wanda aka karrama da sunan Rashtriya Shayar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Mawaƙin Gujarat na ƙarni na sha tara, mai gyaran al'umma kuma jagoran rubutun zube na zamani."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Shahararren mawaƙin Gujarat wanda aka tuna da shi saboda waƙoƙi masu daɗi da zurfin motsin rai."
+  }
+]

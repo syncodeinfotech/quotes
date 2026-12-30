@@ -1,0 +1,4982 @@
+[
+  {
+    "id": "quote_id_001",
+    "text": "Langkah pertama sering terasa paling berat, namun justru dialah yang memutus belenggu ragu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_002",
+    "text": "Jangan menunggu angin sempurna untuk membentangkan layar; dayung kecil pun mampu meninggalkan dermaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_003",
+    "text": "Semangat yang menyala dari kesadaran diri tidak mudah padam oleh gerimis keadaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_004",
+    "text": "Batu karang tidak runtuh oleh satu hempasan ombak, melainkan oleh deburan yang tak pernah berhenti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_005",
+    "text": "Mulailah dengan apa yang ada di genggamanmu; keterampilan tumbuh sambil berjalan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_006",
+    "text": "Alasan hanya memperindah penundaan, sementara tindakan sederhana mengubah hari esok.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_id_007",
+    "text": "Bangun lebih pagi bukan sekadar melawan kantuk, melainkan memberi ruang bagi niat sebelum dunia berisik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_008",
+    "text": "Rasa malas selalu pandai bernegosiasi dengan esok hari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_id_009",
+    "text": "Api kecil di tungku yang dijaga sabar sanggup menghangatkan seluruh malam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_022",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_010",
+    "text": "Berhentilah mengukur seberapa curam tebing dari bawah; cukup pastikan pijakan berikutnya kokoh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_id_011",
+    "text": "Keinginan tanpa gerakan bagaikan benih yang dibiarkan mengering di atas meja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_012",
+    "text": "Beri dirimu satu kemenangan kecil hari ini agar kepercayaan diri kembali berdenyut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_013",
+    "text": "Berakit-rakit ke hulu, berenang-renang ke tepian; bersakit-sakit dahulu, bersenang-senang kemudian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_014",
+    "text": "Pencapaian tertinggi bukan yang paling riuh ditepuktangani, melainkan yang tetap tegak saat tak ada yang melihat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_015",
+    "text": "Ilmu padi: kian berisi kian merunduk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_016",
+    "text": "Buah yang matang di pohon selalu melewati musim hujan, panas, dan angin tanpa mengeluh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_017",
+    "text": "Keberhasilan jarang lahir dari lompatan tunggal; ia disusun dari ratusan hari biasa yang dijalani sungguh-sungguh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_018",
+    "text": "Ukuran berhasil bukan seberapa tinggi posisimu, tetapi seberapa lapang manfaat yang tumbuh di bawah teduhmu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_019",
+    "text": "Orang yang tekun mengasah tumpulnya sendiri akhirnya mampu menembus kayu paling keras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_020",
+    "text": "Rezeki tidak pernah salah pintu, tetapi ia senang singgah di rumah yang tekun dibersihkan usahanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_id_021",
+    "text": "Jangan silau oleh panen orang lain bila musim tanam mereka tidak pernah kau saksikan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_022",
+    "text": "Kemewahan paling langka dari keberhasilan adalah hati yang tetap sederhana saat semuanya berlimpah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_023",
+    "text": "Di mana ada kemauan, di situ ada jalan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_024",
+    "text": "Puncak gunung hanya tempat singgah sebentar; pelajaran sejatinya tersimpan di sepanjang tanjakan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_039",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_025",
+    "text": "Hidup tak selalu meminta kita memahami semuanya hari ini; adakalanya cukup dijalani dengan jujur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_026",
+    "text": "Seperti air sungai yang memeluk batu lalu melanjutkan perjalanan, begitulah seharusnya kita menyikapi rintangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_027",
+    "text": "Jangan terlalu sibuk mencari makna yang megah sampai lupa mengecap hangatnya pagi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_028",
+    "text": "Hidup adalah tenunan dari benang tawa dan benang air mata; keduanya sama-sama menguatkan kain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_007",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_029",
+    "text": "Setiap musim membawa tugasnya sendiri: ada waktu menebar, ada pula waktu memanen dan merelakan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_030",
+    "text": "Rumah paling teduh bukan bangunan megah, melainkan jiwa yang mampu berdamai dengan ceritanya sendiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_031",
+    "text": "Hidup tidak berjalan di atas garis lurus; tikungan tajam sering kali membuka pemandangan yang lebih luas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_032",
+    "text": "Kita tidak membawa semua barang ke perjalanan jauh; ringanilah langkah dengan melepaskan yang tak perlu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_033",
+    "text": "Bumi berputar tanpa suara, namun setiap detik mengajarkan kita cara terus bergerak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_035",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_034",
+    "text": "Menjadi dewasa berarti berhenti menuntut hidup selalu adil dan mulai menjaga sikap agar tetap bermartabat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_035",
+    "text": "Sekali dayung, dua tiga pulau terlampaui; namun bijak pula mengetahui kapan perahu harus ditambatkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_036",
+    "text": "Yang membuat hidup terasa panjang bukan jumlah tahunnya, melainkan kedalaman perhatian kita di setiap saat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_037",
+    "text": "Cinta yang matang tidak berisik memamerkan janji, melainkan hadir tenang saat hari menjadi berat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_038",
+    "text": "Mencintai berarti memberi ruang bagi seseorang untuk tumbuh tanpa takut kehilangan tempat pulang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_039",
+    "text": "Rindu yang paling dalam sering memilih diam dan menjelma menjadi doa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_025",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_id_040",
+    "text": "Kasih sayang bukan mencari sosok tanpa cela, melainkan bersedia merawat yang retak dengan sabar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_041",
+    "text": "Bila cinta menuntutmu kehilangan dirimu sendiri, periksa kembali apakah itu sayang atau sekadar gengsi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_042",
+    "text": "Kehangatan cinta terasa bukan hanya dari pelukan, tetapi dari telinga yang mau mendengar sampai tuntas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_043",
+    "text": "Hati yang tulus tak perlu merangkai kata indah berlebihan; sikap sederhana sudah cukup berbicara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_044",
+    "text": "Cinta sejati menjaga kehormatan orang yang dikasihi, bahkan di saat amarah sedang memuncak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_045",
+    "text": "Seperti hujan yang tak menuntut terima kasih dari rumput, kasih yang bersih tidak menghitung jasa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_046",
+    "text": "Jarak hanya menguji langkah, bukan menghapus ikatan yang berakar pada kejujuran.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_047",
+    "text": "Jangan terburu-buru membuka pintu hati untuk sekadar mengisi sunyi; tunggu yang datang membawa teduh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_048",
+    "text": "Cinta yang baik membuatmu lebih ramah kepada diri sendiri sekaligus kepada dunia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_049",
+    "text": "Sahabat sejati adalah ia yang berani menegur di ruang sepi dan membela martabatmu di keramaian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_050",
+    "text": "Berat sama dipikul, ringan sama dijinjing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_id_051",
+    "text": "Pertemanan tidak diukur dari seberapa sering bersua, melainkan seberapa akrab suasana saat kembali berjumpa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_052",
+    "text": "Kawan dalam tawa mudah dicari, tetapi teman duduk di samping saat duka bernilai lebih dari permata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_053",
+    "text": "Bersama sahabat yang tepat, keheningan pun terasa seperti percakapan yang hangat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_054",
+    "text": "Sahabat yang jujur bagaikan cermin jernih; kadang memperlihatkan kekurangan, namun selalu demi kebaikanmu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_055",
+    "text": "Jangan memutus tali persahabatan panjang hanya karena satu salah paham yang bisa diselesaikan dengan teh hangat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_056",
+    "text": "Teman yang baik ikut lega saat kamu berhasil tanpa diam-diam menghitung keuntungan sendiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_057",
+    "text": "Pilihlah lingkaran pergaulan yang membuat akhlakmu menanjak dan hatimu terasa tenteram.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_033",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_058",
+    "text": "Persahabatan tumbuh subur di tanah yang bebas dari pujian palsu dan gosip murahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_059",
+    "text": "Jejak orang-orang tulus jarang terhapus meski waktu membawa langkah ke kota berbeda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_060",
+    "text": "Bagai aur dengan tebing, sahabat sejati saling menopang agar keduanya tetap berdiri kokoh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_061",
+    "text": "Bahagia sering menyamar menjadi secangkir kopi hangat, napas lega, dan sore tanpa tergesa-gesa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_062",
+    "text": "Rasa cukup adalah kunci emas yang membuka pintu ketenteraman meski kantong sederhana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_063",
+    "text": "Jangan menggantungkan kegembiraanmu pada cuaca hati orang lain; rawatlah matahari kecil di dalam dada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_064",
+    "text": "Orang yang berhenti membandingkan piringnya akhirnya benar-benar menikmati rasa makanannya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_065",
+    "text": "Tawa yang paling ringan datang dari hati yang telah berdamai dengan kekurangannya sendiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_066",
+    "text": "Kebahagiaan bukan tujuan akhir setelah semua masalah selesai, melainkan sikap hangat saat melewatinya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_id_067",
+    "text": "Berbagi secuil rezeki sering melipatgandakan senyum jauh lebih lama daripada menyimpannya rapat-rapat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_068",
+    "text": "Kurangi menumpuk keinginan yang hanya lahir dari rasa ingin dipuji, maka hidup terasa jauh lebih lega.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_069",
+    "text": "Sore yang sederhana bersama orang terkasih kerap menjadi kenangan paling mahal di hari tua.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_070",
+    "text": "Senyum tulus tidak mengurangi wibawa; ia justru meneduhkan ruang yang terasa kaku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_071",
+    "text": "Gembira yang awet berakar pada hati bersih yang tidak menaruh iri kepada siapa pun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_072",
+    "text": "Kadang kebahagiaan hanyalah keberanian untuk mengatakan hari ini sudah lebih dari cukup.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_073",
+    "text": "Air mata bukan tanda rapuh; ia adalah hujan yang membersihkan debu dari hati yang lama memendam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_074",
+    "text": "Biarkan dirimu berduka secukupnya, sebab luka yang dipaksa tersenyum hanya sembuh di permukaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_075",
+    "text": "Malam yang paling sunyi sekalipun tetap menyimpan jatah fajar di ujungnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_076",
+    "text": "Tidak semua kepergian perlu dicari salahnya; beberapa hanya mengajarkan kita cara mengikhlaskan dengan anggun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_077",
+    "text": "Kesedihan terasa lebih ringan ketika tak lagi dilawan dengan rasa malu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_078",
+    "text": "Hati yang pernah patah biasanya belajar mendengar tangis orang lain tanpa menghakimi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_079",
+    "text": "Rindu kepada yang telah tiada adalah bukti bahwa kasih pernah benar-benar singgah dengan dalam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_080",
+    "text": "Pohon yang rontok daunnya bukan berarti mati; ia sedang menghemat tenaga menghadapi musim kering.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_081",
+    "text": "Bersedih hari ini tidak membatalkan keberanianmu untuk memulai kembali besok pagi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_023",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_082",
+    "text": "Ada rasa sakit yang tidak meminta nasihat panjang, cukup ditemani dalam hening.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_083",
+    "text": "Waktu tidak menghapus semua bekas luka, namun ia mengajari hati cara melangkah tanpa tersandung lagi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_084",
+    "text": "Ketika suara terasa terlalu berat untuk keluar, biarkan doa dan napas perlahan menggantikannya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_085",
+    "text": "Lentera kecil tidak perlu menunggu seluruh kota gelap agar cahayanya terasa berarti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_086",
+    "text": "Ombak tidak pernah bertanya apakah pantai siap menerimanya; ia datang membawa irama perubahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_087",
+    "text": "Satu tindakan tulus yang dilakukan tanpa pamrih sanggup menggugah lebih banyak hati daripada seribu pidato.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_088",
+    "text": "Jangan remehkan langkah senyap seseorang; akar pohon raksasa bekerja dalam gelap sebelum batang menjulang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_089",
+    "text": "Bahkan tanah yang retak karena kemarau pun masih menyimpan biji menunggu hujan pertama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_090",
+    "text": "Keanggunan sejati tampak saat seseorang tetap berbuat baik di tengah keadaan yang menguji kesabarannya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_091",
+    "text": "Jadilah seperti embun pagi yang menyejukkan daun tanpa pernah berisik menuntut pujian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_092",
+    "text": "Keterbatasan sering menjadi batu asah yang memunculkan jalan keluar paling jernih.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_id_093",
+    "text": "Tidak ada sejarah besar yang dimulai tanpa keberanian satu orang untuk tidak ikut arus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_023",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_094",
+    "text": "Bintang selalu ada di langit siang; hanya cahaya yang terlalu ramai membuat kita lupa menengadah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_030",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_095",
+    "text": "Karya yang lahir dari kejujuran hati akan selalu menemukan telinga yang membutuhkannya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_096",
+    "text": "Biarlah caramu bangkit menjadi surat penguat bagi mereka yang masih belajar berdiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_038",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_097",
+    "text": "Hujan memang membasahi jalan, tetapi tanpanya sawah tak pernah menghijau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_098",
+    "text": "Cara pandang yang jernih tidak menyangkal adanya badai, melainkan meyakini badai pasti berlalu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_099",
+    "text": "Beri makan pikiranmu dengan harapan dan rasa terima kasih, bukan ramalan buruk yang belum terjadi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_100",
+    "text": "Setiap hari membawa dua pilihan: menyisir kekurangan atau menumbuhkan kemungkinan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_101",
+    "text": "Jangan menguras tenaga hari ini untuk mencemaskan bayangan yang mungkin tak pernah menjadi nyata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_102",
+    "text": "Ucapan baik kepada diri sendiri adalah pupuk pertama bagi ketangguhan jiwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_103",
+    "text": "Kaca jendela yang bersih membuat pemandangan biasa terlihat lebih hangat dan terang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_104",
+    "text": "Dari satu pintu yang tertutup rapat, sering kali tersembunyi lorong baru yang lebih sesuai langkahmu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_105",
+    "text": "Prasangka baik menenangkan jantung sebelum kebenaran bahkan tiba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_106",
+    "text": "Menjaga pikiran tetap lapang saat rencana meleset adalah keterampilan yang melampaui kecerdasan semata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_107",
+    "text": "Sekecil apa pun titik terang yang kau pegang, ia jauh lebih berguna daripada memaki kegelapan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_108",
+    "text": "Harapan baik yang dirawat dengan tindakan menjadi kekuatan yang sulit ditumbangkan keadaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_109",
+    "text": "Berdirilah di atas kakimu sendiri; bayangan orang lain tidak pernah cukup lebar untuk dijadikan tempat berteduh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_110",
+    "text": "Kepercayaan diri sejati bersuara tenang; ia tidak perlu mengecilkan orang lain agar terlihat tinggi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_111",
+    "text": "Jangan meminta izin kepada keraguan semua orang sebelum menyalakan langkah yang kau yakini benar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_112",
+    "text": "Bunga melati tidak pernah merasa minder karena ukurannya kecil di samping pohon beringin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_035",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_113",
+    "text": "Keyakinan diri lahir bukan dari angan sempurna, melainkan dari janji-janji kecil yang konsisten kau tepati.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_114",
+    "text": "Suaramu layak didengar tanpa harus berubah menyerupai gema orang lain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_id_115",
+    "text": "Rasa cemas memang menyapa saat melangkah ke panggung baru, namun jangan biarkan ia memegang kemudi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_116",
+    "text": "Hormati dirimu sendiri dengan menjaga batas, maka dunia pun belajar menghargaimu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_015",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_117",
+    "text": "Kamu tidak harus sempurna untuk mulai memberi manfaat dengan kemampuan yang kau miliki hari ini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_040",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_118",
+    "text": "Harga dirimu tidak ditentukan oleh tepuk tangan yang riuh atau komentar sinis di pinggir jalan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_119",
+    "text": "Pegang erat kompas batinmu sendiri, sebab tak seorang pun berjalan di dalam sepatumu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_id_120",
+    "text": "Keberanian menjadi apa adanya adalah bentuk kepercayaan diri yang paling tenang dan tahan lama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_121",
+    "text": "Air beriak tanda tak dalam; kebijaksanaan sejati lebih sering tenang daripada berteriak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_122",
+    "text": "Tong kosong nyaring bunyinya; pikiran berisi lebih suka menyimak sebelum menjawab.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_123",
+    "text": "Tahu kapan harus berbicara adalah kecerdasan, tetapi tahu kapan harus diam adalah kebijaksanaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_124",
+    "text": "Orang bijak menimbang akibat sebuah ucapan jauh sebelum lidahnya mengayunkannya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_125",
+    "text": "Sesal dahulu pendapatan, sesal kemudian tidak berguna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_126",
+    "text": "Kebenaran yang disampaikan tanpa kelembutan sering melukai sebelum sempat menyembuhkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_127",
+    "text": "Semakin luas wawasan seseorang, semakin sedikit keinginannya untuk menghakimi tergesa-gesa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_128",
+    "text": "Jangan mengambil keputusan besar saat amarah memuncak, dan jangan mengobral janji saat terlalu gembira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_129",
+    "text": "Harta paling awet yang tak pernah habis dicuri adalah budi pekerti yang matang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_130",
+    "text": "Mengakui bahwa diri belum tahu jauh lebih terhormat daripada berpura-pura serba mengerti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_131",
+    "text": "Batu yang tajam di sungai akhirnya halus karena terus bersentuhan dengan aliran air dan waktu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_132",
+    "text": "Kebijaksanaan tidak memburu kemenangan dalam setiap perdebatan, melainkan memilih ketenangan yang bertahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_133",
+    "text": "Pendidikan sejati bukan hanya mengisi kepala dengan hafalan, melainkan menyalakan pelita nalar dan nurani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_134",
+    "text": "Guru terbaik menuntun murid menemukan jalannya sendiri tanpa pernah memaksa mereka menjadi tiruan dirinya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_135",
+    "text": "Belajar tidak berakhir ketika bangku sekolah ditinggalkan; kehidupan adalah ruang kelas tanpa bel pulang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_136",
+    "text": "Rasa ingin tahu yang jujur jauh lebih bernilai daripada seribu jawaban yang diterima tanpa pertanyaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_id_137",
+    "text": "Tuntutlah ilmu sejak dari ayunan hingga napas penghabisan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_138",
+    "text": "Mendidik anak dengan keteladanan meninggalkan jejak jauh lebih dalam daripada teguran keras setiap hari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_139",
+    "text": "Sekolah mengajarkan cara menjawab ujian; pengalaman mengajarkan cara menjaga keteguhan saat ujian tak tertulis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_140",
+    "text": "Pertanyaan yang baik sering menjadi pintu menuju penemuan yang melampaui dugaan awal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_id_141",
+    "text": "Kesabaran seorang pendidik adalah benih diam yang kelak meneduhkan satu generasi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_142",
+    "text": "Ilmu yang tidak disertai adab bagaikan kapal besar tanpa kemudi di tengah laut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_143",
+    "text": "Belajar dari kekeliruan sendiri dengan lapang dada adalah kurikulum paling berharga bagi jiwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_144",
+    "text": "Setiap buku yang dibaca dengan sungguh-sungguh memperlebar jendela kamar pikiran kita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_145",
+    "text": "Ilmu tanpa amal bagai pohon tanpa buah; indah dilihat namun tak mengenyangkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_146",
+    "text": "Membaca meluaskan cakrawala, merenung memperdalam akarnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_147",
+    "text": "Berbagi pengetahuan tidak pernah menguras bekal; ia justru menyalakan obor baru di sekitar kita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_id_148",
+    "text": "Informasi melimpah belum tentu melahirkan kebijaksanaan bila hati terlalu malas menyaringnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_149",
+    "text": "Tanda bahwa pemahamanmu mulai dalam ialah kesanggupan menjelaskan hal rumit dengan kalimat sederhana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_id_150",
+    "text": "Rasa lapar akan pengetahuan menjaga pikiran tetap muda meski usia terus bertambah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_id_151",
+    "text": "Mendengarkan orang dari latar berbeda sering memberi pelajaran yang tak pernah tertulis di buku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_152",
+    "text": "Jangan berhenti memeriksa keyakinan lama; kebenaran yang kokoh tidak pernah takut diuji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_153",
+    "text": "Sedikit ilmu yang diamalkan setiap hari jauh lebih mulia daripada segunung teori di rak kepala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_154",
+    "text": "Setiap kesalahan kecil menyimpan catatan berharga bagi mereka yang teliti membacanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_155",
+    "text": "Pengetahuan membuka mata, namun kerendahan hati menjaga agar pandangan tidak kabur oleh kesombongan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_156",
+    "text": "Jejak peradaban dijaga oleh mereka yang tekun mencatat, bertanya, dan mewariskan terang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_157",
+    "text": "Keluarga adalah dermaga pertama saat berangkat dan pelabuhan paling teduh ketika ombak menghempas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_158",
+    "text": "Doa orang tua adalah payung sunyi yang melindungi langkah bahkan ketika kita lupa memintanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_025",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_159",
+    "text": "Di meja makan yang sederhana, tawa bersama keluarga terasa lebih mewah daripada jamuan istana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_160",
+    "text": "Rumah tidak dibangun dari bata dan semen semata, tetapi dari kesabaran mendengar dan kerelaan memaafkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_161",
+    "text": "Hargailah waktu bersama orang tua selagi langkah mereka masih bisa kau temani di serambi rumah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_162",
+    "text": "Kasih saudara kadang tersembunyi di balik candaan ringan dan omelan kecil yang sebenarnya peduli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_163",
+    "text": "Jangan membawa amarah dari luar rumah ke ruang tamu tempat orang-orang tersayang menunggumu pulang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_164",
+    "text": "Air cucuran atap jatuhnya ke pelimbahan juga; tabiat baik keluarga dimulai dari keteladanan hari ini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_019",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_165",
+    "text": "Warisan paling berharga bagi anak bukanlah tumpukan harta, melainkan kenangan masa kecil yang hangat dan aman.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_id_166",
+    "text": "Kehadiran penuh tanpa sibuk menunduk ke layar adalah hadiah termurah yang paling dirindukan keluarga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_167",
+    "text": "Meski dahan merentang ke segala arah, seluruhnya tetap bertumpu pada satu akar yang sama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_id_168",
+    "text": "Keluarga yang rukun mampu membuat musim sulit terasa seperti latihan bersama, bukan beban sendirian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_038",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_169",
+    "text": "Hubungan yang sehat dibangun di atas keberanian bicara jujur dan kerendahan hati untuk mendengar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_170",
+    "text": "Jangan hanya menakar niat baik sendiri; perhatikan pula bagaimana kata-katamu mendarat di hati orang lain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_171",
+    "text": "Kepercayaan disusun pelan seperti menyusun batu bata, namun bisa runtuh seketika oleh satu dusta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_172",
+    "text": "Batas yang jelas bukan tembok pemisah, melainkan pagar yang membuat kedua pihak merasa aman.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_173",
+    "text": "Orang yang benar-benar menghargaimu tidak akan membuatmu terus menebak-nebak posisimu di hatinya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_id_174",
+    "text": "Saling memahami tidak berarti harus selalu sepakat; cukup berhenti menjadikan perbedaan sebagai medan perang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_175",
+    "text": "Kehangatan sebuah ikatan terjaga oleh terima kasih kecil yang tidak pernah bosan diucapkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_176",
+    "text": "Kadang kita tidak perlu memenangkan perdebatan, cukup menyelamatkan hati yang sedang sama-sama lelah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_177",
+    "text": "Sikap hormat terlihat paling jelas saat kita berbicara dengan orang yang tidak bisa memberi keuntungan apa pun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_178",
+    "text": "Jangan membiarkan kesalahpahaman mengendap terlalu lama hingga berubah menjadi jarak yang kaku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_179",
+    "text": "Ketulusan dalam bergaul menghemat banyak tenaga karena kita tak perlu mengenakan topeng setiap hari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_180",
+    "text": "Pertemuan dengan jiwa yang saling menghargai menjadikan perjalanan berat terasa lebih lapang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_181",
+    "text": "Sedikit demi sedikit, lama-lama menjadi bukit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_id_182",
+    "text": "Keringat yang jatuh dari kerja jujur tidak pernah berkhianat terhadap harga diri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_183",
+    "text": "Tangan yang tekun merawat sawah lebih berhak berharap panen daripada mulut yang hanya menghitung musim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_184",
+    "text": "Pekerjaan sederhana yang diselesaikan sepenuh hati selalu menyisakan mutu yang bisa dibanggakan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_185",
+    "text": "Keberuntungan senang menyamar sebagai kerja keras yang dilakukan ketika tidak ada penonton.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_186",
+    "text": "Jangan meremehkan kelelahan yang baik; itulah tanda bahwa usahamu benar-benar menapak bumi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_036",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_187",
+    "text": "Bakat membuka pintu dengan cepat, tetapi ketekunanlah yang sanggup menjaga pintu itu tetap terbuka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_id_188",
+    "text": "Besi hanya berubah menjadi pisau tajam setelah tahan dipanaskan dan ditempa berkali-kali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_189",
+    "text": "Kerja keras tanpa istirahat mengikis tenaga; kerja tekun dengan jeda yang bijak menjaga napas panjang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_190",
+    "text": "Lebih baik berkeringat di lapangan hari ini daripada menanggung sesal karena tak pernah mencoba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_191",
+    "text": "Biarlah hasil pekerjaanmu yang berbicara nyaring sementara dirimu tetap bekerja dalam tenang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_192",
+    "text": "Setiap pengrajin hebat pernah melalui tumpukan hasil kasar sebelum tangannya mengenal ketelitian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_193",
+    "text": "Gantungkan cita-citamu setinggi langit; bila pun belum sampai, langkahmu telah jauh meninggalkan tanah rata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_194",
+    "text": "Mimpi bukan sekadar bunga tidur, melainkan kompas halus yang mengingatkan ke mana hati ingin bertumbuh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_195",
+    "text": "Jangan mengubur cita-cita besarmu hanya karena orang di sekitarmu belum sanggup membayangkannya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_196",
+    "text": "Impian butuh sepasang sayap berupa harapan dan sepasang kaki berupa tindakan nyata setiap hari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_197",
+    "text": "Pelita impian tak akan padam selama kau terus menuangkan usaha kecil ke dalamnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_198",
+    "text": "Bermimpi boleh seluas samudra, asal kemudi tetap dipegang oleh kerja yang membumi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_199",
+    "text": "Tidak ada kata terlambat untuk menyalakan kembali cita-cita yang sempat tertinggal di persimpangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_200",
+    "text": "Kadang cita-cita terwujud dengan wajah yang berbeda dari bayangan awal, namun tetap membawa makna yang tepat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_025",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_201",
+    "text": "Rawat mimpimu seperti menanam pohon kelapa: tak langsung rindang besok, namun kelak menaungi lama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_202",
+    "text": "Biarkan rasa ingin tahumu berlari lebih jauh daripada ketakutanmu akan gagal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_id_203",
+    "text": "Cita-cita yang jernih menyaring gangguan kecil agar energimu tidak habis di tempat yang salah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_id_204",
+    "text": "Malam paling pekat pun tidak pernah sanggup menyita hak seseorang untuk memimpikan pagi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_205",
+    "text": "Perahu tanpa arah akan menganggap setiap embusan angin sebagai gangguan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_id_206",
+    "text": "Tujuan yang jernih membuatmu lebih mudah berkata tidak kepada hal-hal yang sekadar ramai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_207",
+    "text": "Jangan menyamakan kesibukan dengan kemajuan; berputar di tempat pun menguras banyak napas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_208",
+    "text": "Pecah sasaran besar menjadi tugas harian yang bisa disentuh tangan sebelum matahari terbenam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_209",
+    "text": "Tulis niatmu dengan jelas agar pikiran yang lelah tetap punya patokan saat badai datang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_210",
+    "text": "Kecepatan tidak banyak menolong bila sejak awal kompasmu mengarah ke hutan yang keliru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_211",
+    "text": "Periksa kembali arah perjalananmu setiap musim, sebab jiwa pun bertumbuh dan berganti kebutuhan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_212",
+    "text": "Orang yang tahu alasan di balik usahanya sanggup menanggung jalan terjal dengan dada lebih lapang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_213",
+    "text": "Rencana rapi di atas kertas hanya menunggu satu sahabat bernama keberanian untuk memulai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_214",
+    "text": "Berjalan pelan menuju tujuan yang pasti jauh lebih baik daripada berlari kencang tanpa peta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_215",
+    "text": "Biarkan tujuanmu bersumber dari nilai yang kau pegang, bukan sekadar dari keinginan menyamai tetangga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_216",
+    "text": "Setiap persimpangan mengajar kita memilih bukan antara baik dan buruk, melainkan antara baik dan paling berarti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_217",
+    "text": "Ing ngarso sung tulodo, ing madyo mangun karso, tut wuri handayani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_218",
+    "text": "Pemimpin sejati bukan yang paling lantang memberi perintah, melainkan yang paling siap menanggung beban saat genting.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_219",
+    "text": "Wibawa lahir dari konsistensi sikap, bukan dari tingginya kursi atau panjangnya gelar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_220",
+    "text": "Pohon yang besar tidak memakan cahaya bagi tunas di bawahnya; ia justru memberi teduh agar keduanya tumbuh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_221",
+    "text": "Mendengarkan suara yang paling pelan dalam rapat sering kali menyelamatkan seluruh kapal dari karang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_222",
+    "text": "Kekuasaan menguji siapa diri seseorang sebenarnya ketika tak ada lagi yang berani mengoreksinya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_223",
+    "text": "Pemimpin yang rendah hati cepat memuji timnya saat berhasil dan berdiri di depan ketika terjadi kesalahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_224",
+    "text": "Keteladanan sehari-hari bergerak jauh lebih cepat daripada aturan tebal di atas lemari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_020",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_id_225",
+    "text": "Memimpin berarti menanam kepercayaan di dada orang lain sampai mereka berani tumbuh mandiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_226",
+    "text": "Jangan mengurus semua hal sendirian karena takut salah; ajarilah tangan lain agar perahu tak berhenti saat kau lelah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_227",
+    "text": "Keadilan seorang pemimpin terlihat saat ia tetap lurus meski berhadapan dengan kerabat sendiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_228",
+    "text": "Orang yang sanggup memimpin amarah dan egonya sendiri layak dipercaya memimpin banyak orang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_229",
+    "text": "Disiplin adalah bentuk kasih sayang kepada diri sendiri di masa depan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_230",
+    "text": "Semangat datang seperti tamu yang sesekali singgah, sedangkan kebiasaan setia tinggal dan bekerja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_231",
+    "text": "Apa yang kau lakukan berulang dalam sunyi perlahan membentuk siapa dirimu di depan umum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_232",
+    "text": "Mengatur sepuluh menit pertama setelah bangun pagi sanggup merapikan irama sepanjang hari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_233",
+    "text": "Ketertiban kecil seperti merapikan meja kerja melatih akal untuk tidak tenggelam dalam kekacauan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_234",
+    "text": "Kebiasaan baik yang dijalankan sepuluh menit setiap hari mengalahkan tekad besar yang hanya bertahan tiga malam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_235",
+    "text": "Menepati janji kecil kepada diri sendiri adalah fondasi kokoh dari rasa percaya diri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_236",
+    "text": "Kebebasan sejati bukan melakukan segala yang terlintas, melainkan sanggup mengendalikan keinginan yang merusak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_237",
+    "text": "Aliran air yang dijaga paritnya sanggup menyuburkan ratusan petak sawah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_238",
+    "text": "Jika hari ini terasa berat menjaga jadwal, kecilkan porsinya tetapi jangan putuskan rantainya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_239",
+    "text": "Orang yang tertib mengatur waktunya jarang kehabisan napas mengejar tenggat di ujung malam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_240",
+    "text": "Menjaga konsistensi di hari-hari yang membosankan adalah rahasia yang jarang diceritakan para juara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_241",
+    "text": "Waktu bagaikan air yang mengalir ke muara; tak satu pun detik yang lewat dapat dipanggil pulang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_242",
+    "text": "Hargailah hari ini seolah ia adalah satu-satunya halaman kosong yang kau miliki untuk menulis kebaikan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_243",
+    "text": "Menunda satu kebaikan kecil sering berubah menjadi penyesalan panjang saat kesempatan telah pergi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_001",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_244",
+    "text": "Usia bukan sekadar angka di kalender, melainkan tumpukan pengalaman tentang hal apa yang pantas diprioritaskan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_245",
+    "text": "Memberi waktu yang utuh kepada seseorang sering kali lebih berharga daripada kado termahal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_id_246",
+    "text": "Tidak ada yang benar-benar miskin waktu; yang ada hanya perhatian yang terpecah ke terlalu banyak arah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_247",
+    "text": "Pagi yang hilang karena terburu-buru tidak pernah terasa sama dengan pagi yang disambut dengan tenang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_248",
+    "text": "Terkadang penundaan bukan karena malas, melainkan tanda kita takut menghadapi hal yang dianggap penting.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_023",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_249",
+    "text": "Biarkan waktu menjadi kawan yang mematangkan keputusan, bukan musuh yang terus memburu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_250",
+    "text": "Setiap jam yang dihabiskan merawat diri dan keluarga adalah tabungan kebahagiaan yang tak tergerus zaman.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_014",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_id_251",
+    "text": "Masa lalu cukup dikunjungi untuk memetik pelajaran, bukan dijadikan tempat tinggal selamanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_252",
+    "text": "Musim selalu berganti tepat pada waktunya; belajarlah percaya pada jeda di antara usaha dan hasil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_id_253",
+    "text": "Kesabaran bukan sekadar menunggu sambil diam, melainkan menjaga hati tetap tenang di tengah proses yang lambat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_254",
+    "text": "Tanaman tidak tumbuh lebih cepat hanya karena kau menarik batangnya setiap pagi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_255",
+    "text": "Menahan ucapan tajam tiga detik lebih lama sanggup mencegah penyesalan yang berlangsung bertahun-tahun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_256",
+    "text": "Berjalan bersama orang yang sabar mengajarkan bahwa ketenangan jauh lebih kuat daripada keributan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_257",
+    "text": "Pelajaran terbaik tidak datang sekaligus; ia menetes perlahan seperti embun di ujung daun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_039",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_258",
+    "text": "Adakalanya hal yang paling kita doakan belum tiba karena kita sendiri sedang dibentuk agar sanggup memegangnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_025",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_259",
+    "text": "Ketergesa-gesaan sering mengorbankan keindahan hal-hal kecil di tepi jalan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_id_260",
+    "text": "Batu karang yang sabar menampung ombak sepanjang abad tetap berdiri teguh di tempatnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_261",
+    "text": "Hati yang sabar pandai memberi jeda sebelum menyimpulkan niat orang lain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_015",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_262",
+    "text": "Nasi yang matang sempurna selalu menuntut api yang terjaga dan waktu menunggu tanpa membuka tutup terlalu sering.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_id_263",
+    "text": "Sabar terhadap orang lain membuat hubungan awet; sabar terhadap diri sendiri membuat pertumbuhan tetap sehat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_264",
+    "text": "Di ujung penantian yang dirawat dengan ikhtiar, kelegaan terasa dua kali lebih manis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_265",
+    "text": "Berani bukan berarti tidak pernah merasa gentar, melainkan tetap melangkah walau tangan masih bergetar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_266",
+    "text": "Nyaman memang duduk terus di beranda, namun langkah kaki baru mengenal arti luas ketika berani melintasi jembatan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_id_267",
+    "text": "Mengakui kesalahan sendiri di hadapan orang lain membutuhkan keberanian yang jauh lebih besar daripada mencari pembenaran.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_268",
+    "text": "Jangan menggadaikan ketenteraman hatimu demi menyenangkan semua orang; berani berbeda juga bagian dari kedewasaan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_269",
+    "text": "Satu suara jujur di tengah ruangan yang takut sering kali membuka jalan bagi sepuluh suara lainnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_270",
+    "text": "Rasa takut menjadi kecil begitu kita berhenti memandangnya dari jauh dan mulai menyentuhnya langkah demi langkah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_271",
+    "text": "Keberanian terhalus adalah tetap memilih lemah lembut di dunia yang kadang mengagungkan kekerasan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_272",
+    "text": "Meninggalkan tempat yang tak lagi menyuburkan jiwamu memang menakutkan, namun tetap tinggal jauh lebih menguras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_273",
+    "text": "Berani berkata tidak kepada hal yang melanggar nurani adalah benteng terakhir martabat diri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_274",
+    "text": "Orang yang berani memulai ulang dari nol sesungguhnya tidak pernah benar-benar miskin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_275",
+    "text": "Di balik dinding ketakutan yang tampak tinggi, sering kali hanya ada udara tipis yang menunggu dilewati.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_009",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_276",
+    "text": "Berani mencintai lagi setelah pernah kecewa adalah tanda jiwa yang tidak mau dikalahkan masa lalu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_004",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_277",
+    "text": "Habis gelap terbitlah terang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_278",
+    "text": "Selama matahari masih kembali terbit esok pagi, selalu ada ruang untuk memperbaiki cerita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_279",
+    "text": "Harapan bukan jaminan jalan akan mulus, melainkan keyakinan bahwa kita sanggup melewatinya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_280",
+    "text": "Pelangi hanya bersedia melukis langit setelah awan hitam selesai menumpahkan hujan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_id_281",
+    "text": "Simpan sedikit cahaya di saku batinmu; kau tak pernah tahu kapan langkah melintasi lorong gelap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_282",
+    "text": "Bahkan rumput liar pun menemukan celah untuk bertunas di antara retakan beton yang keras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_283",
+    "text": "Jangan mengakhiri bab hidupmu hanya karena satu halaman terasa kelabu dan melelahkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_id_284",
+    "text": "Doa dan harapan berjalan beriringan: satu menenangkan langit di dada, satu menggerakkan langkah di bumi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_285",
+    "text": "Hari baik mungkin tidak datang dengan terompet besar; ia sering mengetuk pelan lewat kabar sederhana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_286",
+    "text": "Harapan yang kecil tetap sanggup membelah pekatnya keputusasaan bagaikan ujung jarum membelah gelap.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_287",
+    "text": "Percayalah pada musim semi yang sedang menyiapkan tunas di balik dinginnya hari ini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_288",
+    "text": "Orang yang menjaga harapannya tetap hidup tidak pernah benar-benar kehabisan jalan pulang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_289",
+    "text": "Keimanan yang kokoh tidak menuntut semuanya terlihat jelas sebelum kaki bersedia melangkah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_290",
+    "text": "Usaha adalah tugas tangan kita, sedangkan hasil adalah urusan Tuhan yang lebih tahu waktu terbaik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_291",
+    "text": "Di saat kemampuan manusia mencapai batasnya, doa menjadi jendela tempat hati kembali bernapas lega.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_292",
+    "text": "Keyakinan yang dalam membuat seseorang tetap tenang saat rencananya berubah di tengah jalan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_293",
+    "text": "Iman yang baik tidak membuat kita merasa paling benar, tetapi lebih ringan tangan untuk menolong sesama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_294",
+    "text": "Tuhan jarang menjanjikan langit tanpa awan, namun selalu menyediakan kekuatan di balik setiap hujan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_295",
+    "text": "Menyerahkan kekhawatiran setelah berusaha maksimal adalah bentuk istirahat jiwa yang paling dalam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_296",
+    "text": "Keyakinan yang jernih terasa seperti akar pohon dalam tanah: tak terlihat orang, namun menahan batang saat badai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_297",
+    "text": "Jangan ragukan kasih yang tak tampak hanya karena doamu dijawab dengan cara yang belum kau duga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_298",
+    "text": "Luruskan niat sebelum bertindak, maka perjalanan terasa ringan sekalipun jalannya mendaki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_299",
+    "text": "Hati yang berserah bukan hati yang pasrah malas, melainkan hati yang bekerja keras tanpa dikuasai cemas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_300",
+    "text": "Keheningan doa sering memulihkan apa yang tak sanggup disembuhkan oleh ribuan percakapan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_301",
+    "text": "Memaafkan bukan membenarkan luka yang terjadi, melainkan membebaskan dirimu dari penjara amarah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_302",
+    "text": "Menyimpan dendam hanya membuat dada sesak sepanjang musim, sementara orang yang menyakitimu sudah tidur pulas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_303",
+    "text": "Kadang orang yang paling sulit dimaafkan justru diri kita sendiri di masa lalu yang belum cukup tahu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_304",
+    "text": "Meminta maaf dengan jujur tidak merendahkan harga diri; ia justru mengangkat mutu sebuah jiwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_305",
+    "text": "Pengampunan memberi ruang bagi hari esok untuk tidak terus-menerus dikendalikan oleh luka kemarin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_306",
+    "text": "Kamu boleh memaafkan seseorang sepenuh hati sambil tetap bijak menjaga jarak yang aman.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_307",
+    "text": "Hati yang ringan mudah melangkah jauh karena tidak memanggul karung sakit hati lama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_308",
+    "text": "Tidak semua permintaan maaf akan pernah datang, namun kedamaianmu tidak perlu menunggu surat itu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_309",
+    "text": "Memaafkan adalah proses yang mungkin perlu diulang setiap kali kenangan lama kembali mengetuk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_022",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_id_310",
+    "text": "Ganti keinginan membalas dengan keinginan bertumbuh lebih tenang dan lebih utuh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_032",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_311",
+    "text": "Bila kita sanggup melepaskan dendam, suara hati yang jernih akan terdengar jauh lebih nyaring.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_312",
+    "text": "Kasih sayang yang dewasa tahu kapan harus menegur dan kapan harus melapangkan dada untuk mengampuni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_313",
+    "text": "Rasa syukur mengubah porsi yang biasa saja menjadi cukup, dan rumah sederhana menjadi tempat pulang terbaik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_314",
+    "text": "Orang yang rajin menghitung berkah kecil tidak sempat kehabisan waktu meratapi yang belum ada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_315",
+    "text": "Sebelum mengeluhkan langkah yang berat, ingatlah bahwa hari ini masih ada napas yang mengalir tanpa biaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_316",
+    "text": "Terima kasih yang tulus adalah musik terhangat yang sanggup meneduhkan hati penolong maupun penerima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_317",
+    "text": "Tidak ada kekayaan yang melampaui tidur nyenyak dengan hati yang berterima kasih.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_318",
+    "text": "Syukur sejati terasa paling anggun ketika tetap diucapkan di hari-hari yang tidak sesuai rencana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_022",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_id_319",
+    "text": "Tengoklah ke bawah agar hati belajar berterima kasih, lalu tengok ke depan agar langkah tetap bertumbuh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_320",
+    "text": "Hal-hal yang paling sering kita anggap sepele kerap menjadi hal yang paling kita doakan ketika menghilang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_321",
+    "text": "Menghargai apa yang sedang ada di tangan adalah cara paling halus untuk mengundang ketenangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_322",
+    "text": "Ucapan syukur membuka mata kita pada kebaikan orang-orang diam yang selama ini menopang langkah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_323",
+    "text": "Hati yang tahu berterima kasih tak mudah dirusak oleh keserakahan yang tak bertepi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_324",
+    "text": "Catatan kecil tentang tiga hal baik setiap malam pelan-pelan melembutkan sudut pandang yang kaku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_id_325",
+    "text": "Kedamaian tidak selalu hadir saat dunia berhenti ribut, melainkan ketika hati berhenti ikut berlari panik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_326",
+    "text": "Tidak setiap undangan perdebatan perlu kau hadiri; sebagian cukup dijawab dengan senyum dan jeda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_327",
+    "text": "Menenangkan pikiran sebelum tidur sama pentingnya dengan mengunci pintu rumah di malam hari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_328",
+    "text": "Hidup terasa tenteram saat kita berhenti mengurusi hal yang berada di luar jangkauan tangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_329",
+    "text": "Danau yang jernih memantulkan langit apa adanya hanya ketika riaknya reda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_330",
+    "text": "Kejujuran membuat bantal terasa lebih empuk dan malam terasa lebih damai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_331",
+    "text": "Berjalan pelan sekali sehari di bawah pohon rindang sanggup meredakan riuh di kepala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_id_332",
+    "text": "Lepaskan keinginan untuk selalu dimengerti semua orang, maka napasmu segera terasa lega.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_333",
+    "text": "Harmoni di dalam dada menular ke ucapan, dan ucapan yang teduh meredam perselisihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_334",
+    "text": "Malam yang sunyi bukan untuk ditakuti; ia ruang baik bagi jiwa menata kembali arah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_335",
+    "text": "Bila suatu urusan hanya menguras tenang tanpa memberi manfaat, izinkan dirimu melangkah mundur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_336",
+    "text": "Rasa tenteram adalah buah dari langkah yang selaras antara pikiran, kata, dan perbuatan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_337",
+    "text": "Hening adalah bahasa pertama jiwa sebelum pikiran sibuk menamai segalanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_338",
+    "text": "Kita bukan semata raga yang singgah sementara di bumi, melainkan jiwa yang sedang belajar pulang dengan hati bersih.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_id_339",
+    "text": "Kebaikan yang tak pernah diketahui siapa pun meninggalkan cahaya paling terang di dalam batin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_340",
+    "text": "Mengenal diri secara jujur sering kali menjadi jalan paling dekat untuk mengenal Yang Maha Bijaksana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_341",
+    "text": "Segala yang tampak megah suatu hari berubah menjadi debu; hanya kasih dan budi pekerti yang tinggal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_342",
+    "text": "Jangan hanya membersihkan ruangan tempat beribadah, bersihkan pula dengki dari sudut hati.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_id_343",
+    "text": "Semesta berbicara sangat pelan; hanya jiwa yang tidak terburu-buru mampu menangkap pesannya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_344",
+    "text": "Rendah hati adalah pintu yang paling lapang menuju kearifan batin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_345",
+    "text": "Ketenangan sejati tidak dibeli di tempat jauh; ia bertumbuh saat kita berhenti melawan takdir dengan sombong.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_id_346",
+    "text": "Setiap napas yang keluar dan masuk adalah pengingat halus bahwa hidup selalu bersifat titipan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_347",
+    "text": "Belas kasih kepada makhluk kecil mencerminkan kedalaman hubungan seseorang dengan Penciptanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_348",
+    "text": "Biarkan jiwamu seperti langit luas: awan kesedihan maupun pujian boleh lewat, tetapi ruangnya tetap utuh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_349",
+    "text": "Tarik napas perlahan, lepaskan ketegangan bahu, dan izinkan dirimu hadir seutuhnya di menit ini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_id_350",
+    "text": "Pikiran sering melompat jauh ke kemarin atau esok, padahal hidup selalu terjadi tepat di sini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_id_351",
+    "text": "Perhatikan rasa hangat air teh di telapak tanganmu; kedamaian kerap bersembunyi di detail kecil.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_352",
+    "text": "Menyadari amarah yang baru tumbuh jauh lebih mudah diredam daripada menunggu ia menjadi ledakan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_353",
+    "text": "Dengarkan suara burung atau deru hujan sejenak tanpa langsung mengomentarinya di dalam kepala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_354",
+    "text": "Melakukan satu hal pada satu waktu mengembalikan keindahan dari aktivitas yang biasanya terasa mekanis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_355",
+    "text": "Hadir penuh saat berbincang adalah cara paling jujur untuk mengatakan seseorang benar-benar berarti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_356",
+    "text": "Mengamati pikiran yang lewat seperti menonton awan berarak mencegah kita terbawa arus cemas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_357",
+    "text": "Berhenti sejenak di tengah kesibukan bukanlah membuang waktu, melainkan mengembalikan kemudi ke tangan sendiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_id_358",
+    "text": "Makanlah dengan perlahan dan kenali rasa syukur di balik setiap butir nasi yang tersaji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_id_359",
+    "text": "Saat hati terasa penuh sesak, cukup kembali merasakan pijakan kedua kaki di atas lantai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_id_360",
+    "text": "Kejernihan sering muncul bukan ketika kita memaksa berpikir keras, melainkan ketika kita bersedia berhenti sebentar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_361",
+    "text": "Gagal dalam satu usaha tidak membuat seluruh dirimu menjadi kegagalan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_010",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_362",
+    "text": "Jatuh itu hal biasa dalam belajar berjalan; yang menentukan adalah apakah kita mau bangkit lebih bijak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_363",
+    "text": "Setiap kekalahan jujur menyimpan benih perbaikan yang tidak pernah tampak saat menang dengan mudah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_364",
+    "text": "Jangan menyembunyikan retakan pengalaman; justru di situlah ketangguhanmu paling terlihat nyata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_365",
+    "text": "Rencana yang gagal bukanlah penghinaan, melainkan pesan agar kita mengganti cara tanpa mematikan tujuan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_018",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_id_366",
+    "text": "Orang yang tidak pernah tersandung kemungkinan besar tidak pernah keluar dari jalur yang sudah diratakan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_id_367",
+    "text": "Kecewa sebentar itu manusiawi; namun berlama-lama menyalahkan nasib hanya menahan langkah berikut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_007",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_368",
+    "text": "Belajarlah menertawakan kekeliruan kecil dengan bijak agar beban hidup tidak berubah menjadi batu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_006",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_369",
+    "text": "Bila satu jembatan runtuh, lihat apakah kita bisa berenang atau membangun jembatan baru dengan kayu lebih kuat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_034",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_370",
+    "text": "Terjatuh di jalan mendaki tetap jauh lebih terhormat daripada duduk selamanya di bawah bukit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_371",
+    "text": "Kesalahan menjadi mahal bila diulang terus tanpa mengambil catatan dari rasa perih yang pertama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_372",
+    "text": "Berterima kasihlah pada hari ketika pintu tertutup terlalu keras; ia mengasah keuletan yang kelak kau butuhkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_027",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_373",
+    "text": "Bambu membutuhkan bertahun-tahun menguatkan akar di bawah tanah sebelum melesat tinggi menembus langit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_374",
+    "text": "Bertumbuh sering terasa tidak nyaman karena kulit lama harus dilepas agar ruang baru bisa terbuka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_375",
+    "text": "Bandingkan dirimu hari ini dengan dirimu tahun lalu, bukan dengan potongan hidup orang lain di kejauhan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_id_376",
+    "text": "Pohon yang tidak pernah dipangkas cabang liarnya jarang menghasilkan buah yang manis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_377",
+    "text": "Setiap tantangan yang sanggup kau lewati memperluas kapasitas hatimu untuk memikul tanggung jawab berikutnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_038",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_378",
+    "text": "Jangan takut terlihat sebagai pemula; setiap ahli pun pernah canggung pada hari pertamanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_id_379",
+    "text": "Pertumbuhan sejati berlangsung senyap di balik pilihan-pilihan kecil saat tak ada yang memuji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_380",
+    "text": "Bila suatu kebiasaan membuatmu berhenti belajar, mungkin sudah waktunya memperlebar pot tempatmu tumbuh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_381",
+    "text": "Rasa canggung ketika berubah adalah bukti bahwa kamu sedang bergerak melewati batas lama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_382",
+    "text": "Sama seperti kepompong yang retak, keindahan baru jarang hadir tanpa kesediaan melewati ruang sempit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_383",
+    "text": "Izinkan dirimu mengoreksi pendapat lama saat pengetahuan baru mengetuk pintu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_384",
+    "text": "Hujan deras dan terik matahari sama-sama dibutuhkan agar akar semakin rajin mencari air di kedalaman.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_038",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_385",
+    "text": "Rawat karaktermu lebih tekun daripada citramu; citra berubah mengikuti angin, sedangkan karakter bertahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_386",
+    "text": "Musuh paling licin jarang datang dari luar rumah; ia sering bersembunyi di balik dalih diri sendiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_387",
+    "text": "Investasi paling tahan banting di segala zaman adalah akhlak yang baik, tubuh sehat, dan pikiran jernih.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_036",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_388",
+    "text": "Belajarlah mengelola emosi sebelum belajar mengelola harta, sebab amarah sanggup menghabiskan keduanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_389",
+    "text": "Orang yang rajin mengevaluasi langkahnya sendiri tidak perlu menunggu ditegur dunia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_390",
+    "text": "Jaga lidah dan janji sebagaimana kau menjaga kunci rumah tempat hartamu disimpan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_391",
+    "text": "Kelebihan yang dirawat dengan kerendahan hati akan terus berbuah tanpa mengundang kebencian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_392",
+    "text": "Membaca satu halaman bermakna setiap malam pelan-pelan mengubah cara pandangmu setahun kemudian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_id_393",
+    "text": "Jangan mengorbankan prinsip baik demi jalan pintas yang kelihatan manis di awal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_394",
+    "text": "Kemampuan meminta masukan dengan lapang dada adalah jalan tol menuju kematangan diri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_id_395",
+    "text": "Jadilah pribadi yang kehadirannya menyejukkan ruangan dan ketidakhadirannya tetap meninggalkan rasa hormat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_396",
+    "text": "Membenahi diri sedikit demi sedikit setiap pekan lebih mujarab daripada berjanji berubah seluruhnya semalam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_397",
+    "text": "Gagasan segar kerap muncul di sela-sela keheningan, jauh dari layar yang berisik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_398",
+    "text": "Jangan membuang draf pertama yang masih kaku; patung indah pun berawal dari bongkahan batu kasar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_399",
+    "text": "Kreativitas bukan menunggu ilham turun dari langit, melainkan rajin bermain dengan rasa ingin tahu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_400",
+    "text": "Kadang keterbatasan bahan justru memaksa imajinasi menemukan pola yang tak terpikir sebelumnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_id_401",
+    "text": "Gabungkan dua pengalaman biasa dengan sudut pandang jujur, di sanalah karya asli sering bertunas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_402",
+    "text": "Beranilah membuat karya yang belum sempurna hari ini daripada menyimpan mahakarya yang selamanya hanya di angan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_403",
+    "text": "Mata yang rajin mengamati warna senja dan wajah manusia tidak pernah kehabisan cerita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_404",
+    "text": "Keaslian memancar saat kamu berhenti sibuk menebak karya apa yang paling disukai semua orang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_405",
+    "text": "Simpan buku catatan kecil untuk menangkap pikiran liar sebelum ia terbang dilupakan kesibukan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_020",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_406",
+    "text": "Istirahat bukanlah musuh daya cipta; kebun pun butuh jeda agar tanah kembali subur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_036",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_407",
+    "text": "Pertanyaan bagaimana jika sering menjadi korek api pertama di balik terobosan besar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_017",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_id_408",
+    "text": "Seni yang lahir dari perasaan tulus menyentuh hati pembaca melampaui batas zaman dan bahasa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_004",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_409",
+    "text": "Embun datang diam-diam sebelum subuh dan tak pernah memaksa kuncup membuka sebelum saatnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_410",
+    "text": "Hutan yang dijaga baik memberi oksigen tanpa pernah mengirimkan tagihan kepada manusia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_411",
+    "text": "Rimba yang sunyi tidak pernah bersaing memamerkan daun; setiap pohon tumbuh lurus mencari bagian cahayanya sendiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_412",
+    "text": "Akar yang paling dalam jarang pamer ke permukaan, namun dialah penjaga seluruh pohon saat angin kencang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_413",
+    "text": "Langit tidak pernah membanggakan luasnya; ia cukup menaungi awan gelap maupun cahaya pagi dengan tenang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_414",
+    "text": "Berjalan tanpa alas kaki di rumput pagi mengingatkan betapa lembutnya bumi menopang kita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_id_415",
+    "text": "Gunung berdiri kokoh bukan karena menolak kabut, melainkan karena tetap diam saat kabut melintas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_416",
+    "text": "Semut kecil memberi contoh bahwa kerja sama rapi sanggup menggerakkan beban melampaui ukuran tubuh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_016",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_417",
+    "text": "Senja selalu mengajarkan seni berpamitan yang anggun meski hari akan berganti malam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_418",
+    "text": "Di tanah yang subur pun benih tetap butuh hujan; begitulah usaha manusia bergantung pada keseimbangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_419",
+    "text": "Merawat bumi hari ini berarti menitipkan air bersih dan udara sejuk bagi anak cucu kita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_420",
+    "text": "Deru ombak dan desir angin cemara adalah obat sederhana bagi pikiran yang lama dikepung dinding kota.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_421",
+    "text": "Raga yang terawat adalah kendaraan setia bagi cita-cita; jangan menunggu mogok baru belajar memperbaikinya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_033",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_id_422",
+    "text": "Tidur yang cukup bukan tanda bermalas-malasan, melainkan cara tubuh memperbaiki diri tanpa suara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_423",
+    "text": "Kesehatan baru terasa paling mahal ketika napas sederhana saja harus diperjuangkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_424",
+    "text": "Berjalan kaki santai di bawah matahari pagi adalah resep murah yang sering dilupakan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_id_425",
+    "text": "Jangan terus mengorbankan waktu makan dan istirahat demi pencapaian yang kelak hanya dipakai membayar obat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_id_426",
+    "text": "Hati yang ringan dan jarang menyimpan dengki ikut menjaga jantung tetap tenteram.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_427",
+    "text": "Minum air cukup, bergerak teratur, dan kurangi beban pikiran berlebihan adalah fondasi bugar yang jujur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_428",
+    "text": "Mendengarkan sinyal lelah dari raga lebih bijak daripada memaksanya hingga tumbang mendadak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_429",
+    "text": "Makanan sederhana yang bergizi memberi tenaga jauh lebih stabil daripada hidangan mewah yang berlebihan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_id_430",
+    "text": "Jeda istirahat di antara kerja keras menjaga semangat tetap jernih untuk menempuh jalan panjang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_431",
+    "text": "Tawa lepas bersama sahabat melancarkan napas sekaligus mengusir penat di kepala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_432",
+    "text": "Merawat kesehatan jiwa sama pentingnya dengan menjaga kebugaran otot dan tulang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_id_433",
+    "text": "Usaha yang bertahan lama dibangun di atas manfaat nyata dan kepercayaan pelanggan, bukan janji manis sesaat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_id_434",
+    "text": "Peluang sering bersembunyi di balik keluhan kecil yang malas diselesaikan orang lain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_435",
+    "text": "Ambil risiko yang sudah dihitung dengan jernih, bukan nekat yang menutup mata pada angka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_436",
+    "text": "Mulailah usaha dari skala kecil yang sanggup kau kawal mutunya, lalu biarkan kepercayaan memperbesarnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_437",
+    "text": "Untung yang bersih dan sedikit terasa jauh lebih menenangkan daripada laba besar yang mengorbankan amanah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_438",
+    "text": "Pedagang yang bijak tidak hanya menjaga barang dagangan, melainkan juga nama baik dan keramahtamahan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_id_439",
+    "text": "Ketika pasar berubah arah, jangan sibuk meratapi masa lalu; pelajari apa yang kini dibutuhkan orang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_id_440",
+    "text": "Gagasan hebat tak bernilai banyak tanpa disiplin menagih, mencatat pengeluaran, dan menepati jadwal kirim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_441",
+    "text": "Bangun tim yang berani memberi masukan jujur, bukan yang hanya mengangguk agar kau senang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_442",
+    "text": "Kegagalan usaha pertama adalah uang kuliah nyata yang mempertajam perhitungan di percobaan berikutnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_443",
+    "text": "Melayani satu pelanggan dengan sepenuh hati sering mengundang sepuluh pelanggan baru lewat kabar baik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_id_444",
+    "text": "Bisnis yang sehat memberi kesejahteraan bagi pemiliknya sekaligus menumbuhkan kehidupan di sekitarnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_445",
+    "text": "Sekali layar terkembang, pantang surut sebelum pantai tujuan terjangkau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_id_446",
+    "text": "Pohon kelapa yang terbiasa dihantam angin laut memiliki batang lentur yang tak mudah patah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_035",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_id_447",
+    "text": "Keteguhan bukan menolak untuk lelah, melainkan beristirahat sebentar lalu melanjutkan tanpa menyerah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_036",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_448",
+    "text": "Benang yang ditenun sabar satu demi satu akhirnya menjadi kain kuat yang sanggup menahan dingin malam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_id_449",
+    "text": "Ketika jalan terasa sempit dan gelap, nyalakan keteguhan batin agar langkah tak keluar jalur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_id_450",
+    "text": "Keuletan mengalahkan kecerdasan yang mudah bosan di tengah jalan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_id_451",
+    "text": "Jangan mengalah hanya karena satu musim kering; akar kuat selalu sanggup menunggu hujan berikutnya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_452",
+    "text": "Hati yang sudah bulat tidak goyah oleh cibiran kecil di pinggir lintasan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_453",
+    "text": "Tahan banting bukan berarti membatu; ia berarti tetap lentur namun tak kehilangan bentuk jati diri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_041",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_454",
+    "text": "Siapa yang bertahan paling lama merawat prinsip baik akan menuai hormat ketika badai reda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_id_455",
+    "text": "Perjuangan panjang tidak selalu terasa heroik; sering kali ia hanyalah keputusan sunyi untuk mencoba sekali lagi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_id_456",
+    "text": "Di tengah ombak tinggi, jangkar keteguhan menjaga arah agar perahu tidak hanyut ke karang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_025",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_id_457",
+    "text": "Tak ada gading yang tak retak; setiap manusia menyimpan sisi rapuh yang layak dipahami.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_458",
+    "text": "Di mana bumi dipijak, di situ langit dijunjung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_459",
+    "text": "Bagai air di daun talas, jangan sampai kebaikan hanya lewat tanpa meninggalkan bekas di hati.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_460",
+    "text": "Mulutmu harimaumu; sepatah kata ceroboh bisa melukai lebih lama daripada luka goresan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_461",
+    "text": "Pengalaman adalah guru yang tegas: ia sering menguji dulu, lalu baru membagikan pelajarannya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_012",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_id_462",
+    "text": "Orang yang tidak pernah merasa cukup pada akhirnya kehilangan nikmat dari semua yang ia kumpulkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_id_463",
+    "text": "Jangan menilai seluruh buku hanya dari satu bab yang sedang berantakan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_464",
+    "text": "Semakin cepat kita menerima bahwa tak semua orang sejalan dengan kita, semakin ringan langkah ini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_id_465",
+    "text": "Kebenaran yang pahit tetap jauh lebih menyelamatkan daripada sanjungan manis yang memabukkan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_466",
+    "text": "Harta paling awet bukanlah yang tertulis di rekening, melainkan nama baik yang dikenang saat kita tiada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_id_467",
+    "text": "Gajah mati meninggalkan gading, harimau mati meninggalkan belang, manusia mati meninggalkan nama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_468",
+    "text": "Tangan di atas lebih baik daripada tangan di bawah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_469",
+    "text": "Kebaikan kecil yang kau tanam hari ini mungkin menjadi pelindung bagi seseorang di hari yang paling berat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_470",
+    "text": "Tutur kata lembut tidak pernah menghabiskan biaya, namun sanggup melunakkan hati yang keras.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_id_471",
+    "text": "Berbuat baiklah tanpa mengharap sorotan; sebab yang tulus tak pernah membutuhkan penonton.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_042",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_472",
+    "text": "Menolong orang yang sedang tersandung tidak pernah membuatmu melangkah lebih lambat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_005",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_473",
+    "text": "Ukuran kemuliaan hati terlihat dari caramu memperlakukan mereka yang tak bisa membalas jasamu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_474",
+    "text": "Belas kasih bukan kelemahan; ia adalah kekuatan halus yang menjaga dunia tetap hangat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_023",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_id_475",
+    "text": "Senyum ramah kepada orang asing yang lelah bisa menjadi cahaya pertama dalam harinya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_id_476",
+    "text": "Jangan menahan pujian tulus kepada orang yang pantas menerimanya; kata baikmu mungkin sedang ditunggu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_477",
+    "text": "Kedermawanan sejati lahir dari kepekaan melihat kekurangan di sekitar meski diri sendiri sederhana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_id_478",
+    "text": "Satu tindakan peduli di saat genting berbicara jauh lebih nyaring daripada seribu doa tanpa uluran tangan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_025",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_id_479",
+    "text": "Tak ada musim yang sanggup menetap selamanya; bahkan batu cadas pun perlahan berubah dipeluk hujan dan angin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_480",
+    "text": "Angin perubahan bisa dirasakan menakutkan, tetapi dengannya layarmu bergerak menuju pulau baru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_481",
+    "text": "Melepaskan cara lama tidak selalu berarti kalah; kadang itulah syarat agar kita tak tertinggal zaman.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_482",
+    "text": "Air yang mengalir selalu jernih karena mau bergerak; genangan yang menolak berubah mudah keruh.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_id_483",
+    "text": "Setiap perpisahan mengosongkan tempat agar babak baru yang lebih selaras bisa datang menyapa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_id_484",
+    "text": "Adaptasi yang bijak adalah menjaga prinsip tetap teguh sambil membiarkan cara kerja menjadi lentur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_042",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_id_485",
+    "text": "Perubahan besar dalam hidup biasanya dimulai dari satu keputusan sunyi untuk tidak lagi kembali ke kebiasaan lama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_486",
+    "text": "Jangan menuntut hari esok sama persis dengan kemarin; justru di situlah ruang bagi keajaiban baru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_id_487",
+    "text": "Orang yang sanggup menata ulang langkah di tengah musim baru tidak akan pernah kehabisan harapan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_488",
+    "text": "Berubah menjadi lebih baik tidak menuntutmu menghapus masa lalu, cukup berhenti mengulangi lukanya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_id_489",
+    "text": "Ketika musim berganti, pohon melepas daun keringnya dengan tenang karena yakin tunas segar akan menyusul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_id_490",
+    "text": "Berani karena benar, takut karena salah.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_491",
+    "text": "Kejujuran mungkin terasa mahal di awal, namun dusta selalu menagih harga jauh lebih tinggi di akhir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_492",
+    "text": "Kebenaran tidak pernah kehilangan nilainya meski berdiri sendirian tanpa dukungan keramaian.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_id_493",
+    "text": "Hati yang bersih tidak takut diperiksa karena tak ada sudut gelap yang perlu disembunyikan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_494",
+    "text": "Sepandai-pandainya tupai melompat, sekali waktu jatuh jua; begitu pula kebohongan selalu mencari celahnya sendiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_495",
+    "text": "Menjaga ucapan agar selalu selaras dengan kenyataan adalah fondasi paling kokoh dari rasa percaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_id_496",
+    "text": "Berpihak kepada kebenaran memang kadang membuat langkah sepi, namun menjadikan batin tetap lapang.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_id_497",
+    "text": "Jangan mengorbankan ketulusan hati hanya untuk memenangkan perhatian yang sementara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_010",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_id_498",
+    "text": "Setitik kebenaran yang dikatakan dengan lembut sanggup menembus kabut keraguan yang tebal.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_id_499",
+    "text": "Integritas diuji bukan saat ratusan mata memandang, tetapi ketika kau sendirian dan tak seorang pun tahu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_id_500",
+    "text": "Cahaya kebenaran dapat tertutup awan untuk sesaat, namun ia tak pernah benar-benar padam.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_024",
+      "cat_025"
+    ]
+  }
+]

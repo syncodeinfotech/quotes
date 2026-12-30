@@ -1,0 +1,4858 @@
+[
+  {
+    "id": "quote_ja_001",
+    "text": "学びて思わざれば則ち罔く、思いて学ばざれば則ち殆うし。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ja_002",
+    "text": "故きを温ねて新しきを知れば、以て師為るべし。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ja_003",
+    "text": "過ちて改めざる、是を過ちと謂う。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_004",
+    "text": "己の欲せざる所は、人に施す勿かれ。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_005",
+    "text": "徳は孤ならず、必ず隣有り。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_006",
+    "text": "これを知る者はこれを好む者に如かず、これを好む者はこれを楽しむ者に如かず。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_013",
+      "cat_006",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ja_007",
+    "text": "逝く者は斯くの如きか、昼夜を舎かず。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_021",
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_008",
+    "text": "千里の行も足下より始まる。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_009",
+    "text": "上善は水の如し。水は善く万物を利して争わず。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_010",
+    "text": "知る者は言わず、言う者は知らず。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_030",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_011",
+    "text": "足るを知る者は富む。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_012",
+    "text": "人に勝つ者は力有り、自らに勝つ者は強し。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_013",
+    "text": "大器は晩成す。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_022",
+      "cat_032",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_014",
+    "text": "柔弱は剛強に勝つ。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ja_015",
+    "text": "恨みは恨みによって止まず、ただ慈しみによってのみ止む。",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_016",
+    "text": "自らを灯明とし、自らを拠り所とせよ。",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_010",
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_017",
+    "text": "過去を追うな、未来を願うな。ただ今ここを静かに観察せよ。",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_018",
+    "text": "千の戦いに勝つより、己一人に勝つ者こそ最上の勝者である。",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_020",
+      "cat_029",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_019",
+    "text": "健康は最大の利得であり、満足は最大の富である。",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_036",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_020",
+    "text": "諸々の悪をなさず、善を行い、自らの心を清めよ。",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_021",
+    "text": "ただ一つ、自分が何も知らないということを、私は知っている。",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_022",
+    "text": "吟味されない人生は、生きるに値しない。",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_023",
+    "text": "ただ生きることではなく、良く生きることこそが大切である。",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_003",
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_024",
+    "text": "知ることの始まりは、驚きである。",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_025",
+    "text": "教育の根は苦いが、その実は甘い。",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_012",
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_026",
+    "text": "友情とは、二つの体に宿る一つの魂である。",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_005",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ja_027",
+    "text": "最初の最善の勝利は、自分自身に打ち勝つことである。",
+    "author_id": "author_005",
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_028",
+    "text": "勇気とは、恐れるべきものと恐れるべからざるものを知る知恵である。",
+    "author_id": "author_005",
+    "category_ids": [
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_029",
+    "text": "想像力は知識よりも重要である。",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_ja_030",
+    "text": "過ちを犯したことのない者は、新しいことに挑戦したことがない者である。",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_031",
+    "text": "困難の真ん中にこそ、好機が眠っている。",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ja_032",
+    "text": "天才とは、一パーセントのひらめきと九十九パーセントの努力である。",
+    "author_id": "author_034",
+    "category_ids": [
+      "cat_016",
+      "cat_034",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_033",
+    "text": "私は失敗したことがない。うまくいかない一万通りの方法を見つけただけだ。",
+    "author_id": "author_034",
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_034",
+    "text": "弱者は決して許すことができない。許しは強者の証である。",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_035",
+    "text": "強さとは体力から生まれるのではなく、不屈の意志から生まれる。",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_038",
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_036",
+    "text": "魂は、思い描く思考の色に染まる。",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_009",
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_037",
+    "text": "行く手を阻む障害こそが、そのまま進む道となる。",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_038",
+    "text": "時間が短いのではなく、私たちが多くの時間を浪費しているだけなのだ。",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_021",
+      "cat_020",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_039",
+    "text": "私たちは現実よりも、想像の中でより多く苦しんでいる。",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_040",
+    "text": "生きている限り、どう生きるかを学び続けよ。",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_012",
+      "cat_003",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_041",
+    "text": "人を苦しめるのは出来事そのものではなく、それに対する人の解釈である。",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_011",
+      "cat_030",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_042",
+    "text": "自分の力の及ぶものと及ばないものとを見極めることが、心の自由の始まりである。",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_043",
+    "text": "私を打ち倒さないものは、私をより強くする。",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_038",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_044",
+    "text": "なぜ生きるかを知る者は、いかなる生き方にも耐えることができる。",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_003",
+      "cat_025",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ja_045",
+    "text": "今日できることを明日に延ばすな。",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_046",
+    "text": "知識への投資は、いつでも最も確かな実りをもたらす。",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ja_047",
+    "text": "鉄は使わなければ錆び、水は流れなければ淀む。知性もまた同じである。",
+    "author_id": "author_026",
+    "category_ids": [
+      "cat_013",
+      "cat_034",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_048",
+    "text": "この世で最も美しいものは、目に見えず、心で感じるものである。",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_004",
+      "cat_029",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_049",
+    "text": "誰もが世界を変えようと思うが、自分自身を変えようと思う者は少ない。",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_041",
+      "cat_033",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_050",
+    "text": "最も大切な時は今であり、最も大切な人は目の前の人であり、最も大切な行いは目の前の人に善をなすことである。",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_051",
+    "text": "答えを急がず、今は問いそのものを静かに生きてみよう。",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_022",
+      "cat_029",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_052",
+    "text": "信仰とは、まだ空が暗いうちに、朝の光を感じて歌う鳥のことである。",
+    "author_id": "author_009",
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_053",
+    "text": "夢とは眠っている間に見るものではない。あなたを眠らせないもののことである。",
+    "author_id": "author_008",
+    "category_ids": [
+      "cat_017",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_054",
+    "text": "起きよ、目覚めよ。志を果たすまで歩みを止めるな。",
+    "author_id": "author_007",
+    "category_ids": [
+      "cat_001",
+      "cat_038",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ja_055",
+    "text": "何よりもまず、自分自身に誠実であれ。",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_042",
+      "cat_010",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_056",
+    "text": "簡素に生きよ。そうすれば心の見晴らしが澄みわたる。",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_057",
+    "text": "自信を持って夢の方角へ歩み出し、思い描いた人生を生きよ。",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_017",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_058",
+    "text": "友を得るただ一つの道は、まず自らが友になることである。",
+    "author_id": "author_016",
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_059",
+    "text": "真実を語っていれば、余計なことを覚えておく必要がない。",
+    "author_id": "author_018",
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_060",
+    "text": "経験とは、誰もが自分の過ちに付ける名前のことである。",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_061",
+    "text": "希望とは、魂の枝にとまる羽の生えた歌うたいである。",
+    "author_id": "author_032",
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ja_062",
+    "text": "十分に食べていなければ、上手に考えることも、愛することも、眠ることもできない。",
+    "author_id": "author_033",
+    "category_ids": [
+      "cat_036",
+      "cat_003",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ja_063",
+    "text": "他人の過ちからも学べ。自分だけですべてを経験するほど人生は長くない。",
+    "author_id": "author_036",
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ja_064",
+    "text": "学んだとおりに生きてこそ、初めて学びは実を結ぶ。",
+    "author_id": "author_040",
+    "category_ids": [
+      "cat_012",
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_065",
+    "text": "火で焼かれた傷は癒えても、心なき言葉でつけた傷は消えにくい。",
+    "author_id": "author_040",
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_ja_066",
+    "text": "石の上にも三年。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_067",
+    "text": "七転び八起き。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_068",
+    "text": "継続は力なり。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_069",
+    "text": "雨降って地固まる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ja_070",
+    "text": "実るほど頭を垂れる稲穂かな。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_019",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_071",
+    "text": "急がば回れ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ja_072",
+    "text": "情けは人の為ならず。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_073",
+    "text": "案ずるより産むが易し。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_074",
+    "text": "猿も木から落ちる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_075",
+    "text": "一期一会を胸に、二度とない今日の出会いを大切にしよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_076",
+    "text": "笑う門には福来る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ja_077",
+    "text": "塵も積もれば山となる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_078",
+    "text": "明日は明日の風が吹く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ja_079",
+    "text": "花は桜木、人は武士というように、それぞれに最も輝く姿がある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_035",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_080",
+    "text": "待てば海路の日和あり。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_081",
+    "text": "聞くは一時の恥、聞かぬは一生の恥。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_082",
+    "text": "井の中の蛙大海を知らず。ときには空を見上げ、外の世界へ出てみよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_083",
+    "text": "光陰矢の如し。過ぎ去る季節は、待つことを知らない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_041",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_084",
+    "text": "一念岩をも通す。揺るがぬ思いは、やがて道を開く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_025",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_085",
+    "text": "善は急げ。思い立った優しさは、冷めないうちに届けたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_086",
+    "text": "失敗は成功のもと。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_002",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_087",
+    "text": "雨垂れ石を穿つ。小さな一滴も、絶え間なく落ちれば岩を貫く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_088",
+    "text": "三人寄れば文殊の知恵。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_089",
+    "text": "花より団子。飾った理想よりも、今日の温かな暮らしが人を支える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_090",
+    "text": "禍を転じて福と為す。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ja_091",
+    "text": "初心忘るべからず。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ja_092",
+    "text": "為せば成る、為さねば成らぬ何事も。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_093",
+    "text": "備えあれば憂いなし。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ja_094",
+    "text": "果報は寝て待て。力を尽くしたあとは、焦らず季節の巡りに委ねよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_095",
+    "text": "人間万事塞翁が馬。今日の不運が、明日の幸運への扉であることもある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_039",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_096",
+    "text": "口は禍の門。言葉にする前に、それが誰かを温めるか確かめよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_097",
+    "text": "足元を掘れ、そこに泉あり。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_013",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ja_098",
+    "text": "冬来たりなば春遠からじ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_ja_099",
+    "text": "鉄は熱いうちに打て。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_100",
+    "text": "早起きは三文の徳。朝の澄んだ空気は、一日を静かに整えてくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_101",
+    "text": "完璧な地図を待つより、まず靴ひもを結んで玄関を出よう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_102",
+    "text": "小さな一歩を笑う者に、千里の景色は一生見えない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_103",
+    "text": "心が重い朝ほど、机を拭くだけの仕事が次の一手を呼んでくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_104",
+    "text": "やる気は待っていても降りてこない。手を動かした音に惹かれてやって来る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_105",
+    "text": "昨日より一文字だけ多く書けば、それは確かな前進だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_106",
+    "text": "迷ったときは、五年後の自分が悔やまない方を選び取れ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_107",
+    "text": "言い訳を並べる暇があれば、鉛筆を一本削る方がまだ前へ進める。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_108",
+    "text": "静かに燃える炭火は、派手な炎よりずっと長く夜を温める。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_109",
+    "text": "誰も見ていない日の仕事ぶりが、いざという時の背骨をつくる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_110",
+    "text": "才能は種にすぎない。汗と歳月を注いで初めて根を張る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_111",
+    "text": "職人の手には、何千回ものやり直しが刻まれている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_031",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_112",
+    "text": "苦労を隠すのではなく、丁寧に仕上げた仕事で語らせたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_113",
+    "text": "一夜で咲く花はない。土の下の長い冬が、桜の色を濃くする。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_114",
+    "text": "コツコツと積んだ石垣ほど、嵐の夜にも崩れない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_115",
+    "text": "不器用な者が一歩ずつ登る坂道は、景色も記憶もひときわ深い。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_116",
+    "text": "成功とは、誰かより先に着くことではなく、自分の足でやり抜いたと言えること。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_117",
+    "text": "拍手の音はすぐに消えるが、誰かの役に立った実感はずっと残る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_118",
+    "text": "頂上よりも、一緒に汗を流した道中の顔ぶれを人はいつまでも覚えている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_005",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_119",
+    "text": "結果が実らない季節も、根は静かに水を吸い続けている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_120",
+    "text": "派手な一発逆転より、地味な改善の積み重ねが最後にものを言う。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ja_121",
+    "text": "手柄を独り占めしない人のまわりには、自然と次の実りが集まる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_122",
+    "text": "運は気まぐれに見えるが、たいてい準備を続けた者の戸口を叩く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_123",
+    "text": "本当の成功は、夜ぐっすり眠れて、朝の鏡をまっすぐ見られる暮らしにある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_124",
+    "text": "夢は声高に語るより、毎日の予定表に一行ずつ刻む方が早く近づく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_125",
+    "text": "他人に笑われるくらいの志でなければ、自分の胸を熱くし続けることはできない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_126",
+    "text": "遠くの星を目指しているからこそ、足元の暗がりでも顔を上げて歩ける。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_127",
+    "text": "子どものころに夢中になった遊びの中に、人生の道しるべが隠れている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_128",
+    "text": "大きな帆を張るなら、強い風を恐れてばかりでは港を出られない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ja_129",
+    "text": "夢が形になるのは、諦めたくなる夕暮れをあと一つだけ越えた先だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_130",
+    "text": "いくつになっても、まだ見たことのない景色を思い描く心は錆びない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_009",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_131",
+    "text": "願いが漠然としているうちは、風まかせの船にしかならない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_132",
+    "text": "目標を小さく刻めば、どんな険しい山もただの階段に変わる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_133",
+    "text": "進む方角を一つ定めただけで、余計な迷いは半分以上消えていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_134",
+    "text": "紙に書いた計画は、頭の中だけで温めた理想よりずっと誠実だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_135",
+    "text": "速く走るより先に、自分が本当に向かいたい方角を確かめよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_136",
+    "text": "全部をやろうとするから息切れする。今日守る約束は三つでいい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_137",
+    "text": "途中で道を選び直してもいい。目的地への誠実さまで失わなければ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_138",
+    "text": "すぐれた導き手は、前に立って怒鳴るのではなく、仲間の背中から迷いを取り除く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_139",
+    "text": "人を動かすのは肩書きではない。約束を守る小さな背中の積み重ねだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_140",
+    "text": "間違いを認められる指導者ほど、現場からの本当の声を早く受け取れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ja_141",
+    "text": "チームが静かに沈み始めたとき、まず耳を傾ける勇気が信頼を呼び戻す。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_142",
+    "text": "良い上司は答えを配らず、部下が自分で答えを見つける余白を守る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_143",
+    "text": "責任は自分で引き受け、賛辞は仲間へ手渡す。それだけで組織の空気が澄む。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_144",
+    "text": "声が大きい人ではなく、困ったときに最初に動く人に人はついていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_145",
+    "text": "人の長所を見つけて言葉にできる人は、それだけで場を明るく照らす。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_146",
+    "text": "規律とは自分を縛る鎖ではなく、大切な夢を守るための柵である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_017",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_147",
+    "text": "気分の波に任せて生きるより、決まったリズムに心を預ける方が楽になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_148",
+    "text": "毎日五分だけ机に向かう習慣が、やがて一年分の自信を連れてくる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_149",
+    "text": "朝の最初の十分を誰にも奪われない者は、その日の主導権を握れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_150",
+    "text": "部屋を整えることは、散らかった思考を棚に戻す作業でもある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_151",
+    "text": "小さな嘘や先送りに慣れた心は、肝心な場面で踏ん張りが利かない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_152",
+    "text": "習慣は最初は細い糸だが、織り重ねるうちに綱のように強くなる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_153",
+    "text": "商いの原点は、自分の作りたいものではなく、目の前の人の小さな不便である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_154",
+    "text": "まだ誰も歩いていない草むらには、最初の一歩を踏み出した者だけが踏み固めた道ができる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_155",
+    "text": "大きく賭けて一度で終わるより、小さく試して何度も学び直せ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ja_156",
+    "text": "商売は、ありがとうの声をどれだけ集められるかの長い競争だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_027",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_157",
+    "text": "数字の向こう側には、いつも生活する誰かの顔があることを忘れるな。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_158",
+    "text": "資金が乏しくても、信用と工夫の貯金があれば商いは続いていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_159",
+    "text": "完璧な看板ができるのを待つ間に、季節も客の心も移ろっていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_160",
+    "text": "売上の波に怯えず、今日も一人の客を丁寧に迎えるところから始めよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_161",
+    "text": "断られることを恐れては、本当に必要としてくれる人には出会えない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ja_162",
+    "text": "よい事業は、創業者本人の見栄よりも、地域の暮らしに根を下ろしている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_163",
+    "text": "覚悟が決まった瞬間から、逆風さえも前へ押し出す追い風に感じられる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_164",
+    "text": "途中で投げ出しそうになったら、最初に胸が高鳴った理由を思い出そう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_165",
+    "text": "転んだ回数は数えなくていい。立ち上がった回数だけ覚えていれば十分だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_166",
+    "text": "折れない竹は硬いからではなく、風を受け流すしなやかさを持っているからだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ja_167",
+    "text": "一度や二度うまくいかなくても、種まきの季節を疑う必要はない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_168",
+    "text": "本気で挑む者は、他人の冷笑より自分の不誠実さをこそ恐れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ja_169",
+    "text": "あと一里というところで引き返す人が最も多い。だからこそ踏みとどまれ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_170",
+    "text": "決意は叫ぶものではない。静かに靴を履き替えて歩き出す姿勢に宿る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_171",
+    "text": "誰かの真似だけで終わる人生より、拙くとも自分の筆で書いた一文字を残したい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_172",
+    "text": "地道な点検の先にこそ、思いがけない革新の扉は開く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_173",
+    "text": "約束の五分前に着く習慣が、あなたの言葉に静かな重みを与える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_174",
+    "text": "忙しいときほど、机の上を片づける一分が心を取り戻してくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_175",
+    "text": "人の上に立とうとするより、人の役に立とうとする者が最後に選ばれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_176",
+    "text": "一年の計は元旦にあるが、本当に実を結ぶのは何でもない火曜日の積み重ねだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_177",
+    "text": "追い風のない日でも、櫂を漕ぎ続ける者だけが岸から離れられる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_178",
+    "text": "うまくいく人は、失敗した夜にも翌朝の準備を欠かさない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_031",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_179",
+    "text": "自分の手で生み出した価値は、どんな宝石よりも長く胸を温めてくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_180",
+    "text": "先を急ぐ旅人ほど、ときどき立ち止まって靴底の石を払った方がいい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_036",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_181",
+    "text": "大きな仕事を成し遂げた人の秘密は、だいたい拍子抜けするほど単純な毎日の習慣だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_182",
+    "text": "夢を笑う声から離れ、夢を応援してくれる火のそばに身を置こう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ja_183",
+    "text": "昨日までの記録を塗り替える相手は、隣の誰かではなく過去の自分だけだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_002",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ja_184",
+    "text": "始めるのに遅すぎる日はない。今日がこれからの人生でいちばん若い一日だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_185",
+    "text": "志が高い者ほど、つまらない見栄には時間を使わない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_019",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_186",
+    "text": "頼まれたことに一つだけ余計に心を込めると、仕事は作業から芸に変わる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_034",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_187",
+    "text": "新しい仕組みを作るときは、まずいちばん困っている人の隣に座って話を聞け。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_188",
+    "text": "焦りは足元を曇らせるが、丁寧さは必ず確かな速さへと変わる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ja_189",
+    "text": "目標の旗は高く掲げていいが、今日の作業は手が届く机の上から始めよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_190",
+    "text": "小さな店でも、心のこもった一杯は街じゅうの記憶に残る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_191",
+    "text": "リーダーに最も必要なのは完璧さではなく、嵐のなかでも声を荒らげない落ち着きだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_192",
+    "text": "努力が報われるかどうかを嘆くより、昨日より少し上手になった自分を認めたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_032",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_193",
+    "text": "決めたことを続けるうちに、いつの間にか自分に対する信頼が育っている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_194",
+    "text": "一歩も進まない議論より、小さな試作品を一つ作った方が明日が見える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_001",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_195",
+    "text": "困難な坂道を選んだ者だけが、風の澄んだ尾根からの眺めを手に入れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_196",
+    "text": "誰かの期待に応えようと背伸びするより、自分の得意な仕事を磨き抜こう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_010",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ja_197",
+    "text": "朝の一杯の白湯のように、整った暮らしは静かに人を強くする。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_198",
+    "text": "失敗談を笑って話せる社長の周りには、正直な仲間が自然と残る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ja_199",
+    "text": "思い通りにならない一日こそ、自分の底力が静かに試される舞台である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_200",
+    "text": "胸の奥の小さな火種を消さない限り、いつだって物語はここから始め直せる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_201",
+    "text": "愛とは派手な約束ではなく、帰りの遅い夜に玄関の灯りを点けておくこと。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ja_202",
+    "text": "誰かを好きになるということは、その人の欠けたところまで愛おしく眺めることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ja_203",
+    "text": "言葉で飾る愛はすぐ色あせるが、黙って差し出す傘は雨の日ほど温かい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_204",
+    "text": "愛されることばかり求める手よりも、与えようと開いた手の方がずっと豊かだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_205",
+    "text": "本当に大切な人の幸せを願えるとき、心はいちばん静かに満ちていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_206",
+    "text": "愛は相手を自分の型に流し込むことではなく、その人が伸びる空を守ることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_207",
+    "text": "長い年月を重ねた愛は、燃え盛る炎よりも湯気の立つみそ汁に似ている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_208",
+    "text": "愛を失った痛みの深さは、それだけ本気で心をひらいた証でもある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_209",
+    "text": "好きだと伝えるのは、いつだって照れくさいくらいがちょうどいい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_210",
+    "text": "本当の友は、黙って並んで茶を飲んでいても少しも気まずくない人だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_211",
+    "text": "晴れの日だけ集まる仲間より、土砂降りの夜に長靴を履いて来てくれる一人を大切にしろ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_212",
+    "text": "何年ぶりに会っても昨日の続きのように話せる縁は、人生がくれた宝物である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_213",
+    "text": "耳の痛いことを穏やかに伝えてくれる友人ほど、失ってはならない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_214",
+    "text": "友情は数の競争ではない。心から笑える相手が一人いれば、冬でも暖かい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_215",
+    "text": "友の成功を自分のことのように喜べるとき、絆は本物になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ja_216",
+    "text": "約束の時間に間に合わせようとする小さな誠実さが、友情の根を太くする。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_217",
+    "text": "遠く離れて暮らしていても、ふと空を見上げて思い出す相手がいるなら孤独ではない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_004",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_218",
+    "text": "幸せは遠くの山で待つものではなく、炊きたてのご飯の湯気の中に紛れている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_219",
+    "text": "昨日の自分に勝とうとするより、今日の小さな喜びに気づく方が心は晴れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_220",
+    "text": "足りないものを数え始めると夜は長くなる。あるものを数えれば朝は近い。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_221",
+    "text": "幸せを他人の物差しで測る限り、どれほど手に入れても満たされない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_222",
+    "text": "何でもない平日にふとこぼれた笑い声こそ、あとで思い返す一番の財産だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ja_223",
+    "text": "よく歩き、よく食べ、よく眠る。幸せの土台は思いのほか素朴だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_224",
+    "text": "誰かに笑顔を一つお裾分けした日は、自分の帰り道も不思議と軽くなる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_225",
+    "text": "完璧な一日などなくても、ほっと息をつける五分があれば十分生きていける。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_226",
+    "text": "泣きたい夜に無理をして笑わなくていい。涙は心が埃を洗い流す雨だから。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_227",
+    "text": "悲しみは無理に追い払わず、しばらく隣に座らせてやると静かに薄れていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_228",
+    "text": "別れの寂しさは、過ごした季節がそれだけ温かかった何よりの証拠だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_027",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ja_229",
+    "text": "言葉が見つからないときは、ただ背中をさする静けさが一番の慰めになる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_230",
+    "text": "深い傷を抱えた人ほど、他人の小さな震えに気づく優しい目を持っている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_231",
+    "text": "心が折れそうな日は、ただ今日を終えるだけで満点にしてやればいい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_036",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_232",
+    "text": "どれほど長い雨も、いつかは必ず軒先のしずく一滴に変わってやむ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_233",
+    "text": "悲しみの底で見上げた夜空だからこそ、小さな星の光がはっきりと見える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_234",
+    "text": "立ち直る速さを誰かと競わなくていい。傷の治る季節は人それぞれだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_235",
+    "text": "沈黙のなかに置き去りにされた思いも、時間という川がいつか丸く削ってくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_236",
+    "text": "家族とは、言いすぎた翌朝にもまた同じ食卓へ戻れる場所のこと。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ja_237",
+    "text": "親の背中の丸みは、自分が気づかないうちに肩代わりしてくれた年月の証だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ja_238",
+    "text": "「ただいま」と言える家と、「おかえり」と返る声は、何よりの防波堤である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_239",
+    "text": "遠くへ出かけてみるほど、母の味や故郷の匂いがどれほど深かったかを知る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_240",
+    "text": "子どもに一番響く教えは、親の説教ではなく親自身の楽しそうな後ろ姿だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_241",
+    "text": "兄弟げんかの記憶さえ、年を重ねると一番よく笑う肴になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_242",
+    "text": "家族へのありがとうほど、後回しにしてはいけない言葉はない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_243",
+    "text": "湯気の立つ鍋を囲むだけで、少し気まずかった空気がほどけていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_244",
+    "text": "親孝行は立派な贈り物より、元気な声を月に一度届けることから始まる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_245",
+    "text": "家という字は屋根の下に暮らしがある。豪華さより、安心が宿る空間を守りたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_246",
+    "text": "人と人との縁は、近すぎれば息苦しく、ほどよい間があって初めて風通しがよくなる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_247",
+    "text": "正論で相手を追い詰めるより、まずうなずいて受け止める方が道は開ける。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_248",
+    "text": "人の言葉の裏側にある疲れに気づけると、争いは半分以上消えてしまう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_249",
+    "text": "挨拶ひとつに心を込めるだけで、見知らぬ街の景色まで少し柔らかくなる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_250",
+    "text": "分かり合えない部分があるからこそ、礼儀という橋が大切になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_251",
+    "text": "相手を変えようと力む前に、自分の話し方を一つだけ柔らかくしてみよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_041",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_252",
+    "text": "陰で誰かを褒める人の言葉は、巡り巡って自分自身の信用を育ててくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_253",
+    "text": "話をさえぎらずに最後まで聞く人は、それだけで多くの人の拠り所になれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_254",
+    "text": "無理に好かれようと削った角は、あとで自分自身を一番痛めることになる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_255",
+    "text": "ごめんなさいとありがとうを素直に言える人は、どんな場所でも愛される。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ja_256",
+    "text": "許すとは相手のためだけではない。自分の胸に刺さった棘を静かに抜くことだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_257",
+    "text": "昨日の怒りを今日も温め続けるのは、いちばんもったいない薪の使い方である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_258",
+    "text": "過ちを許された経験のある人ほど、次の誰かの失敗に優しくなれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ja_259",
+    "text": "すべてを忘れる必要はない。ただ、怒りに心の鍵を預けたままにしないでいい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_260",
+    "text": "他人に甘くなれないときは、まずいちばん厳しくしてきた自分を許してやろう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ja_261",
+    "text": "わだかまりをほどく最初の一歩は、勝ち負けの帳簿を静かに閉じることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ja_262",
+    "text": "恨みを手放した空き地には、不思議と新しい風や花が芽吹いてくる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ja_263",
+    "text": "許しは弱さではなく、過去よりもこれからの静けさを選ぶ勇気である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_264",
+    "text": "どうしても許せない相手がいるなら、まずは距離を取って自分の心を守ればいい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_265",
+    "text": "「すみません」より「ありがとう」が口癖になると、世界の温度が少し上がる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_266",
+    "text": "蛇口をひねれば水が出る朝。それだけで、今日に感謝する理由はもう十分ある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_267",
+    "text": "感謝は心に塗る日焼け止めではないが、どんな日照りも荒れにくくしてくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_268",
+    "text": "失ってからありがたみに気づく前に、今そばにあるものの名前を呼んでおこう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_021",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ja_269",
+    "text": "当たり前だと思っていた毎日は、誰かの見えない手仕事で支えられている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_270",
+    "text": "寝る前に今日よかったことを三つ浮かべると、眠りの質が穏やかに変わっていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_271",
+    "text": "受けた恩は石に刻み、与えた親切は水に流せ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_272",
+    "text": "小さな親切をきちんと喜べる人の周りには、いつも豊かな循環が生まれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_273",
+    "text": "季節の便りに感謝できるようになると、年を重ねることが怖くなくなる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_035",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_274",
+    "text": "優しさとは強い人が弱い人に向けるものではなく、同じ目の高さで差し出す手だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_275",
+    "text": "何気ない一言が、その日誰かが踏みとどまるための綱になることがある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_276",
+    "text": "見返りを計算し始めた瞬間、親切は重荷に変わり、笑顔は曇っていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_277",
+    "text": "冷たい風が吹く日ほど、エレベーターのボタンを押して待つ小さな所作が光る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_278",
+    "text": "厳しさで人を正すより、温かい眼差しで待つ方が人は自分から立ち上がる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_279",
+    "text": "疲れた日にまず自分へ一杯の温かいお茶を淹れるのも、立派な優しさだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_280",
+    "text": "本当に優しい人は、自分の親切を覚えておらず、された相手の顔だけ忘れずにいる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_281",
+    "text": "誰かの不機嫌を背負い込まなくてもいい。ただ穏やかに自分の歩幅を保とう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_282",
+    "text": "愛も友情も、水やりを怠らない鉢植えのように、小さな手間で長く息づく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_005",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_283",
+    "text": "親しき中にも礼儀あり。遠慮を捨てることと、敬意を捨てることは別物である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ja_284",
+    "text": "お互いに「今日はどんな日だった」と聞ける夜があれば、暮らしはそうそう崩れない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_285",
+    "text": "心を許した相手の前でも、言葉の刃だけは鞘に納めたままにしておきたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ja_286",
+    "text": "花束を贈る記念日も素敵だが、何でもない日の好物一つの方がずっと記憶に残る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_287",
+    "text": "泣き言をこぼせる場所がある人は、強がらずに長く歩き続けることができる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_007",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_288",
+    "text": "さよならの裏側には、必ず「出会えてよかった」という小さな灯が揺れている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_027",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ja_289",
+    "text": "過去を悔やみ続けるより、今目の前にいる人との時間を丁寧に使おう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_290",
+    "text": "誰かを大切にする力と、自分を大切にする力は、同じ一つの根から育っている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_036",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ja_291",
+    "text": "小さな嘘をつかずにすむ関係は、それだけで心の荷物がいちばん軽い。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_292",
+    "text": "温かい食卓の記憶は、子どもが大人になって荒波を渡るときの羅針盤になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_293",
+    "text": "感謝を口に出した瞬間、ただの出来事がかけがえのない恵みに姿を変える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_294",
+    "text": "人の弱さを笑いものにする心には、深い幸せは決して宿らない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_295",
+    "text": "許しとは相手を無罪にすることではなく、自分の明日に自由を返す選択だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_296",
+    "text": "孤独な夜もあるけれど、人の心は目に見えない糸でどこかしら結び合っている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ja_297",
+    "text": "笑顔は元手が要らないのに、受け取った人の一日を丸ごと救ってしまうことがある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_298",
+    "text": "一緒にいると無理に飾らなくていい人。そういう人との縁は何より尊い。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_004",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_299",
+    "text": "悲しい記憶が消えなくても、その上に新しい笑い声を重ねていくことはできる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_300",
+    "text": "今日も誰かの優しさに気づけたなら、それだけで悪くない一日だったと言える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_301",
+    "text": "人生は長い直線ではない。曲がり角のたびに新しい風景と出会う散歩道だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_302",
+    "text": "全部がうまくいく年よりも、少し遠回りした年の方が記憶の色は深い。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ja_303",
+    "text": "生き方の上手さとは、思いどおりにすることではなく、思いどおりにならない日と仲良くすることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_304",
+    "text": "重たい鞄を下ろして初めて、自分がどんなに綺麗な空の下を歩いていたかに気づく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_305",
+    "text": "人生の後半戦を豊かにするのは、持ち物の多さではなく、語り合える記憶の深さだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_306",
+    "text": "他人と比べる時間があるなら、昨日の自分が投げた問いに答えてやろう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_307",
+    "text": "一日の終わりに「今日もよく生きた」と小さくつぶやけるなら、それ以上の贅沢はいらない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_308",
+    "text": "雨上がりの水たまりに映る青空を見て、立ち止まれる余裕を失いたくない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_309",
+    "text": "一冊の本の一行が、何十年もの迷いに小さな窓を開けてくれることがある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ja_310",
+    "text": "ひらめきは、考え詰めて疲れた頭がふっと散歩に出た瞬間に舞い降りる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_311",
+    "text": "誰かの生き様を知って胸が震えるとき、自分の中の眠っていた種も目を覚ます。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_312",
+    "text": "いつもと違う道を一つ曲がるだけで、世界は思いのほか新鮮な表情を見せる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ja_313",
+    "text": "朝の光がカーテンの隙間から差すだけで、昨日は終わったのだと教えてくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_314",
+    "text": "美しいものを見て「いいな」と声に出す癖が、心のアンテナを静かに研ぎ澄ます。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_027",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_315",
+    "text": "嵐のあとの空ほど、洗われたように澄みわたるものはない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_316",
+    "text": "起きた出来事をすぐ「最悪」と名づけないで、少しだけ物語の続きを待ってみよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_317",
+    "text": "半分の水を「もうこれだけ」と嘆くより、「まだこれだけ」と笑える日にしたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_318",
+    "text": "雲の向こうでは、雨の日も変わらず太陽が照り続けている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_319",
+    "text": "言葉の温度を少し上げるだけで、自分の心がいちばん先に温まっていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_320",
+    "text": "前向きさとは悲しみを無視することではなく、暗がりの中でも出口を信じ続ける力だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_321",
+    "text": "思い込みの眼鏡を外して見直せば、行き止まりに見えた壁に小さな扉が見つかる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_322",
+    "text": "うまくいかない理由を十個見つけるより、うまくいく芽を一つ育てたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ja_323",
+    "text": "自信は最初から胸にあるものではない。約束を一つずつ守った跡に生えてくる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_324",
+    "text": "誰かと違っていてもいい。花は隣の花を気にせず、自分の季節に咲いている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_035",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_325",
+    "text": "背筋を伸ばして歩くだけで、少しだけ自分の声を信じやすくなる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_036",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_326",
+    "text": "自分の長所を言うのを遠慮しなくていい。謙虚さと卑下は似ているようでまるで違う。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_327",
+    "text": "他人の拍手に頼る自信は風が吹けば揺れるが、自分で積み上げた自信は根が深い。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_016",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ja_328",
+    "text": "「私には無理」と口にする前に、「どうすればできるか」と一度だけ問いかけてみよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_009",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_329",
+    "text": "不完全なままで人前に立てるようになったとき、人は本当の強さを手に入れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_330",
+    "text": "時間は誰にでも平等だが、どう心を込めて過ごしたかでその濃さはまるで変わる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_331",
+    "text": "昨日というページは閉じられ、明日という白紙はまだ届いていない。手元にあるのは今日だけだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ja_332",
+    "text": "お金は失っても稼ぎ直せるが、過ぎ去った夕暮れだけは二度と買い戻せない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_333",
+    "text": "「また今度」と言い続けた約束ほど、いつの間にか季節をいくつも追い越してしまう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_334",
+    "text": "時計の針を気にして走る日にも、お茶が冷める前の五分くらいは残しておきたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_335",
+    "text": "長いようで短い一生だからこそ、嫌いなことに心をすり減らしすぎないでいい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_336",
+    "text": "急いで選んだ言葉よりも、一晩寝かせた手紙の方がずっと遠くまで届く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_337",
+    "text": "待つという行為は、何もしないことではなく、実りの時を信じて土を守る仕事だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_025",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_338",
+    "text": "竹は数年のあいだ土の下で根を張り続け、準備が整った春に一気に空へ伸びる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_339",
+    "text": "焦って引き抜いた苗は、どんなに良い土でも大きく育たない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_340",
+    "text": "一息おいてから返事をする癖が、取り返しのつかない後悔を何度も防いでくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_341",
+    "text": "じっくり煮込んだ味に近道がないように、人の信頼にも時間は欠かせない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_342",
+    "text": "うまく進まない時期は、次の跳躍に備えて足場を固めている季節だと考えよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_343",
+    "text": "勇気とは怖くないことではない。膝が震えても、大切な方へ半歩踏み出すことだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_344",
+    "text": "「わからない」と正直に言える人の方が、見栄を張る人よりずっと勇気がある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ja_345",
+    "text": "群れから一歩離れるのは心細い。それでも自分の良心に従う歩みは美しい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ja_346",
+    "text": "やらないで残る悔いの方が、やって転んだ傷跡よりずっと長く痛むものだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_347",
+    "text": "助けを求めることは弱さではない。明日も歩き続けるための賢い勇気である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_348",
+    "text": "先に謝る勇気を持った人から、こじれた糸をほどく力を手にしていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ja_349",
+    "text": "自分の小ささに気づいたとき、かえって大胆な挑戦ができるようになる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_350",
+    "text": "希望とは遠くの花火ではなく、明日の朝に飲む一杯の湯気のような身近な光だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_351",
+    "text": "どんなに深い雪の下にも、次の春に開く小さな芽は静かに眠っている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_352",
+    "text": "夜がいちばん暗いのは、もうすぐ夜明けが近いからだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_353",
+    "text": "一つの扉が静かに閉じたとき、気づかなかった窓に風が通っていることがある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_354",
+    "text": "明日を少しだけ楽しみにできる理由を一つ持っていれば、どんな週も越えられる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_006",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_355",
+    "text": "自分の声が誰にも届かないと思う日にも、思いがけない場所で種は芽吹いている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ja_356",
+    "text": "絶望に居座るより、今夜できる小さな灯りを一つだけ枕元に置いて眠ろう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_357",
+    "text": "失敗は行き止まりの看板ではない。この道ではないと教えてくれる親切な道標だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_358",
+    "text": "傷の多い器を金で繕うように、つまずきはかえってその人に深い味わいを宿す。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_359",
+    "text": "転んだ理由を誰かのせいにしている限り、同じ石にもう一度つまずくことになる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_360",
+    "text": "一度も泥にまみれたことのない靴では、山道の本当の魅力はわからない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_361",
+    "text": "失敗の恥ずかしさは三日で薄れるが、そこで拾った知恵は一生の道具になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_362",
+    "text": "思いきり間違えたことのある人ほど、挑戦する人の震えに寄り添える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_363",
+    "text": "結果が伴わなかった日々も、そこで踏ん張った背筋だけは裏切らない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_364",
+    "text": "人生の教訓はたいてい、得意満面なときではなく、少し打ちのめされた夜に届く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ja_365",
+    "text": "若いころは速さに憧れ、年を重ねるほどに確かさと穏やかさの値打ちを知る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_366",
+    "text": "本当に大事なものは、たいてい声高に宣伝されることなく静かにそこにある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_367",
+    "text": "人の値打ちは、調子のよい日の態度ではなく、困った日の振る舞いに表れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_368",
+    "text": "「もしあのとき」と振り返りすぎるより、今からできる「これから」を一つ選ぼう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_021",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_369",
+    "text": "荷物が多い旅ほど疲れやすい。見栄や恨みはなるべく家に置いて出かけよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ja_370",
+    "text": "季節は文句を言わずに移ろう。変化を拒むより、新しい上着を用意する方が賢い。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_371",
+    "text": "昨日までの正解が、今日も正解とは限らない。風向きを確かめる柔らかさを持とう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_372",
+    "text": "変わることは、これまでの自分を否定することではなく、次の層を重ねることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_373",
+    "text": "川が同じ場所にとどまれば淀むように、心も少しずつ流れ替えてこそ澄んでいく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_374",
+    "text": "手放すことが怖いのは、それだけ大切に握りしめてきた証だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_007",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_375",
+    "text": "新しい街へ引っ越すときのように、暮らしはときどき見慣れた景色を手放すことで軽くなる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_376",
+    "text": "真実は静かだ。どれほど大声で飾り立てた偽りにも、長い時間の中では必ずほどけていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_377",
+    "text": "小さな嘘を一つ守るために、人は十個の嘘を新たに編み続けなければならない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_378",
+    "text": "自分に嘘をつかずに生きる人は、表情に余計な影が落ちない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ja_379",
+    "text": "誠実さとは、誰も見ていない場所で正しい重さの計りを使い続けることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_020",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ja_380",
+    "text": "厳しい真実でも、思いやりという紙に包めば相手の胸に静かに届く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ja_381",
+    "text": "聞こえのよいお世辞より、誠実な一つの助言が人生の舟を座礁から救ってくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ja_382",
+    "text": "言葉が派手なときほど、行いが伴っているかを静かに見つめてみるといい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_383",
+    "text": "春の花も秋の紅葉も、散ることを知っているからこそ、今の一瞬を惜しみなく彩る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_384",
+    "text": "どんなに小さな前進でも、昨日と同じ場所に立ちすくむよりはるかに自由だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_385",
+    "text": "遠回りの道端でしか見られない草花が、実はいちばん優しい色をしている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_008",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_386",
+    "text": "迷った日は、答えを急いで決めるより、ひと晩よく眠って朝の光に委ねてみよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_387",
+    "text": "失敗しないことを目標にすると、人生はたちまち小さく窮屈な箱に閉じ込められる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_388",
+    "text": "心の曇りは、いつも外の天気ばかりではなく、自分が見ている角度から生まれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_389",
+    "text": "いつか話そうと温めていた思いは、声に出せる今日のうちにそっと手渡そう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_023",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ja_390",
+    "text": "自分を信じきれない日でも、「まあやってみようか」の一言があれば道は開ける。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_391",
+    "text": "過去は変えられないが、過去にどんな意味を与えるかは今日の自分が決められる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_009",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_392",
+    "text": "人の話を聞くときは、反論の準備をいったん脇に置いてみると真実が見えやすい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_393",
+    "text": "つらい冬に耐えた木ほど、年輪がぎゅっと詰まって頼もしい柱になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_394",
+    "text": "希望を語る人の声は、たとえ小さくても暗い部屋の隅まで届く灯火になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_395",
+    "text": "自分の歩幅で歩く勇気は、誰よりも速く走ることよりずっと得がたい力だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_396",
+    "text": "思いがけない寄り道が、気づけば人生の主役になっていることも少なくない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_397",
+    "text": "昨日の過ちを責め続けるより、今日の誠実な一手で帳尻を合わせていこう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ja_398",
+    "text": "待ち望んだ返事が遅いときは、まだ良い答えが醸されている最中かもしれない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_399",
+    "text": "朝焼けは寝坊した日には見られないが、眠れなかった夜へのご褒美になることもある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_400",
+    "text": "真実の言葉に飾りはいらない。まっすぐな一本の線のように、静かに胸へ響く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_401",
+    "text": "知識は頭の中に並べる道具だが、知恵は人生の岐路でその道具を使い分ける手つきである。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ja_402",
+    "text": "賢い人は答えをひけらかさず、誰もが気づきやすい優しい問いをそっと置く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_012",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_403",
+    "text": "多くを語る人よりも、黙るべき時を知っている人の言葉に深みは宿る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_404",
+    "text": "自分の正しさに酔いしれたとき、知恵の泉は静かに乾き始める。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_405",
+    "text": "遠くを見る目と足元を確かめる目の両方を持ってこそ、道に迷わずに歩ける。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_018",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_406",
+    "text": "難しいことを難しく語るのはたやすいが、平たい言葉で芯を突くのは本当の知性だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ja_407",
+    "text": "迷ったときは利益の大小ではなく、五年後に誇れるかどうかを天秤にかけよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ja_408",
+    "text": "教育とは器を詰め込むことではなく、学びたいという小さな火種にそっと風を送ることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ja_409",
+    "text": "教える立場にある者ほど、子どものまっすぐな質問からいちばん多くを教わる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_410",
+    "text": "良い学び舎とは、間違えても笑われず、もう一度考える余白のある場所だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_411",
+    "text": "テストの点数よりも、「なぜだろう」と目を輝かせる癖の方が一生の財産になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_412",
+    "text": "誰かに説明しようとして初めて、自分の理解の浅さに気づくことができる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ja_413",
+    "text": "いくつになっても机に向かい直す人の瞳は、年齢よりもずっと澄んで見える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_414",
+    "text": "育てたいなら、答えを先回りして奪わず、つまずいて考え込む時間を待ってやろう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ja_415",
+    "text": "読書とは、会ったこともない時代の賢人たちと静かにお茶を飲む時間である。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_416",
+    "text": "手に入れた知識は分かち合っても減らない。むしろ誰かに話すたびに磨かれていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ja_417",
+    "text": "情報の海におぼれないためには、自分の頭で確かめる一本の櫂が要る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_418",
+    "text": "新しい言葉を一つ覚えるたびに、見える世界の輪郭がほんの少し鮮やかになる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ja_419",
+    "text": "机の上の学問も、生活の汗に触れて初めて血の通った知識になる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_420",
+    "text": "自分の知らない世界があることを喜べる人は、いつまでも学びの旅を続けられる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_421",
+    "text": "信念とは頑固に耳をふさぐことではない。風が吹いても根を張る静かな強さである。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ja_422",
+    "text": "目に見えない誠実さを信じ続ける人にこそ、最後に深い安心が訪れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_423",
+    "text": "道が見えない霧の朝でも、方角を信じて足を運べばやがて景色は開ける。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_424",
+    "text": "誰かの評価に合わせるために信念を曲げると、一番大切な自分を見失う。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ja_425",
+    "text": "静かな祈りのように、毎日一つだけ善い行いを積み重ねる心を忘れたくない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ja_426",
+    "text": "信じる力とは根拠のない楽観ではなく、誠実さがいつか実を結ぶと知ることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_009",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_427",
+    "text": "心の拠り所を一つ持っていると、どれほど騒がしい時代にも振り回されにくい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ja_428",
+    "text": "平和は大きな会議場だけで決まるのではない。まず自分の食卓と口調から始まる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_429",
+    "text": "勝って相手を黙らせても、心の底の静けさは決して手に入らない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ja_430",
+    "text": "湖の水面が静かになるほど、山の姿も空の色もくっきりと映し出す。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_431",
+    "text": "争いの種をまくのは一瞬だが、和解の木を育てるには長い季節がかかる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_022",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ja_432",
+    "text": "窓を開けて朝の風を通すだけで、少しだけ心のトゲが丸くなっていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_433",
+    "text": "誰かを責める言葉を減らした分だけ、自分の胸の内も静かに澄んでいく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ja_434",
+    "text": "本当に穏やかな人は、騒ぎに巻き込まれないのではなく、嵐の中心でも呼吸が深い。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_435",
+    "text": "魂が疲れているときは、遠くの答えを探すより、ただ静かに目を閉じて休めばいい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_436",
+    "text": "人の心の奥には、どんな雑踏でも汚れない一滴の澄んだ水が残っている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_437",
+    "text": "祈りとは願い事を並べることよりも、今の恵みにそっと頭を下げる静けさかもしれない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_438",
+    "text": "大きなものに見守られていると感じるとき、肩の力がふっと抜けて素直になれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ja_439",
+    "text": "静寂を恐れない人ほど、自分の本当の願いを澄んだ音で聴き取ることができる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_440",
+    "text": "生きる意味は頭で組み立てるパズルではなく、丁寧に味わった日々の中に宿る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_441",
+    "text": "見えないものを敬う心があるからこそ、目の前の一瞬がいっそう尊く輝く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_442",
+    "text": "お茶を一口飲むあいだだけは、明日の心配も昨日の後悔も棚に置いてみよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_443",
+    "text": "深く息を吸い、それより少し長く吐くだけで、世界は驚くほど落ち着いて見える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_444",
+    "text": "心があちこちに飛んでしまうときは、靴の中で床を踏みしめる足裏に戻ってこよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ja_445",
+    "text": "ながら作業ばかりの日々では、一番おいしい季節の香りを取り逃がしてしまう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_446",
+    "text": "今ここにある音に耳を澄ませると、頭の中の騒がしいおしゃべりが静まっていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ja_447",
+    "text": "一粒のご飯をよく噛んで味わうことは、毎日できるいちばん身近な瞑想だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_448",
+    "text": "急ぎ足の日ほど、信号待ちの三十秒をただ空を眺めるために使ってみよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_449",
+    "text": "成長とは急に別の人になることではない。昨日より少しだけ丁寧に生きることだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_450",
+    "text": "居心地のよすぎる場所ばかり選んでいると、自分の本当の広さに気づけない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ja_451",
+    "text": "去年と同じ悩みが少し小さく感じられたなら、それだけで確実に歩みを進めている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_009",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_452",
+    "text": "背伸びをして届かなかった高さに、気づけば楽に手が届く日が来る。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_453",
+    "text": "自分の未熟さを笑って認められるようになったとき、伸びしろはいちばん広がる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_454",
+    "text": "木の年輪は夏の暑さも冬の寒さも刻みながら、少しずつ幹を太くしていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_035",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_455",
+    "text": "自分を磨くとは、誰かに見せるための飾りをつけるのではなく、余計な癖を削ぎ落とすことだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_456",
+    "text": "毎日十分の読書と五分の振り返り。それだけでも一年後には別人ほど景色が変わる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_457",
+    "text": "どんな言葉を選び、どんな時間の使い方をしているかが、そのまま人格の輪郭をつくる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_458",
+    "text": "機嫌を他人の天気に預けず、自分で傘と日向を選べる大人になりたい。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ja_459",
+    "text": "ノートに思いを書き出してみると、もやもやした不安がただの課題に姿を変える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_030",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ja_460",
+    "text": "自分の機嫌を自分で取れるようになったとき、人間関係も驚くほど軽やかになる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_461",
+    "text": "人格は派手な決断よりも、疲れた夕方に交わす何気ない一言に現れる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ja_462",
+    "text": "創造とは何もないところから生むことではない。見慣れた二つを新しい角度で結ぶことだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_463",
+    "text": "白紙が怖いときは、上手に描こうとせず、まず落書きのように一本線を引いてみよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ja_464",
+    "text": "効率だけを追いかけて余白を削ると、思いがけない発想の棲みかがなくなってしまう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_465",
+    "text": "不格好な最初の案を笑わないこと。そこからしか名作の芽は育たない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_466",
+    "text": "遊び心を失わない手からは、不思議と人を和ませる道具や物語が生まれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_006",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_467",
+    "text": "良いアイデアは机の上よりも、散歩道や湯船のように肩の力が抜けた場所に落ちている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_036",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_468",
+    "text": "型を丁寧に学んだあとにこそ、型からはみ出す本当の表現が生き生きと輝く。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_012",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_469",
+    "text": "森を歩いていると、誰も急いでいないのにすべてのものが確かに育っていることに気づく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ja_470",
+    "text": "季節の花は咲き急がず、散り際を悔やまず、ただその時の風と踊っている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_471",
+    "text": "海に注ぐ川は、途中の岩と喧嘩せず、ただ丸くまわりながら前へ進んでいく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ja_472",
+    "text": "夕焼けの色が毎日少しずつ違うように、同じ一日など一度も巡ってこない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_021",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ja_473",
+    "text": "土の匂いをかぎ、空の広さを見るだけで、小さな悩みはずいぶん縮んで見える。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_474",
+    "text": "枯れ葉は終わりではない。次の芽が伸びるための静かな布団になっていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ja_475",
+    "text": "木漏れ日の下では、言葉にできない疲れが不思議とすっとほどけていく。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_476",
+    "text": "月は欠けてもまた満ちる。いつも完璧な丸でなくても、空に浮かんでいる価値は変わらない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_010",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ja_477",
+    "text": "どんなに大きな夢も、すこやかな体という土台がなければ支えきれない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_017",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ja_478",
+    "text": "休息は怠けではない。明日も丁寧に生きるためのいちばん賢い手入れである。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ja_479",
+    "text": "眠りの足りない頭で下した決断ほど、翌朝になって悔やみやすいものはない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_480",
+    "text": "季節の野菜と温かい汁物をいただけば、心も自然と地に足がついてくる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_481",
+    "text": "体の出す小さな悲鳴を先送りにしないこと。元気な日こそ、いたわる習慣を始めよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ja_482",
+    "text": "二十分の散歩が、何時間もの悩み込みをあっさり晴らしてくれることがある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_483",
+    "text": "笑うことと深く眠ること。これほど安くて確かな薬は、まだ誰も発明していない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ja_484",
+    "text": "病んでから初めて知る健やかさの価値を、元気な今日のうちに感謝しておこう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ja_485",
+    "text": "教えることは、もう一度いちばん最初から謙虚に学び直すことでもある。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ja_486",
+    "text": "古い知恵を捨てきらず、新しい視線を拒みすぎない。そのあいだに歩みは育つ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_041",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ja_487",
+    "text": "頭で分かっただけのことは、雨の日になると傘のようにどこかへ置き忘れがちだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_039",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ja_488",
+    "text": "目に見えない根っこの手入れを怠らない人だけが、嵐のあとも静かに立っている。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_489",
+    "text": "自分の内側の静けさを知ると、他人の騒々しさにいちいち怯えなくてすむ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ja_490",
+    "text": "心を整えるいちばんの近道は、背筋を伸ばして三回ゆっくり息を吐くことだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_491",
+    "text": "新しい習慣が身につくころ、昨日の自分が少し遠くの友人のように思えてくる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ja_492",
+    "text": "創る喜びは結果の評判だけではない。手が夢中になったあの静かな時間そのものだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ja_493",
+    "text": "川面の光をただ眺める何でもない午後が、心を驚くほどしなやかに回復させてくれる。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ja_494",
+    "text": "他人に追いつくための勉強ではなく、自分の世界を広げるための学びを続けよう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_ja_495",
+    "text": "信念は叫ばなくてもいい。日々の選択にそっとにじみ出ているものが本物だ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_496",
+    "text": "穏やかな心は、外に争いがないことではなく、内側に安心の灯がともっていること。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_029",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ja_497",
+    "text": "自分の弱点を敵にせず、付き合い方を知る友に変えたとき、人はぐっと成熟する。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ja_498",
+    "text": "季節の変わり目に布団を整えるように、心の疲れにも早めの手当てを贈ろう。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ja_499",
+    "text": "どんなに小さな絵でも、自分の目で見て感じた色を置けばそれは世界に一つだけだ。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ja_500",
+    "text": "深い呼吸ができる暮らしこそが、結局のところいちばん豊かな人生の器なのかもしれない。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030",
+      "cat_036"
+    ]
+  }
+]

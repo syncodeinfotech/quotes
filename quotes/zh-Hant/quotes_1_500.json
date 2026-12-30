@@ -1,0 +1,4568 @@
+[
+  {
+    "id": "quote_zh-Hant_001",
+    "text": "與其站在岸邊反覆計算風浪，不如先把第一支槳放進水裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_002",
+    "text": "把人推向前方的，往往不是一時的激情，而是不甘於停在原地的清醒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_003",
+    "text": "你今天願意多走的那半步，會成為明天最紮實的起點。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_004",
+    "text": "動機偶爾會遲到，但只要開始動手，它常常會在半路上追上你。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_005",
+    "text": "千里之行，始於足下。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_006",
+    "text": "別把所有的力氣都花在猶豫上，行動本身會為你指明下一條路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_007",
+    "text": "當一個人真心想成事，阻礙就會變成鍛鍊腳力的臺階。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_008",
+    "text": "熱血可以點燃火花，唯有日復一日的推進能守住燈火。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_009",
+    "text": "哪怕進度慢得像蝸牛，只要方向沒錯，就已經勝過留在原地的人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_010",
+    "text": "清晨醒來給自己一個非做不可的理由，整座世界都會配合你的節奏。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_011",
+    "text": "沒有誰天生不知疲倦，只是有人學會了在想放棄時再撐一會兒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_012",
+    "text": "把遠大的念頭拆成眼前能做的一件小事，心就不再沉重。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_013",
+    "text": "所謂成功，不是贏過身邊的每個人，而是活成自己不曾愧對的模樣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_014",
+    "text": "所有看似突如其來的耀眼，底下都墊著無人問津的漫長積累。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_015",
+    "text": "不求一舉驚天，只求每件事都做得經得起時間翻看。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_016",
+    "text": "合抱之木，生於毫末；九層之臺，起於累土。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_017",
+    "text": "掌聲散去後還能留在手中的底氣，才算得上真正的成就。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_018",
+    "text": "功成不必急於一時，把根扎深，枝葉自然會向高處舒展。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_019",
+    "text": "懂得在巔峰收住傲氣的人，才有資格看見下一座山峰。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_020",
+    "text": "成功像一鍋慢火熬的湯，火太猛只會焦底，火候到了香氣自生。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_021",
+    "text": "成就的重量，從來不是由頭銜決定，而是看你替多少人解除了難題。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_019",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_022",
+    "text": "欲速則不達，見小利則大事不成。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_002",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_023",
+    "text": "當你不再急著向誰證明什麼，反而最容易做出像樣的成績。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_024",
+    "text": "贏得漂亮固然難得，輸了之後仍能笑著再上陣，才更近於長勝。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_025",
+    "text": "人生如行山路，有時雲遮霧繞，轉過一個彎便見豁然開朗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_026",
+    "text": "歲月不會替誰保留空白，走過的每一段路都悄悄寫進了眼神裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_027",
+    "text": "活得通透，不是事事皆如己意，而是看清缺憾後仍願意熱愛日常。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_028",
+    "text": "茶有濃淡，人生亦有起伏；喝得下苦澀，才品得出回甘。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_029",
+    "text": "人這一輩子，最值得花心思打磨的，不是別人的嘴，而是自己的日子。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_030",
+    "text": "風吹落葉不是終點，而是大地準備換上一件新衣的序曲。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_031",
+    "text": "既知世事無常，便更該把眼前的飯吃香、把身邊的人珍惜好。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_032",
+    "text": "人生最從容的姿態，是心有繁花而不張揚，身處鬧市仍能自清。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_033",
+    "text": "我們總以為以後還有很多機會，回頭才發現許多當下就是一生一次。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_034",
+    "text": "不必執著於每一段都完美無瑕，裂縫裡也常常開出最動人的野花。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_035",
+    "text": "活著是一場邊走邊修行的旅程，帶得越輕，看得越遠。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_036",
+    "text": "深沉的愛不是轟轟烈烈的誓言，而是尋常日子裡始終留著的一盞燈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_037",
+    "text": "深愛你的人，既懂得欣賞你的鋒芒，也願意接住你的脆弱。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_038",
+    "text": "相愛不只是凝視彼此的眼睛，更是並肩望向同一片遼闊的天空。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_039",
+    "text": "溫柔的牽掛從不吵鬧，它藏在提醒你添衣的語氣與遞來的熱茶裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_040",
+    "text": "愛不是把對方塑造成自己的模樣，而是歡喜地看他自由舒展。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_041",
+    "text": "心裡裝著一個人，連平淡無奇的傍晚都會被晚霞染得格外動人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_042",
+    "text": "長久的感情需要的不只是心動，還有吵架後仍願意回頭擁抱的誠意。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_043",
+    "text": "愛到深處是體諒，是即使你不說，我也試著聽懂你的沉默。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_044",
+    "text": "世上最美的相遇，是兩個原本各自獨立的靈魂，選擇彼此照亮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_045",
+    "text": "把愛留給值得的人，也別忘了先把自己照顧得溫暖妥帖。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_046",
+    "text": "時間會沖淡一時的熱烈，卻會讓真心相守的愛愈發醇厚。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_047",
+    "text": "長久的朋友，不會只在你風光時舉杯，更會在你落魄時並肩坐著。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_048",
+    "text": "久別重逢無需寒暄，開口仍是舊日語氣，這便是難得的交情。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_049",
+    "text": "知己不在人數多寡，哪怕只有一二位能說真話的，人生便不孤單。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_050",
+    "text": "益者三友，損者三友。友直，友諒，友多聞，益矣。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_051",
+    "text": "好朋友像一面溫和的鏡子，既照出你的光芒，也敢提醒你的盲點。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_012",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_052",
+    "text": "君子之交淡如水，越是不摻雜利益的往來，越能走過長長歲月。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_053",
+    "text": "能一起大笑的人很多，能陪你安靜走過低谷的人卻寥寥可數。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_007",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_054",
+    "text": "真誠是友誼最牢固的紐帶，不需刻意討好，也無須處處防備。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_055",
+    "text": "一段好的友情，會讓人變得更舒展、更善良，也更有勇氣面對世界。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_032",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_056",
+    "text": "即使各自奔赴不同城鎮，心裡的牽掛仍能把距離摺疊成一步之遙。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_057",
+    "text": "懂得替朋友高興的人，自己的世界往往也不會狹窄。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_058",
+    "text": "幸福很少住在遠方的宮殿裡，它大多藏在三餐溫熱與內心踏實之中。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_059",
+    "text": "知足不是放棄進步，而是懂得先擁抱已經握在手裡的美好。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_060",
+    "text": "能安穩睡到自然醒，醒來有想做的事，這已是世間極好的福分。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_061",
+    "text": "心若不被比較綁架，尋常的一陣晚風、一碗清粥都是滿滿歡喜。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_062",
+    "text": "快樂往往不是擁有了多少稀罕之物，而是減少了多少無謂的焦慮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_063",
+    "text": "把期待放輕一點，把感受放細一點，喜悅自然會常來敲門。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_064",
+    "text": "笑容是最好的名片，也是送給自己心靈最溫柔的陽光。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_065",
+    "text": "與其四處尋找幸福的祕方，不如先學會把眼前的這一刻過舒心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_066",
+    "text": "知足之足，常足矣。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_006",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_067",
+    "text": "真正持久的快樂，多半來自創造價值與分享善意之後的餘韻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_068",
+    "text": "不羨慕別人的繁華，細數自己的清歡，日子便越過越有滋味。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_069",
+    "text": "眼淚從來不是軟弱的記號，它是心靈卸下重負、重新呼吸的方式。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_070",
+    "text": "有些告別太匆忙，來不及說再見，只能把思念摺進四季的風裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_071",
+    "text": "悲傷像一場落進心底的夜雨，天亮前或許寒冷，天亮後萬物卻更清澈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_072",
+    "text": "不必急著逼自己立刻振作，允許心痛停佇一會兒，也是一種溫柔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_073",
+    "text": "最讓人難過的，往往不是失去本身，而是那些再也無法兌現的以後。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_074",
+    "text": "時間未必能抹去所有傷痕，卻會教會我們帶著它平靜地繼續前行。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_075",
+    "text": "黑夜最深沉的時候，連空氣都安靜得能聽見自己心跳的回聲。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_076",
+    "text": "把說不出口的難過寫成文字，或者交給遠山與晚霞，心便輕了幾分。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_034",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_077",
+    "text": "經歷過刻骨的失落，才會真正懂得珍惜日後每一份尋常的溫暖。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_027",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_078",
+    "text": "就算此刻只能默默流淚，也別忘了這場雨終有放晴的時刻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_079",
+    "text": "一束光哪怕微弱，只要照進裂縫，就能喚醒整間屋子沉睡的希望。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_080",
+    "text": "換一扇窗戶看風景，原本覺得無解的困局，也許正藏著另一條出路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_081",
+    "text": "讀一本好書像拜訪一位遠方的摯友，讀完後眼裡的世界便大了一圈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_082",
+    "text": "別小看一句真誠的鼓勵，它有時能托起一個人快要墜落的整片天空。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_083",
+    "text": "令人振奮的靈感，大多誕生在你願意走出舊軌跡的那一瞬間。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_084",
+    "text": "向遼闊的山海借一點氣度，瑣碎的煩惱自然會退到遙遠的地平線外。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_085",
+    "text": "每一次重新審視自己，都是替靈魂推開一扇通往清晨的木窗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_086",
+    "text": "不必等待完美的人來啟發你，留心觀察日常萬物，處處皆有老師。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_087",
+    "text": "心中若存著一幅想抵達的風景，連逆風都像在替你調整航向。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_088",
+    "text": "世界之所以迷人，是因為它永遠給願意重新開始的人留著伏筆。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_089",
+    "text": "烏雲再厚，也遮不住太陽正在雲層上方靜靜發光的事實。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_090",
+    "text": "心態是一把無形的篩子，你篩進陽光，日子便滿是明亮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_091",
+    "text": "遇到挫敗時先問自己能學到什麼，而不是反覆追問為什麼偏偏是我。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_092",
+    "text": "把「我做不到」換成「我還在學習」，很多大門就悄悄鬆動了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_093",
+    "text": "樂觀不是忽視風雨，而是相信撐起傘的人一樣能走過泥濘。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_094",
+    "text": "每天留一點念頭給值得感謝的事，焦慮就少了一處落腳的角落。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_095",
+    "text": "眼裡若總盯著缺口，圓月也會顯得殘缺；退後一步，滿天星辰都在陪伴你。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_096",
+    "text": "壞天氣終會過去，學會在這段等待裡保養好心情，才是最好的應對。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_097",
+    "text": "給每一段低谷一個積極的註解，它就從阻礙變成了轉折。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_098",
+    "text": "微笑著迎接未知，雖然未必事事順遂，至少心境已先勝了一籌。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_099",
+    "text": "念頭轉一個彎，腳下的石頭就能變成墊高視野的基石。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_100",
+    "text": "自信不是嗓門比別人響亮，而是安靜地知道自己站在什麼位置。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_101",
+    "text": "不必為了擠進別人的標準，把原本獨一無二的稜角磨得面目全非。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_102",
+    "text": "當你不再時時刻刻等待掌聲認可，你才真正擁有了自己的聲音。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_103",
+    "text": "相信自己能學會，往往比現在就已經會了更重要。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_104",
+    "text": "站直身體、平視前方，這不只是姿態，更是對自我價值的尊重。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_105",
+    "text": "別拿別人的高光時刻，去貶低自己正在默默扎根的成長階段。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_106",
+    "text": "見小曰明，守柔曰強。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_107",
+    "text": "每一件踏實做完的小事，都在替你的內心悄悄存下一筆底氣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_108",
+    "text": "你可以溫和謙遜，但絕不必在真理與原則面前矮化自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_109",
+    "text": "世上沒有兩片完全相同的樹葉，你的步調自有它的節奏與意義。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_110",
+    "text": "怕被嘲笑而收起光芒，才是對自己最大的辜負。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_111",
+    "text": "這份內心的底氣，來自無數次兌現對自己的承諾。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_112",
+    "text": "高明的處世不是看破不饒人，而是看清之後仍留一分慈悲與餘地。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_113",
+    "text": "話說七分留三分，既保護了體面，也給未來留出轉圜的空間。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_114",
+    "text": "水深則流緩，語遲則人貴。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_115",
+    "text": "見賢思齊焉，見不賢而內自省也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_116",
+    "text": "懂得多未必高明，懂得在喧囂中分辨什麼真正重要，才是大智慧。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_117",
+    "text": "與其爭一時的口舌之快，不如把心思留給更長遠的佈局。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_118",
+    "text": "君子坦蕩蕩，小人長戚戚。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_119",
+    "text": "天下莫柔弱於水，而攻堅強者莫之能勝。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_120",
+    "text": "智慧不是把答案背得滾瓜爛熟，而是在沒有答案時仍能保持清醒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_121",
+    "text": "看事要長遠，待人要寬厚，處己要嚴謹，這三者缺一便易失衡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_122",
+    "text": "成熟的判斷，總會同時聽見理智的聲音與良心的提醒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_123",
+    "text": "事繁勿慌，事閒勿荒；心定一分，眼明十分。",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_124",
+    "text": "好老師點燃的不是標準答案，而是一顆願意終身發問的好奇心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_125",
+    "text": "學而不思則罔，思而不學則殆。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_126",
+    "text": "教育是一棵樹搖動另一棵樹，一朵雲推動另一朵雲，一個心靈喚醒另一個心靈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_127",
+    "text": "溫故而知新，可以為師矣。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_128",
+    "text": "骨子裡的教養不在考卷的分數，而在無人監督時仍懂得尊重與體貼。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_033",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_129",
+    "text": "給孩子一把釣竿，比塞給他滿籃的魚更能護他走遠。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_130",
+    "text": "有教無類。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_131",
+    "text": "最好的課堂有時不在四面牆內，而在行走、觀察與親手實踐之中。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_132",
+    "text": "犯錯是學習不可或缺的學費，關鍵在於願不願意誠實訂正。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_133",
+    "text": "不憤不啟，不悱不發。舉一隅不以三隅反，則不復也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_134",
+    "text": "耐心陪伴一個靈魂慢慢長大，是世間最深遠也最溫柔的投資。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_135",
+    "text": "知識可以灌輸，唯有思考與分辨的能力必須靠自己反覆練習。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_136",
+    "text": "閱讀是世上最划算的遠行，只花幾頁紙的功夫，就能走進千年的智慧。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_137",
+    "text": "知之為知之，不知為不知，是知也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_138",
+    "text": "越是學問淵博的人，越明白自己站在一片無邊大海的岸邊。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_139",
+    "text": "書本裡藏著前人踩過的坑與點過的燈，多讀一頁便少走一段彎路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_140",
+    "text": "紮實的知識不是囤積名詞，而是能把複雜的事情說得簡單明白。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_141",
+    "text": "保持謙遜的好奇，世界每天都會毫不吝嗇地為你打開新的窗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_142",
+    "text": "知識只有在實踐裡被驗證過，才會從紙上的字變成身上的本領。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_143",
+    "text": "學問像挖井，與其東挖一尺西挖一尺，不如選定一處深掘見泉。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_144",
+    "text": "敏而好學，不恥下問。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_145",
+    "text": "資訊越是喧囂，越需要靜下心來慢讀幾本經得起時間篩選的書。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_146",
+    "text": "能與不同立場的人平心交流，往往比獨自鑽研更容易看見全貌。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_147",
+    "text": "把所學化為善意分享出去，那份知識就有了溫度和迴響。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_148",
+    "text": "家是哪怕外面狂風暴雨，推開門仍有一盞暖燈與一句吃飯了嗎的地方。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_149",
+    "text": "父母的背影是孩子最早讀懂的人生教材，無聲卻最長久。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_150",
+    "text": "親情最動人之處，是彼此明知並不完美，卻依然牢牢守著同一個屋簷。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_151",
+    "text": "別把最客氣的笑容留給陌生人，卻把最急躁的語氣帶回了家裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_152",
+    "text": "一頓圍坐在一起的家常飯，往往勝過千言萬語的安慰。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_153",
+    "text": "手足或許會在成長中走向不同方向，但根永遠牽在同一片土地上。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_154",
+    "text": "孝順不只是物質供養，更在於願意耐著性子聽他們把舊事再說一遍。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_155",
+    "text": "父母在，不遠遊，遊必有方。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_014",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_156",
+    "text": "家人的牽掛有時略顯囉嗦，等真的沒人叮囑時，才知道那是世間最暖的聲音。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_157",
+    "text": "把日子過得和氣，門風自然醇厚，福氣也會慢慢聚攏。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_158",
+    "text": "家不是講輸贏的擂臺，而是讓疲憊心靈得以歇腳的港灣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_159",
+    "text": "歲月會偷走父母的黑髮，卻奪不走他們望向你時滿眼的溫柔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_160",
+    "text": "己所不欲，勿施於人。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_161",
+    "text": "人與人之間最舒服的距離，是親近時不越界，各自安處時也不生疏。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_162",
+    "text": "懂得傾聽的人，比只顧著表達的人更容易走進對方的心裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_163",
+    "text": "尊重是一切關係的地基，少了它，再華麗的房子也難以長久。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_164",
+    "text": "別急著用自己的尺度丈量別人，每個人都在經歷你未曾見過的風雨。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_165",
+    "text": "好的溝通不是說服對方認輸，而是彼此都願意把心意說清楚。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_166",
+    "text": "真心換真心，雖然未必次次如願，卻是唯一能遇見真誠的路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_167",
+    "text": "少在情緒上頭時說重話，因為氣消了，話留下的傷口卻未必立刻癒合。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_168",
+    "text": "與人相處，記住別人的好，放下無心的失誤，路自然越走越寬。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_169",
+    "text": "穩固的關係，經得起坦誠的意見，也經得起短暫的沉默。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_005",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_170",
+    "text": "禮多人不怪，但在親近的人面前，真誠比客套更珍貴。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_171",
+    "text": "不必強求人人都喜歡你，能與氣味相投的人並肩已足夠幸運。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_172",
+    "text": "天道未必酬一時之巧，卻終將厚報那些踏實不欺的雙手。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_173",
+    "text": "凡事不怕慢，就怕停；不怕笨，就怕不肯下笨功夫。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_174",
+    "text": "汗水是最誠實的墨水，它寫下的每一行都算數。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_175",
+    "text": "把平凡的工作做出精緻與溫度，本身就是一種了不起的匠心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_034",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_176",
+    "text": "勤奮不是盲目忙碌，而是把力氣用在刀刃上，並持之以恆。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_177",
+    "text": "清晨的第一縷光，總是先照見那些已經起身準備的人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_178",
+    "text": "一分耕耘未必當天就見收成，但土地從不辜負認真播種的季節。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_179",
+    "text": "手藝與本事一樣，越是反覆打磨，越能顯出溫潤的光澤。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_180",
+    "text": "寧可笨拙地把事情做紮實，也不要機巧地留下一堆隱患。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_181",
+    "text": "每一個值得尊敬的專業人士，背後都有無數次不嫌煩的練習。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_182",
+    "text": "忙得有條不紊叫充實，累得忘了方向叫消耗；學會分辨兩者。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_183",
+    "text": "夢想不必拿來炫耀，只要靜靜放在心口，它自然會牽引你的腳步。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_184",
+    "text": "敢於在平庸的日常裡保留一點想像，心靈才不會生鏽。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_185",
+    "text": "哪怕眼下的路還很窄，只要心中還亮著那顆星，你就不會迷失方向。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_186",
+    "text": "夢想要配得上你的耐心，也配得上你願意為它流下的汗水。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_187",
+    "text": "別讓他人一時的質疑，提前替你宣判心中那顆種子的死刑。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_188",
+    "text": "青春不只在年齡裡，更在你是否還有願意為之奔赴的遠方。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_189",
+    "text": "把夢想寫進日程表裡，它就不再只是飄在雲端的幻影。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_190",
+    "text": "飛得再高也別忘記翅膀為何展開，初心是最穩的羅盤。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_029",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_191",
+    "text": "許多偉大的奇蹟，起初都只是某個人心裡一個看似微小的念頭。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_192",
+    "text": "追夢的路未必鋪滿鮮花，但每一步都算作你親自活過的見證。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_193",
+    "text": "願你既有仰望星河的浪漫，也有腳踏實地走完長路的韌性。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_194",
+    "text": "夢想不會自動敲門，它通常在路上等待願意出發的人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_195",
+    "text": "沒有方向的航行，什麼風都算不上順風。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_196",
+    "text": "目標越清晰，眼前的干擾就越容易自動退散。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_197",
+    "text": "與其同時追逐十隻兔子，不如盯緊一隻並跑到底。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_198",
+    "text": "計畫不必寫得華麗，寫到明天一早醒來就知道先做什麼就夠了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_199",
+    "text": "方向對了，路再長也能抵達；方向錯了，越用力越偏離。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_200",
+    "text": "定期停下來校準一下羅盤，比埋頭狂奔更能省下大半力氣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_201",
+    "text": "把大目標切分成一個個季節的小節點，每完成一截便給自己一點掌聲。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_002",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_202",
+    "text": "專注的真諦，是懂得對無關緊要的誘惑溫和地說不。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_203",
+    "text": "凡事預則立，不預則廢。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_204",
+    "text": "不必羨慕別人跑得飛快，問清楚自己究竟要去哪座山頭更要緊。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_205",
+    "text": "願景是燈塔，日常的任務清單才是真正划動船身的槳。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_016",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_206",
+    "text": "當目標與你珍視的價值相合，堅持便不再只是咬牙苦撐。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_207",
+    "text": "值得追隨的領導者，從不站在最高處發號施令，而是願意在最難處撐起一片天。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_208",
+    "text": "為政以德，譬如北辰，居其所而眾星共之。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_019",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_209",
+    "text": "帶人先帶心，而贏得人心的捷徑從來不是權威，而是公平與擔當。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_210",
+    "text": "把功勞分給團隊，把責任扛在自己肩上，追隨者自然越來越多。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_037",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_211",
+    "text": "太上，不知有之；其次，親而譽之。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_212",
+    "text": "優秀的領路人懂得看見每個人的長處，把對的人放到能發光的位置。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_213",
+    "text": "謙遜不是示弱，而是知道集體的智慧永遠勝過一個人的固執。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_214",
+    "text": "在風平浪靜時分享遠景，在波濤洶湧時穩定軍心，這便是領導的份量。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_017",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_215",
+    "text": "能聽進逆耳忠言的掌舵人，船才不易在暗礁處觸礁。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_216",
+    "text": "以身作則是最響亮的號令，遠勝過十遍慷慨激昂的訓話。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_217",
+    "text": "高明的帶領者，離去後團隊依然能運轉如常甚至更好。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_218",
+    "text": "服務之心有多大，影響力的半徑便有多寬廣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_219",
+    "text": "自律從來不是把自己關進牢籠，而是親手奪回生活的主導權。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_220",
+    "text": "克己復禮為仁。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_221",
+    "text": "連清晨鬧鐘都戰勝不了的人，很難在更大的選擇面前守住初心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_222",
+    "text": "習慣像一條細絲，日復一日編織下來，便成了能拉動命運的繩索。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_223",
+    "text": "情緒來的時候先數三口氣，你便從本能的奴隸變回了自己的主人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_224",
+    "text": "靠得住的自由，建立在知道何時該說可以、何時該克制之上。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_225",
+    "text": "少一點三天打魚的衝動，多一點細水長流的秩序，時間自然會站到你這邊。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_226",
+    "text": "在沒人盯著的角落依然守住底線，才算得上真功夫。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_227",
+    "text": "把好習慣安放在固定的時段裡，就能省下無數與懶惰拉扯的精力。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_228",
+    "text": "規律作息與清淡飲食，往往是最高級也最容易被忽略的自律。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_229",
+    "text": "能管住嘴、穩住心、邁開腿，多數難題就已經解決了一半。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_230",
+    "text": "今日少放縱一分，他日便多從容十分。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_231",
+    "text": "逝者如斯夫，不捨晝夜。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_232",
+    "text": "光陰從不發聲，卻在不知不覺間替每件事標好了真正的價值。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_233",
+    "text": "你把時間花在哪裡，人生的花朵就會悄悄開在哪裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_234",
+    "text": "昨天已成翻過去的書頁，明天尚未落筆，真正握在手裡的只有此刻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_235",
+    "text": "忙得忘了抬頭看季節更迭，便辜負了時間最溫柔的饋贈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_236",
+    "text": "金錢花光了還能再賺，歲月流走了卻再也無法退還一寸。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_237",
+    "text": "有些事急不來，正如春雨無法催熟秋天的稻穗，只能靜待時序。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_238",
+    "text": "別把寶貴的晨光浪費在無法改變的懊悔與無謂的爭執上。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_239",
+    "text": "最長情的陪伴，是願意撥出不受打擾的一段完整時間給在乎的人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_240",
+    "text": "拖延就像向未來借高利貸，當下看似輕鬆，日後卻要加倍償還。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_241",
+    "text": "能把零碎的十分鐘用於沉澱或閱讀，一年下來便是另一番氣象。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_242",
+    "text": "願我們在匆匆流年裡，既不虛度也不過度焦灼。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_243",
+    "text": "好茶要等水沸後慢慢舒展，好事情也需要足夠的等待與沉澱。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_244",
+    "text": "種子剛埋進土裡時看不見動靜，但它正在黑暗中默默扎根。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_245",
+    "text": "急躁解決不了問題，反而常常把原本簡單的事情攪成一團亂麻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_246",
+    "text": "能耐住性子把基礎打牢的人，日後才站得穩、走得遠。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_247",
+    "text": "四季輪轉從不搶跑，懂得順著節奏等待，是成熟的第一課。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_248",
+    "text": "飄風不終朝，驟雨不終日。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_022",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_249",
+    "text": "給自己一點時間長大，也給身邊的人一點時間修正與理解。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_250",
+    "text": "許多看似無解的死結，只要肯多等幾日、多轉幾個念頭，便會自行鬆開。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_251",
+    "text": "耐心不是消極地耗著，而是邊等待邊保持準備的從容。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_252",
+    "text": "山不爭高，水不爭先；默默積累，自有水到渠成之日。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_253",
+    "text": "慢火細燉才入味，做人做事皆然。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_254",
+    "text": "足夠強大的心臟，既能衝鋒陷陣，也經得起漫長而安靜的等待。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_255",
+    "text": "勇氣並非從不感到害怕，而是明知雙腿微微發顫，仍決定向前邁出一步。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_256",
+    "text": "敢於承認自己的無知與過失，往往比強裝鎮定需要更大的膽識。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_257",
+    "text": "人生最遺憾的，往往不是試過卻失敗，而是因畏懼而從未啟程。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_258",
+    "text": "見義不為，無勇也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_259",
+    "text": "當眾人隨波逐流時，仍能平靜地守住心裡的底線，便是最可貴的勇氣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_260",
+    "text": "跨出熟悉的舒適圈的確讓人不安，但風景總在圍牆之外展開。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_261",
+    "text": "勇氣有時也很安靜，譬如決定告別一段消耗你的關係，重新愛自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_262",
+    "text": "直面風浪的人會長出自己的鱗片，一味躲避只會讓恐懼越來越大。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_263",
+    "text": "在關鍵時刻敢於說出「不」，你才能為真正重要的事物留出「好」。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_264",
+    "text": "勇敢並不等於永遠硬撐，有時也包括敢於展露脆弱、溫柔求助。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_015",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_265",
+    "text": "把擔憂寫到紙上並逐一拆解，你會發現恐懼的影子其實遠比實體巨大。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_266",
+    "text": "每一次選擇誠實面對，都是給心靈披上一層更堅固的鎧甲。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_267",
+    "text": "只要地平線還沒完全閉合，明天就仍帶著一萬種重新開始的可能。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_268",
+    "text": "冬天再冷，枝頭也已悄悄蘊藏著等待春風的一點嫩芽。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_269",
+    "text": "希望不是盲目樂觀，而是拒絕讓眼前的陰影決定整段旅程的顏色。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_270",
+    "text": "山窮水盡之處，往往藏著你先前未曾留意的轉角與小徑。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_271",
+    "text": "當你仍願意為明天種下一顆種子，你便已經擁有比恐懼更強大的力量。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_272",
+    "text": "黎明前總是最暗，別在天亮前最後一刻吹熄手中的燈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_273",
+    "text": "一份微小的盼望，就能讓原本難熬的長夜多出幾分溫度。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_274",
+    "text": "相信好事會在合適的時機發生，同時踏實做好當下的每件小事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_016",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_275",
+    "text": "生命最慷慨之處，在於每天清晨都會發給你一張全新的白紙。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_276",
+    "text": "別把一次陰天誤以為是永久的氣候，風一吹，藍天自會露面。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_277",
+    "text": "心中有光的人，走到哪裡都能替身邊的人點亮一寸夜色。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_278",
+    "text": "就算路途遙遠且多霧，只要方向在心中亮著，總能盼到撥雲見日。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_279",
+    "text": "人若心有篤定，縱使外界眾聲喧嘩，腳步依然穩健如松。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_280",
+    "text": "信念是看不見的橋樑，它撐住你跨過眼前還沒看見對岸的峽谷。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_281",
+    "text": "信自己能走得出來，這念頭本身就已經是轉機的開端。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_282",
+    "text": "歲寒，然後知松柏之後凋也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_283",
+    "text": "沒有經歷過風雨考驗的信念，只是好聽的口號；扛住之後的，才是真正的脊樑。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_284",
+    "text": "當你真心相信一份善意與價值，你做事的姿態就會變得篤定而從容。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_285",
+    "text": "不必急著要求所有人都理解你的堅持，時間終會替沉默的信念作證。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_286",
+    "text": "信念不是固執己見，而是清楚核心原則不動搖，方法則靈活應變。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_287",
+    "text": "越是迷惘的年代，越需要把內心的幾條準則擦拭得清清楚楚。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_288",
+    "text": "對未來懷抱誠懇的信賴，便能在未知的荒原裡找到前進的勇氣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_289",
+    "text": "守得住初衷的人，才能在繁雜世事裡活出獨屬於自己的清朗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_290",
+    "text": "心燈不滅，再長的隧道也終究有盡頭。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_291",
+    "text": "寬恕不是替傷害找藉口，而是決定不再讓過去繼續佔用今天的陽光。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_292",
+    "text": "攥緊怨恨不放，就像握著一塊滾燙的炭火，最先灼傷的總是自己的掌心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_293",
+    "text": "原諒別人需要氣度，原諒曾經犯錯的自己，往往更需要溫柔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_007",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_294",
+    "text": "放下並不等於認輸，而是你終於選擇把心靈騰出來裝更值得的風景。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_295",
+    "text": "不念舊惡，怨是用希。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_296",
+    "text": "有些誤解若能笑著掀篇，便省下了餘生大半的內耗與糾結。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_297",
+    "text": "寬恕是一種靜默的釋放，它讓原本被鎖住的記憶慢慢化作輕風。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_029",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_298",
+    "text": "恨意不會憑空止息，唯有用放下與慈悲才能真正畫下句點。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_299",
+    "text": "學會對無心之失多一分體諒，對人性的有限多一分清醒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_300",
+    "text": "解開心結不一定需要對方先低頭，有時你自己轉身就已重獲自由。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_301",
+    "text": "心寬一寸，病退一丈；少一分計較，多一分自在。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_302",
+    "text": "把舊帳本合上，未來的日子才寫得出輕快的新篇章。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_303",
+    "text": "常懷感恩之心，哪怕一碗清湯白飯，也能吃出人間難得的厚意。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_304",
+    "text": "我們總記得少了什麼，卻常常忘了細數自己其實已經擁有多少。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_305",
+    "text": "一句真誠的謝謝，能讓付出的人感到自己被看見，也讓說出的人心生暖意。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_306",
+    "text": "把今天的平安、健康與有人牽掛視作禮物，幸福便無處不在。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_307",
+    "text": "感恩從來不是逢場作戲的客套，而是看見別人不易後的珍重。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_308",
+    "text": "那些在你低谷時伸出過手的恩情，哪怕微如星火，也值得銘記長久。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_005",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_309",
+    "text": "懂得感激逆境的人，是因為他看見了自己因此長出的韌性與眼界。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_032",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_310",
+    "text": "睡前在心裡道三聲感謝，連夢境都會變得安穩踏實許多。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_311",
+    "text": "飲水思源，不忘來處，人才能在順境中不飄、在逆境中不倒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_312",
+    "text": "天地萬物靜默相伴，陽光、清風與四季皆是無價的饋贈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_313",
+    "text": "把感激化作具體的善意傳遞出去，才是對恩惠最好的回禮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_314",
+    "text": "當一個人開始真心道謝，他的世界就已經變得柔軟而豐盈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_315",
+    "text": "心若如止水，外界的風聲再大，也只在表層起一圈淺淺的漣漪。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_316",
+    "text": "致虛極，守靜篤。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_317",
+    "text": "內心的安靜不是躲進無人山谷，而是在人聲鼎沸中依然聽得見自己的呼吸。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_318",
+    "text": "少管他人閒事，少替未發生的憂慮買單，心立刻清淨大半。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_319",
+    "text": "忙裡抽出一刻鐘靜坐發呆，並非浪費，而是給靈魂拭去塵埃。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_320",
+    "text": "心平能癒三千疾，心靜可通萬事理。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_321",
+    "text": "不與蠢事纏鬥，不與過去較勁，把寶貴的精力留給平靜與歡喜。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_322",
+    "text": "夜晚拉上窗簾、放下手機，還給心靈一段不被打擾的安寧。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_323",
+    "text": "平靜不是沒有情緒，而是情緒升起時，你仍穩穩坐在觀察者的位置上。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_324",
+    "text": "把慾望調低一格，把節奏放慢半拍，原本緊繃的日子自然鬆弛下來。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_325",
+    "text": "一壺清茶、半窗竹影，心無掛礙之處便是世間最好的歸宿。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_326",
+    "text": "愈是重大抉擇的時刻，愈需要先讓自己的心沉澱到清澈見底。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_327",
+    "text": "安靜下來聆聽內在的聲音，許多你向外苦苦追尋的答案其實早已在心底。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_328",
+    "text": "物質能讓生活舒適，唯有內在的豐盈能讓靈魂真正安居。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_329",
+    "text": "萬物各自遵循著無形的韻律生長，人若學會順勢而為，便少許多掙扎。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_330",
+    "text": "自燈明，自歸依。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_331",
+    "text": "每一次真誠的懺悔與內省，都是靈魂悄悄卸下一層舊殼的時刻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_026",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_332",
+    "text": "不要只在逢年過節時仰望天空，尋常的微風與落葉裡也藏著天地大道。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_333",
+    "text": "心靈若常保澄明，哪怕身處簡樸居所，也會散發出溫潤的光彩。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_334",
+    "text": "諸行無常，是生滅法。",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_029",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_335",
+    "text": "生命的意義不在佔有幾座城池，而在是否清醒、慈悲地走過此生。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_336",
+    "text": "當你停止與萬物對抗，試著以敬畏之心看待相遇，世界便顯得格外神聖。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_337",
+    "text": "靈魂渴望的從不是喧鬧的熱鬧，而是真摯的連結與深沉的寧靜。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_338",
+    "text": "在塵世中修一顆清淨心，既不逃離煙火，也不迷失於紛擾。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_339",
+    "text": "喝茶時專心喝茶，走路時專心走路，這便是把散落的心收回來的方法。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_340",
+    "text": "感受一呼一吸之間的起伏，你就能在任何混亂裡找到一處穩固的錨點。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_341",
+    "text": "念頭像天空飄過的雲，看見它就好，不必急著抓住，也不必用力驅趕。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_342",
+    "text": "過去已逝，未來未至，唯有覺知此刻的這一步才是真實的。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_343",
+    "text": "放慢咀嚼第一口飯菜的速度，你會驚訝於尋常滋味竟如此豐富。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_344",
+    "text": "覺察到自己正在焦慮的那一秒，焦慮就已經失去了一半的掌控力。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_345",
+    "text": "別讓身體坐在眼前的餐桌旁，靈魂卻早已奔波在明天的會議裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_346",
+    "text": "正念不是什麼高深儀式，而是每次開口前多停一秒，每次舉步時踏實著地。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_347",
+    "text": "用眼睛細看一片葉脈的紋理，喧囂的思緒很快就會安靜下來。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_348",
+    "text": "給每一天的自己留一段空白，不去評價、不去追趕，單純地存在。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_349",
+    "text": "當下這一刻若是安好的，就不必預支明天的風雨來淋濕今日。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_350",
+    "text": "清醒地活著，是送給自己有限生命最珍貴的禮物。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_351",
+    "text": "跌倒並不可恥，可怕的是從此再也不敢相信自己能站起來。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_352",
+    "text": "每一道結痂的傷痕，都曾是你勇敢試探世界邊界的勳章。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_353",
+    "text": "失敗是經驗最坦誠的老師，它從不敷衍，只把漏洞直白地攤在你面前。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_354",
+    "text": "輸掉一局比賽不等於輸掉整個人生，拍拍灰塵，下一盤才正要開始。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_355",
+    "text": "人非聖賢，孰能無過；過而能改，善莫大焉。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_356",
+    "text": "把每一次失利拆解成具體的教訓，它就不再是恥辱，而是寶貴的資產。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_037",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_357",
+    "text": "沒有經歷過幾次走不通的死胡同，便很難真正認清哪條路適合自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_358",
+    "text": "不以成敗論英雄，更要看人在挫敗裡守住了怎樣的骨氣與風度。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_359",
+    "text": "失敗有時是命運的善意剎車，提醒你在誤入歧途前重新校準方向。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_360",
+    "text": "從摔倒的地方起身時，記得順手撿起一塊日後能鋪路的石頭。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_361",
+    "text": "願意承認「這一次是我沒做好」，是通往真正成熟的捷徑。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_362",
+    "text": "那些讓你哭著走過的彎路，多年後常常會變成你講起來最坦然的故事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_007",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_363",
+    "text": "人的成長常常是安靜無聲的，某天你忽然發現，曾經在乎的事已不再刺痛你。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_364",
+    "text": "蛻皮必然伴隨幾分緊繃與不適，但若不肯褪去舊殼，便無法長出更大的身軀。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_365",
+    "text": "和昨天的自己比較，哪怕今天只進步了一點點，也值得舉杯慶祝。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_366",
+    "text": "長大不是變得冷漠圓滑，而是看懂世情複雜後依然願意溫柔待人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_367",
+    "text": "多與讓你感到開闊、受到啟發的人同行，你也會不知不覺長高。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_005",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_368",
+    "text": "舒適圈很暖和，卻從不生長新的果實。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_369",
+    "text": "能同時容納截然不同的觀點而不急於站隊，是心智擴張的標誌。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_370",
+    "text": "把每一次不順遂都視作磨刀石，稜角磨去了，鋒芒卻更加沉穩。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_371",
+    "text": "成長的本質，是不斷認識自己的邊界，又一次次溫和地向前推進。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_372",
+    "text": "人只有在親手承擔責任的那一刻，才真正褪去稚氣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_373",
+    "text": "別害怕偶爾的迷惘，那正是舊認知正在為新視角騰出空間的信號。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_374",
+    "text": "願你歲歲年年都能遇見一個比從前更舒展、更踏實的自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_375",
+    "text": "吾日三省吾身。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_376",
+    "text": "修身是所有遠大抱負的起點，連自己都安頓不好，便難言改變世界。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_377",
+    "text": "每天讀幾頁書、寫幾行筆記、做點伸展，這些微小的修煉會塑造全新的你。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_378",
+    "text": "對自己誠實，承認貪懶與脆弱，改善才能真正找到著力點。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_379",
+    "text": "最好的投資從來不是外在的裝飾，而是讓頭腦更清澈、心胸更寬廣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_380",
+    "text": "品格是你在沒有任何利益回報時，依然選擇遵循的那套準則。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_381",
+    "text": "減少無意義的抱怨，多問一句「我能怎麼把這件事做得更好」。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_382",
+    "text": "學會與孤獨和平共處，是一個靈魂真正獨立的開始。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_383",
+    "text": "定期清理房間、整理書架，也順帶理清自己雜亂的念頭。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_384",
+    "text": "不卑不亢、守時守信，這些樸素的品質永遠是最稀缺的魅力。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_385",
+    "text": "不斷擴展自己的視野與同理心，你的世界自然不再局限於方寸之間。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_386",
+    "text": "雕琢自己是一輩子的功夫，既不必急於求成，也別輕易鬆懈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_387",
+    "text": "創造力不是憑空變出奇蹟，而是把兩件看似無關的舊物重新牽線。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_388",
+    "text": "靈感最愛拜訪放鬆的心靈，而非緊繃焦躁的眉頭。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_389",
+    "text": "先允許自己寫出一份笨拙的草稿，完美的靈感才有機會落腳修改。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_390",
+    "text": "保持像孩童一樣追問「為什麼不能這樣」，世界就會重新變得好玩。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_391",
+    "text": "動人的藝術從不在炫耀技巧，而在誠實表達那一刻震動心弦的感受。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_392",
+    "text": "走一條平日沒走過的小巷，往往就能撿回一段久違的想像力。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_393",
+    "text": "多留一點空白給思考發酵，急著填滿每一寸紙面反而失去神韻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_394",
+    "text": "模仿是學徒的拐杖，走出自己的筆觸才算真正推開創作之門。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_395",
+    "text": "每一次動手做一件從未存在過的小東西，都是在替日常點亮燈火。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_396",
+    "text": "別急著用批評掐死剛冒芽的點子，給它一點自由生長的空間。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_397",
+    "text": "限制有時並非牢籠，反而能逼出意想不到的巧思與張力。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_398",
+    "text": "雙手忙碌起來，紛亂的腦袋常會意外找出優雅的解法。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_399",
+    "text": "把觀察到的細微之美收集在心裡，總有一天它們會在作品裡發芽。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_035",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_400",
+    "text": "山從不炫耀高度，卻穩穩托起了雲海與四季。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_401",
+    "text": "走進樹林聽一陣風穿過枝葉，許多城市裡的喧囂立刻顯得渺小。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_402",
+    "text": "河流從不為眼前的巨石發怒，它只是溫柔地繞過去，繼續奔向大海。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_403",
+    "text": "春有百花秋有月，夏有涼風冬有雪；若無閒事掛心頭，便是人間好時節。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_404",
+    "text": "大自然從不匆忙，卻把每一朵花都在最合適的清晨準時喚醒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_405",
+    "text": "抬頭看看晚霞的顏色，提醒自己這世界仍有很多不收費的壯麗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_406",
+    "text": "落葉歸根不是凋零的悲歌，而是生命溫柔反哺土地的循環。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_407",
+    "text": "一場透徹的大雨過後，空氣裡總帶著大地重新甦醒的清香。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_408",
+    "text": "向老樹學習吧：枝葉向上追光，根系向下深紮，兩者缺一不可。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_409",
+    "text": "海岸線每天被浪濤反覆拍打，卻因此長出了最溫潤的卵石與沙灘。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_410",
+    "text": "敬畏天地萬物，我們只是這顆蔚藍星球上的短暫旅人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_411",
+    "text": "夜越深，星星越亮；大自然總用最安靜的方式說出最深的哲理。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_412",
+    "text": "在泥土與草木間待上片刻，疲憊的五感便會慢慢回到最初的敏銳。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_413",
+    "text": "身體是你這一生唯一無法替換的居所，別等到漏雨了才想起修繕。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_414",
+    "text": "好好吃飯、好好睡覺、偶爾流點汗，看似平淡，卻是幸福最穩固的地基。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_415",
+    "text": "熬夜透支的不只是明天的精神，還有日後原本從容的歲月。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_416",
+    "text": "長久養生不在昂貴補品，而在飲食有節、起居有常與心情舒暢。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_417",
+    "text": "當你覺得心累得動彈不得，不妨先去洗把臉、散步二十分鐘。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_418",
+    "text": "懂得適時停下來休息的人，不是偷懶，而是為長遠的路保留體力。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_419",
+    "text": "健康的價值往往在失去時才顯現，聰明人卻懂得在擁有時細心守護。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_420",
+    "text": "少一點無謂的氣憤與內耗，就是給五臟六腑最溫和的保養。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_421",
+    "text": "把運動當成與身體的一次約會，而不是枯燥的懲罰。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_422",
+    "text": "陽光、清水與深長的呼吸，是大自然賜予身心最純粹的良藥。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_423",
+    "text": "如果連好好照顧自己都排在最後，你又能拿什麼長久地守護所愛之人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_424",
+    "text": "疲憊時別硬撐，給自己一場酣暢淋漓的深眠，明日自會輕盈許多。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_425",
+    "text": "清淡而有味的一餐，加上舒展的筋骨，足以撫平大半日的焦躁。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_426",
+    "text": "做生意的本質從來不是兜售商品，而是誠懇地替別人解決一個真實的痛點。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_427",
+    "text": "創業路上最大的風險未必是虧損，而是在錯誤的方向上固執不改。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_428",
+    "text": "信用是事業最昂貴也最脆弱的資產，累積要十年，毀掉只需一次失信。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_429",
+    "text": "先把最小的一步跑通、把第一位顧客服務好，遠勝於紙上描繪宏大藍圖。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_430",
+    "text": "能走遠的事業，往往根植於對品質近乎偏執的愛護。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_431",
+    "text": "市場的掌聲會隨著風向改變，唯有持續創造的價值能穿越週期。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_432",
+    "text": "獨行或許跑得快，但懂得分享利益與信任夥伴，才能走得更遠。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_433",
+    "text": "在順風時為寒冬備糧，在低潮時打磨內功，這便是經營的節奏。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_434",
+    "text": "不要把一時的運氣當成自己的本事，保持敬畏才能避開暗礁。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_435",
+    "text": "敢於承擔經過計算的風險，是開創者與旁觀者之間最真實的分水嶺。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_436",
+    "text": "口碑不是廣告買來的，是每一位滿意的顧客默默替你說出的公道話。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_437",
+    "text": "把每一筆開銷都花在刀刃上，活下來，才有機會迎來屬於你的春天。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_024",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_438",
+    "text": "好事業的夥伴不只在順境裡共飲慶功酒，更能在難關前並肩找出路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_005",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_439",
+    "text": "一旦打定了主意，就把退路折起來放好，專心看眼前怎麼爬上去。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_440",
+    "text": "水滴石穿，非一日之功；繩鋸木斷，貴在從不停歇。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_441",
+    "text": "骨子裡的狠勁不是對別人兇，而是對自己的懶散與拖延絕不妥協。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_442",
+    "text": "決心往往在沒有觀眾的時刻被驗證：沒人催促時，你依然選擇出發。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_443",
+    "text": "不輕易捨棄「再試一次」的火種，風再大也吹不滅整片曠野。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_444",
+    "text": "半途而廢的人永遠看不見終點轉角後藏著怎樣的風景。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_445",
+    "text": "精衛銜微木，將以填滄海；份量不在石子大小，而在那份不屈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_446",
+    "text": "當困難多過辦法時，再多想一遍、再堅持一天，轉機常常就此露頭。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_447",
+    "text": "篤定的人從不大喊口號，他們只是安靜地把每一關都闖過去。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_448",
+    "text": "寧可跌跌撞撞地抵達，也不要四平八穩地後悔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_449",
+    "text": "路再陡峭，只要腳跟站穩、一級一級向上，雲海遲早會在腳邊展開。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_450",
+    "text": "守得住孤寂與質疑，才配得上破繭而出的那一刻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_451",
+    "text": "心志若像磐石般篤定，風雨再急也不過是替它沖洗塵土。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_452",
+    "text": "看一個人有沒有涵養，不看他得意時的派頭，而看他失意時的模樣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_453",
+    "text": "世上沒有十全十美的選擇，選定了就用心把它走成最適合的路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_454",
+    "text": "與其抱怨世界太吵，不如先把自己修煉得安靜而篤定。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_455",
+    "text": "能彎下腰做事的人，未來才有資格抬起頭做人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_456",
+    "text": "話說出口前先過心，事做出去前先過理，便能避開大半悔恨。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_457",
+    "text": "不要用一時的情緒，去做一個需要長久承擔後果的決定。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_458",
+    "text": "經歷過繁華的人仍懂得欣賞清粥小菜，那才是真見過世面。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_459",
+    "text": "把別人的優點裝進口袋學習，把自己的缺點放在檯面上修正。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_460",
+    "text": "命運發給你什麼牌難以選擇，但怎麼打好手中這副牌完全由你決定。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_461",
+    "text": "該爭的底線寸步不讓，不該計較的雞毛蒜皮一笑置之。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_462",
+    "text": "路遙知馬力，日久見人心；真偽總要交給時間慢慢顯影。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_463",
+    "text": "人唯有在吃過虧、受過委屈後仍不丟失良知，才算真正讀懂了人間。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_464",
+    "text": "低頭耕耘的同時別忘了抬頭看路，勤奮與清醒缺一不可。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_465",
+    "text": "善良不是軟弱可欺，而是見過世間冷暖後依然選擇點亮一盞燈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_466",
+    "text": "一句不經意的暖心話，或許正好接住了某個陌生人將要墜落的夜晚。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_467",
+    "text": "幫人一把不必昭告天下，真正乾淨的善意總喜歡安靜落地。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_468",
+    "text": "帶點鋒芒的善良既能護住自己，也更有力量照拂需要幫助的人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_469",
+    "text": "對弱小者溫柔，對服務自己的人禮貌，是檢驗一個人教養的試金石。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_470",
+    "text": "慷慨未必是散盡千金，有時只是多一份體諒、讓出一步道路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_471",
+    "text": "贈人玫瑰，手留餘香；你釋放出的溫暖終究會以某種形式繞回生命裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_472",
+    "text": "同情只停留在嘆氣裡，慈悲卻會促使我們伸出手去實實在在扶一把。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_473",
+    "text": "別吝惜對身邊人的讚美與微笑，它們分文不取，卻價值連城。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_474",
+    "text": "在自己能力所及的範圍裡，為這個世界添一分柔和，便是不枉此行。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_475",
+    "text": "善意會傳染，今天你遞出的一把傘，明天也許會替另一個人擋住雨。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_476",
+    "text": "不嘲笑任何人的窘迫，不輕易揭開別人的傷疤，是最基本的慈悲。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_477",
+    "text": "世上唯一不變的法則，就是萬物時刻都在悄悄流轉與變化。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_478",
+    "text": "與其在舊地方反覆嘆息，不如勇敢收拾行囊，去迎見新的季節。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_479",
+    "text": "改變一開始總覺得別扭，就像穿一雙新鞋，多走幾里路便貼合了腳步。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_480",
+    "text": "放下已經不再適合你的執念與衣裳，新的空氣才吹得進屋裡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_026",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_481",
+    "text": "想看到不同的結果，就必須先有勇氣調整自己沿用多年的做法。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_482",
+    "text": "變局裡既藏著讓人不安的浪潮，也同時蘊含著重新洗牌的契機。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_483",
+    "text": "告別未必意味著結束，有時它正是命運替你騰出雙手迎接更好的前奏。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_484",
+    "text": "像水一樣懂得隨形而變，卻始終不忘向低處積蓄、向大海奔流。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_485",
+    "text": "窮則變，變則通，通則久。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_486",
+    "text": "不必害怕人生拐了個大彎，許多最迷人的風景都藏在原本沒計畫的岔路上。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_487",
+    "text": "接納無常，並不是消極聽命，而是學會在變動裡依然站得筆直。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_488",
+    "text": "每一天都能是一個微小的起點，從一個小習慣開始，悄悄重寫下半場。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_489",
+    "text": "誠實也許無法替你贏得一時的便宜，卻能幫你省下餘生所有的心虛。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_490",
+    "text": "謊言需要再用十個謊言去修補，一句實話卻能獨自穩穩站上一輩子。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_491",
+    "text": "人而無信，不知其可也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_492",
+    "text": "真相像深埋在水底的卵石，即便泥沙暫時翻湧，終究會有水落石出的一天。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_493",
+    "text": "正直是在沒人能發現、也沒有規則約束時，依然願意做正確的事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_494",
+    "text": "寧可因為坦白而短暫尷尬，也不要為了體面而長久虛偽。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_495",
+    "text": "真話有時不太順耳，卻是最可靠的一帖良藥。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_496",
+    "text": "守住內心的誠懇與清白，夜深人靜時自然睡得安穩踏實。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_497",
+    "text": "尊重事實，即使那事實並不符合自己的偏愛，才是真正清醒的態度。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_498",
+    "text": "承諾不必輕易許下，一旦說出口就該像刻在石頭上般認真兌現。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_499",
+    "text": "人與人間的信任建得極慢，毀得極快，唯有一以貫之的真實能夠守護它。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_005",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh-Hant_500",
+    "text": "不欺天、不欺人、不欺己，心底坦蕩便是最無畏的護身符。",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_029"
+    ]
+  }
+]

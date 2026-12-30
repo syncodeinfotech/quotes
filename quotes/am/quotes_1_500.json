@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "quote_am_001",
+    "text": "ተነሱ፣ ንቁ፣ ግባችሁ እስኪደርስም አታቁሙ።",
+    "author_id": "author_007",
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_002",
+    "text": "የሺህ ማይል ጉዞ የሚጀምረው በአንዲት እርምጃ ነው።",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_am_003",
+    "text": "መንገዱ እስኪጠራ አትጠብቅ፤ የመጀመሪያዋ እርምጃ ራሷ ጎዳናውን ትከፍታለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_004",
+    "text": "ዛሬ የተዘራች ትንሽ ጥረት ነገ ታላቅ ጥላ ሆና ትጠብቅሃለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_005",
+    "text": "ድንገተኛ ወኔ ሳይሆን የዕለት ተዕለት ትጋት ነው ሰውን ከፍ የሚያደርገው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_006",
+    "text": "ልብህ የወደደውን ሥራ ስትጀምር ድካምህ ራሱ መዝሙር ይሆናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_007",
+    "text": "አላማህ ጠንካራ ሲሆን ሰበቦች ሁሉ ድምፃቸውን ያጠፋሉ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_008",
+    "text": "ከአልጋው የቀደመው ሰው ቀኑን ቀድሞ ያሸንፋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_009",
+    "text": "እሳትን የሚያቀጣጥለው ንፋስ እንጂ በዝምታ የቆመ አመድ አይደለም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_010",
+    "text": "ትናንት ያለፈበትን ቁጭት አውልቅና የዛሬውን መብራት ለኩስ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_011",
+    "text": "ቀስ በቀስ እንቁላል በእግሩ ይሄዳል፤ አንተም በርታ እንጂ አትቁም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_012",
+    "text": "ምክንያትህ ትልቅ ከሆነ የሚያግድህ ተራራ ጠጠር ሆኖ ይታይሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_013",
+    "text": "ብልህነት አንድ በመቶ መነሳሳትና ዘጠና ዘጠኝ በመቶ ጥረት ነው።",
+    "author_id": "author_034",
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_014",
+    "text": "ስኬት የአንድ ሌሊት ድል ሳይሆን በብዙ ጸጥተኛ ንጋቶች የተገነባ ቤት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_015",
+    "text": "የወደቀበትን የቆጠረ ሳይሆን የተነሳበትን የቀጠለ ነው ጫፍ ላይ የሚደርሰው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_am_016",
+    "text": "እውነተኛ ድል በሰው ፊት ጭብጨባ ሳይሆን በውስጥህ በሚኖረው እርካታ ይለካል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_017",
+    "text": "ሳይዘሩ አይታጨድም፤ ሳይቆፍሩም ምንጭ አይፈልቅም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_018",
+    "text": "የዛሬው ላብ የነገውን ምርት ጣዕም ያሰፋዋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_019",
+    "text": "ድር ቢያብር አንበሳ ያስር፤ አንድነት የስኬት ቁልፍ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_am_020",
+    "text": "ስምህ ከመታወቁ በፊት ሥራህ ተሰምቶ ይታወቅ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_021",
+    "text": "ወደ ላይ ለመውጣት ጫማህን ከማየት ይልቅ እርምጃህን አስተካክል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_am_022",
+    "text": "ያለ ዝናብ ቀስተ ደመና እንደማይታይ ያለ ፈተናም ታላቅ ውጤት አይመጣም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_023",
+    "text": "በትንሹ ታማኝ የሆነ ሰው በትልቁ ሥራ ላይ ብርሃን ያበራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_024",
+    "text": "ውጤትህን ለመቀየር ከፈለግክ መጀመሪያ የዕለት ልማድህን ቃኝ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_025",
+    "text": "ያልተመረመረ ሕይወት ሊኖርበት የሚገባ አይደለም።",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_026",
+    "text": "ሕይወት እንደ ጅረት ናት፤ ቆማ ከቀረች ንጹሕነቷን ታጣለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_027",
+    "text": "ሰው በሚኖርበት ዘመን ብዛት ሳይሆን በተወው መልካም አሻራ ይታወሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_028",
+    "text": "ከፍታና ዝቅታ ባይኖሩ ኖሮ የመሬትን ውበት ማን ባደነቀው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_am_029",
+    "text": "በዛሬው እንጀራ እርካ፤ ነገ ደግሞ የራሱን በረከት ይዞ ይመጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_030",
+    "text": "ሕይወት አጭር ናት፤ ቂም ይዘህ የምታባክነው አንድም ጠዋት የለም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_am_031",
+    "text": "መብራትህ እንዲያበራ ከፈለግክ መጀመሪያ የራስህን ልብ ከጭጋግ አጽዳ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_032",
+    "text": "ክረምት ሲመጣ የበጋውን ሙቀት፣ በጋ ሲመጣም የክረምቱን ዝናብ አስታውስ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_am_033",
+    "text": "ለመኖር ሳይሆን በሚገባ ለመኖር መጣር የጥበበኞች ባሕርይ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_034",
+    "text": "መንገድህን ከሌሎች ጋር አታወዳድር፤ እያንዳንዱ ሰው የራሱን ወንዝ ይሻገራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_035",
+    "text": "አንድን ቀን በሙሉ ልብ መኖር የብዙ ዓመታት ጸጸትን ይፈውሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_036",
+    "text": "ሕይወት እንደ ቡና ናት፤ በረጋ እሳት ሲፈላ ጣዕሟ ይወጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_037",
+    "text": "ፍቅር በቃላት ብዛት ሳይሆን በጸጥታ በሚሰጥ እንክብካቤ ይገለጻል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_038",
+    "text": "ሁለት ልቦች ሲተማመኑ ሩቅ መንገድም የጎረቤት ያህል ይቀርባል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_039",
+    "text": "እውነተኛ ፍቅር መያዝ ሳይሆን የሚወዱት ሰው በነጻነት እንዲያድግ መፍቀድ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_040",
+    "text": "መከባበር የሌለበት ፍቅር ሥር የሌለው አበባ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_041",
+    "text": "ለምትወደው ሰው የምትሰጠው ውድ ስጦታ ሙሉ ትኩረትህ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_042",
+    "text": "ፍቅር በደስታ ቀን ሳይሆን በመከራ ሌሊት ፊቱን አይመልስም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_am_043",
+    "text": "የተወደደ ልብ በትንሽ ቤት ውስጥም ትልቅ ሰማይ ያያል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_044",
+    "text": "ርኅራኄ የሌለው አንደበት የፍቅርን መስኮት ይዘጋዋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_045",
+    "text": "ፍቅርን መለካት ካሻህ ሰውየው ሳትመለስለት ምን ያህል እንደሚታገስ ተመልከት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_046",
+    "text": "በቂም የተሞላ ልብ ለፍቅር ዘር የሚሆን አፈር የለውም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_am_047",
+    "text": "ፍቅር አንዱ የሌላውን ሸክም ሳይጠየቅ የሚጋራበት ድልድይ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_048",
+    "text": "የልብ ሙቀት ከቤት ምድጃ በላይ ቅዝቃዜን ያባርራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_am_049",
+    "text": "በችግር ቀን ያልተለየህ ወዳጅ ከወርቅ የበለጠ ዋጋ አለው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_050",
+    "text": "እውነተኛ ጓደኛ ስህተትህን በሹክሹክታ፣ ውለታህን በይፋ ይናገራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_051",
+    "text": "ከብዙ የማይረቡ አጃቢዎች አንድ ታማኝ ወዳጅ ይበልጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_052",
+    "text": "ሳቅህን የሚጋሩ ብዙ ናቸው፤ እንባህን የሚያብሱ ግን ጥቂቶች ናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_am_053",
+    "text": "ጓደኝነት እንደ ዋርካ ዛፍ ነው፤ በጥላው የሚያርፍ ብዙ ቢሆንም ሥሩ በዝግታ ይጠናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_054",
+    "text": "በፊትህ የሚያሞካሽህን ሳይሆን ከኋላህ ስምህን የሚጠብቅልህን ምረጥ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_055",
+    "text": "መልካም ጓደኛ ጨለማ ውስጥ እንዳለህ ከሩቅ የማይጠፋ ሻማ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_056",
+    "text": "ከወዳጅ ጋር የተበላ ቆሎ ከጠላት ጋር ከተበላ ድግስ ይጣፍጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_057",
+    "text": "እውነተኛ ወዳጅነት በመገናኘት ብዛት ሳይሆን በልብ ቅርበት ይጸናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_058",
+    "text": "ምክሩ ቢመርም በጎነትህን የሚሻ ጓደኛ ታላቅ ስጦታ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_059",
+    "text": "መተማመን ሲሰበር በቃላት ብዛት ብቻ መጠገን ያስቸግራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_060",
+    "text": "ጓደኛህን ስታከብር የራስህንም ክብር ታጸናለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_061",
+    "text": "ደስታ በገበያ የምትገዛ ዕቃ ሳይሆን በልብህ ውስጥ የምታበቅላት አትክልት ናት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_062",
+    "text": "ያለህን ማድነቅ የቻልክ ቀን የሌለህን መመኘት ታቆማለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_063",
+    "text": "ብሩህ ፈገግታ በነጻ ተሰጥቶ ውድ ሰላምን የሚገዛ ሀብት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_064",
+    "text": "ከሌሎች ጋር ራስህን ማወዳደር የደስታን ሌባ ወደ ቤትህ መጋበዝ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_065",
+    "text": "ቀላል ነገር የሚያስደስተው ሰው ሀብቱ መቼም አያልቅም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_066",
+    "text": "የጠዋት ፀሐይና የቡና ሽታ ራሳቸው ለምስጋና በቂ ምክንያቶች ናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_067",
+    "text": "ደስታን ወደ ነገ አታስተላልፍ፤ የዛሬው ሰዓትም መብት አለው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_am_068",
+    "text": "የተረጋጋ ሕሊና ከወርቅ አልጋ ይበልጥ ምቹ እንቅልፍ ይሰጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_069",
+    "text": "ደስታህን ለሰው ስታካፍል ይበዛል እንጂ አይቀንስም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_070",
+    "text": "የሚያረካው ትልቅ ቤት ሳይሆን በቤቱ ውስጥ ያለው ሰላማዊ ልብ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_am_071",
+    "text": "አንዳንዴ ትልቁ ደስታ ባልተጠበቀ ሰዓት ከምትሰማው ደግ ቃል ይመጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_072",
+    "text": "በቂም ያልታሰረ አእምሮ በቀላሉ መሳቅ ይችላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_am_073",
+    "text": "እንባ ድክመት አይደለም፤ ልብ ሸክሙን የሚያራግፍበት ንጹሕ ዝናብ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_074",
+    "text": "ምንም ያህል የሌሊቱ ጨለማ ቢከብድ ጎሕ መቅደዱ አይቀርም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_075",
+    "text": "የልብ ስብራት ጊዜና ትዕግሥት ሲያገኝ ወደ ጥልቅ ማስተዋል ይለወጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_076",
+    "text": "ሐዘንን በግድ አትደብቀው፤ የታመቀ ቁስል በዝምታ ይከብዳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_am_077",
+    "text": "ከተለየን ሰው በላይ የሚያሳምመው ያልተናገርነው ፍቅር ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_078",
+    "text": "የሚያዝን ሰው ምክር ሳይሆን አብሮት በጸጥታ የሚቀመጥ ልብ ይፈልጋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_079",
+    "text": "የዛሬው ሕመም ነገ ለሌሎች እንድትራራ የሚያስተምርህ መምህር ይሆናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_080",
+    "text": "ደመና ቢሸፍናትም ፀሐይ ከቦታዋ አልጠፋችም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_081",
+    "text": "የፈሰሰ ውሃ አይታፈስም፤ ቢሆንም አዲስ ምንጭ መቆፈር ይቻላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_082",
+    "text": "ጸጥ ያለ ሐዘን በብዙ ቃላት ከተነገረ ጩኸት ይበልጥ ይከብዳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_083",
+    "text": "ሕይወት ያጣነውን እንዳንረሳ ታደርገናለች፤ ነገር ግን ፈውስንም በዝግታ ታመጣለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_084",
+    "text": "ከረዥም ለቅሶ በኋላ የሚመጣው ጸጥታ የመጀመሪያው የፈውስ ምልክት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_085",
+    "text": "ምናብ ከእውቀት ይበልጣል።",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_am_086",
+    "text": "አንዲት መልካም ሐሳብ የአንድን ሰው ሕይወት ሙሉ በሙሉ ታበራለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_087",
+    "text": "በውስጥህ ያለው እሳት ከውጭ የሚነፍሰውን ንፋስ ሊያሸንፍ ይችላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_088",
+    "text": "ሌሎችን ያበራ ሻማ የራሱን ብርሃን አያጣም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_089",
+    "text": "የዛሬው ትንሽ ጥረት የነገው ትልቅ ታሪክ መጀመሪያ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_090",
+    "text": "ተራራው ሩቅ ቢመስልም እያንዳንዱ እርምጃ ወደ ጫፉ ያቀርብሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_091",
+    "text": "ከጨለማ የሚያወጣህ መብራት መጀመሪያ የሚበራው በአስተሳሰብህ ውስጥ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_092",
+    "text": "የተረሳውን ህልምህን አዋራውን አራግፍና እንደገና ሕይወት ስጠው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_am_093",
+    "text": "አንድ ደግ ምሳሌ ከመቶ ረጃጅም ስብከቶች የበለጠ ልብን ይነካል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_am_094",
+    "text": "ወደ ሰማይ የምትመለከት ከሆነ በምድር ላይ ያሉትን እሾሆች ብቻ አትቁጠር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_095",
+    "text": "ጥልቅ ዝምታ ብዙ ጊዜ ታላላቅ ሐሳቦችን ትወልዳለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_096",
+    "text": "አዲስ ነገር የመፍጠር ኃይል ሁልጊዜ በማመን ይጀምራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_am_097",
+    "text": "የሚያስጨንቀን ነገሩ ራሱ ሳይሆን ስለ ነገሩ ያለን አስተያየት ነው።",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_009",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_098",
+    "text": "አእምሮህ የምትተክለውን ያበቅላል፤ መልካም ሐሳብን በትጋት ዝራ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_099",
+    "text": "በእያንዳንዱ መዘጋት ውስጥ ያላየኸው ሌላ በር ሊከፈት ይችላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_100",
+    "text": "ብርሃንን የሚፈልግ ዓይን ጥላውን ሳይሆን ምንጩን ይመለከታል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_101",
+    "text": "ንግግርህን ስታስተካክል ቀንህም መልኩን ይቀይራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_102",
+    "text": "ችግሩ ቋሚ አይደለም፤ የአንተ ጥንካሬ ግን ዘላቂ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_103",
+    "text": "በጥርጣሬ ከምትጨነቅ በተስፋ እየሠራህ ጠብቅ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_104",
+    "text": "ጥሩ ነገርን ማሰብ ከውድቀት አያስጠብቅህም፤ ግን በፍጥነት እንድትነሳ ያግዝሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_am_105",
+    "text": "የዛሬውን ትንሽ ድል አድንቅ፤ ለነገው ትልቅ ድል ስንቅ ይሆንሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_106",
+    "text": "ንፋሱ አቅጣጫውን ሲቀይር ማማረር ሳይሆን ሸራውን ማስተካከል ይበጃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_107",
+    "text": "መልካም ቃል ለራስህ መንገር የጠዋት ጸሎት ያህል ልብን ያረጋጋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_108",
+    "text": "ብሩህ ልብ ያለው ሰው በክረምት መሐልም የመስከረምን አበባ ያስባል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_109",
+    "text": "ራስህን ሳታከብር ዓለም እንዲያከብርህ አትጠብቅ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_110",
+    "text": "የሌላውን ሰው ጫማ ለመጫም ከምትጥር በራስህ መንገድ በኩራት ተራመድ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_111",
+    "text": "ድምፅህ ትሁት ይሁን እንጂ አቋምህ ግን አይንቀጥቀጥ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_112",
+    "text": "የሰዎችን ውዳሴ ብቻ የምትጠብቅ ከሆነ የነሱ ትችትም በቀላሉ ይሰብርሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_113",
+    "text": "ጥርጣሬ ብዙ ታላላቅ ሥራዎችን ገና ሳይጀመሩ አስቀርቷል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_114",
+    "text": "ማንነትህን ጠንቅቀህ ስታውቅ ማንም በቀላሉ ሊያናውጥህ አይችልም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_115",
+    "text": "ትሕትና ራስን መናቅ አይደለም፤ ዋጋህን እያወቅክ ሰውን ማክበር ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_am_116",
+    "text": "አንድ ሰው አይሆንም ስላለህ ያንተ ችሎታ አያንስም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_117",
+    "text": "በራስህ ላይ ያለህ እምነት የሌሎች እምነት መሠረት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_am_118",
+    "text": "ከስህተትህ ጋር ተስማማ እንጂ በስህተትህ አትጠርጠር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_am_119",
+    "text": "አንተነትህን ለማረጋገጥ መጮህ አያስፈልግም፤ ሥራህ ራሱ ይናገራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_120",
+    "text": "ያለህን ችሎታ ሳትደብቅ በድፍረትና በጥበብ ተጠቀምበት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_121",
+    "text": "አንድ ነገር ብቻ አውቃለሁ፣ እሱም ምንም እንደማላውቅ ነው።",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_am_122",
+    "text": "ብዙ የሚሰማና ጥቂት የሚናገር ሰው ከስህተት ብዙ ጊዜ ይድናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_123",
+    "text": "ጥበብ በዓመታት ብዛት ሳይሆን ከዓመታት በተቀሰመ ትምህርት ትመጣለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_124",
+    "text": "ከንዴት ጋር የተነገረ አንድ ቃል የብዙ ዓመታት ሰላምን ያፈርሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_125",
+    "text": "መልሱን ከመስጠትህ በፊት ጥያቄውን በጥሞና አዳምጥ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_126",
+    "text": "ቀስ ብሎ የመከረና በጥንቃቄ የወሰነ ጸጸቱ ጥቂት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_127",
+    "text": "ዝምታ አንዳንዴ ከሁሉም ክርክሮች የበለጠ ጠቢብ መልስ ናት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_128",
+    "text": "የሰው ልብ ባዶ ሲሆን ከንቱ ድምፅ ይበዛበታል፤ ጥልቅ ሲሆን ግን ይረጋጋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_am_129",
+    "text": "ከሌሎች ስህተት የሚማር ሰው ጉዞውን በአጭር መንገድ ያሳጥራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_am_130",
+    "text": "ማስተዋል የሌለው ኃይል መርከብን ያሰምጣል እንጂ አይመራም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_am_131",
+    "text": "በደንብ ያልተመዘነ ፍርድ መጀመሪያ የሚጎዳው ፈራጁን ራሱን ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_132",
+    "text": "ጠቢብ ሰው ትናንትን ያስባል፣ ዛሬን ይሠራል፣ ነገንም በልክ ያቅዳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_am_133",
+    "text": "ትምህርት ጭንቅላትን መሙላት ሳይሆን አእምሮን ማብራት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_am_134",
+    "text": "መምህር አንዲት መብራት አብርቶ ብዙ ሻማዎችን ያበራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_135",
+    "text": "ከመጽሐፍ የተማርከውን በሕይወት ስትፈትነው እውነተኛ ጥበብ ይሆናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_136",
+    "text": "የመማር ፍላጎት እስካለ ድረስ እርጅና የአእምሮ መድረክን አያቆመውም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_137",
+    "text": "ልጅን ከማንበብ በላይ ማሰብን ማስተማር የዕድሜ ልክ ስጦታ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_am_138",
+    "text": "ትምህርት ከጨለማ ወደ ብርሃን የሚያሻግር ዘላቂ ድልድይ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_139",
+    "text": "ጥያቄ መጠየቅ የድንቁርና ምልክት ሳይሆን የዕውቀት መግቢያ በር ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_am_140",
+    "text": "ሥነ ምግባር ያልተጨመረበት ትምህርት ጨው እንደሌለው ወጥ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_141",
+    "text": "መልካም መጽሐፍ በዝምታ የሚያስተምር ታማኝ ጓደኛ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_am_142",
+    "text": "መማር ስታቆም ማደግም ትቆማለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_143",
+    "text": "ትክክለኛ ትምህርት ሰውን ከማወቅ ወደ መረዳዳት ይወስደዋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_144",
+    "text": "ማስተማር ሁለት ጊዜ መማር ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_am_145",
+    "text": "እውቀት ስትካፈላት የምትበዛ ብቸኛዋ ሀብት ናት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_146",
+    "text": "ከአንድ ምሁር ጋር የአንድ ሰዓት ውይይት ከብዙ ቀናት ዝግ ንባብ ይልቃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_147",
+    "text": "በእውቀት ላይ የሚፈስ ሀብት ምርጡንና ዘላቂውን ፍሬ ያፈራል።",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_am_148",
+    "text": "እውነተኛ እውቀት ትሕትናን እንጂ ትዕቢትን አያፈራም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_149",
+    "text": "የማታውቀውን መቀበል የአዲስ እውቀት የመጀመሪያ ደረጃ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_150",
+    "text": "ንባብ የዓለምን መስኮቶች ቤትህ ሆነህ እንድትከፍት ያደርግሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_am_151",
+    "text": "በጥልቅ ያልተረዳነውን ነገር ለሌላው በቀላሉ ማስረዳት ያስቸግራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_am_152",
+    "text": "እውቀት ያለ ተግባር ዘር ተገዝቶ ሳይዘራ እንዳደረ ጎተራ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_153",
+    "text": "የማወቅ ጉጉት ሕያው የሆነ አእምሮ ምልክት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_am_154",
+    "text": "ጥቂት እውቀት ይጮሃል፤ ጥልቅ እውቀት ግን በጸጥታ ይመረምራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_155",
+    "text": "በየቀኑ አንድ አዲስ ነገር መማር ዓመቱን ሙሉ ወደ ብርሃን ያቀርብሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_156",
+    "text": "እውቀትን ከልምድ ጋር ያዋሐደ ሰው አቅጣጫውን አይስትም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_157",
+    "text": "ልጆቻችሁ የእናንተ ልጆች አይደሉም፤ እነሱ የሕይወት ናፍቆት ወንዶችና ሴቶች ልጆች ናቸው።",
+    "author_id": "author_029",
+    "category_ids": [
+      "cat_014",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_158",
+    "text": "ቤተሰብ የሰው ልጅ የመጀመሪያው ትምህርት ቤትና የመጨረሻው መጠጊያ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_159",
+    "text": "ወላጅን ማክበር ሥርህን ማጠጣት ነው፤ ሥር ሲጠጣ ዛፉ ይለመልማል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_160",
+    "text": "በቤት ውስጥ ሰላም ካለ የውጭው ማዕበል በቀላሉ አይሰብርህም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_161",
+    "text": "እናት የቤት ምሰሶ ናት፤ ድካሟ በዝምታ ፍቅሯ በግልጽ ይታያል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_162",
+    "text": "የቤተሰብ ፍቅር በመሰባሰብ ብዛት ሳይሆን በመተሳሰብ ጥልቀት ይለካል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_163",
+    "text": "ልጆች ከሚነገራቸው ምክር ይልቅ ከሚያዩት ባሕርይ ይማራሉ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_am_164",
+    "text": "የአባት ምክር በጊዜው ባይጣፍጥም በሕይወት መንገድ ላይ መብራት ይሆናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_165",
+    "text": "ወንድምና እህት በልጅነት ጨዋታ፣ በጉልምስና ምክር፣ በእርጅና ድጋፍ ናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_am_166",
+    "text": "በቤት ውስጥ የተነገረች አንዲት ደግ ቃል የቀኑን ድካም ሁሉ ታቀልላለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_167",
+    "text": "ቤት የሚገነባው በጡብና በድንጋይ ሳይሆን በፍቅርና በትዕግሥት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_168",
+    "text": "በጋራ የተበላ እራትና የተነጋገረ ልብ ቤተሰብን አንድ ያደርጋሉ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_169",
+    "text": "መግባባት የሚጀምረው መልስ ለመስጠት ሳይሆን ለመረዳት ስታዳምጥ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_170",
+    "text": "ማንም ሰው ፍጹም አይደለም፤ ዘላቂ ግንኙነት የሚገነባው በመቻቻል ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_171",
+    "text": "መከባበር የሌለበት ወዳጅነት በቀላሉ በነፋስ ይበተናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_am_172",
+    "text": "ቃል ከመተኮሱ በፊት በልብ ሚዛን መመዘን አለበት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_173",
+    "text": "ከመውቀስ ይልቅ መጠየቅ፣ ከመሸሽ ይልቅ መነጋገር ግንኙነትን ያድናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_174",
+    "text": "ሰዎችን በአንተ ጫማ እንዳይራመዱ አትፍረድ፤ እያንዳንዱ የራሱን ዳገት ይወጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_175",
+    "text": "መተማመንን ለመገንባት ዓመታት ይፈጃል፤ ለማፍረስ ግን አንዲት ቅጽበት ትበቃለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_176",
+    "text": "የተናገርከው ቃል ሳይሆን ሰውየው እንዲሰማ ያደረግከው ስሜት ይቆያል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_177",
+    "text": "በቁጣ ሰዓት የተላለፈ ውሳኔ ብዙ ጊዜ በጸጸት ይጠናቀቃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_178",
+    "text": "የምትወዳቸውን ሰዎች በሕይወት እያሉ አድንቃቸውና አመስግናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_179",
+    "text": "መልካም ግንኙነት መብትን ብቻ መጠየቅ ሳይሆን ኃላፊነትንም መወጣት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_180",
+    "text": "በሰዎች መካከል ግንብ ከመገንባት ይልቅ ድልድይ መሥራት የሰላም መንገድ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_181",
+    "text": "ሥራ የሚታይ ፍቅር ነው።",
+    "author_id": "author_029",
+    "category_ids": [
+      "cat_016",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_182",
+    "text": "በእጅህ ላብ የተገኘ ፍሬ ከተሰጠህ ስጦታ ይበልጥ ያረካል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_183",
+    "text": "ትጋት ተሰጥኦን ሲቀድመው ዓለም ሁሉ በአድናቆት ትመለከታለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_184",
+    "text": "በሐቀኝነት የተገኘች ትንሽ እንጀራ ከተሰረቀ ድግስ ይበልጥ ትጣፍጣለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_185",
+    "text": "የሰው ክብር የሚለካው በሚሠራው ሥራ ዓይነት ሳይሆን በሚያደርገው ትጋት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_186",
+    "text": "የዛሬው ትጋት ነገ ስታርፍ የሚያጽናናህ ታላቅ ምስክር ይሆናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_187",
+    "text": "እንደ ንብ በትጋት የሠራ ሰው ከማሩ በላይ ጥበብንም ይቀስማል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_188",
+    "text": "አቋራጭ መንገድ ብዙ ጊዜ ርቀቱን ያረዝማል እንጂ አያሳጥረውም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_189",
+    "text": "ላብህ ባረፈበት መሬት ላይ ድልህ ሥር ትይዛለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_190",
+    "text": "በዝምታ የሚሠራ ሰው ውጤቱ ራሱ ከፍ ብሎ ይጮሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_191",
+    "text": "ሥራ ሲወደድ ሸክሙ ቀልሎ እርካታው ይበዛል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_192",
+    "text": "እጅህ ጠንካራ፣ ልብህ ንጹሕ፣ ዓላማህም ግልጽ ይሁን።",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_193",
+    "text": "ትልቅ ህልም ያለው ሰው በትንሽ እንቅፋት አይቆምም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_194",
+    "text": "ህልም ያለ ተግባር በጠዋት ንፋስ የሚበተን ጭጋግ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_am_195",
+    "text": "ራእይህን ለማያምኑ ሰዎች ብዙ አታስረዳ፤ በውጤትህ አሳያቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_196",
+    "text": "ዛሬ በምናብህ ያየኸውን ነገ በእጅህ መገንባት ትችላለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_am_197",
+    "text": "ህልምህ ከፍርሃትህ በላይ ካልሆነ አዲስ ምዕራፍ አትከፍትም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_198",
+    "text": "በጨለማ ሰማይ ውስጥ ኮከቦችን የሚቆጥር ሰው ንጋትን በተስፋ ይጠብቃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_199",
+    "text": "ዕድሜህ ምንም ቢሆን አዲስ ህልም ለመዝራት ጊዜው አልመሸም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_am_200",
+    "text": "ህልምህን ለመድረስ አንዳንዴ የሚመችህን ቦታ መልቀቅ ያስፈልጋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_201",
+    "text": "የልብህ ህልም ሌሊት እንዳትተኛ ሳይሆን ጠዋት በደስታ እንድትነሳ ያድርግህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_202",
+    "text": "ትልቅ ዛፍ መጀመሪያ በአንዲት ትንሽ ዘር ውስጥ ተደብቆ ነበር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_203",
+    "text": "ህልምህ ሲፈተን ነው እውነተኛው ፍላጎትህ የሚታየው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_204",
+    "text": "ወደ ራእይህ ስትገሰግስ ከእግርህ በታች መንገዱ ይዘረጋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_205",
+    "text": "ግልጽ ግብ የሌለው መርከብ ለየትኛውም ንፋስ አቅጣጫ የለውም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_206",
+    "text": "ትልቅ ግብን በትናንሽ ዕለታዊ እርምጃዎች ከፋፍለህ ስራ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_207",
+    "text": "በወረቀት ላይ የሰፈረ ግብ በልብ ውስጥ ብቻ ከተቀመጠ ምኞት ይበልጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_208",
+    "text": "አቅጣጫህ ትክክል ከሆነ ፍጥነትህ አነስተኛ ቢሆንም ትደርሳለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_209",
+    "text": "ሁሉንም ነገር በአንድ ጊዜ ለማሳደድ የሞከረ አንዱንም ሳይጨብጥ ይቀራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_210",
+    "text": "ትኩረትህ ባለበት ቦታ ጉልበትህም ይፈሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_211",
+    "text": "ዕቅድ መቀየር ይፈቀዳል፤ ግብን መተው ግን አይገባም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_212",
+    "text": "ግብህን ስታሳካ ያገኘኸው ነገር ብቻ ሳይሆን የሆንከውም ሰው ትልቅ ሽልማት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_213",
+    "text": "በየምሽቱ የነገውን ዋና ሥራ አዘጋጅተህ ተኛ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_214",
+    "text": "አንድ ቀስት ሁለት ኢላማ አይመታም፤ አእምሮህን ሰብስብ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_215",
+    "text": "የማይለካ ግብ መቼ እንደደረስክ አይነግርህም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_216",
+    "text": "ዛሬ የወሰንከው ግብ የነገውን ሕይወትህን ይቀርጻል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_217",
+    "text": "እውነተኛ መሪ የሚቀመጥበትን ወንበር ሳይሆን የሚያገለግለውን ሕዝብ ያስቀድማል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_218",
+    "text": "በፍርሃት የሚገዛ መሪ ዝምታን እንጂ ታማኝነትን አያገኝም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_219",
+    "text": "በፊት ቆሞ መምራት የሚገባው መሪ ከኋላ ሆኖም ሌሎችን ያበረታታል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_220",
+    "text": "ትልቅ አመራር ትልቅ ትሕትና ይጠይቃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_221",
+    "text": "ስህተት ሲፈጠር ኃላፊነትን የሚወስድ፣ ድል ሲመጣ ምስጋናን የሚያካፍል እውነተኛ መሪ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_222",
+    "text": "በምሳሌነት የማያስተምር መሪ በቃላት ብቻ መንጋውን አይሰበስብም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_223",
+    "text": "ጥሩ መሪ ሰዎችን ወደ ራሱ ሳይሆን ወደ ራሳቸው ችሎታ ይመራቸዋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_224",
+    "text": "ማዳመጥ የማይችል መሪ ከሕዝቡ እውነት ይርቃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_225",
+    "text": "ብቻችንን ጥቂት ነገር ብቻ እንሠራለን፤ በጋራ ግን ብዙ ማከናወን እንችላለን።",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_019",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_226",
+    "text": "የመሪነት ፈተና የሚታየው በሰላም ቀን ሳይሆን በችግር ሰዓት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_227",
+    "text": "ፍትሐዊ ያልሆነ ዳኝነት የአመራርን ሥር ያበሰብሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_228",
+    "text": "መሪ ማለት ጨለማ ውስጥ መብራት ይዞ ሌሎችን የሚያሻግር ሰው ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_229",
+    "text": "ሥነ ሥርዓት ስሜትህ ባይፈቅድም ማድረግ ያለብህን በሰዓቱ ማከናወን ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_230",
+    "text": "ራሱን መግዛት ያልቻለ ሰው የሌሎችንም መንገድ በሚገባ አይመራም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_am_231",
+    "text": "ትንሽ ሥነ ሥርዓት በየቀኑ ሲደጋገም ታላቅ ነጻነትን ይፈጥራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_232",
+    "text": "የልማድ ኃይል ከአንድ ቀን ጀግንነት የበለጠ ርቀት ይወስድሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_233",
+    "text": "ዛሬ ራስህን በሥርዓት ካልመራህ ነገ ሁኔታዎች ያስገድዱሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_234",
+    "text": "ቀስ በቀስ የሚፈስ ጠብታ ጠንካራውን ዓለት ይሰረስረዋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_235",
+    "text": "ስኬታማ ሰዎች የሚለዩት በሚወዷቸው ነገሮች ሳይሆን በማያቋርጡት ሥርዓት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_236",
+    "text": "መጀመር ቀላል ነው፤ እስከ መጨረሻው በሥርዓት መዝለቅ ግን ጀግንነት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_237",
+    "text": "የጠዋትህን አንደኛ ሰዓት ካስተካከልክ ቀንህ ሁሉ በሥርዓት ይሄዳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_am_238",
+    "text": "አላስፈላጊ ነገሮችን እምቢ ማለት ለጠቃሚ ነገሮች እሺ ማለት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_am_239",
+    "text": "ራስን መገሰጽ ከሰው ተግሣጽ በፊት መድረስ አለበት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_240",
+    "text": "የማይቋረጥ ጥቂት ጥረት ከሚቋረጥ ብዙ ጥረት ይበልጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_241",
+    "text": "ጊዜ እንደ ጅረት ነው፤ አንዴ ካለፈ በኋላ ያው ውሃ ሁለተኛ አይመለስም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_242",
+    "text": "የጠፋ ገንዘብ ይመለሳል፤ የባከነ ጊዜ ግን መቼም አይመለስም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_243",
+    "text": "ዛሬን በሚገባ የኖረ ሰው ነገን በፍርሃት አይጠብቅም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_244",
+    "text": "ማስተላለፍ የጊዜ ሌባ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_245",
+    "text": "ሁሉም ነገር የራሱ ጊዜ አለው፤ የመዝሪያ ቀንና የመከር ቀን አንድ አይደሉም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_246",
+    "text": "ሰዓትህን ለማያከብሩ ሰዎች ሕይወትህን በከንቱ አትስጥ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_247",
+    "text": "ትናንት አልፏል፣ ነገ ገና አልመጣም፤ ያለህ ሀብት ዛሬ ብቻ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_248",
+    "text": "ጥቂት ደቂቃዎችን በማንበብና በማሰላሰል ማሳለፍ የብዙ ዓመታት ጥበብ ይከፍታል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_am_249",
+    "text": "በቸልታ የምታባክነው አንድ ሰዓት ሌላ ቀን በናፍቆት የምትፈልገው ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_250",
+    "text": "መልካም ጊዜ መድረሱን አትጠብቅ፤ የአሁኑን ጊዜ መልካም አድርገው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_251",
+    "text": "ጊዜ ብዙ ቁስሎችን ይፈውሳል፤ ብዙ እውነቶችንም ያወጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_252",
+    "text": "ሕይወትን ከወደድክ ጊዜን አታባክን፤ ሕይወት የተሠራችው ከጊዜ ነውና።",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_253",
+    "text": "ትዕግሥት መራራ ብትሆንም ፍሬዋ ግን እጅግ ጣፋጭ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_254",
+    "text": "ዛሬ የተተከለ ዘር ነገ አይታጨድም፤ ገበሬው ዝናብና ፀሐይን በትዕግሥት ይጠብቃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_am_255",
+    "text": "በችኮላ የተሠራ ቤት በመጀመሪያው ዝናብ ይፈርሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_256",
+    "text": "ትዕግሥት በዝምታ መቁዘም ሳይሆን በተስፋ እየሠሩ መጠበቅ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_257",
+    "text": "የተረጋጋ ልብ በችግር መሐልም ትክክለኛውን መንገድ ያያል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_258",
+    "text": "ከፍ ያለ ዛፍ ቀስ ብሎ ያድጋል፤ ሥሩም በጥልቀት ይጸናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_259",
+    "text": "ትዕግሥት ካለህ የማይከፈት መዝጊያ የለም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_260",
+    "text": "ንዴትህን መቆጣጠር ስትችል ትልቅ ጦርነት ሳትዋጋ አሸንፈሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_261",
+    "text": "በጥድፊያ የተነገረ ቃል ብዙ ጊዜ ኋላ ላይ ይጸጽታል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_262",
+    "text": "የሚፈለገው ወቅት እስኪደርስ ድረስ ዝግጅትህን አታቁም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_263",
+    "text": "እንባና ድካም በትዕግሥት ሲታጠቡ ወደ ጥንካሬ ይለወጣሉ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_am_264",
+    "text": "አምባሰል ለመድረስ አቀበቱን በእርጋታና በልክ መውጣት ይገባል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_am_265",
+    "text": "ድፍረት ማለት ፍርሃት አለመኖር ሳይሆን ከፍርሃት በላይ ተነስቶ መራመድ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_266",
+    "text": "በባሕር ዳርቻ ብቻ የቆመ ሰው አዳዲስ መሬቶችን አያይም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_267",
+    "text": "እውነትን ለመናገር አንድ ድምፅ ቢሆንም በቂ ድፍረት አለው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_268",
+    "text": "ትልቅ ስህተት ከመፍራት ይልቅ ምንም ሳይሞክሩ መቅረት ይበልጥ ያሳዝናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_am_269",
+    "text": "አዲስ መንገድ መክፈት ሁልጊዜ የመጀመሪያውን እርምጃ ድፍረት ይጠይቃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_270",
+    "text": "ፍርሃትን ስታየው ይቀንሳል፤ ስትሸሸው ግን እየገዘፈ ይሄዳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_271",
+    "text": "በትክክለኛ ጎዳና ላይ ብቻህን ብትቆምም ድፍረትህን አትጣ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_272",
+    "text": "ይቅርታ መጠየቅም ሆነ ይቅር ማለት ታላቅ ድፍረት ይፈልጋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_am_273",
+    "text": "ተራራው ከፍ ቢልም ዓይንህን ከጫፉ አትንቀል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_am_274",
+    "text": "ድፍረት በአንድ ትልቅ ጦርነት ብቻ ሳይሆን በየቀኑ በምትወስደው ሐቀኛ ምርጫ ይታያል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_275",
+    "text": "ጨለማ ውስጥ ለመግባት የምትፈራ ከሆነ መብራትህን ይዘህ ግባ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_276",
+    "text": "በድፍረት የተወሰነ አንዲት ቅጽበት የብዙ ዓመታት ፍርሃትን ታበቃለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_277",
+    "text": "ተስፋ በጨለማ ሌሊት ውስጥ ቀድሞ የሚበራ ኮከብ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_278",
+    "text": "ሌሊቱ ሲረዝም ንጋቱ እየቀረበ መሆኑን አስታውስ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_am_279",
+    "text": "ተስፋ ያለው ሰው በደረቅ መሬት ላይም የዝናብን ሽታ ያሸታል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_am_280",
+    "text": "እስትንፋስ እስካለ ድረስ አዲስ መጀመሪያ ሁልጊዜ አለ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_281",
+    "text": "አንዲት ሻማ የሙሉ ክፍል ጨለማን ለማባረር ትበቃለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_282",
+    "text": "የተሰበረ ልብም በተስፋና በጊዜ እንደገና ሊጠገን ይችላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_am_283",
+    "text": "መልካም ቀን ገና ወደ ፊት እንዳለ ማመን ጉልበትህን ያድሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_284",
+    "text": "ዛፍ ቅጠሉን ቢያራግፍም ሥሩ ሕያው ከሆነ በክረምቱ ይለመልማል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_am_285",
+    "text": "ተስፋ መቁረጥ ለማንኛውም ችግር መፍትሔ ሆኖ አያውቅም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_286",
+    "text": "ከአንድ የተዘጋ መስኮት በስተጀርባ ሰፊ ሰማይ አለ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_287",
+    "text": "ዛሬ ባታየውም የዘራኸው መልካም ነገር በጊዜው ይበቅላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_288",
+    "text": "ተስፋ የነፍስ ምግብ ናት፤ እንዳትጠፋ በጸጥታ ተንከባከባት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_am_289",
+    "text": "እምነት መንገዱን ሁሉ ሳታይ የመጀመሪያውን እርምጃ በሰላም መራመድ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_290",
+    "text": "ልብህ በጽኑ እምነት ሲሞላ ፍርሃት መቀመጫ ያጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_291",
+    "text": "በማይታየው መታመን የሚታየውን ጭንቀት ያቀላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_am_292",
+    "text": "ጸሎት የሰማዩን ደጅ ብቻ ሳይሆን የራስህንም ልብ ትከፍታለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_am_293",
+    "text": "እምነት ያለ መልካም ተግባር ነፍስ እንደሌለው አካል ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_294",
+    "text": "በመከራ ጊዜ የሚጸና እምነት እውነተኛውን ወርቅ ያሳያል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_295",
+    "text": "ነገን ማየት ባትችልም በሰላም የሚመራህ እጅ እንዳለ እመን።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_296",
+    "text": "በእምነት የተነገረች አንዲት ቃል በጥርጣሬ ከተባለ መቶ ቃል ትበልጣለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_297",
+    "text": "የልብህ ሰላም ከፍ ሲል እምነትህም እንደ ወንዝ ይጠናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_298",
+    "text": "ሰው በሚችለው ይታመናል፤ በማይችለው ግን በእምነት ይረጋጋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_am_299",
+    "text": "እምነት ከትዕቢት ጋር አትቀመጥም፤ ከትሕትና ጋር ትኖራለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_300",
+    "text": "የተረጋጋ መታመን በከባድ ማዕበል ውስጥ እንደ መልሕቅ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_301",
+    "text": "ይቅር ማለት ያለፈውን መርሳት ሳይሆን የዛሬውን ሰላምህን መጠበቅ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_302",
+    "text": "ቂም መያዝ መርዝ ጠጥቶ ሌላው እንዲታመም መጠበቅ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_303",
+    "text": "የበደለህን ይቅር ስትል የራስህን ልብ ከእስር ትፈታዋለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_304",
+    "text": "ስህተት የሰው ባሕርይ ነው፤ ይቅርታ ግን የታላቅ ልብ ምልክት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_305",
+    "text": "ይቅርታ መጠየቅ ዝቅ ማለት ሳይሆን የክብር መንገድ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_306",
+    "text": "የትናንትን ቁስል በቂም ከመቆፈር በይቅርታ ማከም ይበጃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_am_307",
+    "text": "ሰላምን የምትሻ ከሆነ በመጨረሻው ቃል ላይ ከመከራከር ይቅር ማለትን ምረጥ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_308",
+    "text": "ለራስህም ይቅርታ ማድረግን ተማር፤ አንተም ሰው ነህና።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_309",
+    "text": "የይቅርታ ዝናብ የደረቀውን ግንኙነት እንደገና ያለመልማል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_310",
+    "text": "በጥላቻ የተሞላ ልብ ለደስታ ቦታ የለውም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_311",
+    "text": "በደሉን ማስወገድ ባትችልም በደሉ በአንተ ላይ ያለውን ኃይል ማቆም ትችላለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_312",
+    "text": "ትሕትናና ይቅርታ በአንድ ቤት ውስጥ ሲኖሩ ሰላም ይበዛል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_313",
+    "text": "ምስጋና ትንሹን በቂ፣ በቂውንም ብዙ ታደርገዋለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_314",
+    "text": "ዛሬ ባለህ ነገር የማታመሰግን ከሆነ ነገ ብታገኝም አትረካም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_315",
+    "text": "በየጠዋቱ ለምትተነፍሰው ንጹሕ አየር ማመስገን የደስታ መጀመሪያ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_316",
+    "text": "አመስጋኝ ልብ በችግር ውስጥም በረከትን መለየት ይችላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_317",
+    "text": "የሰው ውለታ የረሳ ሰው የራሱንም በረከት ይዘጋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_318",
+    "text": "ምስጋና የሰው ልጅ በነጻ የሚሰጠው ውድ ስጦታ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_319",
+    "text": "ለደረሰልህ ሰው ምስጋናህን ዛሬውኑ ግለጽ፤ ነገ ዘግይቶ ሊሆን ይችላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_320",
+    "text": "ማጉረምረም ሸክምን ያከብዳል፤ ምስጋና ግን ልብን ያቀልላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_321",
+    "text": "ያለህን ጤና፣ ቤተሰብና ሰላም በየቀኑ ቆጥረህ አመስግን።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_am_322",
+    "text": "ትሕትና የምስጋና እናት ናት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_323",
+    "text": "አመስጋኝ ሰው ትናንትን በፍቅር፣ ዛሬን በደስታ፣ ነገን በተስፋ ያያል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_324",
+    "text": "በረከትህን ስትቆጥር ጭንቀትህ ይቀንሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_325",
+    "text": "ውስጣዊ ሰላም ከውጭ ጩኸት በላይ የሚሰማ ጸጥተኛ ሙዚቃ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_326",
+    "text": "የምትፈልገውን ሰላም በሌላ ሰው እጅ አታስቀምጠው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_327",
+    "text": "በነገሩ ሁሉ ላይ መከራከር ሳይሆን አንዳንዴ ፈገግ ብሎ ማለፍ ሰላምን ያተርፋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_328",
+    "text": "የሌላውን ሰላም ያጠፋ ሰው የራሱን ሰላም አያገኝም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_329",
+    "text": "በቀን ውስጥ የሚመጡ ችግሮችን በእርጋታ የተቀበለ ሰው ምሽቱን በሰላም ያሳልፋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_330",
+    "text": "ሰላም የሚጀምረው በልብህ ውስጥ፣ ከዚያ በቤትህ፣ ከዚያ በዓለም ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_am_331",
+    "text": "መልካም ቃል ቁጣን ያበርዳል፤ ከባድ ቃል ግን እሳትን ያቀጣጥላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_332",
+    "text": "መቆጣጠር የማትችለውን ነገር መተው የሰላም ቁልፍ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_333",
+    "text": "ከትዕቢት ጋር የተገኘ ድል ሰላም የለውም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_334",
+    "text": "በየቀኑ ጥቂት ደቂቃ በጸጥታ መቀመጥ የአእምሮን ጭጋግ ያጠራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_335",
+    "text": "ሰላም የጠመንጃ ዝምታ ብቻ ሳይሆን የፍትሕና የመከባበር መገኘት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_336",
+    "text": "ከራስህ ጋር ስትታረቅ ዓለም ሁሉ ጸጥ ይልልሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_am_337",
+    "text": "ነፍስ የምትጠግበው በቁሳቁስ ብዛት ሳይሆን በጸጥታና በፍቅር ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_338",
+    "text": "በውጭ የምትፈልገውን መብራት መጀመሪያ በውስጥህ ፈልገው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_339",
+    "text": "ትሕትና የነፍስን መስኮት ለሰማይ ብርሃን ትከፍታለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_340",
+    "text": "ሰውን ማክበር ፈጣሪን የማክበር ግልጽ መንገድ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_341",
+    "text": "ዝምታ የነፍስ ቋንቋ ናት፤ ጫጫታ ሲቀንስ ድምጿ ይሰማል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_342",
+    "text": "የተረጋጋ መንፈስ ከማንኛውም ወጀብ በላይ ኃይል አለው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_am_343",
+    "text": "ፍቅርና ርኅራኄ በሌሉበት ቦታ እውነተኛ መንፈሳዊነት አይኖርም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_344",
+    "text": "የልብ ንጽሕና ከማንኛውም ውጫዊ ጌጥ ይልቅ ያበራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_345",
+    "text": "ሁልጊዜ ራስህን ሳይሆን ለሌላውም የበረከት ምንጭ ለመሆን ጸልይ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_346",
+    "text": "ሕይወት ጉዞ ናት፤ መንፈሳዊነትም የጉዞውን ትርጉም የምትረዳበት አቅጣጫ ጠቋሚ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_347",
+    "text": "በትንሽ ነገር ውስጥ ታላቁን ምሥጢር የሚያይ ልብ ሀብታም ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_348",
+    "text": "ምንም ሳትይዝ ወደ ዓለም መጥተሃል፤ በመልካም ሥራህ ብቻ ትታወሳለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_349",
+    "text": "በአሁኑ ቅጽበት ሙሉ በሙሉ መኖር የሕይወትን ጣዕም ያጎላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_350",
+    "text": "በዝግታ የምትወስደው አንዲት ጥልቅ ትንፋሽ አእምሮህን ወደ ቤቱ ትመልሰዋለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_351",
+    "text": "ስታወራ አዳምጥ፣ ስትበላ ቅመስ፣ ስትራመድ መሬቱን ተሰማ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_352",
+    "text": "በትናንት ጸጸትና በነገ ጭንቀት መካከል የዛሬው ውበት አይጥፋብህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_am_353",
+    "text": "ሐሳቦችህን እንደሚያልፉ ደመናዎች ተመልከታቸው፤ ሁሉንም መያዝ የለብህም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_354",
+    "text": "ችኮላ ዓይንህን ከውበት ትሰውራለች፤ እርጋታ ግን ታሳየዋለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_355",
+    "text": "በጸጥታ ቡናህን እየጠጣህ ለጥቂት ደቂቃ ምንም ሳታስብ ቁጭ በል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_356",
+    "text": "ማስተዋል ስትጀምር ትንሽ ነገሮች ሁሉ ትርጉም ይሰጡሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_357",
+    "text": "አእምሮህ በብዙ ነገር ሲበተን ወደ ትንፋሽህ ተመለስ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_am_358",
+    "text": "መገኘትህ ራሱ ለምትወዳቸው ሰዎች ታላቅ ስጦታ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_359",
+    "text": "ከመናገርህ በፊት ለአንዲት ሰከንድ ቆም ማለት ብዙ ጸጸትን ያስቀራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_360",
+    "text": "የቀኑን ጸጥታ ስታደምጥ የራስህን ልብ በግልጽ ትሰማለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_am_361",
+    "text": "ውድቀት የመንገዱ መጨረሻ ሳይሆን ሌላ መንገድ እንድትሞክር የሚነግርህ ምልክት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_362",
+    "text": "መውደቅ ነውር አይደለም፤ ከወደቁበት ሳይነሱ መቅረት ነው የሚያሳዝነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_363",
+    "text": "ከስህተትህ ጋር ከተማርክ ውድቀትህ ትልቁ አስተማሪህ ይሆናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_am_364",
+    "text": "ሰባት ጊዜ ብትወድቅ ስምንት ጊዜ ተነሳ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_365",
+    "text": "እንቅፋት ያላጋጠመው መንገድ ብዙ ጊዜ ወደ ከፍታ አይወስድም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_366",
+    "text": "ስህተቱን መቀበል የጀመረ ሰው መሻሻሉን ጀምሯል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_367",
+    "text": "በውድቀትህ ጊዜ ከአጠገብህ የቆሙ ሰዎች እውነተኛ ወዳጆችህ ናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_am_368",
+    "text": "ብዙ ጊዜ የሞከረና የወደቀ ሰው ምንም ካልሞከረ ሰው ይበልጥ ያውቃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_369",
+    "text": "የተሰበረ ማሰሮም በጥበብ ሲታይ አዲስ ትምህርት ይሰጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_370",
+    "text": "ዛሬ ያልተሳካልህ ነገር ነገ ሊሳካልህ የሚችል ዝግጅት ሊሆን ይችላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_371",
+    "text": "ስህተትን በሰው ላይ ከማላከክ መማርን ምረጥ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_372",
+    "text": "ወርቅ በእሳት ሲፈተን ነው እውነተኛ ብርሃኑ የሚወጣው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_373",
+    "text": "ምቾትህን ሳትለቅ አዲስ ቁመት ላይ አትደርስም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_374",
+    "text": "በየቀኑ ከትናንት ማንነትህ በትንሹ መሻሻል ትልቅ ድል ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_375",
+    "text": "እንደ ዛፍ በዝግታና በጽናት እደግ፤ ሥርህ ይጠናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_376",
+    "text": "አስቸጋሪ ጊዜያት በውስጥህ የተደበቀውን ጥንካሬ ያወጡታል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_am_377",
+    "text": "የምትማረው አዲስ ነገር ዛሬ ባይቀልህ ነገ ቀላል ይሆናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_am_378",
+    "text": "ራስህን ከሌሎች ጋር ሳይሆን ከትናንቱ ማንነትህ ጋር አወዳድር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_379",
+    "text": "የተፈተነ አእምሮ በእሳት እንደተፈተነ ብረት ይበልጥ ይጠነክራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_am_380",
+    "text": "ዕድገት የሚመጣው ከሚያስጨንቅ ፈተናና ከሚያበረታታ ትምህርት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_381",
+    "text": "አሮጌ ልማዶችን ሳታወልቅ አዲስ ሕይወት አትለብስም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_382",
+    "text": "ማደግ ከፈለግክ ስለ ማንነትህ ሐቀኛ አስተያየት የሚሰጡህን አዳምጥ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_383",
+    "text": "ትንሽ ዘር በትክክለኛ አፈር ላይ ስትወድቅ ደን ትሆናለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_am_384",
+    "text": "ለውጥ ሕመም ቢኖረውም አለማደግ ግን የባሰ ጸጸት ያመጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_385",
+    "text": "መልካም ባሕርይ ማንም ሳያይህ በምታደርገው ሥራ ይገነባል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_386",
+    "text": "ስሜትህን መግዛት ስትችል ሕይወትህን በሚገባ ትመራለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_387",
+    "text": "ቃልህን መጠበቅ ለራስህና ለሌሎች የምታሳየው ትልቅ ክብር ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_388",
+    "text": "የምትሆነው ሰው የሚወሰነው በየቀኑ በምትመርጣቸው ጥቃቅን ውሳኔዎች ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_389",
+    "text": "ቀንህን ከማን ጋር እንደምታሳልፍ ልብ በል፤ ባሕርይ በዝምታ ይተላለፋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_am_390",
+    "text": "ራስህን ማሻሻል የጀመርክ ቀን ዓለምንም ማሻሻል ትጀምራለህ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_391",
+    "text": "ከመውቀስ ይልቅ መፍትሔ መፈለግ የብስለት ምልክት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_392",
+    "text": "ትሕትና፣ ሐቀኝነትና ትጋት መቼም የማያረጁ ጌጦች ናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_393",
+    "text": "ለራስህ የሰጠኸውን ቃል አክብር፤ በራስ መተማመን ከዚያ ይጀምራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_394",
+    "text": "ክፉ ልማድን ለማስወገድ መልካም ልማድን በቦታው ተካ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_395",
+    "text": "የሌላውን መውደቅ ከመመኘት የራስህን መነሳት ላይ አተኩር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_396",
+    "text": "በየዓመቱ አንድ አዲስ ክህሎትና አንድ መልካም ልማድ አዳብር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_397",
+    "text": "ፈጠራ በአንድ የተለመደ ነገር ውስጥ አዲስ ዓይን ይዞ ማየት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_398",
+    "text": "ስህተት የምትመስል ጭረት አንዳንዴ ወደ ውብ ስዕል ትቀየራለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_am_399",
+    "text": "አእምሮህ ሲያርፍና ሲዝናና ብዙ ድንቅ ሐሳቦች ይመጣሉ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_400",
+    "text": "ጥበብ ከልብ ሲፈልቅ የሰዎችን ነፍስ ሳይጠይቅ ይነካል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_401",
+    "text": "በድፍረት አዲስ ነገር የማይሞክር ሰው የራሱን ድምፅ አያገኝም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_402",
+    "text": "ለመፍጠር ፍጹም መሳሪያ አትጠብቅ፤ ባለህ ጀምር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_403",
+    "text": "ጥያቄን በተለየ መንገድ መጠየቅ አዲስ መልስ ይወልዳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_am_404",
+    "text": "ምናብህን አታሰረው፤ ዛሬ እንግዳ የመሰለ ሐሳብ ነገ መንገድ ይከፍታል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_am_405",
+    "text": "የማዳመጥና የማየት ችሎታህን ስታሰፋ ፈጠራህም ይበዛል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_406",
+    "text": "የተለየ ሐሳብ ይዞ መቆም የአዳዲስ ጥበቦች መጀመሪያ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_407",
+    "text": "ባሕልህንና ታሪክህን ጠብቀህ አዲስ ቀለም ጨምርበት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_408",
+    "text": "እያንዳንዱ ሰው በውስጡ ሊወጣ የሚጠብቅ አንድ ልዩ ዘፈን አለው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_409",
+    "text": "ተፈጥሮ በዝምታ ትናገራለች፤ በእርጋታ ያዳመጠ ጥበቧን ይረዳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_410",
+    "text": "ወንዝ ድንጋዩን በጉልበት ሳይሆን በቀጣይነት ያለሰልሰዋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_411",
+    "text": "ምድርን የምንንከባከብ ከሆነ ምድርም በበረከት ትጠብቀናለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_412",
+    "text": "አበባ ሳይጮህ በውበቱ ብቻ ንቦችን ወደ ራሱ ይጠራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_413",
+    "text": "ተራሮች ለዘመናት ጸንተው ይቆማሉ፤ ትዕግሥትን ከእነሱ ተማር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_414",
+    "text": "ዝናብ ሲጥል ለመልካሙም ለክፉውም እኩል ይወርዳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_415",
+    "text": "ከክረምቱ ጭጋግ በኋላ የመስከረም ፀሐይ ዓለምን ታበራለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_416",
+    "text": "አንድ ዛፍ ብዙ ዓመታት ጥላ ይሰጣል፤ ዛሬ መትከል የነገ ስጦታ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_417",
+    "text": "የወፎች ዝማሬ የጠዋቱን ሰላም ያበስራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_418",
+    "text": "ሰማይ በደመና ቢሸፈንም ከበላዩ ሰማያዊነቱ አልተለወጠም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_419",
+    "text": "ፍሬ የሞላበት ዛፍ ቅርንጫፉን ዝቅ ያደርጋል፤ ትሕትና እንዲሁ ናት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_420",
+    "text": "ከተፈጥሮ ጋር የተስማማ ሰው የልቡን እረፍት ያገኛል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_421",
+    "text": "ጤና የሌለው ሀብት በወርቅ ሳጥን የተቀመጠ ባዶ ዕቃ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_422",
+    "text": "ሰውነትህ የሕይወትህ ቤት ነው፤ በንጽሕናና በእንክብካቤ ጠብቀው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_423",
+    "text": "በቂ እንቅልፍና እረፍት ለአእምሮህ ድካም ምርጥ መድኃኒት ናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_424",
+    "text": "ንጹሕ ውሃ፣ ቀላል ምግብና የዕለት እንቅስቃሴ ጤናን ያጸናሉ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_425",
+    "text": "ጭንቀት አእምሮን ብቻ ሳይሆን አካልንም ቀስ ብሎ ያዳክማል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_426",
+    "text": "የዛሬው የጤና እንክብካቤ የነገው ነጻነትህ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_am_427",
+    "text": "በየቀኑ በእግር መራመድ ልብህንና ሐሳብህን ያድሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_am_428",
+    "text": "መከላከል ከመታከም ይቀላል፤ ጤናህን ሳትታመም ጠብቅ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_429",
+    "text": "ሳቅ ለነፍስ ጤና፣ ፈገግታ ለልብ ሙቀት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_430",
+    "text": "ሚዛናዊ ሕይወት የጤና ዋና መሠረት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_am_431",
+    "text": "ከመጠን ያለፈ ድካም ሳይሆን በልክ የተከፋፈለ ሥራና እረፍት ያቆይሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_432",
+    "text": "ጤናማ አእምሮ በጤናማ ሰውነት ውስጥ በሰላም ይኖራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_433",
+    "text": "ሥራ ፈጠራ ችግርን በማማረር ሳይሆን በመፍትሔ ዓይን ማየት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_am_434",
+    "text": "ትልቅ ድርጅት በአንዲት ትንሽና ታማኝ አገልግሎት ይጀምራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_435",
+    "text": "የደንበኛህን እምነት ካተረፍክ ከሁሉም ማስታወቂያ በላይ ይጠቅምሃል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_436",
+    "text": "የታሰበበት አደጋ መውሰድ የዕድገት መግቢያ በር ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_437",
+    "text": "ዋጋ ከመፍጠር በፊት ትርፍን ብቻ የሚያሳድድ ሥራ ዘላቂ አይሆንም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_438",
+    "text": "በገበያ ውስጥ ፍላጎትን ማዳመጥ ከመገመት የበለጠ ውጤት ያመጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_439",
+    "text": "በትንሽ ጥሪትና በትልቅ ትጋት ብዙ ድንቅ ሥራዎች ተገንብተዋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_440",
+    "text": "ትክክለኛ አጋሮችን መምረጥ የሥራውን ግማሽ ድል ማረጋገጥ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_am_441",
+    "text": "ለመለወጥ ዝግጁ ያልሆነ ንግድ ከዘመኑ ኋላ ይቀራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_442",
+    "text": "ያለ ሥርዓት የተያዘ ገንዘብ በቀዳዳ ከረጢት እንደተጨመረ እህል ይበተናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_443",
+    "text": "ከስህተት ፈጥኖ መማር ለሥራ ፈጣሪ ትልቁ ሀብት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_am_444",
+    "text": "በሰዎች ሕይወት ላይ እውነተኛ ጥቅም የሚያመጣ ሐሳብ ሁልጊዜ ቦታ ያገኛል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_445",
+    "text": "ቁርጠኝነት ማዕበሉ ቢበረታም መቅዘፊያውን አለመልቀቅ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_446",
+    "text": "መንገዱ ሲጠፋ መንገድ መፍጠር የቆራጦች ባሕርይ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_am_447",
+    "text": "ጽናት የሌለው ፍላጎት እንደ በጋ ጉም በቀላሉ ይበተናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_am_448",
+    "text": "አንድ ጊዜ ወሰንክ ማለት ከግማሹ በላይ አሸንፈሃል ማለት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_449",
+    "text": "የማይወገድ መሰናክል በጽናት ፊት ቀስ ብሎ ይለሰልሳል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_450",
+    "text": "ድካም ሲሰማህ ለምን እንደጀመርክ አስታውስ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_451",
+    "text": "ቀስ ብለህ ብትሄድም እንኳን አቁመህ አትቅር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_452",
+    "text": "ተራራው የሚወጣው በቁጣ ሳይሆን በማያቋርጥ እርምጃ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_am_453",
+    "text": "በሁኔታዎች የሚዋልል ሰው ግቡን በቀላሉ አይነካም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_am_454",
+    "text": "የዛሬው ትዕግሥትና ቁርጠኝነት የነገው ኩራት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_am_455",
+    "text": "ብዙዎች የሚያቆሙት ለድሉ ቅርብ በደረሱበት ሰዓት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_456",
+    "text": "የልብህ አቋም ጠንካራ ሲሆን የውጭው ወሬ ድምፁ ይጠፋል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_457",
+    "text": "ሕይወት መጀመሪያ ፈተና ትሰጣለች፤ ከዚያም ትምህርቱን ታስተምራለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_am_458",
+    "text": "የሰዎችን እውነተኛ ማንነት የምታውቀው ጥቅማቸው ሲቀር ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_459",
+    "text": "ሁሉም ነገር አላፊ ነው፤ ደስታም አይቆይም ሐዘንም አይዘልቅም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_am_460",
+    "text": "ከሁሉም ሰው አንድ ጠቃሚ ትምህርት መቅሰም ይቻላል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_am_461",
+    "text": "በዝምታ ያለፈች አንዲት ቀን ከብዙ ጩኸት ይበልጥ ትምህርት ትሰጣለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_462",
+    "text": "የምትዘራውን ታጭዳለህ፤ ፍቅር የዘራ ፍቅር ያገኛል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_463",
+    "text": "ከቁሳቁስ ይልቅ በመልካም ትዝታና በወዳጅነት ሀብታም ሁን።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_am_464",
+    "text": "ልምድ በጣም ውድ አስተማሪ ናት፤ ነገር ግን ትምህርቷ አይረሳም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_465",
+    "text": "በእርጅና ጊዜ የሚቆጨው ያልተሳካ ነገር ሳይሆን ያልተሞከረው ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_am_466",
+    "text": "ሰውን በልብሱ ሳይሆን በተግባሩና በባሕርዩ መዝን።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_467",
+    "text": "ትሕትና በከፍታ ላይ ሳለህ እንዳትወድቅ ትጠብቅሃለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_468",
+    "text": "አንዲት ደግ ቃል የቀዘቀዘ ልብን ታሞቃለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_469",
+    "text": "ደግነት ቋንቋ የላትም፤ ዓለም ሁሉ በቀላሉ ይረዳታል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_470",
+    "text": "የሰው ቀን እንዲያምር የምትረዳ ከሆነ የአንተም ቀን ይበራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_am_471",
+    "text": "መልካምነትህ ቢረሳም ያደረግከው ደግነት በልብህ ውስጥ ሰላም ያኖራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_am_472",
+    "text": "ጨዋነትና ርኅራኄ የድክመት ሳይሆን የጥልቅ ጥንካሬ ምልክቶች ናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_473",
+    "text": "ሊመልስልህ የማይችለውን ሰው መርዳት እውነተኛ ልግስና ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_am_474",
+    "text": "በጨለማ መንገድ ላይ ለሌላው ሰው መብራት ስታበራ መንገድህም ይበራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_475",
+    "text": "ትንሽ ደግነት ትልቅ ተስፋን ትወልዳለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_476",
+    "text": "ሰው በሚናገርህ ሳይሆን በአንተ ልብ ስፋት ምላሽ ስጥ።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_am_477",
+    "text": "ሁልጊዜ ሐቀኛ፣ ሁልጊዜ ጨዋ፣ ሁልጊዜም ርኅሩኅ ለመሆን ጣር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_am_478",
+    "text": "ርኅራኄ ያለበት እጅ ከብዙ ሀብት ይበልጥ ሕይወትን ይለውጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_am_479",
+    "text": "ለውጥን መፍራት የወቅቶችን መፈራረቅ እንደመፍራት ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_am_480",
+    "text": "አንድ ምዕራፍ ሳይዘጋ አዲስ ምዕራፍ አይጀመርም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_481",
+    "text": "ከነፋሱ ጋር መታገል ሳይሆን በጥበብ መታጠፍ ዛፉን ያድናል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_482",
+    "text": "ዓለምን መለወጥ ከፈለግክ መጀመሪያ ከራስህ ጠዋት ጀምር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_483",
+    "text": "ትናንት ያስፈለገህ ዛሬ ላይ ላይጠቅምህ ይችላል፤ በጥበብ ቀይር።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_484",
+    "text": "ለውጥ ሁልጊዜ ከትንሽ እርምጃ ይጀምራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_am_485",
+    "text": "ያለፈው በር ሲዘጋ በሌላ ጎን ያለውን መስኮት ተመልከት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_am_486",
+    "text": "መላመድ የቻለ ሰው በማንኛውም ወቅት ጸንቶ ይኖራል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_am_487",
+    "text": "አዲስ ቀን አዲስ ዕድል፣ አዲስ ተስፋና አዲስ እይታ ይዞ ይመጣል።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_488",
+    "text": "አሮጌውን በምስጋና ሸኘው፤ አዲሱን በድፍረት ተቀበለው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_am_489",
+    "text": "የማይለወጠው ነገር ለውጥ ራሱ ብቻ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_490",
+    "text": "እውነት ትቀጥናለች እንጂ አትበጠስም።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_am_491",
+    "text": "ውሸት በፈጣን እግር ትሮጣለች፤ እውነት ግን በዝግታ ሄዳ ትደርስባታለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_am_492",
+    "text": "ሐቀኝነት ከሁሉም ውድ ጌጥ ይበልጥ ሰውን ታስከብራለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_493",
+    "text": "እውነትን ለመደበቅ ብዙ ውሸቶች ያስፈልጋሉ፤ እውነት ግን ራሷን ትጠብቃለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_am_494",
+    "text": "የተናገርከው እውነት መራር ብትሆንም ዘላቂ መድኃኒት ናት።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_am_495",
+    "text": "ንጹሕ ቃልና ሐቀኛ ተግባር የታላቅ ባሕርይ መለያዎች ናቸው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_am_496",
+    "text": "እውነት በጨለማ ውስጥም ቢሆን ቀስ ብላ ትበራለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_am_497",
+    "text": "ራስህን ሳታታልል መኖር ከሁሉም ነጻነቶች ትልቁ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_am_498",
+    "text": "የሐቀኛ ሰው ቃል ከፊርማ በላይ ጽኑ ነው።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_am_499",
+    "text": "እውነትን በፍቅርና በትሕትና ስትናገር ልብን ትከፍታለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_am_500",
+    "text": "ሐቀኝነት ዛሬ ውድ ብትመስልም ነገ ታላቅ ሰላም ትገዛለች።",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  }
+]

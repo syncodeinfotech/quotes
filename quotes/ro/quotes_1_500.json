@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "quote_ro_001",
+    "text": "Nu pentru că lucrurile sunt grele nu îndrăznim, ci pentru că nu îndrăznim sunt grele.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_002",
+    "text": "Cine așteaptă vântul perfect rămâne veșnic cu pânzele strânse pe țărm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_003",
+    "text": "Un pas făcut astăzi valorează mai mult decât o sută de planuri păstrate pentru mâine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_004",
+    "text": "Începutul este cea mai importantă parte a oricărei lucrări.",
+    "author_id": "author_005",
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_005",
+    "text": "Nu întreba dacă drumul e ușor, ci dacă te duce acolo unde îți dorești să ajungi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_006",
+    "text": "Fiecare zi senină începe cu hotărârea de a nu te da bătut înainte să se ivească zorii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_007",
+    "text": "Dorința aprinde scânteia, dar fapta este cea care întreține focul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_008",
+    "text": "Când simți că obosești, amintește-ți de ce ai pornit la drum și cât ai străbătut deja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_009",
+    "text": "Curajul de a începe cu stângul bate întotdeauna perfecțiunea care stă pe loc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_010",
+    "text": "Niciun râu nu își cere scuze stâncilor pe care le ocolește ca să ajungă la mare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_011",
+    "text": "Mișcarea naște elan: uneori nu ai nevoie de inspirație ca să începi, ci să începi ca să vină inspirația.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ro_012",
+    "text": "Buturuga mică răstoarnă carul mare, iar gestul mărunt de azi schimbă toată ziua de mâine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_013",
+    "text": "Succesul adevărat nu face gălăgie; se vede în liniștea celor care și-au făcut treaba până la capăt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_014",
+    "text": "Încet și sigur ajunge departe cel care nu se întoarce din drum la prima umbră.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_015",
+    "text": "Cununile se împletesc din răbdarea zilelor obișnuite, nu din norocul unei singure clipe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_016",
+    "text": "Nu măsura reușita după cât de sus te aplaudă alții, ci după cât de drept dormi noaptea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_017",
+    "text": "Cel mai trainic succes crește atunci când bucuria muncii întrece dorința de laudă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_018",
+    "text": "Urcușul îi obosește pe mulți, dar priveliștea de sus răsplătește doar pe cei care au continuat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_019",
+    "text": "Când îți stăpânești propriile slăbiciuni, nicio biruință din afară nu mai pare de neatins.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_020",
+    "text": "Izvorul nu devine fluviu dintr-odată, ci adunând picătură cu picătură fără să se plângă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_021",
+    "text": "Adevărata izbândă este să lași locul în care ai muncit mai limpede și mai bun decât l-ai găsit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_022",
+    "text": "Cine seamănă cu chibzuință primăvara nu se miră de roadele bogate ale toamnei.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_023",
+    "text": "Nu copia urma altcuiva dacă vrei să ajungi la propriul tău vârf.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_024",
+    "text": "Omul statornic nu așteaptă aplauze pe la jumătatea scării; urcă până când munca vorbește singură.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_025",
+    "text": "O viață necercetată nu merită trăită.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_026",
+    "text": "Viața nu se adună în ani numărați pe calendar, ci în clipe în care ai fost cu adevărat prezent.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_027",
+    "text": "Unele capitole se încheie fără lămuriri, ca să facă loc paginilor care nu s-au scris încă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_028",
+    "text": "Apa trece, pietrele rămân, iar sufletul învață ce merită păstrat și ce trebuie lăsat să curgă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_029",
+    "text": "Să trăiești frumos înseamnă să nu lași grijile de mâine să-ți fure lumina zilei de azi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_030",
+    "text": "Fiecare anotimp al omului își are rostul lui: unele ne înfloresc, altele ne întăresc rădăcinile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_031",
+    "text": "Nu tot ce se sfârșește este o pierdere; uneori e doar eliberare de o povară purtată prea mult.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_032",
+    "text": "Între două grabe ale lumii, viața adevărată stă în zâmbetul tihnit de la o masă simplă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_033",
+    "text": "Drumul nu devine mai neted peste noapte, dar pașii tăi devin tot mai siguri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_034",
+    "text": "Viața ne întinde mereu două căi: să ne plângem de ploaie sau să învățăm să privim cum înverzește pământul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_035",
+    "text": "Cine nu uită să se mire de lucrurile mici nu va îmbătrâni niciodată cu sufletul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_036",
+    "text": "Oamenii pleacă și revin, însă felul în care i-ai făcut să se simtă rămâne pentru totdeauna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_037",
+    "text": "Dragostea adevărată nu ține socoteala gesturilor făcute, ci se bucură de binele celuilalt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_038",
+    "text": "Acolo unde iubirea este sinceră, tăcerea dintre doi oameni nu e niciodată stânjenitoare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_039",
+    "text": "Nu iubi cu teama că vei pierde, ci cu blândețea că ai avut norocul să simți atât de adânc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_040",
+    "text": "Iubirea nu leagă aripile celui de lângă tine; le ocrotește ca să poată zbura în siguranță.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_041",
+    "text": "Un cuvânt rostit cu tandrețe la momentul potrivit vindecă mai mult decât o mie de daruri scumpe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_042",
+    "text": "Dragostea se dovedește mai puțin în promisiuni mărețe și mai mult în răbdarea din zilele cenușii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_043",
+    "text": "Cine iubește cu adevărat nu caută să schimbe omul de lângă el, ci îl ajută să înflorească.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_044",
+    "text": "În sufletul în care sălășluiește iubirea, ura nu mai găsește loc să se așeze.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_045",
+    "text": "Când doi oameni trag în aceeași parte cu inimile deschise, niciun vis nu pare prea greu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_046",
+    "text": "Dragostea matură știe să spună și „îmi pare rău”, nu doar „te iubesc”.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ro_047",
+    "text": "Măsura iubirii nu stă în cât de des te privești în ochii celuilalt, ci în faptul că priviți în aceeași zare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_048",
+    "text": "Fiecare inimă poartă un loc cald pentru cei care i-au ascultat temerile fără să le judece.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_049",
+    "text": "Singura cale de a avea un prieten este să fii unul.",
+    "author_id": "author_016",
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_050",
+    "text": "Prietenul adevărat se cunoaște când se închide petrecerea și rămân doar grijile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_051",
+    "text": "Nu numărul cunoștințelor îți face viața bogată, ci doi-trei oameni cărora le poți spune totul fără ocolișuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_052",
+    "text": "O prietenie trainică supraviețuiește distanței pentru că se sprijină pe loialitate, nu pe obișnuință.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_053",
+    "text": "Prietenul sincer îți spune adevărul care doare cu blândețea unui om care vrea să te ridice.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_054",
+    "text": "La nevoie, o mână întinsă în tăcere vorbește mai răspicat decât o sală plină de încurajări.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_055",
+    "text": "Cu un prieten bun, drumul lung pare scurt, iar necazul împărțit se micșorează la jumătate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_056",
+    "text": "Păstrează-i aproape pe cei care se bucură sincer de reușita ta fără umbră de invidie.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_057",
+    "text": "Prietenia adevărată nu îți cere să porți mască; te lasă să fii obosit, stângaci și real.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_058",
+    "text": "Râsul împărtășit cu oameni dragi este unul dintre cele mai ieftine și mai sigure leacuri ale sufletului.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_059",
+    "text": "Cine își apără prietenul și când acesta nu e de față merită toată încrederea lumii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_060",
+    "text": "Prietenii sunt familia pe care sufletul și-o alege de bunăvoie de-a lungul drumului.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ro_061",
+    "text": "Fericirea vieții tale depinde de calitatea gândurilor tale.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_062",
+    "text": "Fericirea nu bate la ușă atunci când totul e perfect, ci se așază tăcut când înveți să mulțumești pentru ce ai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_063",
+    "text": "Cine aleargă veșnic după mai mult uită să se bucure de ceea ce are deja în palme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_064",
+    "text": "O cafea caldă dimineața, un cer curat și o conștiință împăcată valorează mai mult decât orice lux.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_065",
+    "text": "Bucuria nu se cumpără cu galbeni, ci se adună din gesturi firești și inimi liniștite.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_066",
+    "text": "Nu amâna fericirea până după următorul examen, până după următoarea casă sau până după următorul an.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_067",
+    "text": "Fericirea crește atunci când o împarți și se ofilește atunci când o păzești cu egoism.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_068",
+    "text": "Cel mai senin om nu este cel fără necazuri, ci cel care știe să se bucure printre ele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_069",
+    "text": "Mulțumirea interioară face dintr-o odaie modestă un palat luminos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_070",
+    "text": "Caută bucuria în ceea ce construiești zi de zi, nu doar în capătul îndepărtat al drumului.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_071",
+    "text": "Un zâmbet neprefăcut este dovada că sufletul a găsit, măcar pentru o clipă, măsura bună a lucrurilor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_072",
+    "text": "Fericirea nu cere zguduituri mari; iubește diminețile tihnite și oamenii fără răutate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_073",
+    "text": "Bucuria și durerea sunt de nedespărțit.",
+    "author_id": "author_029",
+    "category_ids": [
+      "cat_007",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ro_074",
+    "text": "Rana este locul pe unde intră lumina în tine.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_007",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ro_075",
+    "text": "Tristețea nu este o rușine; e dovada că ceva a contat cu adevărat pentru inima ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ro_076",
+    "text": "Lacrimile care nu se tem să curgă spală praful greu adunat peste suflet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_077",
+    "text": "Uneori nu ai nevoie să îți spună cineva că va fi bine, ci doar să stea lângă tine în liniște.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_078",
+    "text": "Și cea mai grea tristețe își consumă puterea, dacă nu o hrănești cu disperare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_079",
+    "text": "Durerea trecută ne face mai blânzi cu rănile pe care alții încă le poartă ascunse.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_080",
+    "text": "Dorul este felul sufletului de a ține caldă amintirea cuiva care i-a schimbat lumea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ro_081",
+    "text": "Nu te grăbi să zâmbești cu sila; lasă inima să se vindece în ritmul ei firesc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_082",
+    "text": "Chiar și nopțile lungi de iarnă au un capăt neclintit, pe care nu-l poate opri nicio umbră.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_083",
+    "text": "Din cenușa unei pierderi se nasc adesea cele mai sincere întrebări despre ce merită iubit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_084",
+    "text": "Oamenii care au cunoscut adânc tristețea recunosc cel mai repede lumina atunci când revine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_085",
+    "text": "Lasă totul să ți se întâmple: frumusețe și spaimă. Mergi mai departe. Niciun sentiment nu este final.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_008",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_086",
+    "text": "Nu ceea ce privești contează, ci ceea ce vezi.",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_008",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_087",
+    "text": "O singură lumânare aprinsă într-o cameră întunecată schimbă rostul întregii nopți.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_088",
+    "text": "Nu te micșora ca să încapi în așteptările strâmte ale altora; lumea are nevoie de lumina ta întreagă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_089",
+    "text": "Ceea ce faci cu drag și cu grijă lasă în urmă un ecou mai puternic decât orice discurs.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ro_090",
+    "text": "Orice stea pe care o admirăm ne amintește că întunericul nu are niciodată ultimul cuvânt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_091",
+    "text": "Dintr-un gând bun, păstrat cu credință, pot răsări fapte care schimbă o întreagă viață.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_092",
+    "text": "Nu aștepta să te descopere lumea; lucrează în așa fel încât munca ta să lumineze singură.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_093",
+    "text": "Oameni obișnuiți care nu s-au oprit au clădit cele mai neobișnuite lucruri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_094",
+    "text": "Vorba frumoasă spusă la timpul ei poate ridica un om care stătea gata să renunțe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_095",
+    "text": "Uită-te din când în când la cerul larg: îți amintește cât de mărunte sunt temerile de ieri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_096",
+    "text": "Sufletul care nu se satură să caute frumosul găsește scântei chiar și în ziua cea mai cenușie.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ro_097",
+    "text": "Mintea care caută mereu cusururi pierde bucuria lucrurilor simple care funcționează bine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_098",
+    "text": "Nu poți opri norii să treacă peste cer, dar poți alege să nu îți pierzi încrederea în soare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_099",
+    "text": "Gândul bun nu șterge greutățile, dar îți dă limpezimea de a găsi o cale prin ele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_100",
+    "text": "Acolo unde îți duci atenția în fiecare dimineață, acolo se va îndrepta întreaga ta zi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_101",
+    "text": "Când o ușă se închide cu zgomot, oprește-te o clipă și privește și ferestrele din jur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_102",
+    "text": "Speranța liniștită este forma cea mai sănătoasă de curaj pe care o putem purta în minte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_103",
+    "text": "Vorbește-ți în gând așa cum i-ai vorbi unui prieten drag care trece printr-o încercare grea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_104",
+    "text": "Optimismul adevărat nu închide ochii la rău, ci refuză să creadă că răul este singura soluție.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_105",
+    "text": "Din fiecare povară se poate scoate un rost, dacă o privești cu mintea trează și inima calmă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_106",
+    "text": "Îndoiala otrăvește începutul, dar încrederea limpezește pașii chiar și prin ceață.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_107",
+    "text": "Nu toate gândurile care îți trec prin minte merită crezute; alege-le pe cele care te clădesc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_108",
+    "text": "Cine vede binele din oameni îi face și pe ceilalți să își dorească să fie mai buni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_109",
+    "text": "Cine se cunoaște bine nu se clatină la orice vorbă aruncată în treacăt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_110",
+    "text": "Valoarea ta nu scade doar pentru că cineva nu are ochi să o vadă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ro_111",
+    "text": "Ai trecut deja prin zile despre care credeai că nu se vor mai sfârși; asta spune totul despre puterea ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_112",
+    "text": "Nu cere voie să ai o voce când gândul tău este cinstit și bine cumpănit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_113",
+    "text": "Compară-te doar cu omul care erai ieri; orice altă cursă îți fură liniștea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_114",
+    "text": "Încrederea adevărată nu are nevoie să se laude; merge dreaptă și vorbește cu măsură.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_115",
+    "text": "Respectul de sine începe în clipa în care îți ții promisiunile făcute propriei conștiințe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_116",
+    "text": "Stejarul nu se întreabă dacă alți copaci sunt mai înalți; își adâncește liniștit rădăcinile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_117",
+    "text": "Nu lăsa greșeala de ieri să îți dicteze cine ai voie să fii mâine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ro_118",
+    "text": "Îndoiala față de tine este adesea doar o obișnuință veche pe care o poți dezvăța pas cu pas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_119",
+    "text": "Când îți cunoști rădăcinile, furtuna te poate îndoi, dar nu te poate rupe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_120",
+    "text": "Adevărata siguranță se naște din pregătire și sinceritate, nu din orgoliu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_121",
+    "text": "Știu că nu știu nimic.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_122",
+    "text": "Cel care îi cunoaște pe alții este înțelept; cel care se cunoaște pe sine este luminat.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_123",
+    "text": "Nu lucrurile ne tulbură, ci părerile pe care ni le facem despre ele.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_124",
+    "text": "Vorba dulce mult aduce, iar tăcerea rostită la vremea ei ferește de multe păreri de rău.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_125",
+    "text": "Graba strică treaba, dar chibzuința prea lungă lasă ocazia să se răcească.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ro_126",
+    "text": "Înțelepciunea nu stă în a ști răspunsul la toate, ci în a pune întrebarea care limpezește totul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_127",
+    "text": "Ascultă cu urechile treze și cu inima potolită; adevărul vorbește rareori strigând.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_128",
+    "text": "Cine nu știe să piardă cu demnitate nu știe nici să câștige cu măsură.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_129",
+    "text": "Omul deștept își îndreaptă greșeala fără să se rușineze că a fost om.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ro_130",
+    "text": "Măsura bună face diferența dintre leac și otravă în aproape orice lucru al vieții.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_131",
+    "text": "Păstrează-ți cumpătul când ceilalți îl pierd; liniștea ta vede limpede ce alții scapă din vedere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_132",
+    "text": "Cine se grăbește să judece după înfățișare ajunge des să regrete după ce află povestea întreagă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_133",
+    "text": "Rădăcinile învățăturii sunt amare, dar roadele ei sunt dulci.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_134",
+    "text": "Cine are carte are parte, dar cine are și omenie își face drum oriunde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_135",
+    "text": "Educația adevărată nu umple mintea ca pe un coș, ci aprinde dorința de a înțelege lumea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_136",
+    "text": "Cel mai bun dascăl nu te învață ce să gândești, ci cum să nu îți pierzi judecata proprie.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ro_137",
+    "text": "Școala vieții nu dă vacanță și nici nu te scutește de lecțiile pe care le-ai tot amânat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_138",
+    "text": "O întrebare sinceră pusă de un copil valorează uneori cât un tratat gros.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_139",
+    "text": "Ceea ce se sădește cu răbdare în tinerețe ține umbră și la bătrânețe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_140",
+    "text": "Învățătura nu e o povară de dus în spate, ci o lumină pe care o duci înaintea pașilor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ro_141",
+    "text": "Respectul față de dascăl este semnul că prețuiești treptele pe care ai urcat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_142",
+    "text": "Adevărata cultură se vede mai ales în felul în care îți porți respectul față de cel mai slab.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_143",
+    "text": "Nu termina niciodată de învățat doar pentru că ai închis ultimul manual.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_144",
+    "text": "Cartea deschisă la vreme te ferește de drumurile înfundate ale ignoranței.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_145",
+    "text": "O investiție în cunoaștere aduce cea mai bună dobândă.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ro_146",
+    "text": "Să știi ceea ce știi și să știi ceea ce nu știi — aceasta este adevărata cunoaștere.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_147",
+    "text": "Fierul ruginește dacă nu este folosit, apa stătută își pierde limpezimea; tot astfel, lenea secătuiește puterea minții.",
+    "author_id": "author_026",
+    "category_ids": [
+      "cat_013",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_148",
+    "text": "Cunoașterea împărtășită nu se împuținează; dimpotrivă, prinde rădăcini și rodește de două ori.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_149",
+    "text": "Cine citește mult trăiește o mie de vieți și învață să nu se sperie de necunoscut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ro_150",
+    "text": "A ști mult fără să înțelegi oamenii e ca și cum ai avea o cheie fără să găsești ușa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_151",
+    "text": "Curiozitatea este motorul care ține mintea tânără indiferent de câte primăveri aduni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_152",
+    "text": "Fiecare om pe care îl întâlnești știe ceva ce tu încă nu ai avut prilejul să afli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_153",
+    "text": "Adevărata știință te face mai smerit, pentru că cu cât vezi mai departe, cu atât zarea se lărgește.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_154",
+    "text": "Nu te îndrăgosti de prima părere auzită; verifică, compară și gândește cu capul tău.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_155",
+    "text": "Cărțile bune nu îmbătrânesc niciodată; așteaptă liniștite un cititor pregătit pentru ele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_ro_156",
+    "text": "Mintea limpede pune ordine în fapte; mintea grăbită se încurcă în zvonuri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_157",
+    "text": "Familia este cuibul de unde înveți să zbori și limanul la care te întorci mereu fără să bați la ușă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ro_158",
+    "text": "Acasă nu este doar locul cu patru pereți, ci acolo unde ești așteptat cu inima deschisă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_159",
+    "text": "Cuvintele blânde ale părinților se aud uneori abia după mulți ani, dar răsună cel mai adânc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_160",
+    "text": "Nu există moștenire mai trainică pentru copii decât exemplul unei vieți trăite cinstit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_161",
+    "text": "Rădăcinile unei familii unite nu se rup nici când vânturile vremii bat din toate părțile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_162",
+    "text": "Între frați, certurile trec repede, însă sprijinul la greu ține cât o viață.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ro_163",
+    "text": "Masa strânsă în jurul celor dragi ține mai bine de foame sufletului decât orice ospăț bogat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_164",
+    "text": "Copiii nu ascultă mereu sfaturile rostite cu voce tare, dar imită întotdeauna ceea ce văd.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ro_165",
+    "text": "Prețuiește sfaturile bătrânilor din familie; au plătit scump experiența pe care ți-o dau în dar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_166",
+    "text": "O casă liniștită se zidește din răbdare, iertare și multe lucruri trecute cu vederea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_167",
+    "text": "Cine nu uită de unde a plecat își găsește întotdeauna drumul înapoi când se rătăcește.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_168",
+    "text": "Grija pentru cei bătrâni este datoria frumoasă a celor care au fost crescuți odinioară cu iubire.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_169",
+    "text": "Legăturile dintre oameni nu se strică peste noapte, ci din cuvintele nespuse lăsate să se adune.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_170",
+    "text": "Respectul este podețul fără de care nicio relație nu poate trece apele tulburi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_171",
+    "text": "Ascultă ca să înțelegi, nu doar ca să aștepți să îți vină rândul să răspunzi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_172",
+    "text": "Oamenii nu au nevoie de sfaturi repezi când inima îi doare; au nevoie de un umăr răbdător.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_173",
+    "text": "Într-o relație sănătoasă, fiecare își păstrează aerul și totuși alege să rămână aproape.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ro_174",
+    "text": "Nu răspunde la nervi cu nervi; focul nu s-a stins niciodată cu alt foc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_175",
+    "text": "Încrederea se zidește în ani și se clatină într-o clipă de nesinceritate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_176",
+    "text": "Adevărata apropiere începe atunci când nu îți mai e teamă să spui ce simți cu adevărat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_177",
+    "text": "Caută oameni care îți aduc pace în suflet, nu doar agitație și întrebări fără răspuns.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_178",
+    "text": "Greșelile se pot ierta, dar disprețul constant răcește și cea mai caldă inimă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ro_179",
+    "text": "Cine respectă timpul și limitele celuilalt știe ce înseamnă o prietenie matură.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ro_180",
+    "text": "Nu trage cu dinții de uși pe care celălalt le ține închise; uneori demnitatea cere să pleci încet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_181",
+    "text": "Munca cinstită nu a lăsat niciodată pe nimeni de rușine, chiar dacă uneori răsplata vine mai târziu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ro_182",
+    "text": "Palmele muncite au un rost mai limpede decât cuvintele meșteșugite spuse în zadar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_183",
+    "text": "Talentul deschide ușa, dar hărnicia este cea care te ține înăuntru când vine greul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_184",
+    "text": "Nu există scurtături trainice spre lucrul făcut cu adevărat bine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_185",
+    "text": "Cine muncește cu sârg și în zilele fără chef își face norocul cu propriile mâini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_186",
+    "text": "Fiecare meșter mare a stricat la început multe scânduri până a prins măsura dreaptă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ro_187",
+    "text": "Munca făcută din datorie obosește; munca făcută cu pricepere și grijă împlinește.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_188",
+    "text": "Hărnicia așază ordine în minte și alungă temerile fără temei.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_189",
+    "text": "Cei care seamănă doar plângându-se de căldură nu au motive să se mire de roada slabă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_190",
+    "text": "Îți cunoști adevărata tărie atunci când tragi cu drag la o treabă pe care nu o vede nimeni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_191",
+    "text": "O oră de muncă temeinică bate o zi întreagă de alergătură fără rost.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_192",
+    "text": "Nu te plânge că pământul e tare; apucă plugul cu răbdare și brazda se va deschide.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_193",
+    "text": "Imaginația este mai importantă decât cunoașterea.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ro_194",
+    "text": "Visele nu se pierd de vârstă; se sting doar atunci când încetezi să mai crezi în ele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_195",
+    "text": "Un vis fără pași mărunți rămâne o poveste frumoasă spusă la gura sobei.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_196",
+    "text": "Păstrează-ți visele mari și pașii cumpătați; așa ajungi departe fără să te pierzi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_197",
+    "text": "Nu îți lăsa visele în grija oamenilor care nu au avut niciodată curajul să le urmeze pe ale lor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_198",
+    "text": "Cine nu îndrăznește să viseze la ceva mai bun se mulțumește fără voie cu ce îi lasă alții.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_199",
+    "text": "Înalță-ți visul până la stele, dar ține picioarele bine sprijinite pe pământ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_200",
+    "text": "Fiecare casă mare a existat mai întâi ca o schiță tăcută în mintea cuiva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_ro_201",
+    "text": "Visele adevărate nu te lasă să te culci prea devreme, dar îți dau putere să te trezești dimineața.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_202",
+    "text": "Uneori drumul spre visul tău ocolește prin locuri neașteptate, dar acolo înveți ceea ce îți lipsea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_203",
+    "text": "Nu râde de visul mic al altcuiva; nici tu nu ai știut la început cât poate crește.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_204",
+    "text": "Sufletul care visează curat nu rămâne niciodată prizonierul unei singure camere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ro_205",
+    "text": "O călătorie de o mie de leghe începe cu un singur pas.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_206",
+    "text": "Cine aleargă după doi iepuri deodată se întoarce seara cu mâinile goale.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_207",
+    "text": "Un țel limpede luminează drumul chiar și atunci când pașii sunt încă înceți.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_208",
+    "text": "Nu îți umple ziua cu zgomot; alege trei lucruri care contează și du-le la bun sfârșit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_209",
+    "text": "Planul făcut pe hârtie îți scutește jumătate din poticnelile de pe drum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_210",
+    "text": "Obiectivele mari nu se înghit dintr-o dată; se taie în felii mici pentru fiecare zi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_211",
+    "text": "Nu e de ajuns să mergi repede dacă direcția este greșită.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_212",
+    "text": "Întreabă-te în fiecare seară dacă pașii de azi te-au apropiat, măcar cu o palmă, de ceea ce prețuiești.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_213",
+    "text": "Cine nu își alege singur ținta va sfârși muncind pentru planurile altora.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_214",
+    "text": "Rostul unui plan nu este să te lege de mâini, ci să nu te risipești în toate vânturile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_215",
+    "text": "Când direcția e dreaptă și voința rămâne trează, timpul devine aliatul tău.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ro_216",
+    "text": "Schimbă metoda când nu merge, nu țelul în care știi că merită să crezi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_217",
+    "text": "Adevăratul conducător nu merge în față ca să fie privit, ci ca să deschidă drumul pentru ceilalți.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_218",
+    "text": "Oamenii nu urmează un titlu scris pe ușă, ci caracterul pe care îl văd zi de zi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_219",
+    "text": "Cine știe să își recunoască greșeala câștigă mai mult respect decât cel care se preface fără pată.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_220",
+    "text": "A conduce bine înseamnă să ridici oameni în jurul tău, nu să îi ții mici ca să pari tu mai înalt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_221",
+    "text": "Autoritatea care se bazează pe frică ține puțin; cea care se bazează pe dreptate ține o viață.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_222",
+    "text": "Exemplul personal convinge mai repede decât o sută de porunci rostite de sus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_223",
+    "text": "Un om vrednic ascultă mai întâi pe cei tăcuți înainte să tragă concluzii pentru toată lumea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_224",
+    "text": "La reușită împarte lauda cu echipa; la greșeală pune umărul primul și asumă-ți partea ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_225",
+    "text": "Puterea adevărată se cunoaște după cât de blând te porți cu cel care nu îți poate întoarce niciun serviciu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_226",
+    "text": "Cuvântul dat și păstrat este cea mai trainică temelie a oricărei încrederi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_227",
+    "text": "Cine conduce cu răbdare nu își pierde oamenii în prima furtună.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_228",
+    "text": "Măreția unui conducător se vede și după felul în care pregătește lumea pentru ziua când el nu va mai fi acolo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_229",
+    "text": "Disciplina nu este o închisoare, ci podul care leagă intenția de împlinire.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_230",
+    "text": "Cine se stăpânește pe sine este mai puternic decât cel care cucerește cetăți.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_231",
+    "text": "Obiceiurile mici, repetate fără zgomot, croiesc caracterul mai adânc decât marile hotărâri de început de an.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_232",
+    "text": "Nu te baza doar pe chef; cheful vine și pleacă, însă statornicia rămâne la post.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_233",
+    "text": "Ordinea din jurul tău liniștește încet și furtuna din minte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_234",
+    "text": "Câte o picătură în fiecare zi sapă piatra mai sigur decât un torent de o singură oră.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_235",
+    "text": "A spune „nu” lucrurilor mărunte îți păstrează puterea pentru lucrurile care contează cu adevărat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_236",
+    "text": "Libertatea fără măsură se transformă repede în haos; disciplina îi dă formă și tărie.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_237",
+    "text": "Când îți respecți ora de muncă și ora de odihnă, viața își recapătă ritmul firesc.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ro_238",
+    "text": "Cei care își amână mereu datoriile cară zi de zi un sac tot mai greu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ro_239",
+    "text": "Statornicia într-un lucru mic te pregătește pentru încercările mari care vor veni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_240",
+    "text": "Voința crește atunci când o exersezi, exact ca brațul unui meșter care lucrează cu drag.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_241",
+    "text": "Nu avem puțin timp, ci pierdem mult.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_242",
+    "text": "Timpul nu are favoriți; tuturor ne dă aceeași zi, dar fiecare o cheltuiește altfel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_243",
+    "text": "Ceasul nu stă pe loc nici pentru cel grăbit, nici pentru cel care amână.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ro_244",
+    "text": "Lucrurile spuse prea târziu își pierd adesea jumătate din căldură.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_245",
+    "text": "Timpul vindecă rănile adânci, însă numai dacă nu le scormonești în fiecare seară.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ro_246",
+    "text": "Nu vinde ore bune din viața ta pe supărări mărunte care nu vor mai conta peste o lună.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_247",
+    "text": "Întoarce-ți fața spre cei dragi cât încă mai au timp să te audă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ro_248",
+    "text": "Cine nu își prețuiește minutele nu va ști ce să facă nici cu anii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_249",
+    "text": "Timpul este singura bogăție pe care, odată cheltuită, nicio muncă nu o mai aduce înapoi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_250",
+    "text": "Există o vreme pentru vorbă și o vreme pentru tăcere; înțeleptul le deosebește fără să se grăbească.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_251",
+    "text": "Nimic nu se grăbește în natură, și totuși totul se împlinește la ceasul potrivit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_252",
+    "text": "Prezentul este singurul loc în care timpul îți aparține cu adevărat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_253",
+    "text": "Nu trage de iarbă ca să crească mai repede; îi rupi rădăcina și nu mai prinde nimic.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_254",
+    "text": "Răbdarea nu înseamnă să stai fără să faci nimic, ci să îți păstrezi liniștea cât lucrezi și aștepți roada.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_255",
+    "text": "Și cea mai aspră iarnă își lasă loc primăverii la timpul cuvenit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_256",
+    "text": "Cei care au răbdare să coacă pâinea până la capăt nu mănâncă aluat crud.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_257",
+    "text": "Așteptarea făcută cu încredere pregătește inima pentru darul care urmează să vină.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ro_258",
+    "text": "Nici muntele nu s-a înălțat într-o noapte, nici omul nu se înțelepțește într-o zi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_259",
+    "text": "Cine sare peste treptele răbdării cade adesea înapoi chiar de lângă vârf.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_260",
+    "text": "Un cuvânt oprit la timp cu răbdare scutește uneori ani de părere de rău.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_261",
+    "text": "Ploaia liniștită udă pământul mai adânc decât furtuna care trece alergând.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_262",
+    "text": "Îngăduința față de propriile ritmuri este începutul unei creșteri sănătoase.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_263",
+    "text": "Răbdarea e puterea tăcută care îți ține mintea dreaptă când lucrurile se mișcă încet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_264",
+    "text": "Toate lucrurile trainice au nevoie de anotimpuri ca să se așeze.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ro_265",
+    "text": "Curajul este stăpânirea fricii, nu lipsa fricii.",
+    "author_id": "author_018",
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_266",
+    "text": "Cine se teme de fiecare val nu va afla niciodată cum e să plutești pe larg.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_267",
+    "text": "Curajul cel mai rar nu strigă pe câmpul de bătălie, ci spune adevărul când tăcerea e mai comodă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_268",
+    "text": "Uneori cel mai vitejesc lucru pe care îl poți face este să o iei de la capăt cu inima întreagă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ro_269",
+    "text": "Frica se mărește când o privești de departe; când faci un pas spre ea, își pierde jumătate din umbră.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_270",
+    "text": "A cere iertare cere mai mult curaj decât a rămâne îmbufnat cu orgoliul neatins.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ro_271",
+    "text": "Curajos este și omul care recunoaște că are nevoie de ajutor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_272",
+    "text": "O inimă dreaptă nu se îndoaie la prima amenințare a mulțimii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_273",
+    "text": "Mai bine un pas șovăitor spre bine decât o viață întreagă încremenită de frică.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_274",
+    "text": "Îndrăzneala chibzuită deschide drumuri pe care alții le-au ocolit ani de-a rândul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_ro_275",
+    "text": "Furtuna nu întreabă dacă ești pregătit; curajul înseamnă să ții cârma cu mâini ferme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_276",
+    "text": "Să fii blând într-o lume aspră cere un curaj pe care puțini îl prețuiesc la adevărata lui măsură.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_277",
+    "text": "Nu poți traversa marea doar stând și privind apa.",
+    "author_id": "author_009",
+    "category_ids": [
+      "cat_024",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_278",
+    "text": "Speranța este lumina mică pe care o ții aprinsă până se crapă de ziuă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ro_279",
+    "text": "Chiar și după cea mai aspră secetă, o singură ploaie întoarce câmpul la viață.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_280",
+    "text": "Atât timp cât omul nu își pierde nădejdea, drumul rămâne deschis.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_281",
+    "text": "Acolo unde pare că s-a sfârșit cărarea, se deschide uneori o potecă neașteptată.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_282",
+    "text": "Nu măsura ziua de mâine după norii grei ai serii de azi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_283",
+    "text": "Fiecare răsărit vine fără să întrebe cât de obosit ai fost cu o noapte înainte.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_284",
+    "text": "Speranța nu promite un drum lipsit de pietre, ci puterea de a trece peste ele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_285",
+    "text": "Cine seamănă cu nădejde lasă loc miracolului să lucreze în tăcere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_ro_286",
+    "text": "O veste bună poate întoarce într-o clipă ce părea blocat de luni de zile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_287",
+    "text": "Păstrează un colț de inimă neîntinat de cinism; acolo se naște mereu noul început.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ro_288",
+    "text": "Niciun întuneric nu poate stinge cu totul o rază mică de lumină.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ro_289",
+    "text": "Credința liniștită te ține drept chiar și atunci când nu vezi încă malul celălalt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_290",
+    "text": "Nu toate răspunsurile vin deodată; uneori trebuie să mergi un pas cu încredere ca să se lumineze următorul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_291",
+    "text": "Adevărata credință se vede în bunătatea faptei, nu în zgomotul vorbelor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_292",
+    "text": "Cine își pune nădejdea doar în lucruri trecătoare tremură la fiecare vânt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ro_293",
+    "text": "Rugăciunea sinceră nu schimbă doar lumea din afară, ci așază pace în cel care o rostește.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_294",
+    "text": "Încrederea în rostul vieții îți dă putere să nu te îneci în amănuntele grele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ro_295",
+    "text": "Acolo unde omul face tot ce ține de el cu inimă curată, se leagă și restul la timpul potrivit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_296",
+    "text": "Credința fără milă este ca o sobă frumoasă în care nu arde niciun lemn.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_297",
+    "text": "Nu te îndoi de semănătură doar pentru că iarna a fost mai lungă decât ai crezut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_298",
+    "text": "În momentele de tăcere adâncă, sufletul aude lucruri pe care graba zilei le acoperă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ro_299",
+    "text": "Convingerea dreaptă nu are nevoie să impună altora ce crede; luminează prin felul în care trăiește.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_300",
+    "text": "Să crezi în bine când răul face gălăgie este o formă senină de tărie lăuntrică.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_301",
+    "text": "Cine ține mânia ascunsă în sân se arde mai întâi pe sine însuși.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_302",
+    "text": "A ierta nu înseamnă să uiți răul sau să îl justifici, ci să refuzi să îl mai porți în spate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_303",
+    "text": "Ranchiuna este o povară grea pe care o plătești zilnic fără să îți aducă nimic bun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_304",
+    "text": "Iertarea adevărată eliberează mai ales pe cel care iartă, nu doar pe cel iertat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_305",
+    "text": "Nu uita să te ierți și pe tine pentru lucrurile pe care atunci nu știai să le faci mai bine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_306",
+    "text": "Pacea nu se cumpără cu răzbunare; răzbunarea doar deschide o datorie nouă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_307",
+    "text": "O inimă plină de supărări vechi nu mai are loc să primească bucurii noi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_308",
+    "text": "Cine a fost iertat vreodată cu adevărat știe cât de ușor devine sufletul după o vorbă bună.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_309",
+    "text": "A trece cu vederea o greșeală măruntă păstrează o prietenie care poate dura ani întregi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ro_310",
+    "text": "Sufletul mare nu coboară în mocirla certurilor ca să demonstreze că a avut dreptate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_311",
+    "text": "Iertarea este punte spre liniște; orgoliul este zid care te lasă singur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_312",
+    "text": "Uneori nu primești scuzele pe care le așteptai, dar îți poți dărui singur libertatea de a merge mai departe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_313",
+    "text": "Cine știe să spună „mulțumesc” din inimă descoperă că are mult mai mult decât credea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_314",
+    "text": "Recunoștința transformă o masă obișnuită în sărbătoare și o zi simplă într-un dar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_315",
+    "text": "Nu număra doar lipsurile; așază alături și lucrurile bune pe care ai ajuns să le iei de-a gata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_316",
+    "text": "Sănătatea, pâinea caldă și un om bun lângă tine nu sunt mărunțișuri, ci temelii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ro_317",
+    "text": "Un mulțumesc rostit la timp rămâne multă vreme în inima celui care l-a auzit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_318",
+    "text": "Recunoștința nu te face să stai pe loc; îți dă bucuria din care crești fără amărăciune.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_319",
+    "text": "Apreciezi cu adevărat apa curată abia când îți e sete; învață să îi mulțumești și când fântâna e plină.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_320",
+    "text": "Mulțumește și zilelor grele după ce trec; te-au învățat cine ești și cine îți este aproape.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_321",
+    "text": "Inima recunoscătoare nu are loc pentru invidie, pentru că se bucură de ce are deja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_322",
+    "text": "Oamenii buni care ți-au ieșit în cale au fost răspunsuri la rugăciuni pe care poate nici nu le-ai rostit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_323",
+    "text": "Când începi dimineața cu un gând de mulțumire, grijile intră mai încet pe ușă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_324",
+    "text": "Darul cel mai frumos pe care îl poți întoarce celor care te-au ajutat este să ajuți la rândul tău.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_325",
+    "text": "Pacea interioară nu vine atunci când se oprește lumea, ci când înveți să nu te mai cerți cu ea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_326",
+    "text": "O conștiință curată este cea mai moale pernă pe care poate dormi un om.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_327",
+    "text": "Nu răspunde la fiecare provocare; liniștea ta valorează mai mult decât o ceartă câștigată.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_328",
+    "text": "Acolo unde se lasă liniștea, adevărul își găsește singur locul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_329",
+    "text": "Păstrează-ți sufletul curat de zgomotul inutil al lumii și vei auzi ce îți trebuie cu adevărat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_330",
+    "text": "Armonia dintr-o casă valorează mai mult decât pereții bogat împodobiți.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ro_331",
+    "text": "Cine caută mereu cearta se îmbată de zgomot și uită ce dulce e tihna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_332",
+    "text": "A pleca dintr-o discuție zadarnică nu este slăbiciune, ci grijă față de propria pace.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_333",
+    "text": "Respiră adânc înainte să răspunzi; multe cuvinte grele nu se mai spun după trei secunde de liniște.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_334",
+    "text": "Liniștea adevărată nu se sperie de tăcere; o primește ca pe un prieten vechi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_ro_335",
+    "text": "Fiecare om care își îmblânzește mânia face lumea din jur un pic mai senină.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_336",
+    "text": "Nu lăsa lucrurile pe care nu le poți schimba să îți fure pacea lucrurilor pe care le poți îngriji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_337",
+    "text": "Cine caută numai lucrurile care se văd cu ochii pierde jumătate din taina lumii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_338",
+    "text": "Sufletul nu se hrănește cu grabă și laude, ci cu liniște, bunătate și adevăr.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_339",
+    "text": "Luminarea nu stă în vorbe înalte, ci în felul smerit în care tratezi omul de lângă tine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_340",
+    "text": "Ceea ce dăruiești din inimă fără să aștepți nimic înapoi nu se pierde niciodată.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_341",
+    "text": "Nu căuta departe liniștea pe care sufletul o păstrează deja sub straturile de griji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_342",
+    "text": "Tăcerea adâncă nu este goliciune, ci locul în care inima se adună laolaltă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_343",
+    "text": "Fiecare ființă poartă în ea o scânteie de lumină care merită privită cu respect.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_344",
+    "text": "Adevărata bogăție este ceea ce rămâne cu tine chiar și când pierzi tot ce ai adunat în casă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_345",
+    "text": "Măsura sufletului se vede în pacea pe care o lasă în urmă când pleacă dintr-o încăpere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_346",
+    "text": "Când îți ușurezi inima de ură și invidie, pașii devin deodată mai lini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_ro_347",
+    "text": "Nu te îndepărta de simplitate; în lucrurile neprefăcute se ascunde adesea ceea ce e sfânt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_348",
+    "text": "Lumea interioară cere aceeași grijă zilnică pe care o dai trupului și casei tale.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ro_349",
+    "text": "Când mănânci, mănâncă; când mergi, mergi; mintea împrăștiată în zece locuri nu trăiește nicăieri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_350",
+    "text": "Oprește-te din când în când și simte cum bate inima ta; asta e ancora ta cea mai sigură.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ro_351",
+    "text": "Ziua de ieri s-a dus, cea de mâine nu a sosit; nu îți risipi clipa singură pe care o ai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_ro_352",
+    "text": "Cine privește doar prin grija ceasului următor nu vede florile de pe marginea drumului.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_353",
+    "text": "Atenția întreagă oferită unui om este una dintre cele mai rare forme de respect.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_354",
+    "text": "Observă-ți gândurile ca pe niște nori care trec; nu trebuie să te agăți de fiecare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_355",
+    "text": "Adevărata odihnă începe atunci când nu îți mai fug grijile prin cap la fiecare minut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ro_356",
+    "text": "Gustă viața încet, ca pe o pâine caldă; graba nu lasă loc nici pentru miros, nici pentru bucurie.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_357",
+    "text": "Un pas făcut cu toată luarea-aminte liniștește mintea mai repede decât o fugă întreagă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_358",
+    "text": "Când asculți vântul prin frunze, îți amintești cât de simplu este să fii pur și simplu aici.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_359",
+    "text": "Nu te certa cu clipa de față; primește-o cu ochii deschiși și vezi ce poți clădi din ea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_360",
+    "text": "Fiecare dimineață liniștită, fără grabă și fără telefon, este un dar pentru mintea ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ro_361",
+    "text": "Experiența este numele pe care fiecare îl dă propriilor greșeli.",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_362",
+    "text": "Când greșești, nu te teme să îți îndrepți greșeala.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_031",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_363",
+    "text": "Nu e rușine să cazi pe drum; rușine e să rămâi jos și să dai vina pe piatră.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_364",
+    "text": "O greșeală înțeleasă la timp valorează mai mult decât o reușită venită din întâmplare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_365",
+    "text": "Cine nu a greșit niciodată fie nu a încercat nimic nou, fie nu își mai amintește începutul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_366",
+    "text": "Eșecul este o etapă de pe cărare, nu o etichetă bătută pe fruntea ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_367",
+    "text": "Scutură praful, păstrează lecția și lasă rușinea în urma ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_368",
+    "text": "Din vasele sparte ale tinereții învață olarul să țină mâna sigură la roată.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_369",
+    "text": "Câteodată o pierdere dureroasă te scutește de un drum greșit pe care ai fi mers ani întregi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_370",
+    "text": "A cădea înseamnă doar că ai avut îndrăzneala să te ridici din fotoliu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_371",
+    "text": "Greșeala devine înfrângere abia atunci când refuzi să înveți din ea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_372",
+    "text": "Un pas înapoi făcut cu capul sus îți ia avânt pentru saltul următor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_373",
+    "text": "Cine nu crește zi de zi se micșorează pe nesimțite odată cu obișnuințele vechi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_374",
+    "text": "Locul călduț este plăcut, dar niciun pom nu face fructe fără să simtă și frigul, și vântul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_375",
+    "text": "Evoluția nu face mereu salturi spectaculoase; adesea stă într-o alegere mai bună făcută tăcut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_376",
+    "text": "Nu te teme că ai depășit locuri și discuții care altădată ți se păreau potrivite.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_377",
+    "text": "Rădăcina crește în întuneric cu mult înainte să vadă lumea frunza verde.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_378",
+    "text": "Adevărata creștere se vede când reacționezi cu pace acolo unde înainte izbucneai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_379",
+    "text": "Fiecare an ar trebui să te lase mai blând cu alții și mai drept cu tine însuți.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_380",
+    "text": "Lasă în urmă obiceiurile care îți strâmtorează sufletul, chiar dacă îți sunt familiare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_381",
+    "text": "Nu te îndoi de creșterea ta doar pentru că se vede greu de aproape; și bradul crește pe tăcute.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_382",
+    "text": "Când înveți să spui „nu știu”, abia atunci începi să crești cu adevărat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_383",
+    "text": "Fiecare provocare pe care nu o ocolești lasă în tine un pic mai multă tărie.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_384",
+    "text": "Nu rămâne captiv în povestea veche despre cine ai fost acum cinci ani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_385",
+    "text": "Toți oamenii vor să schimbe lumea, dar nimeni nu se gândește să se schimbe pe sine.",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_033",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_386",
+    "text": "Caracterul nu se construiește în ziua de sărbătoare, ci în alegerile mici când nu te vede nimeni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_387",
+    "text": "Îmbunătățește-ți gândurile, apoi vorbele, iar faptele se vor îndrepta singure.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_388",
+    "text": "Cea mai bună investiție pe care o poți face este în mintea ta și în liniștea ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_389",
+    "text": "Fii propriul tău meșter răbdător: șlefuiește cu grijă, nu cu ciocanul nemilos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_390",
+    "text": "Respectă-ți propria promisiune așa cum ai respecta-o pe a unui om de seamă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_391",
+    "text": "Nu aduna doar lucruri în casă; adună și deprinderi care îți fac viața mai dreaptă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_392",
+    "text": "Cine se cercetează seara cu sinceritate nu repetă la nesfârșit aceeași greșeală.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_393",
+    "text": "Sănătatea caracterului se vede când alegi ce e corect chiar dacă e mai greu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_394",
+    "text": "Începe cu o singură deprindere bună și păstreaz-o până devine a doua ta fire.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_395",
+    "text": "Timpul petrecut cu oameni care te provoacă să gândești mai limpede este o binecuvântare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ro_396",
+    "text": "Când îți cunoști slăbiciunile cu blândețe, nu le mai lași să îți conducă alegerile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_397",
+    "text": "Creativitatea începe acolo unde îți dai voie să întrebi: „Dar dacă ar putea fi altfel?”",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_ro_398",
+    "text": "Nu aștepta o zi fără griji ca să creezi; tocmai lucrul mâinilor și al minții alungă grijile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_399",
+    "text": "O idee neobișnuită pare adesea ciudată până când cineva îi dă formă și viață.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_400",
+    "text": "Greșelile făcute pe hârtie sau în lut nasc uneori cele mai frumoase descoperiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_ro_401",
+    "text": "Simplitatea curată cere adesea mai multă măiestrie decât podoaba încărcată.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_402",
+    "text": "Păstrează-ți un caiet pentru gândurile care îți trec prin minte la ceasuri neașteptate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_403",
+    "text": "Nu te teme să începi cu o schiță stângace; prima versiune există doar ca să fie îndreptată.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_404",
+    "text": "Cine observă cu drag detaliile mărunte găsește subiecte și soluții acolo unde alții trec orbi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_405",
+    "text": "Arta adevărată vorbește inimii fără să ceară explicații lungi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_ro_406",
+    "text": "Curajul de a nu semăna cu toată lumea este începutul oricărei lucrări originale.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_407",
+    "text": "Uneori mintea găsește răspunsul abia după ce o lași să se plimbe liber fără presiune.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ro_408",
+    "text": "Fiecare om are un fel aparte de a privi lumea; dă-i glas fără să te ascunzi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_409",
+    "text": "Codrul nu întreabă cine trece pe cărare; își întinde umbra deopotrivă pentru toți.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_410",
+    "text": "Natura nu se grăbește niciodată și nu lasă nimic neterminat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_411",
+    "text": "O plimbare sub cerul liber pune în ordine gânduri pe care niciun zid nu le poate limpezi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_412",
+    "text": "Râul sapă stânca nu prin furie, ci prin statornicia blândă a fiecărui ceas.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_413",
+    "text": "Copacii care au crescut în vânt au rădăcinile cele mai adânci în pământ.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_ro_414",
+    "text": "Frunza care cade toamna nu moare degeaba; pregătește solul pentru mugurul primăverii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_415",
+    "text": "Dimineața cu rouă curată îți amintește că lumea se reînnoiește tăcut în fiecare zi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_416",
+    "text": "Muntele nu se laudă cu înălțimea lui; stă neclintit și îi primește pe cei care urcă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_417",
+    "text": "Când îngrijești o grădină, înveți fără cărți ce înseamnă grija, răbdarea și timpul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_418",
+    "text": "Cerul rămâne albastru deasupra norilor chiar și în cea mai mohorâtă zi de noiembrie.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_ro_419",
+    "text": "Adevărata bogăție a unui loc stă în apa curată, în aerul bun și în pădurea lăsată în picioare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_ro_420",
+    "text": "Fiecare floare își deschide petalele la timpul ei, fără să se ia la întrecere cu vecina.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_ro_421",
+    "text": "Sănătatea este bogăția tăcută pe care o observi cel mai bine abia când începe să lipsească.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_422",
+    "text": "Odihna bună nu este lene; este reparația de care are nevoie trupul ca să ducă ziua de mâine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_423",
+    "text": "Măsura în mâncare, mișcarea zilnică și liniștea minții sunt cei mai buni doctori fără leafă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_424",
+    "text": "Ai grijă de trupul tău cu blândețe; este singura casă în care vei locui toată viața.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_425",
+    "text": "Grija prea mare îmbolnăvește sufletul, iar sufletul obosit trage repede și trupul în jos.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_426",
+    "text": "Un somn adânc rezolvă uneori mai multe necazuri decât o noapte întreagă de frământări.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_427",
+    "text": "Nu îți vinde sănătatea ca să strângi bani cu care apoi să încerci să o cumperi înapoi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_428",
+    "text": "Aerul curat și mersul pe jos alungă încet oboseala adunată între pereți.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_429",
+    "text": "Bea apă la timp, ridică-te de pe scaun și nu uita să respiri pe deplin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_430",
+    "text": "Corpul îți șoptește mai întâi semne mărunte; ascultă-l înainte să fie nevoit să strige.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_431",
+    "text": "Bucuria și râsul din inimă ușurează sângele mai mult decât multe leacuri amare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_432",
+    "text": "A spune „ajunge pentru azi” îți apără vlaga pentru drumul cel lung.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_433",
+    "text": "Cine începe o treabă nouă cu gândul doar la câștig rapid uită să construiască încredere durabilă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_434",
+    "text": "O afacere sănătoasă crește atunci când rezolvă o nevoie adevărată a oamenilor, nu când vinde promisiuni goale.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ro_435",
+    "text": "Riscul chibzuit face parte din drum; cel nechibzuit e doar noroc pus pe masă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_436",
+    "text": "Ascultă cu atenție nemulțumirea clientului tău; acolo se ascunde următoarea îmbunătățire.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_437",
+    "text": "Niciun meșteșug sau negustor nu a rezistat mult timp dacă nu și-a respectat cuvântul dat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_438",
+    "text": "A construi pe cont propriu înseamnă să porți multe pălării, dar să nu pierzi niciodată măsura și cinstea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_ro_439",
+    "text": "Păstrează cheltuielile cu cap când merg lucrurile bine, ca să treci ușor prin sezoanele slabe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_440",
+    "text": "Începe cu ce ai în mână și fă bine lucrul mic; clădirea mare se ridică cărămidă cu cărămidă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_441",
+    "text": "Cea mai bună reclamă a unui om de cuvânt este munca lăsată în urma lui.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ro_442",
+    "text": "Cine se teme să schimbe planul când piața s-a schimbat rămâne legat de un țărm părăsit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_443",
+    "text": "Un partener cinstit și harnic valorează mai mult decât un sac de idei fără oameni care să le facă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ro_444",
+    "text": "Cine are un de ce pentru care să trăiască poate îndura aproape orice cum.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_445",
+    "text": "Voința neclintită își găsește potecă chiar și prin stânca pe care alții au ocolit-o.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_446",
+    "text": "Nu te opri doar pentru că îți tremură genunchii; mergi cu pași mai mici, dar mergi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_ro_447",
+    "text": "Cei care ajung departe nu au avut mereu cele mai bune condiții, ci refuzul de a ceda prea ușor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_ro_448",
+    "text": "Când vântul bate din față, îți îndoi puțin umerii și îți întărești pasul.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_449",
+    "text": "Dârzenia adevărată este tăcută: nu amenință, nu se laudă, pur și simplu nu se lasă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_450",
+    "text": "O ușă grea nu cedează la prima lovitură; uneori are nevoie de răbdarea celui care mai bate o dată.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_ro_451",
+    "text": "Adevăratul caracter iese la iveală atunci când drumul devine greu și nimeni nu te aplaudă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_452",
+    "text": "Nu lăsa oboseala unei seri să anuleze munca de luni de zile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_ro_453",
+    "text": "Cât timp respiri și îți păstrezi mintea limpede, niciun joc nu este pierdut de tot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_454",
+    "text": "Încăpățânarea îndreptată spre un scop bun devine statornicie.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_ro_455",
+    "text": "Cine sapă groapa altuia cade singur în ea, mai devreme sau mai târziu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_456",
+    "text": "Nu arunca piatra în fântâna din care poate va trebui într-o zi să bei apă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_457",
+    "text": "Nu tot ce strălucește pe tarabă e aur; privește de două ori înainte să pui inima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_458",
+    "text": "Acolo unde dai bani sau promisiuni fără măsură, află cine rămâne când nu mai ai ce oferi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ro_459",
+    "text": "Omul se cunoaște cu adevărat abia la drum lung, la mânie și la împărțeala câștigului.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_460",
+    "text": "Nu lua hotărâri mari când ești foarte mânios și nu face promisiuni mari când ești prea euforic.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_461",
+    "text": "Cine nu își vede bârna din propriul ochi găsește repede paiul din ochiul vecinului.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_462",
+    "text": "Câteodată ce crezi că e ghinion azi îți deschide ochii pentru un noroc mai trainic mâine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_ro_463",
+    "text": "Nu poți schimba pe nimeni cu sila; poți doar să alegi cât de aproape îl ții de viața ta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_464",
+    "text": "Trecutul este o școală bună, dar un loc prost în care să îți muți casa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_465",
+    "text": "Cine râde de pățania altuia uită cât de alunecos e drumul pentru toată lumea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_466",
+    "text": "Singuri putem face atât de puțin; împreună putem face atât de mult.",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_467",
+    "text": "Binele făcut fără martori răsună cel mai frumos în inima celui care l-a făcut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_468",
+    "text": "Un gest mic de grijă nu îți golește buzunarul, dar poate lumina întreaga săptămână a cuiva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_ro_469",
+    "text": "Nu aștepta să ai palate ca să dai o pâine; dărnicia se măsoară în inimă, nu în avere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_470",
+    "text": "Blândețea nu este slăbiciune; este puterea care a ales să nu rănească.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_471",
+    "text": "Nu poți ști niciodată ce povară duce în tăcere omul cu care te întâlnești pe stradă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_472",
+    "text": "O vorbă caldă nu costă nimic, dar uneori face mai mult decât un coș plin de daruri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_ro_473",
+    "text": "Binele se întoarce rar pe aceeași cărare pe care a plecat, dar se întoarce mereu la ceasul potrivit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_474",
+    "text": "Adevărata politețe vine din grija de a nu îl face pe celălalt să se simtă străin sau mic.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_475",
+    "text": "Dacă ai mai mult decât îți trebuie, lungește masa, nu ridica gardul mai sus.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_ro_476",
+    "text": "Răutatea strică mai întâi chipul și liniștea celui care o poartă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_477",
+    "text": "Nimic sub soare nu rămâne neschimbat; cine se încordează să oprească râul se obosește în zadar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_478",
+    "text": "Fiecare început nou poartă în el un pic de teamă și mult loc de speranță.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_ro_479",
+    "text": "Nu te agăța de haina care ți-a rămas mică doar pentru că te-a ținut cald în altă iarnă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_ro_480",
+    "text": "Schimbarea devine mai blândă atunci când îi ieși înainte, nu când te trage ea de mânecă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_481",
+    "text": "Chiar și pădurea își leapădă frunza uscată ca să poată îmbrăca verdele proaspăt.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_ro_482",
+    "text": "Nu poți merge pe un drum nou ținând privirea lipită doar de oglinda din spate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_ro_483",
+    "text": "Câteodată trebuie să renunți la ceea ce e comod ca să faci loc pentru ceea ce e adevărat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_ro_484",
+    "text": "Oamenii care se adaptează cu mintea deschisă nu se rup la prima schimbare a vremii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_485",
+    "text": "Orice sfârșit curat așază temelia unui capitol mai limpede.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_ro_486",
+    "text": "Schimbarea mare nu începe în stradă, ci în felul în care te porți în propria ta casă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_ro_487",
+    "text": "Noul drum cere uneori pași singuratici până când vin lângă tine cei care văd la fel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_ro_488",
+    "text": "Nu confunda rutina cu liniștea; uneori liniștea vine abia după ce ai curajul să schimbi ceva.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_489",
+    "text": "Fii sincer față de tine însuți și nu vei putea fi nesincer față de nimeni.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_490",
+    "text": "Minciuna are picioare scurte; adevărul vine uneori mai târziu, dar stă drept în picioare.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_ro_491",
+    "text": "Adevărul nu are nevoie de strigăte ca să fie crezut; minciuna are nevoie de mult zgomot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_492",
+    "text": "Cinstea nu e o modă de duminică, ci felul în care rămâi întreg și când nu te privește nimeni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_ro_493",
+    "text": "Mai bine un adevăr spus curat decât o minciună învelită în vorbe dulci.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_ro_494",
+    "text": "Adevărul spus fără milă taie ca o lamă; spus cu bunătate, deschide ochii și vindecă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_ro_495",
+    "text": "Cine nu își minte propria conștiință merge cu fruntea sus oriunde intră.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_ro_496",
+    "text": "Jumătatea de adevăr e adesea cea mai greu de îndreptat dintre toate minciunile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_ro_497",
+    "text": "Nicio laudă falsă nu te încălzește cu adevărat; preferă o critică sinceră din partea unui prieten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_ro_498",
+    "text": "Omul drept își ține cuvântul și când îl costă ceva, nu doar când îi vine ușor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_ro_499",
+    "text": "Adevărul nu se teme de întrebări; doar minciuna cere tăcere în jurul ei.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_ro_500",
+    "text": "Într-o lume plină de măști, sinceritatea liniștită este cea mai rară podoabă.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_010"
+    ]
+  }
+]

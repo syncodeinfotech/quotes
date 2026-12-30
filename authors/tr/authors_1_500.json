@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Modern fiziğe yön veren ünlü teorik fizikçi."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Zamansız oyunları ve şiirleriyle tanınan İngiliz oyun yazarı ve şair."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristoteles",
+    "description": "Etik, mantık ve doğa üzerine kapsamlı eserler veren Antik Yunan filozofu."
+  },
+  {
+    "id": "author_004",
+    "name": "Sokrates",
+    "description": "Varsayımları sorgulaması ve hakikati aramasıyla tanınan klasik Yunan filozofu."
+  },
+  {
+    "id": "author_005",
+    "name": "Platon",
+    "description": "Atina'daki Akademia'nın kurucusu olan Antik Yunan filozofu."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Hakikat ve şiddetsiz direniş anlayışıyla anılan Hindistan bağımsızlık önderi."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Vedanta düşüncesini geniş kitlelere tanıtan Hintli bilge ve filozof."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Milyonlarca gence ilham veren havacılık bilimci ve Hindistan'ın eski cumhurbaşkanı."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Nobel ödüllü Bengalli şair, yazar, besteci ve eğitimci."
+  },
+  {
+    "id": "author_010",
+    "name": "Konfüçyüs",
+    "description": "Erdem ve uyumu öne çıkaran öğretileriyle tanınan Antik Çin filozofu."
+  },
+  {
+    "id": "author_011",
+    "name": "Mevlânâ Celâleddîn-i Rûmî",
+    "description": "On üçüncü yüzyılda yaşamış büyük mutasavvıf, şair ve düşünür."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Tzu",
+    "description": "Tao Te Ching eserinin geleneksel müellifi sayılan Antik Çin bilgesi."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Kendime Düşünceler adlı eserin yazarı Roma imparatoru ve Stoacı filozof."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Romalı Stoacı filozof, devlet adamı ve oyun yazarı."
+  },
+  {
+    "id": "author_015",
+    "name": "Epiktetos",
+    "description": "İçsel özgürlük ve öz denetimi öğreten Yunan Stoacı filozof."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Amerikalı deneme yazarı, hatip ve aşkıncı filozof."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Walden adlı eserin yazarı Amerikalı doğa bilimci ve denemeci."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Keskin mizahı ve güçlü anlatımıyla tanınan Amerikalı yazar."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "İrlandalı şair, oyun yazarı ve özdeyiş ustası."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Görme ve işitme engelini aşarak ilham veren Amerikalı yazar ve savunucu."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Sarsıcı kültür eleştirileriyle tanınan Alman filozof ve yazar."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Amerikalı bilge, yazar, mucit ve devlet adamı."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Ahlaki duruşuyla anılan Amerika Birleşik Devletleri'nin on altıncı başkanı."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Yazar ve doğa korumacısı da olan ABD'nin yirmi altıncı başkanı."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "İnce toplumsal gözlemleriyle tanınan İngiliz romancı."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "İtalyan Rönesans sanatçısı, bilim insanı, mühendis ve mucit."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Toplumu merhametli bir bakışla betimleyen İngiliz romancı."
+  },
+  {
+    "id": "author_028",
+    "name": "Lev Tolstoy",
+    "description": "Yaşama dair derin düşünceleriyle tanınan Rus romancı ve ahlak düşünürü."
+  },
+  {
+    "id": "author_029",
+    "name": "Halil Cibran",
+    "description": "Ermiş adlı eserin yazarı Lübnanlı-Amerikalı şair ve filozof."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Lirik iç gözlemi ve derinliğiyle sevilen Avusturyalı şair."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "İnsanlığı ve doğayı serbest vezinle kutlayan Amerikalı şair."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Özlü ve derinlikli şiirleriyle tanınan Amerikalı şair."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "İngiliz modernist yazar ve deneme ustası."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Azimli deneyleriyle hatırlanan Amerikalı mucit ve girişimci."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buda",
+    "description": "Öğretileri Budizm'in temelini oluşturan manevi öğretmen."
+  },
+  {
+    "id": "author_036",
+    "name": "Çanakya",
+    "description": "Arthashastra adlı eserin yazarı Antik Hint öğretmeni ve stratejist."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "İçten ve keskin beyitleriyle tanınan on beşinci yüzyıl Hint mutasavvıf şairi."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Ramcharitmanas eserini kaleme alan on altıncı yüzyıl Hint şairi ve bilgesi."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "İlahi aşk şiirleriyle bilinen on altıncı yüzyıl mutasavvıf şair."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Tirukkural adlı eserin yazarı klasik Tamil şair ve filozof."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Özlü ahlaki beyitleriyle saygı gören Orta Çağ Hint şairi."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Kırsal yaşamı öne çıkaran modern Hintçe ve Urduca edebiyatın öncüsü."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Hindistan'daki prenslikleri birleştirmesiyle anılan devlet adamı."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Hint hukukçu, toplumsal reformcu ve anayasanın baş mimarı."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Manevi gelişime odaklanan Hint filozof, şair ve yogi."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "İlahileriyle ünlü on beşinci yüzyıl Guceratlı mutasavvıf şair."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Keskin felsefi dizeleriyle tanınan on yedinci yüzyıl Guceratlı şair."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Ulusal şair olarak onurlandırılan Guceratlı şair, halk bilimci ve yazar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "On dokuzuncu yüzyıl Guceratlı şair, yenilikçi ve modern düzyazının öncüsü."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Lirik ve derin duygulu şiirleriyle hatırlanan ünlü Guceratlı şair."
+  }
+]

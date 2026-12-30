@@ -1,0 +1,4993 @@
+[
+  {
+    "id": "quote_tr_001",
+    "text": "Damlaya damlaya göl olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_tr_002",
+    "text": "Başlamak için mükemmel anı bekleyen, ömrünü hazırlıkla tüketir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_tr_003",
+    "text": "İlerlemenin sırrı başlamaktır.",
+    "author_id": "author_018",
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_004",
+    "text": "Rüzgârın yönünü değiştiremezsin ama yelkenlerini yeniden ayarlayabilirsin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_005",
+    "text": "Bugün attığın küçük bir adım, yarınki cesaretinin temelidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_006",
+    "text": "Ayağa kalkın, uyanın ve hedefe ulaşana kadar durmayın.",
+    "author_id": "author_007",
+    "category_ids": [
+      "cat_001",
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_tr_007",
+    "text": "İşleyen demir ışıldar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_tr_008",
+    "text": "İstekli bir gönül, yokuşun dikliğini bahane etmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_009",
+    "text": "Yapabileceğine inan; yolun yarısını çoktan almışsın demektir.",
+    "author_id": "author_024",
+    "category_ids": [
+      "cat_001",
+      "cat_010",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_010",
+    "text": "Ertelenen her hayal, zamana bırakılmış bir vazgeçiştir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_017",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_tr_011",
+    "text": "Kıpırdamayan su yosun tutar; hareket bereketin kardeşidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_032",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_012",
+    "text": "İlk kıvılcım küçük olsa da karanlık bir odayı aydınlatmaya yeter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_013",
+    "text": "İyi başlamak işin yarısıdır.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_002",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_014",
+    "text": "Azim ve sabırla yürünen yolun sonunda mutlaka bir kapı açılır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_015",
+    "text": "Emek olmadan yemek olmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_016",
+    "text": "Şans, hazırlığın fırsatla buluştuğu andır.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_002",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_017",
+    "text": "Zirveye çıkanlar kanatlarıyla değil, tırmanmaktan vazgeçmeyen adımlarıyla ulaşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_tr_018",
+    "text": "Taşı delen suyun kuvveti değil, damlaların sürekliliğidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_019",
+    "text": "Gerçek zafer, başkalarını geçmekten önce dün olduğun kişiyi aşabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_020",
+    "text": "Alkış bittiğinde elinde kalan şey, o işi ne kadar dürüst yaptığına bağlıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_021",
+    "text": "Büyük işler bir günde değil, her gün gösterilen özenle kurulur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_tr_022",
+    "text": "Fırsat kapıyı bir kez çaldığında kulağın çalışmakta olsun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_tr_023",
+    "text": "Kısayol arayan, çoğu zaman en uzun yolda kaybolur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_039",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_024",
+    "text": "Başarının en sağlam ölçüsü, huzurla uyuyabildiğin gecelerin sayısıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_025",
+    "text": "Hayat bisiklete binmek gibidir; dengenizi korumak için hareket etmeye devam etmelisiniz.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_003",
+      "cat_001",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_tr_026",
+    "text": "Sorgulanmamış bir hayat yaşamaya değmez.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_027",
+    "text": "Yaşam, fırtınanın dinmesini beklemek değil, yağmurda da yürüyebilmeyi öğrenmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_023",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_028",
+    "text": "Her gün yeni bir defter yaprağıdır; dünkü mürekkebin bugünkü cümleyi kirletmesine izin verme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_tr_029",
+    "text": "İnsan ömrünü uzunluğuyla değil, bıraktığı izlerin sıcaklığıyla doldurur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_030",
+    "text": "Azla yetinmeyi bilen, hayatın en sade sofrasında bile zengin olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_031",
+    "text": "Dün dünde kaldı cancağızım, bugün yeni şeyler söylemek lazım.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_003",
+      "cat_041",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_032",
+    "text": "Hayatın kıymeti, sıradan bir sabah kahvesinde duyulan şükürde saklıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_033",
+    "text": "Her mevsimin kendi bereketi vardır; kışın sabrı olmadan baharın çiçeği açmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_034",
+    "text": "Ağır ağır yürü ama gözlerin yolun kenarındaki çiçekleri de görsün.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_035",
+    "text": "İnsan yaşarken değil, yaşamaya anlam katarken olgunlaşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_032",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_036",
+    "text": "Gün doğmadan neler doğar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_037",
+    "text": "Sevgi, eksikleri görmezden gelmek değil, onları şefkatle sarmalayabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_038",
+    "text": "Gönül kimi severse güzel odur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_039",
+    "text": "Aşk, iki insanın birbirine bakmasından çok aynı yöne aynı güvenle bakabilmesidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_tr_040",
+    "text": "İçinizdeki sevgi sizi çağırdığında onun peşinden gidin.",
+    "author_id": "author_029",
+    "category_ids": [
+      "cat_004",
+      "cat_023",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_041",
+    "text": "Sevgi dilde değil, zor günde uzanan elde belli olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_042",
+    "text": "Muhabbetin büyüdüğü yerde kibir kendine yer bulamaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_043",
+    "text": "İnsanı insan yapan, karşılık beklemeden sevebilme cesaretidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_044",
+    "text": "Tatlı söz gönül kapısını açar, sert söz ise en sağlam bağı bile zedeler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_045",
+    "text": "Kalpten kalbe görünmez bir yol vardır; yalan onu tıkar, içtenlik genişletir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_046",
+    "text": "Gerçek sevgi özgür bırakır; sahiplenmenin bittiği yerde güven başlar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_047",
+    "text": "Aşk, her derdin devasıdır.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_004",
+      "cat_029",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_048",
+    "text": "Nefret nefretle değil, ancak sevgiyle yatışır; bu ebedî bir yasadır.",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_004",
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_049",
+    "text": "Dost kara günde belli olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_050",
+    "text": "Dostluk, iki bedende yaşayan tek bir ruhtur.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_005",
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_051",
+    "text": "Kiminle gezdiğine dikkat et; bülbül güle, karga çöplüğe götürür.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_005",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_052",
+    "text": "Gerçek dost, yüzüne hatanı söyleyebilen ama arkandan seni savunabilendir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_053",
+    "text": "Bir kahvenin kırk yıl hatırı vardır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_054",
+    "text": "İyi dost, az konuştuğunda bile suskunluğunu anlayan yoldaştır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_055",
+    "text": "Çok tanıdık kolay bulunur ama gönlüne emanet edebileceğin dost nadirdir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_056",
+    "text": "Yalnız ağaç rüzgâra dayanmaz; dostun omzu hayatın en sağlam siperidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_014",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_057",
+    "text": "Vefa, eskiyen günlerde bile aynı sıcaklıkla hatırlayabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_058",
+    "text": "Sırrını saklayan dost, hazine sandığından daha kıymetlidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_059",
+    "text": "Neşeni paylaşan çok olur, yükünü omuzlayan ise gerçek dostundur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_060",
+    "text": "Birlikte gülüp birlikte susabildiğin insanlarla ömür bereketlenir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_061",
+    "text": "Yaşamının mutluluğu düşüncelerinin niteliğine bağlıdır.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_006",
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_062",
+    "text": "Gerçek mutluluk, kendin için değil başkaları için yaşadığında başlar.",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_006",
+      "cat_040",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_063",
+    "text": "Mutluluk dışarıda aranan uzak bir şehir değil, içindeki sade bir evdir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_064",
+    "text": "Gönlü hoş olanın sofrasında kuru ekmek bile ziyafet gibidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_065",
+    "text": "Kıyaslamanın bittiği yerde huzur ve sevinç filizlenir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_066",
+    "text": "Bir tebessümün maliyeti sıfırdır ama bir gününü baştan aşağı değiştirebilir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_067",
+    "text": "Küçük sevinçleri büyütmeyen insan, büyük mutlulukların tadını da bilemez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_068",
+    "text": "Sevinç paylaşıldığında çoğalır, keder paylaşıldığında hafifler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_005",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_tr_069",
+    "text": "Neşeli bir yürek, zorlu bir günde bile güneşten bir parça taşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_070",
+    "text": "İnsan sahip olduklarıyla sevinmeyi öğrendiğinde eksikler gözüne batmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_071",
+    "text": "Mutlu olmak için kusursuz koşullar bekleme; anın içine sığan güzelliği seç.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_072",
+    "text": "Vicdanı rahat olanın yüzünde telaşsız bir aydınlık olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_073",
+    "text": "Hüzün, varlığınızda ne kadar derin oyuk açarsa, içine o kadar çok sevinç sığar.",
+    "author_id": "author_029",
+    "category_ids": [
+      "cat_007",
+      "cat_006",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_074",
+    "text": "Gözyaşı, yüreğin söyleyemediği cümlelerin sessiz tercümanıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_075",
+    "text": "Kırılan kalp gürültü çıkarmaz ama sessizliği uzun sürer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_076",
+    "text": "Bazen susmak, anlatmaya çalışıp anlaşılamamaktan daha az yorar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_077",
+    "text": "Her gecenin bir sabahı vardır; keder de misafir gibidir, kalıcı değildir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_078",
+    "text": "Acı insanı küçültmez, yalnızca yüreğinin sınırlarını yeniden çizer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_079",
+    "text": "Özlem, uzaklığın değil sevginin büyüklüğünün kanıtıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_080",
+    "text": "Yarayı saklamak iyileştirmez; zaman ve şefkatle yüzleşmek hafifletir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_081",
+    "text": "Bazen en ağır vedalar, hiçbir şey söylemeden içten içe edilen vedalardır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_015",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_tr_082",
+    "text": "Yağmur yağınca gökyüzü hafifler; insan da hüznünü kabul edince nefes alır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_083",
+    "text": "Hiçbir duygu son değildir; yaşamaya devam et.",
+    "author_id": "author_030",
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_084",
+    "text": "Kederli bir günün sonunda bile kendine nazik davranmayı unutma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_tr_085",
+    "text": "Yara, ışığın içine girdiği yerdir.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_008",
+      "cat_007",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_086",
+    "text": "Hepimiz çamurun içindeyiz, ama bazılarımız yıldızlara bakıyor.",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_tr_087",
+    "text": "İnanç, şafak henüz karanlıkken ışığı hissedip öten kuştur.",
+    "author_id": "author_009",
+    "category_ids": [
+      "cat_008",
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_088",
+    "text": "Bir insanın içindeki kıvılcım, doğru söze denk geldiğinde meşaleye dönüşür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_001",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_tr_089",
+    "text": "Umutlu bir bakış, çıkmaz sanılan sokakta yeni bir patika keşfeder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_090",
+    "text": "Büyük değişimler çoğu zaman sessiz bir ilham anıyla başlar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_041",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_tr_091",
+    "text": "Sıradan görünen bir taş, sabırlı bir ustanın elinde esere dönüşür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_092",
+    "text": "Karanlıktan şikâyet etmek yerine küçük bir mum yak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_093",
+    "text": "Gönlü geniş olan insanın gözünde dünya daima daha parlaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_009",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_094",
+    "text": "Başkalarına ışık olmaya çalışan, kendi yolunu da aydınlatır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_095",
+    "text": "Her büyük ağaç, bir zamanlar toprağa güvenen küçücük bir tohumdu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_096",
+    "text": "Dünyanın en güzel şeyleri ne görülebilir ne de dokunulabilir; onlar kalple hissedilir.",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_008",
+      "cat_004",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_097",
+    "text": "Sen düşünceden ibaretsin; geriye kalan et ve kemiktir. Gül düşünürsen gülistan olursun, diken düşünürsen dikenlik.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_009",
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_098",
+    "text": "İnsanları olaylar değil, o olaylara dair düşünceleri üzer.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_009",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_099",
+    "text": "Zihin her şeydir; ne düşünürsen ona dönüşürsün.",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_009",
+      "cat_030",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_100",
+    "text": "İyi düşün, iyi olsun; sözün rengi gönlün aynasıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_101",
+    "text": "Bulutlar güneşi örter ama ışığını asla söndüremez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_102",
+    "text": "Bakış açını değiştirdiğinde, aynı oda bambaşka bir dünyaya dönüşür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_103",
+    "text": "Şikâyeti azaltıp çareyi artırdığın gün, yükün yarıya iner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_104",
+    "text": "Kötümser rüzgârdan yakınır, iyimser ise fırtınadan sonra açacak havayı bekler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_105",
+    "text": "Kendi içine ektiğin umut tohumu, bir gün mutlaka gölge verecek bir ağaca dönüşür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_106",
+    "text": "Zor bir gün, kötü bir hayat demek değildir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_003",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_107",
+    "text": "Dilini güzelleştiren insanın düşüncesi de berraklaşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_108",
+    "text": "Her sorunun içinde, dikkatle bakan için saklı bir çözüm çekirdeği vardır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_tr_109",
+    "text": "Önce kendine kim olmak istediğini söyle, sonra yapman gerekeni yap.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_010",
+      "cat_018",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_110",
+    "text": "Kendine güven, kahramanlığın özüdür.",
+    "author_id": "author_016",
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_111",
+    "text": "Başkalarının onayına göre yaşayan, kendi sesini zamanla unutur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_112",
+    "text": "Kendi değerini bilen insan, küçük tartılarda kendini ölçtürmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_113",
+    "text": "Çekingen adım da adım sayılır; yürümeye başladıkça omuzların dikleşir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_114",
+    "text": "Başkası gibi olmaya çalışmak, kendine yaptığın en büyük haksızlıktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_115",
+    "text": "Kökleri sağlam olan ağaç, her rüzgârda eğilse de devrilmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_116",
+    "text": "Kusurlarını inkâr etmek değil, onlara rağmen ilerlemek gerçek özgüvendir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_117",
+    "text": "İnsanın kendine duyduğu saygı, başkalarından göreceği saygının başlangıcıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_015",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_118",
+    "text": "Sesin titrese de doğrusunu bildiğin sözü söylemekten çekinme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_119",
+    "text": "Yalnız yürümekten korkmayan, yanlış kalabalıklara mecbur kalmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_120",
+    "text": "Kendinle barışık olduğunda hiçbir eleştiri seni kolayca yıkamaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_121",
+    "text": "Bildiğim tek şey, hiçbir şey bilmediğimdir.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_122",
+    "text": "Başkalarını bilmek zekâ, kendini bilmek ise gerçek bilgeliktir.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_030",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_123",
+    "text": "Testide ne varsa dışına o sızar.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_124",
+    "text": "Az konuşup çok dinleyen, hem kendi dilini korur hem de çok şey öğrenir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_125",
+    "text": "Akıl yaşta değil baştadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_126",
+    "text": "Bilge kişi haklı çıkmak için değil, gerçeği anlamak için tartışır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_127",
+    "text": "Söz gümüşse sükût altındır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_128",
+    "text": "Ne kadar uzağa gidersen git, kendi huyunu da heybenin içinde taşırsın.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_129",
+    "text": "Gerçek ağırlık, sade konuşabilen ve ölçülü davranabilen insandadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_020",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_130",
+    "text": "Bir kez düşünmeden söylenen sözü, bin özür geri alamaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_131",
+    "text": "Doğru zamanda durabilmeyi bilmek, ileri gitmek kadar büyük bir hikmettir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_132",
+    "text": "Zenginlik çok şeye sahip olmak değil, az şeye ihtiyaç duymaktır.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_011",
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_133",
+    "text": "Eğitimin kökleri acı, meyvesi tatlıdır.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_012",
+      "cat_022",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_tr_134",
+    "text": "Ağaç yaşken eğilir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_tr_135",
+    "text": "Öğrenmeden düşünmek tehlikelidir; düşünmeden öğrenmek ise beyhudedir.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_136",
+    "text": "İyi bir öğretmen hazır cevap vermez; öğrencinin kendi sorusunu bulmasına yardım eder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_137",
+    "text": "Okul duvarları biter ama öğrenme yolculuğu son nefese kadar sürer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_138",
+    "text": "Çocuğa ne düşüneceğini değil, nasıl düşüneceğini öğretmek en kalıcı mirastır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_139",
+    "text": "Bana bir harf öğretenin kırk yıl kölesi olurum.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_027",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_tr_140",
+    "text": "Merak sönmediği sürece zihin hiç yaşlanmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_tr_141",
+    "text": "Kitapla büyüyen insanın dünyası dar bir odaya sığmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_tr_142",
+    "text": "Yanlış yapmak ayıp değil; aynı yanlıştan ders almamak kayıptır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_143",
+    "text": "Sabırla eğitilen bir zihin, en zor düğümleri bile sükûnetle çözer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_144",
+    "text": "Bir milleti yücelten şey yüksek binalar değil, iyi yetişmiş yürekler ve akıllardır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_145",
+    "text": "Hayal gücü bilgiden daha önemlidir.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_013",
+      "cat_034",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_tr_146",
+    "text": "Öğrenmek, zihni asla yormayan tek şeydir.",
+    "author_id": "author_026",
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_147",
+    "text": "Bilgiye yapılan yatırım en yüksek getiriyi sağlar.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_148",
+    "text": "Bilgi paylaştıkça eksilmez, aksine yeni ışıklar yakarak çoğalır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_tr_149",
+    "text": "Okumak, başka ömürlerin penceresinden dünyaya bakabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_tr_150",
+    "text": "Yarım bilgi, çoğu zaman bilgisizlikten daha tehlikelidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_151",
+    "text": "Çok okuyan mı bilir, çok gezen mi? İkisini birleştiren dünyayı daha berrak görür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_152",
+    "text": "Bilgi, tevazuyla birleştiğinde hikmete dönüşür; kibirle birleştiğinde yüke.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_153",
+    "text": "Soru sormayı bilen insan, cevaba giden yolun yarısını açmıştır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_154",
+    "text": "Kitaplar, sessiz odalarda insanı asırlar öncesinin bilgelikleriyle tanıştırır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_155",
+    "text": "Akıllı adam her bildiğini söylemez, ama her söylediğini bilir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_156",
+    "text": "Hakiki bilgi, sadece ezberlenen değil, hayata iyilik olarak dokunandır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_tr_157",
+    "text": "Yuvayı dişi kuş yapar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_158",
+    "text": "Aile, fırtına çıktığında insanın tereddütsüz döndüğü limandır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_159",
+    "text": "Bir evin gerçek zenginliği duvarındaki süslerde değil, sofrasındaki huzurdadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_160",
+    "text": "Anne duası, görünmez bir kalkan gibi insanı her yolda korur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_tr_161",
+    "text": "Babanın sessiz emeği, çocukların yürüdüğü yolun sağlam taşıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_016",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_162",
+    "text": "Kardeşlik, aynı çatı altında büyüyüp ayrı yollarda bile birbirini unutmamaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_005",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_163",
+    "text": "Ağaç kökleriyle ayakta durur; insan da ailesinin sevgisiyle güçlenir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_035",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_164",
+    "text": "Çocuklara bırakabileceğin en kıymetli miras, güzel bir ahlak ve sıcak hatıralardır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_tr_165",
+    "text": "Sofrada ekmeği bölüşmek, gönülde derdi bölüşmenin ilk adımıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_tr_166",
+    "text": "Bir evde büyüklerin sözü dinlenirse bereket, küçüklerin sesi dinlenirse neşe eksik olmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_011",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_167",
+    "text": "Köklerini unutmayan insan, uzak diyarlarda da yolunu kaybetmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_039",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_168",
+    "text": "Ailede affetmek çabuk, kucaklaşmak ise her zaman hazır olmalıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_169",
+    "text": "Kendine yapılmasını istemediğini başkalarına yapma.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_170",
+    "text": "Tatlı dil yılanı deliğinden çıkarır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_171",
+    "text": "İnsanları kazanmak uzun yıllar alır; kırmak ise tek bir dikkatsiz cümleye bakar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_039",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_172",
+    "text": "Gerçek dinlemek, cevap sırası beklemek değil, karşındakinin yüreğine kulak vermektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_173",
+    "text": "Saygının olmadığı yerde sevgi ne kadar büyük olursa olsun uzun yaşamaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_004",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_174",
+    "text": "Bir elin nesi var, iki elin sesi var.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_005",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_175",
+    "text": "Tek başımıza çok az şey yapabiliriz; birlikte ise çok şey başarabiliriz.",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_015",
+      "cat_002",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_tr_176",
+    "text": "Sağlıklı sınırlar, ilişkileri soğutmaz; tam tersine güvenle ayakta tutar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_177",
+    "text": "Kırgınlıkları konuşmadan biriktirmek, küçük çatlakları derin yarığa çevirir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_tr_178",
+    "text": "Karşındakini anlamaya çalışmak, haklı olmaya çalışmaktan daha çok kapı açar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_179",
+    "text": "Güven cam gibidir; kırıldıktan sonra yapıştırılsa bile izi hep kalır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_180",
+    "text": "İyi ilişkiler kusursuz insanlardan değil, birbirinin hatasını onarabilenlerden kurulur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_181",
+    "text": "Dehanın yüzde biri ilham, yüzde doksan dokuzu terdir.",
+    "author_id": "author_034",
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_tr_182",
+    "text": "Zahmetsiz rahmet olmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_183",
+    "text": "Alın teriyle kazanılan bir lokma, hazıra konulan ziyafetten daha tatlıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_184",
+    "text": "Sabah erken kalkan, yoluna hem huzuru hem de bereketi katar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_tr_185",
+    "text": "Ustalık, bir işi bir kez doğru yapmak değil, her defasında özenle yapabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_186",
+    "text": "Yorgunluk akşam dinlenince geçer, ama pişmanlık yıllar boyu kalır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_039",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_187",
+    "text": "Taşın altına elini koymayan, gölgesinde oturacağı ağacı da dikemez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_019",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_tr_188",
+    "text": "Emek verilen her toprak, er ya da geç sahibine yüzünü güldüren bir hasat sunar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_189",
+    "text": "İşini severek yapan insan, günün ağırlığını değil üretmenin hafifliğini taşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_006",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_190",
+    "text": "Tembellik başta tatlı görünür ama faturasını zaman en ağır biçimde keser.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_191",
+    "text": "Alet işler, el övünür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_192",
+    "text": "Sessizce çalışan insanın eserleri, en gürültülü sözlerden daha yüksek konuşur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_193",
+    "text": "Rüya, uykuda gördüğün şey değil; uyumana izin vermeyen şeydir.",
+    "author_id": "author_008",
+    "category_ids": [
+      "cat_017",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_194",
+    "text": "Hayallerinin yönünde güvenle yürü; hayal ettiğin hayatı yaşa.",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_tr_195",
+    "text": "Büyük hayaller, küçük odalarda doğar; yeter ki pencereni gökyüzüne aç.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_tr_196",
+    "text": "Emeğe yaslanmayan hayal, sabah güneşiyle dağılan sis gibidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_016",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_tr_197",
+    "text": "İnsan hayal ettiği kadar geniş, cesaret ettiği kadar özgürdür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_198",
+    "text": "Kuşlar dalın kırılacağından korkmaz; çünkü güvenleri dala değil kanatlarınadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_199",
+    "text": "Düş kurmaktan vazgeçen insan, yarınla olan bağını keser.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_200",
+    "text": "Bugünün imkânsız görünen fikri, dünün hiç kurulmamış hayaliydi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_201",
+    "text": "Kendi hayalini küçümsersen, başkalarının küçük planlarında yer aramaya başlarsın.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_tr_202",
+    "text": "Hayaller sabırla sulandığında gerçeğin toprağında kök salar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_tr_203",
+    "text": "Gökyüzüne ulaşmak isteyen, önce yıldızlara bakmayı göze alır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_204",
+    "text": "Her büyük yapı, önce bir insanın zihninde çizilmiş sade bir düşle başladı.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_tr_205",
+    "text": "Yönü belli olmayan gemiye hiçbir rüzgâr yardım etmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_tr_206",
+    "text": "Hedefine odaklanan insan, yoldaki küçük engellere takılıp kalmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_tr_207",
+    "text": "Uzak zirveler, günlere bölünmüş küçük duraklarla ulaşılır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_208",
+    "text": "Nereye gittiğini bilmeyen, her yol ayrımında başa döner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_tr_209",
+    "text": "Plan, hayali gerçeğe bağlayan köprüdür; eylem ise o köprüden geçmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_tr_210",
+    "text": "Her şeye aynı anda yetişmeye çalışan, en önemli olanı elinden kaçırır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_211",
+    "text": "Net bir gaye, dağınık enerjiyi güçlü bir ışığa toplar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_212",
+    "text": "Hedefini küçültme; adımlarını düzenle ve sabırla yürü.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_213",
+    "text": "Ölçülü bir plan, telaşlı bir koşudan daha çabuk varır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_214",
+    "text": "Bazen yön değiştirmek yenilgi değil, doğru hedefe yeniden hizalanmaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_215",
+    "text": "Hayır diyebilmek, asıl hedefine evet diyebilmenin en sade yoludur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_216",
+    "text": "Günün sonunda kendine 'bugün hedefime ne kadar yaklaştım?' diye sor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_217",
+    "text": "İyi bir insanın nasıl olması gerektiğini tartışıp durma; öyle biri ol.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_218",
+    "text": "Gerçek lider, önde yürüyüp emir veren değil, zor anda ekibinin yükünü paylaşandır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_219",
+    "text": "İnsanları korkutarak değil, onlara güven ve örnek olarak yönlendirebilirsin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_220",
+    "text": "Başarıyı ekibiyle paylaşan, hatanın sorumluluğunu önce kendi üstüne alan kişi güven kazanır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_221",
+    "text": "Makam insanı büyütmez; insanın ahlakı makama değer katar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_222",
+    "text": "Tevazu, güçlü liderin en sarsılmaz zırhıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_223",
+    "text": "Dinlemeyi bilmeyen yönetici, gerçeği her zaman en son öğrenir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_224",
+    "text": "Adaletle verilen küçük bir karar, kuvvetle verilen bin emirden daha kalıcıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_225",
+    "text": "Gerçek önderlik, başkalarını kendine bağımlı kılmak değil, kendi ayakları üzerinde durdurmaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_226",
+    "text": "Sözün ve davranışın bir olduğu yerde güven kendiliğinden doğar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_227",
+    "text": "Zor zamanlarda sükûnetini koruyan ses, kalabalığın pusulası olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_228",
+    "text": "Ağaç meyve verdikçe başını eğer; olgun insan da yükseldikçe alçakgönüllü olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_229",
+    "text": "İlk ve en büyük zafer, insanın kendisini fethetmesidir.",
+    "author_id": "author_005",
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_230",
+    "text": "Başkalarına galip gelen güçlüdür; kendine galip gelen ise kudretlidir.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_020",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_231",
+    "text": "Motivasyon seni başlatır, disiplin ise yol bitene kadar devam ettirir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_232",
+    "text": "Küçük alışkanlıklar bir araya geldiğinde insanın kaderini çizer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_233",
+    "text": "Bugünün disiplini, yarının özgürlüğüdür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_tr_234",
+    "text": "İstediğin zaman değil, söz verdiğin zaman yapabiliyorsan iraden güçlenmiştir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_042",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_235",
+    "text": "Düzenli bir zihin, karmaşık bir günde bile sakin bir yol bulur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_236",
+    "text": "Sakla samanı, gelir zamanı.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_tr_237",
+    "text": "Bir günü iyi yöneten, bütün ömrünü iyi yönetmenin sırrını bulmuştur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_238",
+    "text": "Az ama her gün yapılan iş, bir günde tüketilen büyük hevesten daha verimlidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_239",
+    "text": "Kendine verdiğin küçük sözleri tutmak, öz saygının en temiz gıdasıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_240",
+    "text": "İrade bir kas gibidir; sabırla çalıştırıldıkça güçlenir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_241",
+    "text": "Zamanımız kısa değildir; asıl sorun onun büyük kısmını boşa harcamamızdır.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_242",
+    "text": "Zamanı boşa harcama, çünkü hayatın dokusu zamandır.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_021",
+      "cat_003",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_tr_243",
+    "text": "Vakit nakittir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_016",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_tr_244",
+    "text": "Geçen su geri akmaz; bu yüzden bugünün kıymetini yarına bırakma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_245",
+    "text": "Zaman en adil öğretmendir; kimin haklı olduğunu acele etmeden gösterir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_246",
+    "text": "Bugünü erteleyenler, bir bakmışlar ki bütün takvimi tüketmişler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_001",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_247",
+    "text": "Doğru zamanda söylenen bir kelime, yanlış zamanda söylenen yüz nutuktan üstündür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_248",
+    "text": "Her saati doldurmaya çalışma; bazen bir saatlik dinginlik bütün haftayı onarır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_tr_249",
+    "text": "Gençlikte kıymeti bilinmeyen zaman, ileride en çok özlenen hazine olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_250",
+    "text": "Erken gelen yola hâkim olur, geç kalan ise telaşın eline düşer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_tr_251",
+    "text": "Dün artık bir anı, yarın bir ihtimal; elindeki tek gerçek bugün.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_252",
+    "text": "Acelesi olan telaşa düşer, vaktini iyi kullanan ise her işe yetişir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_253",
+    "text": "Sabır acıdır, meyvesi tatlıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_002",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_254",
+    "text": "Sabreden derviş muradına ermiş.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_255",
+    "text": "Doğa acele etmez, yine de her şey tamamlanır.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_022",
+      "cat_035",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_256",
+    "text": "Ne kadar yavaş gittiğin önemli değildir, durmadığın sürece.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_257",
+    "text": "Ham meyve zorla olgunlaşmaz; her güzel şey kendi vaktini bekler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_258",
+    "text": "Acele işe şeytan karışır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_259",
+    "text": "Sabır, sessizce beklemek değil; beklerken yüreğini temiz tutabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_tr_260",
+    "text": "Öfke anında bir nefes beklemek, yıllar sürecek bir pişmanlığı önler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_261",
+    "text": "Fırtına ne kadar şiddetli eserse essin, hiçbir rüzgâr sonsuza dek sürmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_262",
+    "text": "Toprağa atılan tohum hemen görünmez; ama karanlıkta kök salmaya devam eder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_263",
+    "text": "Sabırlı insan, bugünkü zorluğun yarınki gücüne dönüştüğünü bilir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_264",
+    "text": "Beklemeyi bilen için hayat en güzel armağanlarını özenle saklar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_265",
+    "text": "Cesaret, neyin korkulmaya değer olduğunu bilmektir.",
+    "author_id": "author_005",
+    "category_ids": [
+      "cat_023",
+      "cat_011",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_tr_266",
+    "text": "Sadece suya bakıp durarak denizi aşamazsın.",
+    "author_id": "author_009",
+    "category_ids": [
+      "cat_023",
+      "cat_017",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_267",
+    "text": "Korkusuz olmak değil, korkuya rağmen doğru adımı atmaktır cesaret.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_tr_268",
+    "text": "Yavaş yürürüm ama asla geri adım atmam.",
+    "author_id": "author_023",
+    "category_ids": [
+      "cat_023",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_269",
+    "text": "Yürümeye başladığında yol kendiliğinden görünür.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_023",
+      "cat_025",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_270",
+    "text": "Güvenli limanda gemi sağlam kalır ama gemiler bunun için yapılmamıştır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_017",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_tr_271",
+    "text": "Yeni bir kapıyı açmak için eski korkunun kolunu bırakmak gerekir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_272",
+    "text": "İnsan en çok cesurca denediği değil, korkusuna teslim olup vazgeçtiği anlarda pişman olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_039",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_tr_273",
+    "text": "Gerçeği tek başına da savunabilmek, en sessiz ama en büyük yiğitliktir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_tr_274",
+    "text": "Bazen en cesur cümle, 'baştan başlıyorum' diyebilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_275",
+    "text": "Korkunun gölgesi, yaklaştıkça küçülür; kaçtıkça büyür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_011",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_276",
+    "text": "Düşmekten çekinen, yürümeyi de uçmayı da hiçbir zaman öğrenemez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_277",
+    "text": "Çıkmadık candan umut kesilmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_278",
+    "text": "Gecenin en karanlık anı, şafağın sökmesine en yakın olan andır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_279",
+    "text": "Umut, yüreğin en soğuk kışta bile baharı hatırlayabilme gücüdür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_280",
+    "text": "Bir mum diğer bir mumu yakmakla ışığından hiçbir şey kaybetmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_040",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_281",
+    "text": "Kapalı görünen her kapı, belki de daha hayırlı bir yolun işaretidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_282",
+    "text": "Küllenmiş sanılan bir umut bile doğru bir nefeste yeniden alev alır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_283",
+    "text": "Yarın, bugün henüz yazılmamış bir umut sayfasıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_tr_284",
+    "text": "Kuru dala su yürüyünce bahar kimseye sormadan gelir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_285",
+    "text": "Umut, karanlıkta yolu gösteren küçük ama inatçı bir yıldızdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_286",
+    "text": "Bir fidan dikmek, yarına duyulan en sade umudun ilanıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_287",
+    "text": "Ümidini yitirmeyen insan, en dar vadiden bile çıkış yolu bulur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_288",
+    "text": "Sönmeyen bir umut, bin tane bahaneden daha güçlüdür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_289",
+    "text": "Gönlüne güven; doğru niyetle çıkılan yol insanı yarıda bırakmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_290",
+    "text": "İnanç, bütün merdiveni görmeden ilk basamağa adım atabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_291",
+    "text": "Samimi bir dua, yüreğin en sessiz ve en derin sığınağıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_292",
+    "text": "İnsan neye inanırsa adımları da o yöne doğru sağlamlaşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_018",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_tr_293",
+    "text": "Karanlıkta bile gözünün alışacağını bilmek, içsel güvenin meyvesidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_294",
+    "text": "Tevekkül tembellik değil; elinden geleni yaptıktan sonra gönlünü ferah tutmaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_295",
+    "text": "İçinde sağlam bir inanç taşıyan, rüzgârların uğultusunda kolayca savrulmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_296",
+    "text": "Kalpten çıkan söz, yolunu şaşırmadan kalbe ulaşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_297",
+    "text": "Niyet temiz olduğunda, sonuç ne olursa olsun gönül dingin kalır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_298",
+    "text": "Umudun ve inancın birleştiği yerde imkânsız sözcüğü anlamını yitirir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_299",
+    "text": "Zorluklar geçer, sabır ve güzel niyet ise insanın ruhunda iz bırakır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_300",
+    "text": "Görünene değil, gönlünün sessizce sezdiği hakikate de kulak ver.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_301",
+    "text": "Zayıflar asla affedemez; affetmek güçlülerin özelliğidir.",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_026",
+      "cat_011",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_302",
+    "text": "Affetmek geçmişi değiştirmez ama geleceğin yükünü omuzlarından alır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_303",
+    "text": "Kin tutmak, başkasına değil kendi gönlüne ağır bir taş taşımaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_304",
+    "text": "Hoşgörü, kırılan bir gönlü onarmaya atılan en zarif adımdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_305",
+    "text": "Öfkeni bırakamadığın sürece, seni üzen kişi zihninde yaşamaya devam eder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_306",
+    "text": "Kendini affetmeyi öğrenmeyen, başkalarına da kolayca merhamet gösteremez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_307",
+    "text": "Hata insan içindir; onu büyütmeden bağışlayabilmek ise olgunluk işidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_308",
+    "text": "Gönülden edilen bir özür, buz tutmuş bir ilişkiyi bile ısıtabilir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_309",
+    "text": "Bağışlamak, yanlışı unutmak değil; onun seni zehirlemesine izin vermemektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_310",
+    "text": "Kibir duvar örer, affetmek ise arada yeniden köprü kurar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_311",
+    "text": "Aynı ateşe tekrar tekrar dokunmak yerine eli çekip iyileştirmek hikmettir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_312",
+    "text": "Bırakmasını bilen hafifler; hafifleyen ise daha huzurlu yürür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_313",
+    "text": "Şükreden gönül, azın içinde bile bolluk görür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_314",
+    "text": "Nimetin kıymeti, elden çıkmadan önce bilindiğinde bereketlenir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_315",
+    "text": "Bir bardak sıcak su ve sakin bir nefes bile başlı başına bir zenginliktir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_316",
+    "text": "Sahip olduklarına teşekkür ederek güne başlayan, eksikliklere daha az takılır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_317",
+    "text": "Şükür, sadece dile gelen bir söz değil; hayata duyulan zarif bir saygıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_029",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_318",
+    "text": "Her akşam seni gülümseten üç küçük şeyi hatırla; kalbin genişlesin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_319",
+    "text": "Kanaat, tükenmeyen en değerli hazinedir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_320",
+    "text": "Teşekkür etmek, verilen iyiliği taçlandıran en güzel karşılıktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_321",
+    "text": "Sağlıkla alınan her sabah nefesi, yeniden başlama hediyesidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_036",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_322",
+    "text": "Elindekini küçümseyen, eline geçeni de uzun süre tutamaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_323",
+    "text": "Gönlü minnettar olan insanın sofrasında bereket, yüzünde tebessüm olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_tr_324",
+    "text": "Küçük bir iyiliği yıllar sonra bile unutmayan yürek, asil bir yürektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_tr_325",
+    "text": "Binlerce boş kelimedense huzur getiren tek bir söz daha iyidir.",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_326",
+    "text": "Gönül huzuru, dışarıdaki gürültü dinince değil, içerideki telaş durunca gelir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_327",
+    "text": "Başkalarının kavgasına yakıt taşımayan insan, kendi sükûnetini korur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_328",
+    "text": "Sade bir yaşam, zihnin en ferah sığınağıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_329",
+    "text": "Yüreğinde barış olmayan, hiçbir sarayda rahat uyuyamaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_006",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_330",
+    "text": "Sessizlik, ruhun kendi sesini yeniden duyduğu yerdir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_331",
+    "text": "Kontrol edemediğini bırakmayı öğrendiğinde omuzların ne kadar hafifler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_332",
+    "text": "Huzurlu bir ev, gürültülü bir caddenin ortasında bile bahar bahçesi gibidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_333",
+    "text": "Gerçek sükûnet, fırtınadan kaçmakta değil; onun içinde dengede durabilmektedir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_022",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_334",
+    "text": "Başkalarının hayatını izlemeyi azalt, kendi bahçeni sulamaya dön.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_033",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_335",
+    "text": "Geceleri başını yastığa rahat koyabilmek, her türlü övgüden kıymetlidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_042",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_336",
+    "text": "İçsel denge, her şeye sahip olmak değil; azla da huzurlu olabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_337",
+    "text": "Sen okyanusta bir damla değilsin; bir damlanın içindeki koca bir okyanussun.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_029",
+      "cat_008",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_338",
+    "text": "Bülbül gülün derdindedir, karga çöplüğün.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_339",
+    "text": "Kalp deniz, dil kıyıdır; denizde ne varsa kıyıya o vurur.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_340",
+    "text": "Ruhun gıdası gösteriş değil, içtenlik ve sessiz bir tefekkürdür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_341",
+    "text": "Dışarıda aradığın cevabın izi, çoğu zaman kendi gönlünün derinliklerinde saklıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_342",
+    "text": "İyilikle yıkanmış bir niyet, insanın ruhuna en temiz elbiseyi giydirir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_343",
+    "text": "Gönlü kırık olanın yanında oturmak, bin türlü öğütten daha değerlidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_040",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_tr_344",
+    "text": "Dünya misafirhanesinde insanın tek gerçek yükü, bıraktığı hayır ve duadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_345",
+    "text": "Kibir gönlü daraltır, tevazu ise gökyüzü kadar genişletir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_346",
+    "text": "Arayış içindeysen zaten bulmaya yaklaşmışsın demektir.",
+    "author_id": "author_011",
+    "category_ids": [
+      "cat_029",
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_347",
+    "text": "İnsanın asıl yolculuğu şehirler arasında değil, kendi içine doğru olandır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_032",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_348",
+    "text": "Ne kadar uzağa baksan da en temiz ışık, sakinleşmiş bir kalpte parlar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_349",
+    "text": "Zihninin üzerinde gücün vardır, dış olaylar üzerinde değil; bunu fark ettiğinde gücü bulursun.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_350",
+    "text": "Şimdiki an, elindeki tek gerçek hazinedir; onu kaygıyla bölme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_351",
+    "text": "Derin bir nefes, telaşlı bir zihni yeniden evine çağırır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_tr_352",
+    "text": "Düşüncelerini misafir gibi karşıla; her gelenin ev sahibi olmasına izin verme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_009",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_353",
+    "text": "Gerçekte olduğundan çok hayalimizde acı çekeriz.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_030",
+      "cat_009",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_354",
+    "text": "Hızla geçen bir günde beş dakika durmak, beş saatlik yorgunluğu dağıtır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_tr_355",
+    "text": "Neyi dinlediğine ve neye baktığına dikkat et; kalbin onları besler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_033",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_356",
+    "text": "Çayının buharını, penceredeki ışığı fark edebiliyorsan gerçekten yaşıyorsun demektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_357",
+    "text": "Tepki vermeden önce küçük bir boşluk bırak; bilgeliğin oturduğu yer orasıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_358",
+    "text": "Yaptığın tek işe bütün kalbinle yönelmek, en sade huzur biçimidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_359",
+    "text": "Kendi duygularını yargılamadan gözlemlemek, iyileşmenin ilk kapısıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_007",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_360",
+    "text": "Geçmişin gürültüsü ile geleceğin telaşı arasında, sessizce bugünü duy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_361",
+    "text": "Başarısız olmadım; sadece işe yaramayan on bin yol buldum.",
+    "author_id": "author_034",
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_362",
+    "text": "Engelin kendisi yola dönüşür.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_363",
+    "text": "Düşmek ayıplı değil; düştüğün yerde kalmak asıl yenilgidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_364",
+    "text": "Her yanılış, doğruya biraz daha yaklaşmak için ödenmiş dürüst bir bedeldir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_tr_365",
+    "text": "Tecrübe, çoğu zaman yaptığımız hatalara verdiğimiz nazik isimdir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_366",
+    "text": "Yıkılan her duvar, belki de daha sağlam bir temel kurman için temizlendi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_tr_367",
+    "text": "Başarı iyi bir öğretmendir ama yenilgi insanı çok daha derin eğitir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_368",
+    "text": "Kırılan testiden ders alan, yeni testiyi daha özenli taşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_369",
+    "text": "Hata yapmaktan korkan, yeni hiçbir şey inşa edemez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_370",
+    "text": "Yenilginin ardından sakin kalabilen, rövanşı çoktan yarılamıştır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_028",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_371",
+    "text": "Yanlış yola girdiğini fark ettiğin an geri dönmek, vakit kaybı değil kazançtır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_tr_372",
+    "text": "Yüzüstü düşsen bile en azından ileriye doğru düşmüş olursun.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_373",
+    "text": "Kim olduğumuzu biliriz ama kim olabileceğimizi bilmeyiz.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_032",
+      "cat_008",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_374",
+    "text": "Konfor alanı sıcak bir yuvadır ama orada hiçbir yeni meyve yetişmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_375",
+    "text": "Dünle bugünün aynıysa, sadece takvim yaprakları ilerlemiş demektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_tr_376",
+    "text": "İnsan zorlandıkça kırılmaz; sabırla esnedikçe genişler.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_tr_377",
+    "text": "Her yeni beceri, başta acemi bir çabayla selamlaşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_378",
+    "text": "Küçük bir yüzdeyle her gün ilerlemek, yıl sonunda seni bambaşka bir yere taşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_379",
+    "text": "Ağaç büyürken ses çıkarmaz; gerçek olgunlaşma sessizce gerçekleşir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_035",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_380",
+    "text": "Başkalarıyla yarışmak yorar; kendinle yarışmak ise olgunlaştırır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_381",
+    "text": "Büyüme sancılı olabilir ama aynı yerde takılı kalmak çok daha ağırdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_382",
+    "text": "Yeni fikirleri dinleyebilen zihin, eski kalıplara hapsolmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_tr_383",
+    "text": "İnsan ancak kendi sınırlarını nazikçe yokladığında gücünü keşfeder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_384",
+    "text": "Olgunluk, fırtınada sığınak aramak değil, kendi içindeki dengeyi büyütebilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_385",
+    "text": "Herkes dünyayı değiştirmeyi düşünür ama kimse kendini değiştirmeyi düşünmez.",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_033",
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_386",
+    "text": "Dünyada görmek istediğin değişimin kendisi ol.",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_033",
+      "cat_041",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_387",
+    "text": "Karakter, kimsenin görmediği anda verdiğin kararların toplamıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_388",
+    "text": "Zorluklar zihni güçlendirir, tıpkı emeğin bedeni güçlendirdiği gibi.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_033",
+      "cat_038",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_tr_389",
+    "text": "Kendini eleştirirken insaflı, geliştirirken kararlı ol.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_tr_390",
+    "text": "Güzel alışkanlıklar sessiz yardımcılardır; sen yorgunken bile seni taşırlar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_391",
+    "text": "Önce kendi bahçeni temizle; komşunun kusurlarını konuşmaya vaktin kalmasın.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_392",
+    "text": "Sorumluluk almak, şikâyeti bırakıp direksiyona geçmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_019",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_393",
+    "text": "Kişi kendine en çok neyi tekrar ederse zamanla ona inanmaya başlar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_394",
+    "text": "Ahlak, bilgiyle birleştiğinde insanı gerçekten değerli kılar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_395",
+    "text": "Sabahki ilk düşüncelerin, bütün günün havasını belirleyen rüzgârdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_396",
+    "text": "Kendini geliştirmek bencilce değil, çevrene daha güzel bir insan sunmaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_040",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_397",
+    "text": "Yaratıcılık, herkesin baktığı şeye başka bir açıdan bakabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_tr_398",
+    "text": "Özgün bir fikir, başkasının izinden gitmekten yorulan zihinde doğar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_tr_399",
+    "text": "İlham kapını çaldığında elinde kalem olsun; beklemeyi pek sevmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_tr_400",
+    "text": "Sanat, kelimelerin bittiği yerde kalbin konuşma biçimidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_401",
+    "text": "Kusursuzluk takıntısı, yaratıcılığın en sessiz engelidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_402",
+    "text": "Sadelik çoğu zaman karmaşıklığın içinden süzülerek çıkan en zor sanattır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_403",
+    "text": "Hayal gücü serbest bırakıldığında, en dar odada bile yeni dünyalar kurar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_404",
+    "text": "Meraklı bir göz, sıradan bir sokakta bile anlatılmaya değer bir hikâye görür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_tr_405",
+    "text": "İki farklı fikri bir araya getirmek, yeni bir kapının anahtarını dökmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_tr_406",
+    "text": "Başlamak için mükemmel eseri bekleme; elindeki taslağı cesurca çiz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_407",
+    "text": "Dinlenmiş ve sessiz bir zihin, en parlak fikirlerin doğduğu topraktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_tr_408",
+    "text": "Her büyük sanatçı, önce sabırlı bir gözlemci olarak yola çıktı.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_022",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_409",
+    "text": "Ağaçsız toprak, nefesini tutmuş bir gönül gibidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_410",
+    "text": "Nehir, önündeki kayaya kızmaz; etrafından dolaşıp denizine kavuşur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_411",
+    "text": "Bir yaprağın düşüşünde bile mevsimlerin şaşmaz hikmeti vardır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_412",
+    "text": "Toprak, kendisine verilen küçük bir tohumu bin kat cömertlikle geri öder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_413",
+    "text": "Gök ne kadar gürlese de çiçekleri büyüten yumuşak yağmurdur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_414",
+    "text": "Deniz durgunlaştığında gökyüzünü nasıl yansıtıyorsa, zihin de sakinleşince gerçeği öyle gösterir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_415",
+    "text": "Mevsimler bize her vedanın ardından yeni bir filizin doğduğunu öğretir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_416",
+    "text": "Dağların sessizliği, insanın içindeki gereksiz telaşı alıp götürür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_417",
+    "text": "Doğaya kulak veren insan, acele etmeden de verimli olabileceğini anlar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_418",
+    "text": "Güneş her sabah ayrım yapmadan hem sarayı hem kulübeyi ısıtır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_419",
+    "text": "Yalnızca gölgesinde oturmak için değil, senden sonra gelecekler için de ağaç dik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_420",
+    "text": "Ormanda yürürken geçen zaman, ruhun en temiz tamiridir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_421",
+    "text": "Sağlam kafa sağlam vücutta bulunur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_422",
+    "text": "Sağlık, kaybedilene kadar fark edilmeyen en sessiz taçtır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_423",
+    "text": "Dinlenmek tembellik değil, yarın da güçlü kalabilmenin şartıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_tr_424",
+    "text": "Bedene iyi bakmak, ruhun misafirhanesini temiz ve ferah tutmaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_029",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_425",
+    "text": "Öfke ve kaygı kalbi yorar; sükûnet ve yürüyüş ise ömrü ferahlatır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_426",
+    "text": "İyi bir uyku, ertesi günün bütün sorunlarını yarı yarıya küçültür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_427",
+    "text": "Az ama ölçülü yemek, bedeni hem hafifletir hem de zihni berraklaştırır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_428",
+    "text": "Hareket etmeyen beden ağırlaşır; düzenli yürüyüş düşünceleri de açar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_001",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_429",
+    "text": "Sağlıklı bir nefes için bazen bütün ekranları kapatıp pencereyi açmak yeter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_430",
+    "text": "Zenginliğin ilk şartı, sabah yataktan dinç kalkabilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_tr_431",
+    "text": "Bedenin fısıltısını dinlemezsen, bir gün bağırmak zorunda kalır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_432",
+    "text": "Güler yüz ve temiz hava, her evde bulunabilen en sade şifadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_tr_433",
+    "text": "Elindekiyle, bulunduğun yerde yapabileceğini yap.",
+    "author_id": "author_024",
+    "category_ids": [
+      "cat_037",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_tr_434",
+    "text": "Büyük işler, başkasının görmediği küçük bir ihtiyacı fark etmekle başlar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_435",
+    "text": "Ölçülü risk almayan, hep başkasının kurduğu oyunu oynar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_tr_436",
+    "text": "Müşterinin güveni, kasadaki paradan daha kalıcı bir sermayedir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_437",
+    "text": "Küçük başlayıp sağlam büyümek, gösterişle büyüyüp çökmekten evladır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_438",
+    "text": "Değer üretmeyen hiçbir girişim, uzun süre ayakta kalamaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_439",
+    "text": "Bir sorunu gerçekten çözersen, kapını çalacak insan hiç eksik olmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_tr_440",
+    "text": "Pazar değiştiğinde inat etmek değil, ustalıkla uyum sağlamak kazandırır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_441",
+    "text": "Her büyük marka, bir zamanlar kimsenin inanmadığı sade bir fikirdi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_442",
+    "text": "Dürüst ticaret, insanın adını kendisinden sonra da yaşatır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_443",
+    "text": "İlk versiyon kusursuz olmak zorunda değil; gerçek dünyaya çıkmak zorundadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_001",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_tr_444",
+    "text": "İyi bir ortak, başarıyı büyütür ve fırtınada yükü yarıya indirir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_445",
+    "text": "Güç fiziksel kapasiteden değil, boyun eğmeyen bir iradeden gelir.",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_038",
+      "cat_020",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_446",
+    "text": "Azim ve süreklilik her şeyi fetheder.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_447",
+    "text": "Yaşamak için bir nedeni olan, her türlü nasıla katlanır.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_038",
+      "cat_003",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_tr_448",
+    "text": "Beni öldürmeyen şey beni daha güçlü kılar.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_038",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_449",
+    "text": "Kaya ne kadar sert olursa olsun, azimli bir çekiç onu şekle sokar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_450",
+    "text": "Yorgunluk geçici, erken vazgeçmenin pişmanlığı ise uzundur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_039",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_tr_451",
+    "text": "İnatla değil, akıllı bir kararlılıkla yürüyen menzile ulaşır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_011",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_tr_452",
+    "text": "Yol tükendi sandığın yerde bir adım daha at; sürpriz çoğu zaman oradadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_453",
+    "text": "Rüzgâra karşı yürümeyi öğrenen, fırtınada da yönünü kaybetmez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_454",
+    "text": "Bir kez değil, gerektiği kadar yeniden deneyen insan yenilmez olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_031",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_tr_455",
+    "text": "Kararlı yüreğe uzak yol yakın görünür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_tr_456",
+    "text": "Büyük işler, yetenekli olanların değil, sonuna kadar dayananların eseridir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_tr_457",
+    "text": "Söylediklerin kadar sustukların da karakterini ele verir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_458",
+    "text": "İnsanları aceleyle yargılama; kimsenin taşıdığı gizli yükü bilemezsin.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_459",
+    "text": "Gidenin arkasından değil, kalanın kıymetiyle yaşamayı öğren.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_027",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_460",
+    "text": "Altın yere düşmekle değer kaybetmez, ama paslanmamaya dikkat etmek gerekir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_tr_461",
+    "text": "Boş başak dik durur, dolu başak başını eğer.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_462",
+    "text": "Her gülen yüzü dost, her sert sözü düşman sanma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_463",
+    "text": "Öfkeli iken karar verme, çok mutlu iken büyük söz verme.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_tr_464",
+    "text": "İnsan kendi değerini düşürürse, başkalarının elinde pazarlık konusu olur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_465",
+    "text": "Fazla iyilik de ölçüsüz olursa suistimal doğurur; merhamete akıl eşlik etmeli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_tr_466",
+    "text": "Zamanla anlarsın ki asıl zenginlik az şeye üzülüp çok şeye şükredebilmektir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_027",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_467",
+    "text": "İnsanların sana söylediğine değil, zor anda yaptıklarına bak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_468",
+    "text": "İyilik yap, denize at; balık bilmezse Hâlık bilir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_469",
+    "text": "Küçük bir nezaket, yorgun bir insanın bütün gününü kurtarabilir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_tr_470",
+    "text": "Merhamet, güçlü insanın en güzel süsüdür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_471",
+    "text": "Karanlık bir odaya girip ışık yakmak kadar sadedir iyilik.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_472",
+    "text": "Karşılık beklemeden uzatılan el, en temiz duadan bile hızlı yükselir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_tr_473",
+    "text": "İyilik bulaşıcıdır; bir yerde başladığında sessizce başka gönüllere taşınır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_tr_474",
+    "text": "Kibirli bir iyilik, verenin elini kirletir; alçakgönüllü iyilik iki gönlü de ısıtır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_475",
+    "text": "Hayvanlara ve doğaya şefkat göstermeyen, insanlığa tam olarak ulaşamamıştır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_035",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_tr_476",
+    "text": "Başkasının derdine kulak vermek, çoğu zaman en cömert yardımdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_tr_477",
+    "text": "İyilik yaparken hesap tutan, iyilik değil ticaret yapar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_478",
+    "text": "Bir lokma paylaşmak, sofrayı küçültmez; gönlü büyütür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_tr_479",
+    "text": "Değişmeyen tek şey değişimin kendisidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_480",
+    "text": "Yalnızca en bilgeler ve en cahiller hiç değişmez.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_041",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_481",
+    "text": "Eski anahtarlar yeni kapıları açmaz.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_tr_482",
+    "text": "Dalları kesilen ağaç baharda yeniden filizlenir; değişim çoğu zaman yenilenmedir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_tr_483",
+    "text": "Değişime direnen yorulur; onu akılla yöneten güçlenir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_tr_484",
+    "text": "Her bitiş, adı henüz konulmamış yeni bir başlangıcın eşiğidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_tr_485",
+    "text": "Kelebek olabilmek için tırtıl, bildiği dünyanın kabuğunu bırakmak zorundadır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_486",
+    "text": "Yeni bir şehre değil, yeni bir bakışa ihtiyacın olabilir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_tr_487",
+    "text": "Zamanla eskiyen eşyaları bıraktığın gibi, seni yoran alışkanlıkları da bırak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_033",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_tr_488",
+    "text": "Uyum sağlamak teslim olmak değil, fırtınada eğilip kırılmamaktır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_038",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_489",
+    "text": "Hayat akıp giderken dünün kıyısında durup bekleme; suya güven.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_tr_490",
+    "text": "Doğruyu söylersen hiçbir şeyi hatırlamak zorunda kalmazsın.",
+    "author_id": "author_018",
+    "category_ids": [
+      "cat_042",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_491",
+    "text": "Kendine karşı dürüst ol; geceyi gündüzün izlemesi gibi başkalarına da yalan söyleyemezsin.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_042",
+      "cat_033",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_492",
+    "text": "Yalancının mumu yatsıya kadar yanar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_493",
+    "text": "Hakikat güneşe benzer; bir süre örtülebilir ama sonsuza dek gizlenemez.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_024",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_494",
+    "text": "Doğruluk ağır bir yol olsa da insanı hep başı dik çıkarır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_tr_495",
+    "text": "Küçük bir yalan, kendini korumak için daha büyük yalanlar doğurur.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_tr_496",
+    "text": "Gönlü ve dili bir olan insan, her mecliste güvenin adresidir.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_tr_497",
+    "text": "Gerçeği sevmek, hoşuna gitmeyen gerçeği de kabul edebilmekle ölçülür.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_tr_498",
+    "text": "Dürüstlük pahalı bir armağandır; onu ucuz insanlarda arama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_tr_499",
+    "text": "Acı da olsa hakikat, tatlı bir aldatmacadan daha şifalıdır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_tr_500",
+    "text": "Doğru söz söyleyenin dostu az olur ama vicdanı hep rahattır.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028",
+      "cat_023"
+    ]
+  }
+]

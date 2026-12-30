@@ -1,0 +1,4577 @@
+[
+  {
+    "id": "quote_en_001",
+    "text": "Start before you feel ready; clarity loves motion.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_002",
+    "text": "Energy and persistence conquer all things.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_003",
+    "text": "Small steps taken daily outrun bursts of brilliance abandoned in a week.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_032",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_004",
+    "text": "Well begun is half done.",
+    "author_id": "author_003",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_005",
+    "text": "Ambition lights the match, but habit keeps the furnace burning through winter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_006",
+    "text": "Your calendar reveals what you truly value far more honestly than your speeches.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_007",
+    "text": "Build momentum with the task sitting right in front of you.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_008",
+    "text": "Always bear in mind that your own resolution to succeed is more important than any other one thing.",
+    "author_id": "author_023",
+    "category_ids": [
+      "cat_002",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_009",
+    "text": "A dream kept private stays a fantasy; a dream scheduled becomes a plan.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_010",
+    "text": "Stop polishing the blueprint and pour the first foundation stone.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_011",
+    "text": "Missed shots sting briefly, while unattempted shots echo for years.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_012",
+    "text": "Dost thou love life? Then do not squander time, for that is the stuff life is made of.",
+    "author_id": "author_022",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_013",
+    "text": "Quiet consistency leaves louder results than noisy ambition ever could.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_014",
+    "text": "Leaders earn trust by carrying the heaviest beam when the rain begins.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_016",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_015",
+    "text": "Effort never wastes a day; even wrong turns sharpen the map.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_016",
+    "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author_id": "author_034",
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_017",
+    "text": "Excuses sound clever until they cost you the future you wanted.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_018",
+    "text": "Turn envy into curriculum: study the habits behind what you admire.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_019",
+    "text": "Every towering achievement began as an awkward first draft nobody applauded.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_en_020",
+    "text": "Nothing great was ever achieved without enthusiasm.",
+    "author_id": "author_016",
+    "category_ids": [
+      "cat_002",
+      "cat_008",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_021",
+    "text": "Keep your promise to yourself today, and self-belief will stop feeling fragile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_022",
+    "text": "A sharp focus cuts through distractions that swallow ordinary afternoons.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_023",
+    "text": "True leadership makes people stronger in your absence, not dependent on your applause.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_024",
+    "text": "Measure progress by who you became while chasing the summit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_025",
+    "text": "I say 'try'; if we never try, we shall never succeed.",
+    "author_id": "author_023",
+    "category_ids": [
+      "cat_001",
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_026",
+    "text": "Hard days sort the hopeful talkers from the stubborn builders.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_027",
+    "text": "Give your boldest goal your freshest morning hour.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_028",
+    "text": "Mistakes bruise pride, yet they tutor judgment better than any smooth road.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_029",
+    "text": "Trust thyself: every heart vibrates to that iron string.",
+    "author_id": "author_016",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_030",
+    "text": "When the destination feels distant, shorten the horizon to the next faithful mile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_031",
+    "text": "Comfort whispers today and collects interest in regret tomorrow.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_032",
+    "text": "Decisive action turns heavy worries into manageable problems.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_033",
+    "text": "Raise the standard of your effort before expecting a different result.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_033",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_034",
+    "text": "First say to yourself what you would be; and then do what you have to do.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_020",
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_035",
+    "text": "Momentum loves finished work more than flawless intentions.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_036",
+    "text": "Good leaders listen long enough for the quietest expert in the room to speak.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_037",
+    "text": "Treat setbacks as tuition for skills you could not learn from books.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_038",
+    "text": "If the door stays locked, study the craft of building your own frame.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_039",
+    "text": "Vision without deadlines drifts like smoke across a calm sky.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_040",
+    "text": "Arise, awake, and stop not till the goal is reached.",
+    "author_id": "author_007",
+    "category_ids": [
+      "cat_018",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_041",
+    "text": "You cannot steer a parked car; move an inch and adjust from there.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_042",
+    "text": "Respect the boring repetitions—they forge the magic crowds assume came easy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_043",
+    "text": "Great results often hide behind one more honest try.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_044",
+    "text": "The impediment to action advances action. What stands in the way becomes the way.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_045",
+    "text": "Trade complaining for curiosity and watch stuck doors unlock.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_032",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_046",
+    "text": "No trophy outweighs the pride of knowing you never cut a corner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_047",
+    "text": "Outwork yesterday's hesitation with today's simple commitment.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_048",
+    "text": "Sweet are the uses of adversity.",
+    "author_id": "author_002",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_049",
+    "text": "Protect your attention like a priceless orchard; weeds grow fast without a gate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_en_050",
+    "text": "Success follows people who solve real headaches without chasing headlines.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_051",
+    "text": "A tiny win before noon shifts the entire weather of the day.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_en_052",
+    "text": "If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_017",
+      "cat_002",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_en_053",
+    "text": "Own the outcome completely, especially when blaming the wind sounds tempting.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_038",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_054",
+    "text": "Falling flat teaches balance faster than standing still ever will.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_055",
+    "text": "Your standards dictate what you tolerate, and what you tolerate shapes your future.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_056",
+    "text": "Finish what you begin, even when the novelty wears thin and nobody checks.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_057",
+    "text": "Waste no more time arguing about what a good man should be. Be one.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_019",
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_058",
+    "text": "Clarity arrives through doing, rarely through staring at a blank ceiling.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_059",
+    "text": "Aim so high that growth becomes unavoidable even if you land short.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_032",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_en_060",
+    "text": "Credit shared multiplies the speed of every team that follows you.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_061",
+    "text": "Moods make terrible bosses; let your principles run the morning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_001",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_062",
+    "text": "A journey of a thousand miles begins with a single step.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_063",
+    "text": "Speak fewer promises and deliver every single one ahead of expectation.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_064",
+    "text": "Talent opens the lobby door, yet grit pays rent on the top floor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_065",
+    "text": "Revisit old failures without shame and harvest every clue they left behind.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_066",
+    "text": "No man is free who is not master of himself.",
+    "author_id": "author_015",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_067",
+    "text": "Urgency without direction only wears out your shoes faster.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_en_068",
+    "text": "Be willing to look like a beginner long enough to become undeniable.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_010",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_069",
+    "text": "One hour of deliberate practice outweighs a whole weekend of vague wishing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_en_070",
+    "text": "Knowing what's right doesn't mean much unless you do what's right.",
+    "author_id": "author_024",
+    "category_ids": [
+      "cat_019",
+      "cat_042",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_071",
+    "text": "Let your results answer the critics while your mind stays on the craft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_072",
+    "text": "Dreams grow teeth the moment you write the first three actions beside them.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_073",
+    "text": "Discipline feels strict until it buys back your freedom.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_074",
+    "text": "When the room gets chaotic, the calmest voice sets the pace.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_075",
+    "text": "Stop waiting for applause before you put in championship work.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_076",
+    "text": "Strength does not come from physical capacity. It comes from an indomitable will.",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_038",
+      "cat_010",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_en_077",
+    "text": "Comparison steals the fuel you needed for your own lane.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_030",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_078",
+    "text": "If yesterday drained you, start today with one steady step and steady breath.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_079",
+    "text": "Great ambitions demand honest feedback, not a choir of echoes.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_080",
+    "text": "Build systems that carry you forward even on uninspired Tuesdays.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_081",
+    "text": "Far better it is to dare mighty things, to win glorious triumphs, even though checkered by failure, than to take rank with those poor spirits who neither enjoy much nor suffer much.",
+    "author_id": "author_024",
+    "category_ids": [
+      "cat_023",
+      "cat_031",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_082",
+    "text": "Sweat invested in preparation spares tears during the test.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_083",
+    "text": "Never confuse being busy with building something that lasts.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_084",
+    "text": "Real confidence grows quietly after you prove to yourself you can survive difficulty.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_085",
+    "text": "The best guide in life is strength. In religion, as in all other matters, discard everything that weakens you.",
+    "author_id": "author_007",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_086",
+    "text": "Trim away three hollow commitments so one meaningful mission can breathe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_087",
+    "text": "Setbacks rewrite the route, rarely the destination.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_088",
+    "text": "Command respect through competence and fairness, never by raising your voice.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_089",
+    "text": "Each morning arrives blank; write something worth repeating.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_en_090",
+    "text": "A wise goal leaves room to stretch without shattering your foundation.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_091",
+    "text": "We are all born with a divine fire in us. Our efforts should be to give wings to this fire.",
+    "author_id": "author_008",
+    "category_ids": [
+      "cat_008",
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_092",
+    "text": "Do the hard conversation early, before silence doubles its price.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_093",
+    "text": "Luck tends to knock on doors where someone has been working past sunset.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_094",
+    "text": "Replace 'someday' with a date on the wall and a pair of lace-up shoes.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_095",
+    "text": "Obstacles shrink the moment you inspect them with a notebook instead of panic.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_096",
+    "text": "Be not afraid of greatness. Some are born great, some achieve greatness, and others have greatness thrust upon them.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_002",
+      "cat_019",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_en_097",
+    "text": "Refuse to shrink your standards just to keep small rooms comfortable.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_098",
+    "text": "A sharp mind stays sharper when challenged by tasks slightly beyond its reach.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_099",
+    "text": "Results compound in silence long before they bloom in public.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_100",
+    "text": "Keep moving; even slow water carves through granite eventually.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_101",
+    "text": "Learning without thought is labor lost; thought without learning is perilous.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_102",
+    "text": "Celebrate finished milestones briefly, then step back onto the trail.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_027",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_103",
+    "text": "When motivation naps, discipline quietly turns the key.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_104",
+    "text": "Teach your doubts to wait outside until the experiment finishes.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_105",
+    "text": "Great careers are built by people who stay reliable when things turn unglamorous.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_en_106",
+    "text": "Begin at once to live, and count each separate day as a separate life.",
+    "author_id": "author_014",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_107",
+    "text": "Failure isn't a verdict on your worth; it's a receipt for what you tested.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_108",
+    "text": "Invest energy where you have leverage, not where pride begs for a rematch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_021",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_109",
+    "text": "A good plan executed today beats a dazzling theory saved for Monday.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_110",
+    "text": "Ask sharper questions and half the battle resolves before you lift a hammer.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_111",
+    "text": "Stubborn optimism keeps the lantern lit while others pack up the camp.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_112",
+    "text": "Let curiosity pull you forward whenever ambition starts to feel heavy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_113",
+    "text": "Strong teams argue over ideas without wounding each other's dignity.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_114",
+    "text": "Every shortcut eventually invoices you for the lessons you skipped.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_020",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_115",
+    "text": "This above all: to thine own self be true, and it must follow, as the night the day, thou canst not then be false to any man.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_042",
+      "cat_019",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_116",
+    "text": "Master the small hours before sunrise and the noisy afternoon cannot shake you.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_117",
+    "text": "Your potential grows rusty when stored safely behind excuses.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_118",
+    "text": "Carry gratitude into victory and composure into defeat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_119",
+    "text": "Don't chase ten rabbits across the meadow; track the one that feeds your household.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_120",
+    "text": "Persistence turns ordinary clay into porcelain worth keeping.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_121",
+    "text": "Real authority springs from service rather than the size of a title.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_122",
+    "text": "Keep a tight grip on your vision and a loose grip on your ego.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_123",
+    "text": "Count your gains against who you were last spring, not against strangers online.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_032",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_en_124",
+    "text": "Nothing teaches prioritization like an afternoon with too many tasks and one sunset.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_en_125",
+    "text": "Choose mentors who sharpen your work rather than flatter your habits.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_en_126",
+    "text": "Say less about the climb and show up with boots already muddy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_127",
+    "text": "Where focus settles, progress stops playing hide-and-seek.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_128",
+    "text": "An honest 'no' today clears the runway for an extraordinary 'yes' next month.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_en_129",
+    "text": "Walk away from victories that require you to abandon your character.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_002",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_en_130",
+    "text": "Turn a rough draft into a better draft; blank pages never improve.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_034",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_131",
+    "text": "If the mountain refuses to move, build stamina that laughs at steep slopes.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_132",
+    "text": "Steadiness under pressure is the rarest advantage in a hurried world.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_en_133",
+    "text": "Let every setback edit your strategy, never your spirit.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_en_134",
+    "text": "Build skills so sturdy that changing seasons only sharpen your edge.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_135",
+    "text": "Action calms the mind faster than endless rehearsal of worst-case scenes.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_136",
+    "text": "The quiet person taking notes today often leads the room next year.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_137",
+    "text": "Put your signature only on effort you would gladly defend in daylight.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_138",
+    "text": "Success rarely arrives as a bolt of lightning; it gathers like morning dew.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_139",
+    "text": "Guard your optimism—cynicism never built a single bridge.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_en_140",
+    "text": "Make your next step so simple that procrastination runs out of hiding places.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_141",
+    "text": "Treat feedback like gold ore: sift calmly, discard the gravel, keep what gleams.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_142",
+    "text": "Hard choices today sculpt an easier, prouder decade ahead.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_039",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_143",
+    "text": "Never apologize for taking your craft seriously when others settle for 'good enough'.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_010",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_144",
+    "text": "A clear conscience makes a strong pillow after a day of honest labor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_145",
+    "text": "Stay hungry for knowledge long after the first paycheck or medal arrives.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_146",
+    "text": "True grit looks calm from the outside because the argument inside ended months ago.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_147",
+    "text": "Lift the people beside you and the whole floor rises beneath your feet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_148",
+    "text": "Start over as many times as wisdom requires; quitting rarely brings peace.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_149",
+    "text": "One day of honest effort teaches more than a month of wishful planning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_150",
+    "text": "Show up, do the work, stay decent, and repeat until the improbable bends.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_151",
+    "text": "Try not to become a man of success, but rather try to become a man of value.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_037",
+      "cat_002",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_152",
+    "text": "Fall in love with the customer's problem long before you decorate your solution.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_153",
+    "text": "Well done is better than well said.",
+    "author_id": "author_022",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_154",
+    "text": "Profit is the applause you hear after genuinely solving something worthwhile.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_155",
+    "text": "Take risks sized to teach you, not sized to sink the whole boat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_en_156",
+    "text": "Every lasting company begins as one person caring unreasonably about one tiny detail.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_157",
+    "text": "Listen to the quiet complaint; it often carries your next breakthrough product.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_158",
+    "text": "Ship something humble and real rather than hoarding a masterpiece inside a folder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_en_159",
+    "text": "Reputation compounds slower than revenue and collapses ten times faster.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_160",
+    "text": "Cash buys runway; discipline and usefulness earn the right to keep flying.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_161",
+    "text": "Builders endure awkward early winters because they can already picture the harvest.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_en_162",
+    "text": "Charge fairly, deliver generously, and let word of mouth do the shouting.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_163",
+    "text": "An idea stays fragile until real hands test it in the open market.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_164",
+    "text": "Hire character first, skill second, and curiosity always.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_165",
+    "text": "Resilience in business means adapting your method while guarding your promise.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_166",
+    "text": "Craftsmanship turns ordinary transactions into relationships that outlive trends.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_015",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_167",
+    "text": "Small margins paired with honest service beat flashy shortcuts every single decade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_168",
+    "text": "Fix the leak in your own roof before chasing a bigger billboard.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_169",
+    "text": "Build something you would proudly buy if you never owned a single share.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_en_170",
+    "text": "Entrepreneurship is patience wearing boots, knocking twice on doors that stayed silent yesterday.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_171",
+    "text": "It is not because things are difficult that we do not dare; it is because we do not dare that things are difficult.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_023",
+      "cat_038",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_172",
+    "text": "Bravery rarely roars; most mornings it simply ties its boots and walks toward the fog.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_en_173",
+    "text": "Optimism is the faith that leads to achievement; nothing can be done without hope.",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_en_174",
+    "text": "Wait with an active heart: tend the soil while the seeds work underground.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_en_175",
+    "text": "Hope is the thing with feathers that perches in the soul, and sings the tune without the words, and never stops at all.",
+    "author_id": "author_032",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_176",
+    "text": "Fear borrows tomorrow's shadow and drapes it over today's sunlit path.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_030",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_en_177",
+    "text": "Let me not pray to be sheltered from dangers, but to be fearless in facing them.",
+    "author_id": "author_009",
+    "category_ids": [
+      "cat_023",
+      "cat_008",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_en_178",
+    "text": "Some seasons ask you to sprint; others ask you to hold steady until the tide turns.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_179",
+    "text": "Darkness feels permanent only until a single candle proves it can blink.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_en_180",
+    "text": "Our doubts are traitors, and make us lose the good we oft might win, by fearing to attempt.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_023",
+      "cat_010",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_en_181",
+    "text": "Patience is not surrender; it is strength choosing the right hour.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_182",
+    "text": "Step into uncertainty with open hands—control is narrower than courage.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_183",
+    "text": "Purity, patience, and perseverance overcome all obstacles.",
+    "author_id": "author_007",
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_en_184",
+    "text": "When the path disappears in mist, trust your footing on the stone directly below.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_025",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_185",
+    "text": "We suffer more often in imagination than in reality.",
+    "author_id": "author_014",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_186",
+    "text": "Keep a small window open for dawn, even during your longest winter night.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_022",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_en_187",
+    "text": "Courage doesn't erase trembling hands; it just refuses to let them drop the wheel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_en_188",
+    "text": "It often requires more courage to dare to do right than to fear to do wrong.",
+    "author_id": "author_023",
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_en_189",
+    "text": "Ripe fruit never drops just because someone glared at the branch.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_190",
+    "text": "Hope grows sturdy in the cracks of days that tried to break you.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_191",
+    "text": "He who has a why to live for can bear almost any how.",
+    "author_id": "author_021",
+    "category_ids": [
+      "cat_024",
+      "cat_038",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_192",
+    "text": "Quietly choosing honesty when a lie feels cheaper takes heroic nerve.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_193",
+    "text": "Unanswered questions lose their menace once you accept you are still growing into the answers.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_194",
+    "text": "Even the longest storm runs out of clouds before the sky runs out of blue.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_en_195",
+    "text": "Hold steady through the quiet middle where effort stops feeling exciting and results haven't arrived.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_196",
+    "text": "A brave beginning frees you from carrying the weight of 'what if' all year.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_en_197",
+    "text": "Plant hope where you stand instead of waiting for fairer weather elsewhere.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_en_198",
+    "text": "Endurance softens fear by reminding you how many storms you already outlasted.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_199",
+    "text": "Speak gently to the anxious part of yourself and still take the next step.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_200",
+    "text": "Morning never asks permission from midnight before painting the horizon gold.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_201",
+    "text": "It is impossible for a man to learn what he thinks he already knows.",
+    "author_id": "author_015",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_202",
+    "text": "Keep the promise small enough to honor, the meal simple enough to savor, and the circle honest enough to trust.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_203",
+    "text": "A full life is measured less by what you collected than by what you had the sense to enjoy before it passed.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_204",
+    "text": "Lost time is never found again.",
+    "author_id": "author_022",
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_205",
+    "text": "Nobody hands you a script worth memorizing—you have to live a few rough drafts before the voice turns out to be yours.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_206",
+    "text": "Truth is stranger than fiction, but it is because Fiction is obliged to stick to possibilities; Truth isn't.",
+    "author_id": "author_018",
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_207",
+    "text": "Notice what makes a person rush, and you will see what they quietly fear losing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_208",
+    "text": "There are more things in heaven and earth, Horatio, than are dreamt of in your philosophy.",
+    "author_id": "author_002",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_209",
+    "text": "Red ink on a draft is not a verdict on your mind—only proof that thinking leaves footprints.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_210",
+    "text": "Habit leaves fingerprints on everything—check a person's bookshelves, kitchen sink, and calendar before their bio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_211",
+    "text": "Explaining a tangle to a beginner exposes every loose thread you quietly glossed over.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_212",
+    "text": "The truth is rarely pure and never simple.",
+    "author_id": "author_019",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_213",
+    "text": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_003",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_en_214",
+    "text": "We know what we are, but know not what we may be.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_003",
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_en_215",
+    "text": "People say time heals everything, though more accurately it teaches us how to carry what used to floor us.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_216",
+    "text": "A dog-eared paperback stuffed with bus tickets teaches more loyalty than a pristine shelf arranged by spine color.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_217",
+    "text": "Less noise inside your schedule makes room for luck to recognize your address.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_218",
+    "text": "You can recite a recipe word for word and still burn the onions the instant the pan gets too hot.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_219",
+    "text": "What feels urgent at noon often looks comical by Sunday evening.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_220",
+    "text": "Each decade trims a few illusions and leaves you carrying lighter, sharper tools.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_221",
+    "text": "When fear and respect point in opposite directions, trust the compass that leaves you proud at midnight.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_023",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_222",
+    "text": "Knowing others is intelligence; knowing yourself is true wisdom.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_223",
+    "text": "Coffee cools faster when you spend ten minutes complaining that it isn't hot enough.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_224",
+    "text": "Standing closer to a mountain makes it taller, not bigger.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_225",
+    "text": "Aging well has less to do with fighting the mirror than staying curious about next year.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_226",
+    "text": "Nobody warns you that most breakthroughs look painfully unimpressive while they are happening.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_227",
+    "text": "Pride hides the error; humility dissects it and keeps the parts that work.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_228",
+    "text": "Distance translates chaos into context, though rarely fast enough to please our impatience.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_en_229",
+    "text": "Brevity is the soul of wit.",
+    "author_id": "author_002",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_230",
+    "text": "While we teach, we learn.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_231",
+    "text": "Every master owns a quiet graveyard of early attempts nobody ever applauded.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_232",
+    "text": "Experience turns sharp edges smooth without making the blade dull.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_233",
+    "text": "Trees do not apologize for dropping dead leaves; they understand what the next spring requires.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_234",
+    "text": "A narrow window still lets in the sky, provided you stop staring at the frame.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_en_235",
+    "text": "Truth rarely shouts to prove it belongs in the conversation.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_236",
+    "text": "Some days exist for building monuments, and others exist simply to keep the hearth warm. Neither is wasted.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_237",
+    "text": "Curiosity is an unpaid passport that lets you slip across borders other minds barely know exist.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_238",
+    "text": "Saying yes to everything is just another way of letting strangers budget your finite hours.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_239",
+    "text": "Rebuilding begins the moment you stop rehearsing how things used to work.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_en_240",
+    "text": "White lies stack neatly until you run out of shelf space for which version you told to whom.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_241",
+    "text": "It is not enough to be busy. So are the ants. The question is: What are we busy about?",
+    "author_id": "author_017",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_242",
+    "text": "Easy decisions today often pile up into heavy compromises by December.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_020",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_243",
+    "text": "Watch how someone speaks to a waiter who cannot advance their career; that sentence introduces you to the whole person.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_244",
+    "text": "An uncomfortable fact confronted early is a splinter; ignored for a year, it becomes a surgery.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_en_245",
+    "text": "Wind tests the tent pegs long before rain ever finds the seam.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_246",
+    "text": "Changing your mind after seeing clearer evidence is a sign of maintenance, not defeat.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_247",
+    "text": "Maps help, though no map remembers the smell of wet asphalt after a July rain.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_248",
+    "text": "Forever—is composed of Nows—",
+    "author_id": "author_032",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_249",
+    "text": "Reading widely cures the provincial notion that your own street invented common sense.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_250",
+    "text": "Boredom usually stops knocking the instant you look closely enough to ask why a thing works.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_251",
+    "text": "Anger insists its lens is the only camera in the room; calm checks whether anyone else filmed the scene.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_252",
+    "text": "Comparing your backstage mess to someone else's opening night guarantees misery.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_en_253",
+    "text": "Getting older stops feeling frightening the day you realize how much noise you finally get to leave behind.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_254",
+    "text": "Clarity is often kinder than vagueness dressed up as tact.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_255",
+    "text": "Judge a choice by what kind of person you become after living with it for a year.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_256",
+    "text": "Autumn always looks like a fire until you notice how calmly the forest survives it.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_257",
+    "text": "Even a broken compass still reminds you to check the stars.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_258",
+    "text": "An uncluttered morning leaves enough silence to hear your own judgment.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_259",
+    "text": "Taking things personally assumes the entire street is rehearsing lines specifically for you.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_260",
+    "text": "Joy does not require an unbroken stretch of calm weather; it only asks that you look up when the clouds part.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_261",
+    "text": "Pencils wear down faithfully to turn vague hunches into something you can actually test.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_262",
+    "text": "Good boundaries feel awkward the first three times and indispensable every year after.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_263",
+    "text": "What you tolerate quietly sets the floor for how you will be treated next.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_264",
+    "text": "Education is the manifestation of the perfection already in man.",
+    "author_id": "author_007",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_265",
+    "text": "Rote answers crumble the moment the wording shifts; genuine grasp walks in through any side door.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_266",
+    "text": "Borrowing peace from next month to pay for today's panic is the worst loan anyone ever signs.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_267",
+    "text": "Honesty with yourself is the hardest audit you will ever pass—and the only one that cannot be faked.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_en_268",
+    "text": "The dullest afternoon wakes up the moment you treat an everyday object like a mystery worth solving.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_269",
+    "text": "Never trust a promise written entirely in excitement; read it again after a full night's sleep.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_270",
+    "text": "What you spend your attention on quietly becomes the autobiography of your years.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_271",
+    "text": "Indecision is still a decision—usually the one that lets someone else pick the restaurant and hand you the bill.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_272",
+    "text": "Stubbornness keeps the door bolted long after the weather outside has turned pleasant.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_273",
+    "text": "Clutter is just postponed decision-making occupying square footage.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_274",
+    "text": "Most resistance to change is really grief for a version of ourselves we already quietly outlived.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_275",
+    "text": "To live is the rarest thing in the world. Most people exist, that is all.",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_276",
+    "text": "Clock hands travel at a steady pace; only regret and anticipation convince us the road is speeding up.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_277",
+    "text": "Calling a flaw by its real name takes half of its power away.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_278",
+    "text": "The two most powerful warriors are patience and time.",
+    "author_id": "author_028",
+    "category_ids": [
+      "cat_022",
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_279",
+    "text": "Doubt handled with discipline cleans the lens; doubt left unchecked only fogs it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_280",
+    "text": "Patience turns a chalkboard from a wall into a doorway.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_281",
+    "text": "Grey hair does not automatically mail out wisdom; some folks simply collect birthdays while repeating the same chapter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_282",
+    "text": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_283",
+    "text": "Libraries whisper without insisting you agree with a single shelf.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_284",
+    "text": "Even small kindnesses alter the weight of a room, and over a lifetime rooms become a world.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_285",
+    "text": "Saying 'I don't know yet' clears the table so actual learning finally has a chair.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_286",
+    "text": "Doors rarely close because of bad luck alone; sometimes the hinges simply wore out.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_287",
+    "text": "All the world’s a stage, and all the men and women merely players.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_042",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_288",
+    "text": "Small shifts repeated quietly change a life faster than dramatic vows shouted once a year.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_289",
+    "text": "Lock up your libraries if you like; but there is no gate, no lock, no bolt that you can set upon the freedom of my mind.",
+    "author_id": "author_033",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_290",
+    "text": "Wonder keeps a mind supple long after formal schooling hands over the diploma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_291",
+    "text": "Not every ripple needs to be chased across the whole pond.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_292",
+    "text": "Subtracting one wrong obligation brings more relief than buying ten clever organizers.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_293",
+    "text": "Procrastination sells you a cheap afternoon today and sends a steep invoice next Friday.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_294",
+    "text": "By failing to prepare, you are preparing to fail.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_295",
+    "text": "Water wins against stone without raising its voice, purely by refusing to stay still.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_en_296",
+    "text": "Closing a great book leaves the room physically unchanged and you subtly rearranged.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_297",
+    "text": "When you stop asking life for guarantees, you start noticing how generous an ordinary Tuesday can be.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_298",
+    "text": "Hours slip away politely, never announcing how much lighter they just left the vault.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_299",
+    "text": "What breaks your stride at twenty may become your funniest dinner story at forty.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_300",
+    "text": "Gratitude shrinks entitlement faster than any lecture ever could.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_027",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_301",
+    "text": "Meaning rarely arrives wrapped in grand declarations; it grows quietly out of what you choose to tend every morning.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_302",
+    "text": "Our life is frittered away by detail. Simplify, simplify.",
+    "author_id": "author_017",
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_303",
+    "text": "A brave refusal beats a resentful agreement every day of the week.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_304",
+    "text": "Truth does not lose weight simply because nobody in the room feels like lifting it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_305",
+    "text": "As is a tale, so is life: not how long it is, but how good it is, is what matters.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_306",
+    "text": "Five unhurried minutes with someone you love can outlive five years of distracted proximity.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_307",
+    "text": "Silence between two comfortable people feels nothing like silence between two polite strangers.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_308",
+    "text": "Good teachers shrink the distance between confusion and 'oh, I see it now' without stealing the satisfaction of crossing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_309",
+    "text": "Margin notes turn a borrowed argument into a real conversation between two centuries.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_310",
+    "text": "Purpose is not a hidden treasure waiting in one distant city; it is built wherever care meets skill.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_311",
+    "text": "You have your way. I have my way. As for the right way, the correct way, and the only way, it does not exist.",
+    "author_id": "author_021",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_312",
+    "text": "Chasing applause leaves you hollow; doing honest work leaves you tired in a way that actually feels good.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_313",
+    "text": "Life is a series of surprises.",
+    "author_id": "author_016",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_314",
+    "text": "Forgiving a mistake does not require forgetting what the blueprint taught you.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_315",
+    "text": "Trimming excess does not make life smaller; it leaves sharper edges for the things that matter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_316",
+    "text": "Before arguing with the mirror, wash the glass.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_317",
+    "text": "There is no Frigate like a Book to take us Lands away.",
+    "author_id": "author_032",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_en_318",
+    "text": "Every yes quietly borrows time from a no you haven't admitted to yet.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_319",
+    "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_320",
+    "text": "Waiting for the perfect hour is how ordinary decades evaporate.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_321",
+    "text": "The roots of education are bitter, but the fruit is sweet.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_012",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_322",
+    "text": "Rumors travel light because they drop every nuance at the first corner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_323",
+    "text": "If your days look impressive on paper yet feel cramped in your chest, the map was drawn for someone else.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_324",
+    "text": "Growing older trades loud ambitions for sturdier pleasures—good bread, reliable friends, deep sleep.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_en_325",
+    "text": "Two travelers can share the same rainstorm—one remembers ruined shoes, the other remembers the smell of wet pine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_en_326",
+    "text": "Inherited answers deserve the same inspection you would give a secondhand bridge.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_327",
+    "text": "Polite silence feels safer in the moment, yet frank kindness ages far better.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_328",
+    "text": "Imagination is more important than knowledge.",
+    "author_id": "author_001",
+    "category_ids": [
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_en_329",
+    "text": "Choosing a direction closes ten doors so one hallway finally has enough light to walk down.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_330",
+    "text": "Crossroads rarely come labeled; you only know which sign mattered three miles down the trail.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_331",
+    "text": "You can be completely right in an argument and still walk away poorer for how you won it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_332",
+    "text": "Midlife is noticing that the clock is real—and deciding to stop renting your afternoons to boredom.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_333",
+    "text": "Loud certainty often hides a very shallow pocket of thought.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_334",
+    "text": "The journey of a thousand miles begins with a single step.",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_335",
+    "text": "Memorizing builds a neat warehouse of facts; understanding draws the wiring diagram connecting them.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_336",
+    "text": "An investment in knowledge pays the best interest.",
+    "author_id": "author_022",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_337",
+    "text": "Youth guesses fast; maturity pauses, checks the tide, and still arrives before dusk.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_338",
+    "text": "Information stacks up like gravel until judgment lays it into a road.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_339",
+    "text": "Classic—a book which people praise and don't read.",
+    "author_id": "author_018",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_340",
+    "text": "Listening without preparing your rebuttal turns ordinary conversations into an education.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_341",
+    "text": "People reveal far more when plans fall apart than when everything arrives on schedule.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_342",
+    "text": "A problem that fills your entire windshield shrinks fast once you step around the car.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_343",
+    "text": "Every shortcut comes with a toll booth hidden around the bend.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_344",
+    "text": "Facts are many, but the truth is one.",
+    "author_id": "author_009",
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_345",
+    "text": "When everyone laughs at the wrong line, pay closer attention to the person who stayed still.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_346",
+    "text": "Envy only studies the harvest and skips right past the blisters.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_347",
+    "text": "Asking how a claim could fail teaches you ten times more than hunting for cheers that agree with it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_348",
+    "text": "Notebooks filled with crossed-out lines usually contain the only ideas worth keeping.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_349",
+    "text": "Knowledge trapped inside jargon stays decorative; translated into plain speech, it finally goes to work.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_350",
+    "text": "Heavy keys open old doors, yet nobody enjoys hauling them around in their pocket.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_351",
+    "text": "Getting an answer wrong in practice is cheaper than pretending you knew it during the storm.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_352",
+    "text": "The unexamined life is not worth living.",
+    "author_id": "author_004",
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_353",
+    "text": "Travel light—most baggage inside a suitcase is just anxiety wearing sweaters.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_354",
+    "text": "Most clocks tick faithfully even when nobody bothers to look at the wall.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_355",
+    "text": "Clocks measure how much time passed, never how deeply you inhabited it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_356",
+    "text": "Patience notices the tiny hinge on which a massive door turns.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_357",
+    "text": "We mistake speed for significance until a slow afternoon reminds us why we cared about being alive at all.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_358",
+    "text": "Adaptability is not spinelessness; a bridge that refuses to sway eventually snaps in the wind.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_359",
+    "text": "Character is quietly forged in the tiny choices nobody pauses to photograph.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_360",
+    "text": "Kind feedback points at the flaw on the page without leaving a bruise on the learner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_361",
+    "text": "Zoom out far enough and half of your rivals turn out to be running a completely different race.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_362",
+    "text": "A calm face in a crowded room draws more eyes than a waving banner.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_363",
+    "text": "All men by nature desire to know.",
+    "author_id": "author_003",
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_en_364",
+    "text": "Experience is the name every one gives to their mistakes.",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_039",
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_365",
+    "text": "Sharp questions pry open locks that stubborn assertions only rattle.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_366",
+    "text": "Half-truths require twice the upkeep of an honest sentence.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_367",
+    "text": "Repeat a mistake once and it is carelessness; examine it once and it becomes craft.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_368",
+    "text": "Every ending carries an uninvited renovation inside it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_369",
+    "text": "Between what someone meant, what they said, and what you heard live three completely different conversations.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_370",
+    "text": "Shadows lengthen just before dark, making small fence posts look like giants.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_371",
+    "text": "It does not matter how slowly you go as long as you do not stop.",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_372",
+    "text": "Follow a stray question down three honest hallways and you will stumble into a room no syllabus ever scheduled.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_en_373",
+    "text": "Blunders hurt less once you treat them as tuition paid toward sharper judgment.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_374",
+    "text": "Richness grows quiet when you stop confusing owning something with needing it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_en_375",
+    "text": "Real mentorship hands over the compass, not a permission slip to follow forever.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_376",
+    "text": "Looking at your life through a ten-year window instantly sorts emergencies from mere noise.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_377",
+    "text": "Sometimes the detour is the only stretch of road with any scenery worth remembering.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_378",
+    "text": "Clear sentences are a mercy; convoluted phrasing only forces the reader to dig your meaning out of gravel.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_379",
+    "text": "Books let you sit across the table from sharper minds than your neighborhood could ever assemble.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_en_380",
+    "text": "Wrinkles are only receipts proving you actually spent your face smiling, squinting into wind, and thinking hard.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_381",
+    "text": "Complication loves an audience; simplicity quietly finishes the job and walks home.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_382",
+    "text": "Yesterday cannot be edited, tomorrow refuses to sign a contract, and today is quietly waiting for your signature.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_en_383",
+    "text": "Testing yourself with a blank sheet teaches faster than highlighting three colors across the same paragraph.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_384",
+    "text": "Old friends remain precious precisely because they remember who you were before you polished the story.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_003",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_en_385",
+    "text": "Appetite for knowing grows sharper with every plate you finish, never duller.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_386",
+    "text": "Flattery rents affection for an evening; candor earns trust for a decade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_387",
+    "text": "Quiet corners of a city tell truer stories than any postcard on a rack.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_388",
+    "text": "We read the world wrong and say that it deceives us.",
+    "author_id": "author_009",
+    "category_ids": [
+      "cat_003",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_389",
+    "text": "One well-read chapter wrestled with for an hour outweighs twenty chapters skimmed to boast about a tally.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_en_390",
+    "text": "From thirty thousand feet, yesterday's traffic jam looks like a smudge on a sheet of glass.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_391",
+    "text": "Outgrowing an old version of yourself feels like betrayal until you realize the room had stopped letting you stand upright.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_392",
+    "text": "You cannot keep both the comfort of staying put and the view from the ridge.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_023",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_393",
+    "text": "Seasons never argue with the calendar; they simply arrive, do their work, and step aside.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_en_394",
+    "text": "Fog hides the harbor without moving the lighthouse an inch.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_395",
+    "text": "Weather reveals who built a roof and who only painted the shutters.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_396",
+    "text": "Your peace of mind drops sharply the instant you let an uninvolved spectator grade your choices.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_397",
+    "text": "A room where nobody feels safe asking a plain question learns nothing beyond how to nod.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_en_398",
+    "text": "Making a subject sound needlessly complicated protects the lecturer's ego while starving the student's curiosity.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_399",
+    "text": "Keeping every option open sounds clever until you realize you never actually entered a single room.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_400",
+    "text": "Good boots outlast loud promises on every rocky stretch.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_401",
+    "text": "Love looks not with the eyes, but with the mind, and therefore is winged Cupid painted blind.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_402",
+    "text": "Real affection shows up in ordinary habits: remembering how someone takes their tea, noticing when their voice drops half a note, and staying curious after the novelty wears off.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_403",
+    "text": "Listening without rehearsing your defense is one of the rarest gifts two people can trade.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_404",
+    "text": "Heartbreak rarely announces itself at the door; it moves into the grocery aisle, the passenger seat, and the songs you used to skip.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_405",
+    "text": "Where there is love there is life.",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_004",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_406",
+    "text": "Tenderness is not fragility. It takes steady nerves to stay gentle when you are tired and frustrated.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_407",
+    "text": "Holding onto anger hurts the room you live in long before it touches the person who lit the match.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_408",
+    "text": "Respect outlasts infatuation by decades, because admiration can be rebuilt even on quiet weeks.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_409",
+    "text": "Love is not love which alters when it alteration finds.",
+    "author_id": "author_002",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_410",
+    "text": "Someone who only hears you when you speak softly is not asking for calm; they are asking for your silence.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_411",
+    "text": "Leaving the dishes until morning so you can sit on the porch and talk counts as building a marriage.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_412",
+    "text": "Forgiveness does not erase the ledger; it just stops you from paying interest on an old debt every Tuesday.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_413",
+    "text": "Quiet devotion looks a lot like reliability, not grand speeches.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_414",
+    "text": "If you wish to be loved, love.",
+    "author_id": "author_014",
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_415",
+    "text": "Emotional honesty feels risky only until you realize how exhausting it is to be loved for a costume you keep wearing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_416",
+    "text": "After a long grief, the first good laugh arrives almost sheepishly, as if asking permission to sit beside you.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_en_417",
+    "text": "Speak low, if you speak love.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_418",
+    "text": "Apologizing cleanly means leaving out the word 'but' and sitting with the discomfort of what you broke.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_419",
+    "text": "Healthy love leaves room for two separate weather systems under the same roof.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_420",
+    "text": "Missing someone who is still alive carries a peculiar ache, because the door exists even when neither of you knocks.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_421",
+    "text": "The course of true love never did run smooth.",
+    "author_id": "author_002",
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_422",
+    "text": "Ask how your partner feels instead of assuming you already know; people change quietly between seasons.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_423",
+    "text": "Patience in love is giving the other person enough grace to have a clumsy human day without turning it into a trial.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_424",
+    "text": "Healing begins the afternoon you stop refreshing an old chapter hoping the ending has been rewritten.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_425",
+    "text": "Let there be spaces in your togetherness.",
+    "author_id": "author_029",
+    "category_ids": [
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_426",
+    "text": "Warm hands on a cold morning say more than a dozen rehearsed vows.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_427",
+    "text": "Choosing someone once is romance; choosing them gently on a stressed Wednesday evening is partnership.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_428",
+    "text": "Two people rarely lose each other over one loud betrayal; distance usually enters through a hundred tiny unreturned glances.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_429",
+    "text": "The weak can never forgive. Forgiveness is the attribute of the strong.",
+    "author_id": "author_006",
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_en_430",
+    "text": "Never shrink your voice just to fit inside someone else's comfort zone and call the tightness devotion.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_431",
+    "text": "Sometimes the kindest closure is accepting that you deserved an explanation you will never receive.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_432",
+    "text": "A good partner does not rescue you from every storm; they check that you have a dry coat and stand beside you in the wind.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_433",
+    "text": "Ever has it been that love knows not its own depth until the hour of separation.",
+    "author_id": "author_029",
+    "category_ids": [
+      "cat_004",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_en_434",
+    "text": "Naming a small hurt early keeps it from calcifying into a story about the other person's character.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_435",
+    "text": "Putting the phone face-down across the table has saved more conversations than most advice books ever have.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_436",
+    "text": "You can mourn a relationship honestly and still be grateful for who it taught you to become.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_en_437",
+    "text": "There is no remedy for love but to love more.",
+    "author_id": "author_017",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_438",
+    "text": "Intimacy grows fastest in the unglamorous moments: waiting in a clinic lobby, sharing a blanket, folding laundry without keeping score.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_439",
+    "text": "Forgive yourself for the compromises you made when you were still confusing longing with safety.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_440",
+    "text": "Mutual respect shows itself in how gently you speak about each other when the other person is not in the room.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_441",
+    "text": "Hate the sin, love the sinner.",
+    "author_id": "author_006",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_442",
+    "text": "Grief after heartbreak comes in tides, never straight lines, and returning to shore tired does not mean you failed to swim.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_443",
+    "text": "Saying 'tell me more about that' opens doors that quick solutions slam shut.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_444",
+    "text": "Love matures when excitement stops being a crisis and starts feeling like sunlight on a wooden floor.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_445",
+    "text": "Forgiveness is the fragrance that the violet sheds on the heel that has crushed it.",
+    "author_id": "author_018",
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_446",
+    "text": "Nobody owes you mind-reading; clear requests are an act of affection, not an interruption.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_447",
+    "text": "Long after you forget the exact words of an argument, your nervous system remembers whether you felt safe during it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_448",
+    "text": "Being truly wanted feels peaceful, not like passing an exam you never got the syllabus for.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_449",
+    "text": "How much more grievous are the consequences of anger than the causes of it.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_450",
+    "text": "Keeping a gentle tone when your pride wants to shout is the hardest form of loyalty.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_451",
+    "text": "Even an ending handled with decency leaves less scar tissue than a lingering half-promise.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_452",
+    "text": "Small check-ins — a text that says 'made it home' or 'thinking of you before your meeting' — stitch two days into one life.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_453",
+    "text": "There is no charm equal to tenderness of heart.",
+    "author_id": "author_025",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_454",
+    "text": "Rebuilding trust asks less for dramatic pledges and more for boring, repeated consistency.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_455",
+    "text": "Unspoken expectations are quiet traps disguised as romance.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_456",
+    "text": "Let yourself be comforted without apologizing for needing a shoulder.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_en_457",
+    "text": "To love oneself is the beginning of a lifelong romance.",
+    "author_id": "author_019",
+    "category_ids": [
+      "cat_004",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_en_458",
+    "text": "One day the song that broke you in two will just be a song playing faintly in a bakery.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_en_459",
+    "text": "Repair matters more than perfection; every close pair trips, and the fortunate ones learn how to kneel and tie the lace.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_en_460",
+    "text": "Devotion is not erasing your own dreams to prove you care; it is cheering loudly while both of you keep growing.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_461",
+    "text": "A loving heart is the truest wisdom.",
+    "author_id": "author_027",
+    "category_ids": [
+      "cat_004",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_462",
+    "text": "Softness after conflict is a bridge neither person crosses alone; someone always has to take the quieter first step.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_463",
+    "text": "Not every silence between lovers means something is wrong; sometimes comfort simply runs out of errands to run.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_464",
+    "text": "Vulnerability asks for courage because you hand someone the truth with no guarantee they will cradle it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_465",
+    "text": "The best revenge is to be unlike him who performed the injury.",
+    "author_id": "author_013",
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_466",
+    "text": "Carry the memory without letting it become a fence around the next person who reaches for your hand.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_en_467",
+    "text": "Where two people take turns being strong, neither of them has to break in private.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_468",
+    "text": "Curiosity keeps love breathing long after habit tries to put it in a frame on the wall.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_469",
+    "text": "That Love is all there is, is all we know of Love.",
+    "author_id": "author_032",
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_470",
+    "text": "Admiration spoken out loud is water to a relationship that pride forgets to pour.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_en_471",
+    "text": "Crying over someone who left is not weakness; it is the exact price of having offered them a real place inside your life.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_472",
+    "text": "Two people arguing against the problem sit on the same side of the table; arguing to win pushes both hearts to opposite corners.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_473",
+    "text": "The best and most beautiful things in the world cannot be seen or even touched. They must be felt with the heart.",
+    "author_id": "author_020",
+    "category_ids": [
+      "cat_004",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_en_474",
+    "text": "Be slow to keep score in love; the moment you start tallying favors, generosity leaves the kitchen.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_475",
+    "text": "Some relationships are meant to stay whole; others are honest teachers that end the moment the lesson lands.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_476",
+    "text": "Tenderness shows up in the way someone hands you the warmer half of the umbrella without mentioning the rain.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_477",
+    "text": "Hatred does not cease by hatred, but only by love; this is the eternal rule.",
+    "author_id": "author_035",
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_478",
+    "text": "Don't confuse intensity with depth; bonfires roar and disappear, while hearth fires hold off winter.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_en_479",
+    "text": "Saying 'I miss you' before you get angry is often the truer sentence underneath the complaint.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_en_480",
+    "text": "Every heart learns a different dialect of grief, so never rush someone else's healing timetable.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_481",
+    "text": "Forgiving someone who never asked for it is less about absolving them and more about reclaiming your own mornings.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_482",
+    "text": "Affection grows shy when it is only ever noticed after it disappears.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_483",
+    "text": "Honor the parts of your partner that do not revolve around you, and they will bring a wider world back home.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_484",
+    "text": "When someone shows you steadiness after years of chaos, it can feel strange at first — let peace grow familiar.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_485",
+    "text": "Love cannot survive on guessing alone; put kindness into words often enough that nobody has to strain to hear it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_en_486",
+    "text": "Heartache hollows out a chest, yet years later you realize the space it left learned how to hold deeper empathy.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_en_487",
+    "text": "Choose a companion with whom silence feels like rest rather than a waiting room.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_en_488",
+    "text": "Realizing you still wish someone well even after walking away is the quietest proof that healing worked.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_en_489",
+    "text": "Defensiveness builds walls out of excuses; accountability sweeps the porch and invites trust back in.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_490",
+    "text": "Gentle hands mend more than clever arguments ever could.",
+    "author_id": null,
+    "category_ids": []
+  },
+  {
+    "id": "quote_en_491",
+    "text": "Love is learning the history behind someone's hesitation instead of taking it personally.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_492",
+    "text": "Remembering a small joy they mentioned three weeks ago tells someone their voice actually landed.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_493",
+    "text": "Sadness deserves a chair at the table for a while, just not the lease to the whole house.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_en_494",
+    "text": "True devotion stays honest: it tells you when you have dirt on your cheek instead of pretending not to see it.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_en_495",
+    "text": "Stop auditioning for people who only clap when you bend yourself out of shape.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_496",
+    "text": "Falling in love happens in a glance; staying in love happens in a thousand small corrections made with warmth.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_en_497",
+    "text": "Allowing yourself to be fully seen is frightening right up until someone says, 'I'm glad you told me.'",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_498",
+    "text": "Distance tests noisy vows and confirms quiet ones.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_en_499",
+    "text": "Grace in conflict looks like pausing long enough to ask whether you want relief or understanding.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_en_500",
+    "text": "One day your heart will stop flinching at memories that once stole all the oxygen from the room.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_007"
+    ]
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Ƙarfafa Gwiwa",
+    "description": "Maganganun da ke motsa aiki, ƙuduri da ci gaban kai."
+  },
+  {
+    "id": "cat_002",
+    "name": "Nasara",
+    "description": "Tunani kan cin nasara, ƙoƙari mai ɗorewa da cimma maƙasudai masu ma'ana."
+  },
+  {
+    "id": "cat_003",
+    "name": "Rayuwa",
+    "description": "Hangen nesa masu zurfi kan yin rayuwa cikakkiya a kowane yanayi."
+  },
+  {
+    "id": "cat_004",
+    "name": "Ƙauna",
+    "description": "Kalamai kan soyayya, sadaukarwa, tausayi da kulawa mai zurfi."
+  },
+  {
+    "id": "cat_005",
+    "name": "Abota",
+    "description": "Maganganu masu girmama aminci, yarda, dariya da abokantaka ta gaskiya."
+  },
+  {
+    "id": "cat_006",
+    "name": "Farin Ciki",
+    "description": "Basira kan gamsuwa, jin daɗin yau da kullum da zuciya mai annashuwa."
+  },
+  {
+    "id": "cat_007",
+    "name": "Baƙin Ciki",
+    "description": "Tunani na gaskiya kan ɓacin rai, jimami, kewar abin ƙauna da samun waraka a hankali."
+  },
+  {
+    "id": "cat_008",
+    "name": "Zaburarwa",
+    "description": "Kalamai masu ɗaga zuciya da ke kunna sabon hangen nesa da ƙarfin ciki."
+  },
+  {
+    "id": "cat_009",
+    "name": "Kyakkyawan Tunani",
+    "description": "Tunatarwa kan kula da kyakkyawan fata, juriya da tunani mai gina kai."
+  },
+  {
+    "id": "cat_010",
+    "name": "Kwarin Gwiwa",
+    "description": "Ƙarfafawa kan yarda da darajar kanka, muryarka da kyakkyawan hukuncinka."
+  },
+  {
+    "id": "cat_011",
+    "name": "Hikima",
+    "description": "Zantuka masu ɗorewa kan fahimta, basira da hangen gaskiya."
+  },
+  {
+    "id": "cat_012",
+    "name": "Ilimi",
+    "description": "Tunani kan koyarwa, neman sani da horar da hankali a tsawon rayuwa."
+  },
+  {
+    "id": "cat_013",
+    "name": "Sani",
+    "description": "Kalamai masu yaba bincike, karatu, fahimta da yaɗa ilimi."
+  },
+  {
+    "id": "cat_014",
+    "name": "Iyali",
+    "description": "Kalamai masu ɗumi kan iyaye, ƴan'uwa, gida da tushe mai ɗorewa."
+  },
+  {
+    "id": "cat_015",
+    "name": "Dangantaka",
+    "description": "Tunani kan tausayi, sadarwa, girmamawa da alaƙar ɗan Adam."
+  },
+  {
+    "id": "cat_016",
+    "name": "Aiki Tuƙuru",
+    "description": "Kalamai masu girmama ƙwazo, juriya, fasaha da aikin halak."
+  },
+  {
+    "id": "cat_017",
+    "name": "Mafarki",
+    "description": "Ƙarfafawa kan yin babban hangen nesa da kasancewa da aminci ga burinka."
+  },
+  {
+    "id": "cat_018",
+    "name": "Manufofi",
+    "description": "Jagora kan mayar da hankali, alkibla da mayar da tsare-tsare su zama aiki."
+  },
+  {
+    "id": "cat_019",
+    "name": "Jagoranci",
+    "description": "Darussa kan hidima, ɗaukar nauyi, tawali'u da jagoranci ta hanyar misali."
+  },
+  {
+    "id": "cat_020",
+    "name": "Ɗa'a",
+    "description": "Ƙa'idoji na daidaito, kamun kai da kyawawan ɗabi'un yau da kullum."
+  },
+  {
+    "id": "cat_021",
+    "name": "Lokaci",
+    "description": "Tunani kan gajartar rayuwa, kyakkyawan lokaci, kasancewa a yanzu da daraja kowace sa'a."
+  },
+  {
+    "id": "cat_022",
+    "name": "Haƙuri",
+    "description": "Tunatarwa cewa cigaba mai ɗorewa yana bunƙasa a hankali kuma cikin juriya."
+  },
+  {
+    "id": "cat_023",
+    "name": "Jarumta",
+    "description": "Kalamai na fuskantar tsoro, rashin tabbas da zaɓi masu wahala cikin ƙarfin hali."
+  },
+  {
+    "id": "cat_024",
+    "name": "Fata",
+    "description": "Tabbaci mai taushi cewa haske yana dawowa ko bayan dogon dare."
+  },
+  {
+    "id": "cat_025",
+    "name": "Imani",
+    "description": "Tunani kan natsuwar yarda, ƙudurin zuciya da ƙarfin da ba a gani."
+  },
+  {
+    "id": "cat_026",
+    "name": "Yafiya",
+    "description": "Kalamai kan barin ƙiyayya da zaɓar zaman lafiya a maimakon girman kai."
+  },
+  {
+    "id": "cat_027",
+    "name": "Godiya",
+    "description": "Tunani kan godiyar ni'imomi masu sauƙi da wadatar yau da kullum."
+  },
+  {
+    "id": "cat_028",
+    "name": "Zaman Lafiya",
+    "description": "Gayyata zuwa ga natsuwa, jituwa da kwanciyar hankali a cikin zuciya."
+  },
+  {
+    "id": "cat_029",
+    "name": "Ruhaniya",
+    "description": "Tunani mai zurfi kan ruhi, farkawar ciki da manufa mai tsarki."
+  },
+  {
+    "id": "cat_030",
+    "name": "Natsuwar Zuciya",
+    "description": "Tunatarwa kan dakatawa, shan numfashi, lura da kasancewa a lokacin yanzu."
+  },
+  {
+    "id": "cat_031",
+    "name": "Gazawa",
+    "description": "Darussa na gaskiya kan tuntuɓe, faɗuwa da tashi da ƙarin hikima."
+  },
+  {
+    "id": "cat_032",
+    "name": "Bunƙasa",
+    "description": "Ra'ayoyi kan girma, fita daga saba da zama mafi alheri."
+  },
+  {
+    "id": "cat_033",
+    "name": "Gina Kai",
+    "description": "Jagora kan gina ɗabi'a, halaye masu kyau da mutunta kai mai ɗorewa."
+  },
+  {
+    "id": "cat_034",
+    "name": "Ƙirƙira",
+    "description": "Tartsatsi ga tunani mai faɗi, fasaha da ƙirƙirar sabon abu."
+  },
+  {
+    "id": "cat_035",
+    "name": "Halitta",
+    "description": "Tunani kan yanayi, sararin sama, koguna da hikimar ƙasa mai shiru."
+  },
+  {
+    "id": "cat_036",
+    "name": "Lafiya",
+    "description": "Tunatarwa kan kula da jiki, hutawa sosai da kare ƙarfin rayuwa."
+  },
+  {
+    "id": "cat_037",
+    "name": "Kasuwanci",
+    "description": "Basira kan gina sana'o'i, ɗaukar kasada mai ma'ana da samar da daraja."
+  },
+  {
+    "id": "cat_038",
+    "name": "Ƙuduri",
+    "description": "Kalamai masu yaba naci, dauriya da ƙin miƙa wuya da wuri."
+  },
+  {
+    "id": "cat_039",
+    "name": "Darussan Rayuwa",
+    "description": "Gaskiyoyi masu tsarki da aka samu ta hanyar gogewa, kurakurai da tunani."
+  },
+  {
+    "id": "cat_040",
+    "name": "Alheri",
+    "description": "Tunatarwa masu sauƙi kan tausayi, taushi da kyautatawa."
+  },
+  {
+    "id": "cat_041",
+    "name": "Sauyi",
+    "description": "Tunani kan wucin gadi, daidaitawa da maraba da sabbin babi a rayuwa."
+  },
+  {
+    "id": "cat_042",
+    "name": "Gaskiya",
+    "description": "Kalamai masu girmama amana, riƙon gaskiya da tsaftar ɗabi'a."
+  }
+]

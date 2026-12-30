@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Elméleti fizikus, aki alapjaiban formálta át a modern fizikát."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Angol drámaíró és költő, időtálló színművek és versek alkotója."
+  },
+  {
+    "id": "author_003",
+    "name": "Arisztotelész",
+    "description": "Ókori görög filozófus, az etika, a logika és a természetfilozófia meghatározó alakja."
+  },
+  {
+    "id": "author_004",
+    "name": "Szókratész",
+    "description": "Klasszikus görög filozófus, aki a kérdezés és az igazságkeresés mestere volt."
+  },
+  {
+    "id": "author_005",
+    "name": "Platón",
+    "description": "Görög filozófus, az athéni Akadémia megalapítója."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahátma Gandhi",
+    "description": "Indiai függetlenségi vezető, az igazság és az erőszakmentes ellenállás jelképe."
+  },
+  {
+    "id": "author_007",
+    "name": "Szvámi Vivékánanda",
+    "description": "Indiai szerzetes és filozófus, aki megismertette a világgal a védánta tanításait."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Űrkutató és India egykori elnöke, aki fiatalok millióit ösztönözte."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranáth Tagore",
+    "description": "Bengáli Nobel-díjas költő, író, zeneszerző és pedagógus."
+  },
+  {
+    "id": "author_010",
+    "name": "Konfuciusz",
+    "description": "Ókori kínai filozófus, akinek tanítása az erényt és a harmóniát hangsúlyozta."
+  },
+  {
+    "id": "author_011",
+    "name": "Rúmi",
+    "description": "Tizenharmadik századi perzsa költő és szúfi misztikus."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao-ce",
+    "description": "Ókori kínai bölcs, a Tao te king hagyományos szerzője."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Római császár és sztoikus filozófus, az Elmélkedések szerzője."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Római sztoikus filozófus, államférfi és drámaíró."
+  },
+  {
+    "id": "author_015",
+    "name": "Epiktétosz",
+    "description": "Görög sztoikus filozófus, a belső szabadság és az önuralom tanítója."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Amerikai esszéista, előadó és transzcendentalista filozófus."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Amerikai természettudós, esszéista, a Walden szerzője."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Amerikai humorista és regényíró, aki éles elméjéről és mesélőkészségéről híres."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Ír költő, drámaíró és az aforizmák nagymestere."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Amerikai író, előadó és jogvédő, aki siketvaksága ellenére vált példaképpé."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Német filozófus és író, a kíméletlen kultúrkritika kiemelkedő alakja."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Amerikai polihisztor, író, feltaláló és államférfi."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Az Egyesült Államok tizenhatodik elnöke, aki erkölcsi tisztaságáról volt ismert."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Az Egyesült Államok huszonhatodik elnöke, író és természetvédő."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Angol regényíró, a finom társadalmi megfigyelések mestere."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Olasz reneszánsz művész, tudós, mérnök és feltaláló."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Angol regényíró, aki együttérzéssel ábrázolta kora társadalmát."
+  },
+  {
+    "id": "author_028",
+    "name": "Lev Tolsztoj",
+    "description": "Orosz regényíró és erkölcsi gondolkodó, az élet mély összefüggéseinek kutatója."
+  },
+  {
+    "id": "author_029",
+    "name": "Kahlil Gibran",
+    "description": "Libanoni–amerikai költő és filozófus, A Próféta szerzője."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Osztrák költő, lírai elmélyültsége és gondolati mélysége miatt tisztelik."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Amerikai költő, aki szabad verseiben az emberiséget és a természetet ünnepelte."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Amerikai költő, tömör és elmélyült verseinek köszönhetően ismert."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Angol modernista író és esszéista."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Amerikai feltaláló és üzletember, kitartó kísérletező kedvéről híres."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Szellemi tanító, akinek tanításaiból megszületett a buddhizmus."
+  },
+  {
+    "id": "author_036",
+    "name": "Csánakja",
+    "description": "Ókori indiai tanító és stratéga, az Arthasásztra szerzője."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabír Dász",
+    "description": "Tizenötödik századi indiai misztikus költő és szent, őszinte páros rímeiről ismert."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulszídász",
+    "description": "Tizenhatodik századi indiai szent-költő, a Rámcsaritmánasz szerzője."
+  },
+  {
+    "id": "author_039",
+    "name": "Mírábáj",
+    "description": "Tizenhatodik századi misztikus költőnő, áhítatos énekeinek köszönhetően híres."
+  },
+  {
+    "id": "author_040",
+    "name": "Tiruvalluvar",
+    "description": "Klasszikus tamil költő és filozófus, a Tirukkural szerzője."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahím",
+    "description": "Középkori indiai költő, tömör erkölcsi páros rímeiért tisztelik."
+  },
+  {
+    "id": "author_042",
+    "name": "Munsí Prémcsand",
+    "description": "A modern hindi és urdu próza úttörője, a vidéki élet érzékeny ábrázolója."
+  },
+  {
+    "id": "author_043",
+    "name": "Szardár Vallabhbhái Patél",
+    "description": "Indiai államférfi, aki a fejedelemségeket egyetlen nemzetté egyesítette."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ámbédkar",
+    "description": "Indiai jogász, társadalmi reformer és az indiai alkotmány fő kidolgozója."
+  },
+  {
+    "id": "author_045",
+    "name": "Srí Aurobindo",
+    "description": "Indiai filozófus, költő és jógi, a szellemi fejlődés elkötelezett gondolkodója."
+  },
+  {
+    "id": "author_046",
+    "name": "Narszinh Mehta",
+    "description": "Tizenötödik századi gudzsaráti szent-költő, vallásos himnuszairól híres."
+  },
+  {
+    "id": "author_047",
+    "name": "Akhá Bhagat",
+    "description": "Tizenhetedik századi gudzsaráti költő, éles filozófiai verseinek szerzője."
+  },
+  {
+    "id": "author_048",
+    "name": "Dzsavercsand Mégháni",
+    "description": "Gudzsaráti költő, néprajzkutató és író, a Nemzeti Költő címmel kitüntetett alkotó."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Tizenkilencedik századi gudzsaráti költő, reformer és a modern próza úttörője."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalápi",
+    "description": "Neves gudzsaráti költő, lírai és mélyen érzelmes verseiről ismert."
+  }
+]

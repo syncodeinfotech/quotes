@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Mwanafizikia wa kinadharia maarufu kwa kuunda msingi wa fizikia ya kisasa."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Mwandishi wa tamthilia na mshairi wa Kiingereza anayeheshimiwa kwa kazi zake zisizochuja za maigizo na ushairi."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristotle",
+    "description": "Mwanafalsafa wa Ugiriki ya kale aliyeandika kwa mapana kuhusu maadili, mantiki na maumbile."
+  },
+  {
+    "id": "author_004",
+    "name": "Socrates",
+    "description": "Mwanafalsafa wa kale wa Ugiriki aliyejulikana kwa kuhoji dhana na kutafuta ukweli."
+  },
+  {
+    "id": "author_005",
+    "name": "Plato",
+    "description": "Mwanafalsafa wa Ugiriki na mwanzilishi wa Akademia ya Athene."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Kiongozi wa uhuru wa India anayekumbukwa kwa ukweli na mapambano ya amani bila vurugu."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Mtawa na mwanafalsafa wa India aliyeeneza falsafa ya Vedanta duniani kote."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Mwanasayansi wa anga na Rais wa zamani wa India aliyewahamasisha mamilioni ya vijana."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Mshairi, mwandishi, mtunzi na mwalimu wa Kibengali aliyeshinda Tuzo ya Nobel."
+  },
+  {
+    "id": "author_010",
+    "name": "Confucius",
+    "description": "Mwanafalsafa wa kale wa China ambaye mafundisho yake yalisisitiza maadili mema na maelewano."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Mshairi wa Kiajemi wa karne ya kumi na tatu na mfumbo wa Kisufi."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Tzu",
+    "description": "Mwenye hekima wa kale wa China anayetambuliwa kijadi kama mwandishi wa Tao Te Ching."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Mfalme wa Roma na mwanafalsafa wa Kistoiki, mwandishi wa kitabu cha Tafakuri."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Mwanafalsafa wa Kistoiki, kiongozi wa kisiasa na mwandishi wa tamthilia wa Roma."
+  },
+  {
+    "id": "author_015",
+    "name": "Epictetus",
+    "description": "Mwanafalsafa wa Kistoiki wa Ugiriki aliyefundisha uhuru wa ndani na kujidhibiti."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Mwandishi wa insha, mhadhiri na mwanafalsafa wa mwamko wa kiroho wa Kimarekani."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Mtaalamu wa maumbile, mwandishi wa insha wa Kimarekani na mwandishi wa Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Mcheshi na mwandishi wa riwaya wa Kimarekani maarufu kwa ucheshi mkali na usimulizi wa hadithi."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Mshairi, mwandishi wa tamthilia wa Kiayalandi na bingwa wa misemo yenye busara."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Mwandishi, mhadhiri na mtetezi wa Kimarekani aliyeshinda changamoto za uziwi na upofu."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Mwanafalsafa na mwandishi wa Kijerumani aliyejulikana kwa ukosoaji mkali wa utamaduni."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Mwanazuoni, mwandishi, mvumbuzi na kiongozi wa kisiasa wa Kimarekani."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Rais wa kumi na sita wa Marekani anayekumbukwa kwa msimamo wake thabiti wa kimaadili."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Rais wa ishirini na sita wa Marekani, mwandishi na mhifadhi wa mazingira."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Mwandishi wa riwaya wa Kiingereza anayeheshimiwa kwa uchunguzi wake wa kina kuhusu maisha ya jamii."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Msanii, mwanasayansi, mhandisi na mvumbuzi wa Italia wa enzi ya Mwamko."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Mwandishi wa riwaya wa Kiingereza anayekumbukwa kwa picha zake za huruma kuhusu jamii."
+  },
+  {
+    "id": "author_028",
+    "name": "Leo Tolstoy",
+    "description": "Mwandishi wa riwaya na mfikiriaji wa kimaadili wa Kirusi maarufu kwa tafakuri za kina kuhusu maisha."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Mshairi na mwanafalsafa wa Kilebanon-Kimarekani, mwandishi wa kitabu cha Nabii."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Mshairi wa Austria anayesifiwa kwa mashairi yake nyororo na tafakuri za kina."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Mshairi wa Kimarekani aliyejulikana kwa mashairi huru yanayosherehekea ubinadamu na maumbile."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Mshairi wa Kimarekani anayeheshimiwa kwa mashairi mafupi yenye tafakuri ya kina."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Mwandishi na mtunzi wa insha wa Kiingereza wa fasihi ya kisasa."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Mvumbuzi na mfanyabiashara wa Kimarekani anayekumbukwa kwa uvumilivu wake katika majaribio ya kisayansi."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Mwalimu wa kiroho ambaye mafundisho yake yalianzisha dini ya Kibudha."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Mwalimu na mtaalamu wa mikakati wa kale wa India, mwandishi wa Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Mshairi mfumbo na mtakatifu wa India wa karne ya kumi na tano aliyejulikana kwa beti zake za wazi."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Mshairi mtakatifu wa India wa karne ya kumi na sita aliyetunga Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Mshairi mfumbo na mcha Mungu wa karne ya kumi na sita aliyejulikana kwa nyimbo zake za ibada."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Mshairi na mwanafalsafa wa kale wa Kitamil, mwandishi wa Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Mshairi wa enzi za kati wa India anayeheshimiwa kwa beti fupi za kimaadili."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Mwanzilishi wa riwaya za kisasa za Kihindi na Kiurdu zilizoangazia maisha ya vijijini."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Kiongozi wa India anayekumbukwa kwa kuziunganisha falme za kijadi kuwa taifa moja."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Mwanasheria, mwanamageuzi wa kijamii na mwasisi mkuu wa Katiba ya India."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Mwanafalsafa, mshairi na mtaalamu wa yoga wa India aliyelenga maendeleo ya kiroho."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Mshairi mtakatifu wa Kigujarati wa karne ya kumi na tano maarufu kwa nyimbo za ibada."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Mshairi wa Kigujarati wa karne ya kumi na saba aliyejulikana kwa beti kali za kifalsafa."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Mshairi, mkusanyaji wa fasihi simulizi na mwandishi wa Kigujarati aliyepewa heshima ya Mshairi wa Taifa."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Mshairi, mwanamageuzi wa Kigujarati wa karne ya kumi na tisa na mwanzilishi wa nathari ya kisasa."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Mshairi maarufu wa Kigujarati anayekumbukwa kwa beti zake nyororo na zenye hisia za kina."
+  }
+]

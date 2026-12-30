@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Teoretikal na pisiko na kilala sa paghubog ng makabagong pisika."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Mandudula at makatang Ingles na tanyag sa walang-kupas na dula at tula."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristotle",
+    "description": "Sinaunang pilosopong Griyego na nagsulat tungkol sa etika, lohika, at kalikasan."
+  },
+  {
+    "id": "author_004",
+    "name": "Socrates",
+    "description": "Klasikong pilosopong Griyego na kilala sa pagtatanong at paghahanap ng katotohanan."
+  },
+  {
+    "id": "author_005",
+    "name": "Plato",
+    "description": "Pilosopong Griyego at tagapagtatag ng Akademya sa Atenas."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Pinuno ng kalayaan ng India na naaalala dahil sa katotohanan at mapayapang pakikibaka."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Monghe at pilosopong Indian na nagpakilala ng Vedanta sa mundo."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Siyentipiko sa panghimpapawid at dating Pangulo ng India na naging inspirasyon ng kabataan."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Nagwagi ng Nobel na makata, manunulat, kompositor, at tagapagturo mula sa Bengal."
+  },
+  {
+    "id": "author_010",
+    "name": "Confucius",
+    "description": "Sinaunang pilosopong Tsino na nagbigay-diin sa kabutihang-asal at pagkakaisa."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Makatang Persyano at mistikong Sufi noong ikalabintatlong siglo."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Tzu",
+    "description": "Sinaunang pantas na Tsino na kinikilalang may-akda ng Tao Te Ching."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Emperador ng Roma at pilosopong Estoiko na sumulat ng Meditations."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Pilosopong Estoiko, estadista, at mandudula mula sa Roma."
+  },
+  {
+    "id": "author_015",
+    "name": "Epictetus",
+    "description": "Pilosopong Estoikong Griyego na nagturo ng panloob na kalayaan at pagpipigil sa sarili."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Mananaysay, tagapanayam, at pilosopong transendentalista mula sa Amerika."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Naturalista at mananaysay na Amerikano na sumulat ng Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Nobelista at mapagpatawang manunulat na Amerikano na kilala sa talas ng isip."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Makata, mandudula, at bihasa sa matatalinghagang kasabihan mula sa Ireland."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Manunulat, tagapagsalita, at tagapagtaguyod na Amerikanang nagtagumpay sa pagiging bulag at bingi."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Pilosopo at manunulat na Aleman na kilala sa matalas na pagsusuri ng kultura."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Manunulat, imbentor, estadista, at dalubhasa sa iba't ibang larangan mula sa Amerika."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Ikalabing-anim na Pangulo ng Estados Unidos na hinahangaan sa linaw ng moralidad."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Ikadalawampu't anim na Pangulo ng Estados Unidos, manunulat, at tagapangalaga ng kalikasan."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Nobelistang Ingles na pinupuri sa mapanuring paglalarawan ng lipunan."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Alagad ng sining, siyentipiko, inhinyero, at imbentor ng Renasimiyentong Italyano."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Nobelistang Ingles na kilala sa mahabaging paglalarawan ng buhay sa lipunan."
+  },
+  {
+    "id": "author_028",
+    "name": "Leo Tolstoy",
+    "description": "Nobelistang Ruso at palaisip na kilala sa malalim na pagninilay sa buhay."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Makatang Lebanese-Amerikano, pilosopo, at may-akda ng The Prophet."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Makatang Austriyano na hinahangaan sa malalim at malayang pagninilay sa tula."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Makatang Amerikano na kilala sa malayang taludtod na pumupuri sa tao at kalikasan."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Makatang Amerikano na tanyag sa maikli ngunit mapagnilay na mga taludtod."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Manunulat at mananaysay na Ingles sa panahon ng modernismo."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Imbentor at negosyanteng Amerikano na kilala sa matiyagang pag-eeksperimento."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Gurong espirituwal na ang mga aral ay naging batayan ng Budismo."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Sinaunang guro, estratehista, at may-akda ng Arthashastra mula sa India."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Makatang mistiko at santo sa India noong ikalabinlimang siglo na kilala sa tapat na mga taludtod."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Santo at makatang Indian noong ikalabing-anim na siglo na sumulat ng Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Makatang mistiko noong ikalabing-anim na siglo na kilala sa mga awit ng debosyon."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Klasikong makata at pilosopong Tamil na may-akda ng Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Makatang Indian noong gitnang panahon na iginagalang sa maiikling gintong aral."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Tagapanguna ng makabagong kathang Hindi at Urdu na nagtampok ng buhay sa kanayunan."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Estadistang Indian na naaalala sa pagkakaisa ng mga estado sa iisang bansa."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Hurista, repormista, at pangunahing arkitekto ng Saligang Batas ng India."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Pilosopo, makata, at yogi ng India na nakatuon sa espirituwal na pag-unlad."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Santo at makatang Gujarati noong ikalabinlimang siglo na kilala sa mga himno ng debosyon."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Makatang Gujarati noong ikalabimpitong siglo na kilala sa matatalas na pilosopikal na tula."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Makatang Gujarati, folklorista, at manunulat na pinarangalan bilang Rashtriya Shayar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Makatang Gujarati, repormista, at tagapanguna ng makabagong tuluyan noong ikalabinsiyam na siglo."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Kilalang makatang Gujarati na naaalala sa liriko at malalim na madamdaming tula."
+  }
+]

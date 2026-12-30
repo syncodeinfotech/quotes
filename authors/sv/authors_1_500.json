@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Teoretisk fysiker känd för att ha format den moderna fysiken."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Engelsk dramatiker och poet hyllad för tidlösa dramer och verser."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristoteles",
+    "description": "Antik grekisk filosof som skrev brett om etik, logik och natur."
+  },
+  {
+    "id": "author_004",
+    "name": "Sokrates",
+    "description": "Klassisk grekisk filosof känd för att ifrågasätta antaganden och söka sanningen."
+  },
+  {
+    "id": "author_005",
+    "name": "Platon",
+    "description": "Grekisk filosof och grundare av Akademin i Aten."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Indisk självständighetsledare ihågkommen för sanning och ickevåldsmotstånd."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Indisk munk och filosof som introducerade vedanta för omvärlden."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Flyg- och rymdforskare samt Indiens tidigare president som inspirerade miljontals unga."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Nobelpristagare, poet, författare, kompositör och pedagog från Bengalen."
+  },
+  {
+    "id": "author_010",
+    "name": "Konfucius",
+    "description": "Forntida kinesisk filosof vars lära betonade dygd och harmoni."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Persisk poet och sufisk mystiker från 1200-talet."
+  },
+  {
+    "id": "author_012",
+    "name": "Laozi",
+    "description": "Forntida kinesisk visman som traditionellt tillskrivs Dao De Jing."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Romersk kejsare och stoisk filosof, författare till Självbetraktelser."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Romersk stoisk filosof, statsman och dramatiker."
+  },
+  {
+    "id": "author_015",
+    "name": "Epiktetos",
+    "description": "Grekisk stoisk filosof som lärde ut inre frihet och självbehärskning."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Amerikansk essäist, föreläsare och transcendentalistisk filosof."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Amerikansk naturforskare, essäist och författare till Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Amerikansk humorist och romanförfattare känd för skarp kvickhet och berättarkonst."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Irländsk poet, dramatiker och mästare på aforismer."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Amerikansk författare, föreläsare och förkämpe som övervann dövblindhet."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Tysk filosof och författare känd för skarp kulturkritik."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Amerikanskt universalgeni, författare, uppfinnare och statsman."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "USA:s sextonde president, känd för sin moraliska klarsyn."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "USA:s tjugosjätte president, författare och naturvårdare."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Engelsk romanförfattare hyllad för skarpsinnig samhällsskildring."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Italiensk renässanskonstnär, vetenskapsman, ingenjör och uppfinnare."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Engelsk romanförfattare ihågkommen för medkännande skildringar av samhället."
+  },
+  {
+    "id": "author_028",
+    "name": "Lev Tolstoj",
+    "description": "Rysk romanförfattare och moralfilosof känd för djupa reflektioner över livet."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Libanesisk-amerikansk poet, filosof och författare till Profeten."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Österrikisk poet beundrad för lyrisk inåtblick och djup."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Amerikansk poet känd för fri vers som hyllar mänskligheten och naturen."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Amerikansk poet hyllad för kortfattad, meditativ vers."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Engelsk modernistisk författare och essäist."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Amerikansk uppfinnare och entreprenör känd för sitt uthålliga experimenterande."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Andlig lärare vars förkunnelse grundade buddhismen."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Forntida indisk lärare, strateg och författare till Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Indisk mystisk poet och helgon från 1400-talet känd för uppriktiga verser."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Indisk helgonpoet från 1500-talet som skrev Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Mystisk poet från 1500-talet känd för sina djupt hängivna sånger."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Klassisk tamilsk poet och filosof, författare till Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Medeltida indisk poet vördad för kärnfulla moraliska verspar."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Pionjär inom modern hindi- och urduprosa som skildrade landsbygdens liv."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Indisk statsman ihågkommen för att ha enat furstendömena till en nation."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Indisk jurist, samhällsreformator och huvudarkitekt bakom konstitutionen."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Indisk filosof, poet och yogi med fokus på andlig utveckling."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Gujarati-helgon och poet från 1400-talet känd för andliga hymner."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Gujarati-poet från 1600-talet känd för skarpa filosofiska verser."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Gujarati-poet, folklorist och författare hedrad som Rashtriya Shayar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Gujarati-poet, reformator och pionjär för modern prosa under 1800-talet."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Berömd gujarati-poet ihågkommen för lyrisk och djupt känslosam vers."
+  }
+]

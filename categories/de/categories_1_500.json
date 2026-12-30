@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivation",
+    "description": "Zitate, die zum Handeln, zur Entschlossenheit und zu neuem Schwung anregen."
+  },
+  {
+    "id": "cat_002",
+    "name": "Erfolg",
+    "description": "Gedanken über Leistungen, beständige Mühe und das Erreichen sinnvoller Ziele."
+  },
+  {
+    "id": "cat_003",
+    "name": "Leben",
+    "description": "Nachdenkliche Sichtweisen auf ein erfülltes Leben in jeder Jahreszeit."
+  },
+  {
+    "id": "cat_004",
+    "name": "Liebe",
+    "description": "Worte über Zuneigung, Hingabe, Zärtlichkeit und tiefe Fürsorge."
+  },
+  {
+    "id": "cat_005",
+    "name": "Freundschaft",
+    "description": "Zeilen über Treue, Vertrauen, gemeinsames Lachen und echte Verbundenheit."
+  },
+  {
+    "id": "cat_006",
+    "name": "Glück",
+    "description": "Einsichten über Zufriedenheit, alltägliche Freude und ein heiteres Herz."
+  },
+  {
+    "id": "cat_007",
+    "name": "Traurigkeit",
+    "description": "Ehrliche Betrachtungen über Kummer, Trauer, Sehnsucht und stilles Heilen."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspiration",
+    "description": "Aufbauende Worte, die neue Perspektiven und innere Stärke wecken."
+  },
+  {
+    "id": "cat_009",
+    "name": "Positives Denken",
+    "description": "Erinnerungen daran, Zuversicht, Widerstandskraft und konstruktive Gedanken zu pflegen."
+  },
+  {
+    "id": "cat_010",
+    "name": "Selbstvertrauen",
+    "description": "Ermutigung, dem eigenen Wert, der eigenen Stimme und dem eigenen Urteil zu vertrauen."
+  },
+  {
+    "id": "cat_011",
+    "name": "Weisheit",
+    "description": "Zeitlose Beobachtungen über Verständnis, Urteilskraft und geistige Klarheit."
+  },
+  {
+    "id": "cat_012",
+    "name": "Bildung",
+    "description": "Gedanken über Lehre, Neugier und lebenslanges Lernen des Geistes."
+  },
+  {
+    "id": "cat_013",
+    "name": "Wissen",
+    "description": "Zitate über Forschen, Lesen, Erkenntnis und geteiltes Lernen."
+  },
+  {
+    "id": "cat_014",
+    "name": "Familie",
+    "description": "Warme Worte über Eltern, Geschwister, Heimat und bleibende Wurzeln."
+  },
+  {
+    "id": "cat_015",
+    "name": "Beziehungen",
+    "description": "Reflexionen über Empathie, Kommunikation, Respekt und menschliche Bindungen."
+  },
+  {
+    "id": "cat_016",
+    "name": "Harte Arbeit",
+    "description": "Zitate, die Fleiß, Ausdauer, Handwerkskunst und ehrliche Arbeit würdigen."
+  },
+  {
+    "id": "cat_017",
+    "name": "Träume",
+    "description": "Ermutigung, mutig zu träumen und der eigenen Vision treu zu bleiben."
+  },
+  {
+    "id": "cat_018",
+    "name": "Ziele",
+    "description": "Praktische Leitlinien für Fokus, Orientierung und das Umsetzen von Plänen."
+  },
+  {
+    "id": "cat_019",
+    "name": "Führung",
+    "description": "Lektionen über Dienst, Verantwortung, Bescheidenheit und das Führen durch Vorbild."
+  },
+  {
+    "id": "cat_020",
+    "name": "Disziplin",
+    "description": "Grundsätze für Beständigkeit, Selbstbeherrschung und tägliche Gewohnheiten."
+  },
+  {
+    "id": "cat_021",
+    "name": "Zeit",
+    "description": "Betrachtungen über Vergänglichkeit, den richtigen Moment, Gegenwart und Wertschätzung jeder Stunde."
+  },
+  {
+    "id": "cat_022",
+    "name": "Geduld",
+    "description": "Erinnerungen daran, dass nachhaltiges Wachstum langsam und stetig geschieht."
+  },
+  {
+    "id": "cat_023",
+    "name": "Mut",
+    "description": "Worte für den tapferen Umgang mit Angst, Ungewissheit und schweren Entscheidungen."
+  },
+  {
+    "id": "cat_024",
+    "name": "Hoffnung",
+    "description": "Sanfte Gewissheit, dass selbst nach langen Nächten das Licht zurückkehrt."
+  },
+  {
+    "id": "cat_025",
+    "name": "Glaube",
+    "description": "Gedanken über stilles Vertrauen, Überzeugung und unsichtbare Kraft."
+  },
+  {
+    "id": "cat_026",
+    "name": "Vergebung",
+    "description": "Zitate über das Loslassen von Groll und die Wahl des Friedens über den Stolz."
+  },
+  {
+    "id": "cat_027",
+    "name": "Dankbarkeit",
+    "description": "Gedanken über die Wertschätzung einfacher Segnungen und alltäglicher Fülle."
+  },
+  {
+    "id": "cat_028",
+    "name": "Frieden",
+    "description": "Einladungen zu Stille, Harmonie und innerer Ruhe des Herzens."
+  },
+  {
+    "id": "cat_029",
+    "name": "Spiritualität",
+    "description": "Betrachtungen über die Seele, inneres Erwachen und heiligen Sinn."
+  },
+  {
+    "id": "cat_030",
+    "name": "Achtsamkeit",
+    "description": "Impulse zum Innehalten, Atmen, Beobachten und bewussten Leben im Augenblick."
+  },
+  {
+    "id": "cat_031",
+    "name": "Scheitern",
+    "description": "Ehrliche Lektionen über Rückschläge, das Straucheln und das klügere Wiederaufstehen."
+  },
+  {
+    "id": "cat_032",
+    "name": "Wachstum",
+    "description": "Ideen über Reifung, das Verlassen der Komfortzone und persönliches Über-sich-Hinauswachsen."
+  },
+  {
+    "id": "cat_033",
+    "name": "Persönlichkeitsentwicklung",
+    "description": "Orientierung für Charakterbildung, Gewohnheiten und dauerhafte Selbstachtung."
+  },
+  {
+    "id": "cat_034",
+    "name": "Kreativität",
+    "description": "Funken für Fantasie, künstlerischen Ausdruck und originelles Denken."
+  },
+  {
+    "id": "cat_035",
+    "name": "Natur",
+    "description": "Betrachtungen über Jahreszeiten, Himmel, Flüsse und die stille Weisheit der Erde."
+  },
+  {
+    "id": "cat_036",
+    "name": "Gesundheit",
+    "description": "Erinnerungen daran, den Körper zu pflegen, tief zu ruhen und die Lebenskraft zu schützen."
+  },
+  {
+    "id": "cat_037",
+    "name": "Unternehmertum",
+    "description": "Einblicke in den Aufbau von Vorhaben, kalkulierte Risiken und das Schaffen von Wert."
+  },
+  {
+    "id": "cat_038",
+    "name": "Entschlossenheit",
+    "description": "Worte über Ausdauer, Willenskraft und die Weigerung, zu früh aufzugeben."
+  },
+  {
+    "id": "cat_039",
+    "name": "Lebenslektionen",
+    "description": "Gereifte Wahrheiten aus Erfahrung, Fehlern und stiller Reflexion."
+  },
+  {
+    "id": "cat_040",
+    "name": "Freundlichkeit",
+    "description": "Einfache Erinnerungen an Mitgefühl, Sanftheit und Großzügigkeit."
+  },
+  {
+    "id": "cat_041",
+    "name": "Wandel",
+    "description": "Gedanken über Vergänglichkeit, Anpassung und das Willkommenheißen neuer Kapitel."
+  },
+  {
+    "id": "cat_042",
+    "name": "Wahrheit",
+    "description": "Zitate, die Ehrlichkeit, Integrität und Klarheit des Charakters würdigen."
+  }
+]

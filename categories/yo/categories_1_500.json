@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Ìwúrí",
+    "description": "Àwọn ọ̀rọ̀ tí ó ń ru ìgbésẹ̀, ìpinnu, àti agbára ìmúṣẹ sókè."
+  },
+  {
+    "id": "cat_002",
+    "name": "Àṣeyọrí",
+    "description": "Àṣàrò nípa àṣeyọrí, ìsapá déédéé, àti dídé òpin àfojúsùn rere."
+  },
+  {
+    "id": "cat_003",
+    "name": "Ìgbésí Ayé",
+    "description": "Ìwòye ọgbọ́n nípa bí a ṣe ń gbé ayé ní kíkún ní gbogbo ìgbà."
+  },
+  {
+    "id": "cat_004",
+    "name": "Ìfẹ́",
+    "description": "Àwọn ọ̀rọ̀ nípa ìfẹ́-inú, ìfọkànsìn, ìrẹ̀lẹ̀ ọkàn, àti ìtọ́jú jinlẹ̀."
+  },
+  {
+    "id": "cat_005",
+    "name": "Ìṣọ̀rẹ́",
+    "description": "Àwọn gbólóhùn tí ó ń gbé ìdúróṣinṣin, ìgbẹ́kẹ̀lé, ẹ̀rín, àti ìbárẹ́ òtítọ́ lárugẹ."
+  },
+  {
+    "id": "cat_006",
+    "name": "Ayọ̀",
+    "description": "Ìmọ̀ nípa ìtẹ́lọ́rùn, ìdùnnú ojoojúmọ́, àti ọkàn tí ó láyọ̀."
+  },
+  {
+    "id": "cat_007",
+    "name": "Ìbànújẹ́",
+    "description": "Àṣàrò òtítọ́ nípa ẹ̀dùn ọkàn, ọ̀fọ̀, ìfẹ́ ọkàn, àti ìwòsàn pẹ̀lẹ́pẹ̀lẹ́."
+  },
+  {
+    "id": "cat_008",
+    "name": "Ìmísí",
+    "description": "Àwọn ọ̀rọ̀ ìgbaniníyànjú tí ó ń tan ìmọ́lẹ̀ tuntun sí èrò àti agbára inú."
+  },
+  {
+    "id": "cat_009",
+    "name": "Èrò Rere",
+    "description": "Ìránnilétí láti tọ́jú ìrètí, agbára ìfarada, àti ìrònú tí ó gbéni ró."
+  },
+  {
+    "id": "cat_010",
+    "name": "Ìgbẹ́kẹ̀lé Ara Ẹni",
+    "description": "Ìṣírí láti gbẹ́kẹ̀lé ìníyelórí, ohùn, àti ìdájọ́ rẹ."
+  },
+  {
+    "id": "cat_011",
+    "name": "Ọgbọ́n",
+    "description": "Àwọn òwe àti àkíyèsí aláyélà nípa òye, ìdánimọ̀, àti ìjìnlẹ̀ èrò."
+  },
+  {
+    "id": "cat_012",
+    "name": "Ẹ̀kọ́",
+    "description": "Èrò nípa ìkọ́ni, ìwádìí, àti kíkọ́ ọkàn ní gbogbo ọjọ́ ayé."
+  },
+  {
+    "id": "cat_013",
+    "name": "Ìmọ̀",
+    "description": "Àwọn ọ̀rọ̀ tí ó ń ṣe àyẹyẹ ìwádìí, ìwé kíkà, òye, àti pípín ìmọ̀."
+  },
+  {
+    "id": "cat_014",
+    "name": "Ẹbí",
+    "description": "Àwọn ọ̀rọ̀ ìmóríyá nípa òbí, ọmọ-ìyá, ilé, àti gbòǹgbò ìdílé."
+  },
+  {
+    "id": "cat_015",
+    "name": "Ìbáṣepọ̀",
+    "description": "Àṣàrò nípa ìbánikẹ́dùn, ìjíròrò, ọ̀wọ̀, àti ìsopọ̀ láàrin ènìyàn."
+  },
+  {
+    "id": "cat_016",
+    "name": "Iṣẹ́ Àṣekára",
+    "description": "Àwọn ọ̀rọ̀ tí ó ń bọ̀wọ̀ fún akitiyan, ìdúróṣinṣin, iṣẹ́-ọwọ́, àti làálàá òtítọ́."
+  },
+  {
+    "id": "cat_017",
+    "name": "Àlá",
+    "description": "Ìṣírí láti ronú lọ́nà gíga àti láti dúró ṣinṣin nínú ìran rẹ."
+  },
+  {
+    "id": "cat_018",
+    "name": "Àfojúsùn",
+    "description": "Ìtọ́sọ́nà nípa ìdojúkọ, ìtọ́ka, àti sísọ ètò di ìṣe."
+  },
+  {
+    "id": "cat_019",
+    "name": "Ìdarí",
+    "description": "Ẹ̀kọ́ nípa iṣẹ́ ìsìn, ojúṣe, ìrẹ̀lẹ̀, àti fífúnni ní àpẹẹrẹ rere."
+  },
+  {
+    "id": "cat_020",
+    "name": "Ìkóra-ẹni-níjàánu",
+    "description": "Àwọn ìlànà fún ìdúróṣinṣin, ìṣàkóso ara ẹni, àti àṣà ojoojúmọ́."
+  },
+  {
+    "id": "cat_021",
+    "name": "Àkókò",
+    "description": "Àṣàrò nípa kúkúrú ayé, ìgbà tó tọ́, àti mímọ rírì wákàtí kọ̀ọ̀kan."
+  },
+  {
+    "id": "cat_022",
+    "name": "Sùúrù",
+    "description": "Ìránnilétí pé ìdàgbàsókè títọ́ ń wáyé díẹ̀díẹ̀ pẹ̀lú ìfarabalẹ̀."
+  },
+  {
+    "id": "cat_023",
+    "name": "Ìgboyà",
+    "description": "Àwọn ọ̀rọ̀ fún dídojúkọ ẹ̀rù, àìdánilójú, àti ìpinnu tí ó nira."
+  },
+  {
+    "id": "cat_024",
+    "name": "Ìrètí",
+    "description": "Ìdánilójú pẹ̀lẹ́pẹ̀lẹ́ pé ìmọ́lẹ̀ ń padà dé lẹ́yìn òru gígùn."
+  },
+  {
+    "id": "cat_025",
+    "name": "Ìgbàgbọ́",
+    "description": "Àṣàrò nípa ìgbẹ́kẹ̀lé ìdákẹ́jẹ́ẹ́, ìdánilójú, àti agbára àìrí."
+  },
+  {
+    "id": "cat_026",
+    "name": "Ìdáríjì",
+    "description": "Àwọn ọ̀rọ̀ nípa fífọwọ́ rọ́ ìbínú sẹ́yìn àti yíyan àlàáfíà dípò ìgbéraga."
+  },
+  {
+    "id": "cat_027",
+    "name": "Ọpẹ́",
+    "description": "Èrò nípa mímọ rírì ìbùkún kékeré àti ọ̀pọ̀ oore ojoojúmọ́."
+  },
+  {
+    "id": "cat_028",
+    "name": "Àlàáfíà",
+    "description": "Ìpè sí ìdákẹ́jẹ́ẹ́, ìṣọ̀kan, àti ìbàlẹ̀ ọkàn."
+  },
+  {
+    "id": "cat_029",
+    "name": "Ìjìnlẹ̀ Ẹ̀mí",
+    "description": "Àṣàrò nípa ọkàn, ìjínde inú, àti ète mímọ́."
+  },
+  {
+    "id": "cat_030",
+    "name": "Ìfarabalẹ̀",
+    "description": "Ìránnilétí láti dúró díẹ̀, mí sínu, kíyèsí, kí o sì gbé inú ìṣẹ́jú yìí."
+  },
+  {
+    "id": "cat_031",
+    "name": "Ìkùnà",
+    "description": "Ẹ̀kọ́ òtítọ́ nípa ìdènà, ìkọsẹ̀, àti dídìde pẹ̀lú ọgbọ́n púpọ̀ sí i."
+  },
+  {
+    "id": "cat_032",
+    "name": "Ìdàgbàsókè",
+    "description": "Èrò nípa ìtẹ̀síwájú, lílọ rékọjá ìtùnú, àti dídàgbà sí rere."
+  },
+  {
+    "id": "cat_033",
+    "name": "Ìmúradàgbà Ara Ẹni",
+    "description": "Ìtọ́sọ́nà fún kíkọ́ ìwà rere, àṣà tó dáa, àti ọ̀wọ̀ ara ẹni."
+  },
+  {
+    "id": "cat_034",
+    "name": "Àtinúdá",
+    "description": "Ìmísí fún àwòkọ́ṣe tuntun, iṣẹ́ ọnà, àti ìrònú ọ̀tọ̀."
+  },
+  {
+    "id": "cat_035",
+    "name": "Àdánidá",
+    "description": "Àṣàrò nípa ìgbà, sánmà, odò, àti ọgbọ́n ìdákẹ́jẹ́ẹ́ ti ilẹ̀ ayé."
+  },
+  {
+    "id": "cat_036",
+    "name": "Ìlera",
+    "description": "Ìránnilétí láti tọ́jú ara, sinmi dáradára, kí o sì dáàbò bo agbára."
+  },
+  {
+    "id": "cat_037",
+    "name": "Òwò àti Ìdásílẹ̀",
+    "description": "Òye nípa kíkọ́ iṣẹ́ òwò, gbígbé ìgbésẹ̀ pẹ̀lú ọgbọ́n, àti ṣíṣẹ̀dá ìníyelórí."
+  },
+  {
+    "id": "cat_038",
+    "name": "Ìpinnu",
+    "description": "Àwọn ọ̀rọ̀ tí ó ń gbé ìforítì, ìgboyà ọkàn, àti àìrẹ̀wẹ̀sì lárugẹ."
+  },
+  {
+    "id": "cat_039",
+    "name": "Ẹ̀kọ́ Ìgbésí Ayé",
+    "description": "Òtítọ́ tí a rí kọ́ nípa ìrírí, àṣìṣe, àti àṣàrò jinlẹ̀."
+  },
+  {
+    "id": "cat_040",
+    "name": "Inú Rere",
+    "description": "Ìránnilétí nípa àánú, pẹ̀lẹ́pẹ̀lẹ́, àti ọ̀làwọ́ ọkàn."
+  },
+  {
+    "id": "cat_041",
+    "name": "Ìyípadà",
+    "description": "Àṣàrò nípa àìdúró-sójú-kan, ìbáramu, àti gbígba ìbẹ̀rẹ̀ tuntun."
+  },
+  {
+    "id": "cat_042",
+    "name": "Òtítọ́",
+    "description": "Àwọn ọ̀rọ̀ tí ó ń gbé òdodo, ìwà títọ́, àti ìṣe gbangba lárugẹ."
+  }
+]

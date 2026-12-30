@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Fisikawan teoretis yang dikenal luas karena membentuk fondasi fisika modern."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Dramawan dan penyair Inggris yang masyhur dengan karya drama dan puisi sepanjang masa."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristoteles",
+    "description": "Filsuf Yunani kuno yang banyak menulis tentang etika, logika, dan alam."
+  },
+  {
+    "id": "author_004",
+    "name": "Sokrates",
+    "description": "Filsuf Yunani klasik yang dikenal gemar mempertanyakan anggapan umum demi mencari kebenaran."
+  },
+  {
+    "id": "author_005",
+    "name": "Plato",
+    "description": "Filsuf Yunani sekaligus pendiri Akademi di Athena."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Pemimpin kemerdekaan India yang dikenang karena kebenaran dan perjuangan tanpa kekerasan."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Biarawan dan filsuf India yang memperkenalkan ajaran Vedanta ke seluruh dunia."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Ilmuwan kedirgantaraan dan mantan Presiden India yang menginspirasi jutaan generasi muda."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Penyair, sastrawan, komponis, dan pendidik asal Benggala peraih Nobel."
+  },
+  {
+    "id": "author_010",
+    "name": "Konfusius",
+    "description": "Filsuf Tiongkok kuno yang ajarannya menekankan kebajikan dan keharmonisan."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Penyair Persia abad ketiga belas sekaligus sufi terkemuka."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Tzu",
+    "description": "Begawan Tiongkok kuno yang secara tradisional dianggap sebagai penulis Tao Te Ching."
+  },
+  {
+    "id": "author_013",
+    "name": "Marcus Aurelius",
+    "description": "Kaisar Romawi dan filsuf Stoa, penulis kitab Renungan."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Filsuf Stoa, negarawan, dan dramawan Romawi."
+  },
+  {
+    "id": "author_015",
+    "name": "Epiktetus",
+    "description": "Filsuf Stoa Yunani yang mengajarkan kebebasan batin dan pengendalian diri."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Esais, penceramah, dan filsuf transendentalis asal Amerika."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Naturalis, esais, dan penulis buku Walden asal Amerika."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Humoris dan novelis Amerika yang terkenal dengan kecerdasan tajam dan kepiawaian bercerita."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Penyair, dramawan, dan penulis Irlandia yang mahir merangkai epigram."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Penulis, penceramah, dan aktivis Amerika yang berhasil melampaui keterbatasan tunarungu-netra."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Filsuf dan penulis Jerman yang dikenal lewat kritik kebudayaannya yang tajam."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Polimatik, penulis, penemu, dan negarawan asal Amerika."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Presiden keenam belas Amerika Serikat yang dikenang karena keteguhan moralnya."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Presiden kedua puluh enam Amerika Serikat, penulis, dan pegiat konservasi alam."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Novelis Inggris yang dipuji karena pengamatan sosialnya yang jeli."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Seniman, ilmuwan, insinyur, dan penemu masa Renaisans asal Italia."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Novelis Inggris yang dikenang lewat penggambaran masyarakat yang penuh empati."
+  },
+  {
+    "id": "author_028",
+    "name": "Leo Tolstoy",
+    "description": "Novelis dan pemikir moral Rusia yang dikenal dengan perenungan hidupnya yang mendalam."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Penyair, filsuf Lebanon-Amerika, dan penulis buku Sang Nabi."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Penyair Austria yang dikagumi karena kepekaan liris dan kedalaman renungannya."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Penyair Amerika yang dikenal dengan puisi bebasnya tentang kemanusiaan dan alam."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Penyair Amerika yang termasyhur karena bait puisinya yang ringkas dan meditatif."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Penulis modernis dan esais asal Inggris."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Penemu dan pengusaha Amerika yang dikenang karena ketekunan eksperimennya."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Guru spiritual yang ajarannya menjadi landasan agama Buddha."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Guru, ahli strategi India kuno, dan penulis kitab Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Penyair mistikus dan santo India abad kelima belas yang terkenal lewat baitnya yang lugas."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Penyair suci India abad keenam belas yang menggubah Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Penyair mistikus abad keenam belas yang dikenal melalui tembang pengabdiannya."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Penyair-filsuf Tamil klasik, penulis kitab Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Penyair India abad pertengahan yang dihormati karena bait moralnya yang padat."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Pelopor fiksi Hindi dan Urdu modern yang mengangkat kehidupan pedesaan."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Negarawan India yang dikenang karena mempersatukan negara-negara kerajaan menjadi satu bangsa."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Ahli hukum, pembaharu sosial India, dan perancang utama Konstitusi."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Filsuf, penyair, dan yogi India yang berfokus pada evolusi spiritual."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Penyair suci Gujarat abad kelima belas yang masyhur dengan kidung kebaktiannya."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Penyair Gujarat abad ketujuh belas yang dikenal lewat bait filsafatnya yang tajam."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Penyair, pegiat cerita rakyat, dan penulis Gujarat yang dijuluki Rashtriya Shayar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Penyair, pembaharu Gujarat abad kesembilan belas, dan perintis prosa modern."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Penyair Gujarat ternama yang dikenang karena syairnya yang liris dan sarat perasaan."
+  }
+]

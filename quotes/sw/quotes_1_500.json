@@ -1,0 +1,4763 @@
+[
+  {
+    "id": "quote_sw_001",
+    "text": "Penye nia pana njia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_002",
+    "text": "Hatua ya kwanza ya leo hufungua milango ya kesho ambayo hukuwahi kuiona.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_sw_003",
+    "text": "Usisubiri bahari itulie kabisa ndipo utweke tanga; pepo hukutana na wale wanaosafiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_004",
+    "text": "Mwiba wa leo unaweza kuwa somo linalokuepusha na mtego mkubwa kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_005",
+    "text": "Kila alfajiri ni karatasi nyeupe inayokuomba uandike sura bora zaidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_006",
+    "text": "Anza pale ulipo kwa ulichonacho; visingizio havijawahi kujenga daraja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_007",
+    "text": "Moyo ukiamua, hata mlima mrefu hugeuka kuwa ngazi ya kupanda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_008",
+    "text": "Woga huchora vikwazo vikubwa kuliko uhalisia; ujasiri huviweka mahali pake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_009",
+    "text": "Usiruhusu uchovu wa jana ukuibie nguvu ya kupambana leo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_010",
+    "text": "Jifunze kujitia moyo mwenyewe hata pale ambapo hakuna anayepiga makofi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_011",
+    "text": "Mtu mwenye lengo la dhati hubadilisha hata vumbi la njiani kuwa mwongozo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_012",
+    "text": "Kaa chonjo na ndoto zako; zisipoamshwa na matendo zitaishia kuwa hadithi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_017",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_013",
+    "text": "Haba na haba hujaza kibaba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_014",
+    "text": "Mafanikio ya kweli si kelele za sifa, bali ni utulivu wa nafsi iliyotimiza wajibu wake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_028",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_015",
+    "text": "Mbegu haikui kwa kuangalia anga; inakua pale inapojishikiza kwa uthabiti udongoni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_016",
+    "text": "Kila mshindi alikuwa mwanafunzi aliyekataa kuacha darasa mapema.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_017",
+    "text": "Jenga tabia zinazokubeba kileleni, maana bahati haijui kukaa muda mrefu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_018",
+    "text": "Matunda matamu hukaa matawi ya juu; yanahitaji kupanda bila kuchoka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_019",
+    "text": "Usipime ushindi wako kwa kivuli cha wengine, pima kwa urefu wa safari uliyoipiga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_020",
+    "text": "Mpanda ngazi hushuka, hivyo heshimu watu unaokutana nao ukiwa juu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_021",
+    "text": "Vumilia joto la tanuru leo ili kesho ufurahie dhahabu safi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_022",
+    "text": "Ushindi mkubwa huanza kwenye ushindi mdogo unaoufanya gizani bila shahidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_023",
+    "text": "Anayejua thamani ya kazi yake haogopi kushindwa mara ya kwanza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_031",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_024",
+    "text": "Kilele hakisogei kuja kwako; ni miguu yako thabiti inayokifikisha huko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_025",
+    "text": "Maisha ni safari ndefu; chagua mizigo mepesi na marafiki wa kweli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_026",
+    "text": "Maji yakimwagika hayazoleki, hivyo ishi leo kwa busara na umakini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_027",
+    "text": "Sio kila dhoruba inakuja kubomoa; nyingine husafisha anga ili uone nyota.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_024",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_028",
+    "text": "Mstahimilivu hula mbivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_029",
+    "text": "Uzuri wa maisha haumo kwenye wingi wa mali, bali kwenye amani ya moyo wako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_030",
+    "text": "Usijaribu kuweka jibu la kila swali mfukoni; mengine hufunguliwa na muda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_031",
+    "text": "Kila msimu una wimbo wake; kiangazi hufundisha uvumilivu, masika hufundisha shukrani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_032",
+    "text": "Ishi kiasi cha kuacha harufu nzuri ya wema mahali popote unapokanyaga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_033",
+    "text": "Mwendo wa maisha si mbio za punda, ni dansi ya hekima kati ya kazi na pumziko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_034",
+    "text": "Macho huona sura ya mtu, lakini miaka huonyesha uzito wa tabia yake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_035",
+    "text": "Kila siku inayopita ni zawadi ambayo haiwezi kurudishiwa dukani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_021",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_036",
+    "text": "Mwenye kujua kucheka na matatizo yake huishi maisha marefu ya ndani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_037",
+    "text": "Upendo wa kweli haupimwi kwa maneno matamu, bali kwa uwepo wakati wa shida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_038",
+    "text": "Moyo uliopenda kwa dhati hauwezi kusahau upole wa sauti unayoithamini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_sw_039",
+    "text": "Kupenda ni kumruhusu mwenzako akue bila kumvutia kwenye kivuli chako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_040",
+    "text": "Mahali penye upendo, hata kibanda kidogo hugeuka kuwa kasri la furaha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_041",
+    "text": "Upendo ni moto mwema; ukiulinda hupasha joto, ukiuacha bila uangalizi huzimika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_042",
+    "text": "Usitafute ukamilifu kwa umpendaye; tafuta moyo unaojifunza nawe kila siku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_043",
+    "text": "Tendo dogo la kujali lina nguvu kuliko zawadi ya gharama isiyo na hisia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_044",
+    "text": "Upendo huanza pale kiburi kinapokubali kuinama na kusikiliza kwa utulivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_045",
+    "text": "Mti wa upendo humwagiliwa kwa uaminifu, heshima na subira isiyoyumba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_022",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_046",
+    "text": "Mtu anayekupenda kweli hukusaidia kujiona bora zaidi kuliko ulivyojihisi jana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_008",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_047",
+    "text": "Katika kimya kizito, upendo wa kweli bado huzungumza lugha ya macho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_048",
+    "text": "Jifunze kujipenda kwanza kwa heshima ili ujue namna sahihi ya kumpenda mwingine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_049",
+    "text": "Akufaaye kwa dhiki ndiye rafiki wa kweli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_050",
+    "text": "Urafiki mzuri ni kama kivuli cha mbuyu katika jua kali la mchana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_051",
+    "text": "Kidole kimoja hakivunji chawa; binadamu hukua kwa nguvu ya wenzake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_052",
+    "text": "Rafiki wa kweli hakusifii tu mbele ya watu; hukukosoa kwa upendo mkiwa wawili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_053",
+    "text": "Umoja ni nguvu, utengano ni udhaifu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_019",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_sw_054",
+    "text": "Heri walio na rafiki anayeweza kukaa kimya nao bila usumbufu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_055",
+    "text": "Marafiki wema ni kama nyota za baharini; huongoza safari unapopoteza mwelekeo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_033",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_056",
+    "text": "Kicheko kinaposhirikiwa na rafiki, uzito wa dunia hupungua nusu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_057",
+    "text": "Uaminifu ni uzi mwembamba unaounganisha mioyo miwili kwa miaka mingi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_058",
+    "text": "Marafiki wengine ni taa za barabarani; hukuonyesha njia hata usiku wa giza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_008",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_059",
+    "text": "Usimwache rafiki wa muda mrefu kwa sababu ya uvumi wa dakika moja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_011",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_060",
+    "text": "Mgeni njoo mwenyeji apone; urafiki wa kweli huleta baraka pande zote mbili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_061",
+    "text": "Furaha haikai sokoni; ni mbegu unayoipanda ndani ya moyo wako mwenyewe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_062",
+    "text": "Moyo mchangamfu ni dawa nyepesi inayoponya uchovu wa fikra.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_036",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_063",
+    "text": "Shangwe ya kweli hupatikana katika vitu vidogo visivyolipiwa fedha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_064",
+    "text": "Kicheko cha dhati hufungua milango ya neema ambayo hasira iliifunga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_065",
+    "text": "Ukitaka furaha ya kudumu, punguza kulinganisha sahani yako na ya jirani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_011",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_066",
+    "text": "Kuridhika na kidogo cha halali ni utajiri usioweza kuibiwa na mwizi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_067",
+    "text": "Furaha si kutokuwepo kwa mvua, bali ni kujua kucheza wakati inanyesha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_068",
+    "text": "Mwenye kusambaza tabasamu hupata mwangwi wa wema kila anapogeuka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_069",
+    "text": "Acha kesho ijisimamie yenyewe; onja utamu wa chai ya leo kwa utulivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_070",
+    "text": "Wimbo wa shukrani hubadilisha chumba kidogo kuwa bustani ya shangwe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_071",
+    "text": "Furaha inaposhirikishwa huongezeka maradufu bila kupunguza fungu la mtu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_040",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sw_072",
+    "text": "Tafuta kitu kinachofanya nafsi yako iimbe, hata kama wengine hawasikii wimbo huo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sw_073",
+    "text": "Machozi husafisha roho kama mvua ya ghafla inavyosafisha vumbi la barabara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_074",
+    "text": "Huzuni ni mgeni anayepita; mkaribishe kwa heshima lakini usimpe hati ya nyumba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_075",
+    "text": "Usiku mrefu zaidi nao huchoka na kuipisha alfajiri ya mwangaza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_076",
+    "text": "Kovu haliji na aibu; ni ushahidi kuwa moyo uliwahi kupona baada ya jeraha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_077",
+    "text": "Hata mti mkubwa huangusha majani yake, lakini bado husimama ukingoja masika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_078",
+    "text": "Si lazima utabasamu kila saa; ruhusu moyo wako upumue unapolemewa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_079",
+    "text": "Majonzi yanafundisha huruma ambayo raha tupu haiwezi kuitoa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_080",
+    "text": "Ukimya wa mtu anayeumia si kiburi; mara nyingi ni mzigo mzito usio na maneno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_081",
+    "text": "Kila tone la simanzi linalodondoka leo linaweza kuwa mizizi ya nguvu yako kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_032",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_082",
+    "text": "Kukumbuka waliotutangulia kwa upendo ni kuwasha mshumaa moyoni dhidi ya giza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sw_083",
+    "text": "Uponyaji hauji kwa amri ya haraka; huja polepole kama jua linavyoyeyusha ukungu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_084",
+    "text": "Baada ya kilio kizito, moyo hupata uwazi mpya wa kuona kilicho muhimu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_085",
+    "text": "Mwanga mdogo wa taa moja unatosha kufukuza giza la chumba kizima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_024",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_086",
+    "text": "Usiangalie ukubwa wa bahari kwa hofu; angalia uimara wa jahazi lako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_087",
+    "text": "Kila mwandishi mkubwa alianza na sentensi moja iliyokuwa na makosa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sw_088",
+    "text": "Mtu mmoja mwenye maono ya dhati anaweza kuamsha kijiji kizima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_019",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_sw_089",
+    "text": "Ndani yako kuna uwezo unaosubiri uthubutu wako ili uchanue.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_090",
+    "text": "Usipoteze nguvu kujieleza kwa wasiotaka kuelewa; acha matokeo yazungumze.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_002",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_091",
+    "text": "Ulimwengu huheshimu wale wanaoleta nuru hata wanapopita gizani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_092",
+    "text": "Mbegu moja ya mahindi haioni shamba lote, lakini inaamini katika kuchipua.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_025",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_093",
+    "text": "Sauti yako ina uzito; usiikandamize ili ufanane na kundi lisilokujua.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_010",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_094",
+    "text": "Kila jaribio jipya ni daraja la kuvuka kutoka mazoea kwenda ubora.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_032",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sw_095",
+    "text": "Usiache historia yako iwe gereza; ifanye kuwa ngazi ya kufika mbali zaidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_041",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_096",
+    "text": "Moto ulio ndani yako ukiwashwa kwa wema, hakuna upepo wa dhihaka unaoweza kuuzima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_038",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_097",
+    "text": "Akili ni shamba; chochote unachopanda ndicho utakachovuna.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_098",
+    "text": "Usilalamike tu juu ya kiza cha usiku; tafuta namna ya kuwasha taa ya nyumba yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_099",
+    "text": "Kila wingu jeusi lina uwezekano wa kubeba mvua ya neema.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_100",
+    "text": "Mawazo ya wema huupa mwili nguvu mpya na kuifanya siku iwe nyepesi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_101",
+    "text": "Unapobadilisha mtazamo wako, hata tatizo la zamani huanza kuonekana kama funzo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_039",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_102",
+    "text": "Lugha unayozungumza na nafsi yako kila asubuhi huunda hali ya hewa ya siku yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_103",
+    "text": "Ukimtazama binadamu kwa jicho la kheri, utaona mwanga ambao wenye haraka waliupita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_104",
+    "text": "Matatizo hayadumu milele, lakini moyo thabiti huendelea kung'ara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_105",
+    "text": "Fikra chanya si kufumba macho mbele ya ukweli, ni kuchagua kupambana kwa hekima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_106",
+    "text": "Kila asubuhi ni nafasi ya kurekebisha makosa ya jana bila kubeba uzito wake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_026",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_107",
+    "text": "Usikubali hofu moja iongee kwa sauti kubwa kuliko baraka kumi ulizozipokea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_108",
+    "text": "Mtu mwenye moyo wa matumaini huona daraja hata pale mto unapofurika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_109",
+    "text": "Heshimu nafsi yako kabla ya kudai heshima kutoka kwa umati.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_110",
+    "text": "Simba hahitaji kibali cha nyika ili kutembea kwa uhakika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_111",
+    "text": "Usipunguze mwangaza wako ili kuwafurahisha wanaoogopa mwanga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_008",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_112",
+    "text": "Kujijua vizuri ni ngao inayokukinga dhidi ya sifa za uongo na dharau.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_113",
+    "text": "Kujiamini hakumaanishi hujawahi kuwa na mashaka; kunamaanisha unasonga mbele nayo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_114",
+    "text": "Kila mtu ana talanta yake; mbuni hashindani kuruka na tai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_011",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_115",
+    "text": "Usitafute uthibitisho wako kwenye kioo cha maoni ya watu wasiokufahamu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_116",
+    "text": "Mtu anayesimama imara katika ukweli wake haogopi upepo wa kashfa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_117",
+    "text": "Amini kuwa hatua unazopiga kwa uaminifu zinajenga msingi imara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_025",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_118",
+    "text": "Ukimheshimu mpinzani wako bila kujidharau, unaonyesha ukomavu wa kweli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_119",
+    "text": "Sauti yako si kelele; ni sehemu ya wimbo wa ulimwengu huu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sw_120",
+    "text": "Ujasiri wa kusema hapana unapohitajika ni alama ya kujithamini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_121",
+    "text": "Haraka haraka haina baraka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_122",
+    "text": "Kusikiliza kwa utulivu huipa akili nafasi ya kunasa maana iliyojificha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_015",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_123",
+    "text": "Akili ni mali isiyoisha kwa kugawanywa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_124",
+    "text": "Kikulacho ki nguoni mwako; chunga tabia zako kabla ya kumlaumu jirani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_033",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_125",
+    "text": "Ukimya wa busara una thamani kuliko maneno elfu yasiyo na maana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_028",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_126",
+    "text": "Usikate tawi la mti ulilokalia kwa sababu ya hasira ya muda mfupi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_127",
+    "text": "Mwenye hekima hujifunza kwa makosa ya wengine kabla hayajamfikia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_031",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sw_128",
+    "text": "Dalili ya mvua ni mawingu; tafakari ishara ndogo kabla hazijawa dhoruba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_035",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_129",
+    "text": "Jicho la hekima linaona matokeo ya kesho ndani ya maamuzi ya leo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_130",
+    "text": "Si kila anayecheka nawe anakutakia mema; pima urafiki kwa matendo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_005",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_131",
+    "text": "Samaki mkunje angali mbichi; tabia njema hujengwa tangu mapema.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_014",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_132",
+    "text": "Mjinga hupima kina cha mto kwa miguu yote miwili; mwenye busara huchunguza kwanza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_011",
+      "cat_039",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_sw_133",
+    "text": "Elimu ni taa isiyozimwa na upepo wa umaskini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_134",
+    "text": "Mwalimu bora hakupandii majibu kichwani; hukufungulia dirisha la kuhoji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sw_135",
+    "text": "Shule haimaliziki na cheti; maisha yenyewe ni darasa la kila siku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_039",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_136",
+    "text": "Kuuliza si ujinga; ni kiu ya kutaka kuelewa kwa undani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_137",
+    "text": "Mjengee mtoto msingi wa kusoma vitabu, na utakuwa umempa mabawa ya kufika mbali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_sw_138",
+    "text": "Elimu bila maadili ni kama jahazi kubwa lisilo na dira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_139",
+    "text": "Kila mji na kila kizazi kina hekima yake; tembea ukiwa na sikio la kujifunza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_140",
+    "text": "Mwanafunzi mnyenyekevu hupokea hekima hata kutoka kwa mtoto mdogo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_011",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_141",
+    "text": "Kusoma ni kuzungumza na akili kubwa za zamani bila kulipa nauli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sw_142",
+    "text": "Ukipanda mbegu ya elimu leo, kivuli chake kitafunika vizazi vijavyo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_014",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_143",
+    "text": "Huwezi kufungua mlango mpya kwa funguo zilezile za zamani; endelea kujifunza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_144",
+    "text": "Kufundisha wengine ndiko kunakokuongezea uelewa maradufu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_145",
+    "text": "Maarifa ni hazina pekee inayozidi kuongezeka kadiri unavyoigawa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_146",
+    "text": "Mtaka kujua huchunguza mzizi, si rangi ya maua pekee.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_147",
+    "text": "Udadisi ndio cheche inayowasha moto wa ugunduzi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_034",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_148",
+    "text": "Kitabu kizuri ni rafiki mwaminifu asiyekuchoka wala kukusengenya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_005",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_149",
+    "text": "Kutojua si aibu; aibu ni kukataa kujua unapopata nafasi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_033",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_150",
+    "text": "Maarifa yakichanganywa na matendo hugeuka kuwa nguvu ya kubadilisha jamii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_019",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_151",
+    "text": "Bahari ya ufahamu haina ukingo; mwenye kiburi cha kujua yote amekwama ufukweni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_152",
+    "text": "Uelewa wa kweli huleta unyenyekevu, si majivuno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_153",
+    "text": "Hekima ya wazee ni maktaba hai ambayo haipaswi kuachwa ipotee.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_014",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_154",
+    "text": "Ukweli ukifichwa na vumbi la uvumi, maarifa ya kweli huusafisha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_155",
+    "text": "Sikiliza pande mbili kabla hujaunda hukumu; nusu ya habari ni nusu ya ukweli.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_156",
+    "text": "Kila lugha mpya unayojifunza hufungua dirisha jipya la kutazama dunia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_157",
+    "text": "Familia ni mizizi ya mti; upepo ukivuma sana, ndiyo inayokushikilia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_158",
+    "text": "Nyumba yenye maelewano huweka joto hata wakati wa baridi kali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_028",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sw_159",
+    "text": "Asiyesikia la mkuu huvunjika guu; heshimu nasaha za wazee wako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_160",
+    "text": "Baraka za wazazi ni daraja lisiloonekana linalokuvusha kwenye mito migumu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_025",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_161",
+    "text": "Ndugu wakigombana, shika jembe ukalime; wakipatana, chukua kikapu ukavune.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_162",
+    "text": "Mtoto umleavyo ndivyo akuavyo; upendo na mipaka hufundisha heshima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_163",
+    "text": "Kula pamoja mezani huimarisha mioyo kuliko mali yoyote ya duniani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_006",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_164",
+    "text": "Jina zuri la familia linajengwa na uaminifu wa kila mwanafamilia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_042",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_165",
+    "text": "Mtoto hukua kwa mfano anaouona nyumbani zaidi ya mihadhara anayosikia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_166",
+    "text": "Hata mbali kiasi gani, moyo hutafuta njia ya kurudi mahali unapoitiwa jina la upendo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_167",
+    "text": "Mlezi mwema hupanda upole leo ili kesho kuvuna heshima ya kudumu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_022",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_168",
+    "text": "Familia si lazima iwe kamilifu; inatosha ikiwa ni mahali pa kweli pa kurudi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_169",
+    "text": "Heshima ni daraja linalovusha mioyo miwili hata inapotofautiana kimawazo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_170",
+    "text": "Kauli njema hufungua milango migumu ambapo ukali hushindwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_171",
+    "text": "Mahusiano imara hayajengwi kwa kutokukosea, bali kwa kujua namna ya kuomba radhi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_026",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_172",
+    "text": "Mtu anayekusikiliza bila kukukatisha anakupa zawadi adimu ya uwepo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_030",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_173",
+    "text": "Chunga ulimi wako wakati wa hasira; jeraha la neno hukaa muda mrefu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_sw_174",
+    "text": "Usimhukumu mtu kwa siku yake mbaya zaidi; hujui vita anavyopigana kimya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_040",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_sw_175",
+    "text": "Kuaminiana huchukua miaka mingi kujengwa, lakini sekunde chache kuvunjika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_176",
+    "text": "Ushirika mwema unakua pale kila mmoja anapojali faraja ya mwenzake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_177",
+    "text": "Mawasiliano ya wazi ni mwanga unaofukuza giza la dhana potofu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_178",
+    "text": "Usiache watu wanaokujali kwa sababu unawakimbilia wasiokuona.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_179",
+    "text": "Shukrani ndogo ya kusema asante huimarisha uhusiano wowote ule.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_180",
+    "text": "Tofauti zetu hazipo kututenganisha; zipo kutufundisha ustahimilivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_028",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_181",
+    "text": "Mtaka cha mvunguni sharti ainame.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_182",
+    "text": "Mchagua jembe si mkulima; kazi njema haingoji vifaa vya kifahari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_183",
+    "text": "Jasho la halali lina ladha tamu ambayo mali ya mkato haiwezi kuipata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_184",
+    "text": "Mtu mvivu hutafuta visingizio; mtu mchapakazi hutafuta njia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_185",
+    "text": "Kila jengo kubwa lilianza kwa tofali moja lililowekwa kwa uangalifu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_186",
+    "text": "Kazi unayoifanya kwa uaminifu hata bila msimamizi kukutazama ndiyo inayoonyesha thamani yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_187",
+    "text": "Kulima kwa bidii wakati wa kiangazi ndiko kunakokuwezesha kula wakati wa masika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_188",
+    "text": "Hakuna barabara ya mkato inayofikisha mahali pa heshima ya kudumu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_189",
+    "text": "Mikono iliyochoka kwa kazi njema hulala usingizi mzito wa amani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_028",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_190",
+    "text": "Mafundi wakuu hawakuzaliwa na ujuzi; waliuchonga kwa marudio yasiyochoka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_020",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_191",
+    "text": "Unapopenda kazi yako, hata uchovu wake unakuwa na maana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_006",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sw_192",
+    "text": "Usiidharau kazi ndogo inayokulisha leo; ndiyo ngazi ya kazi kubwa ya kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_027",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_193",
+    "text": "Ndoto kubwa hazihitaji ruhusa ya wale wanaoogopa kuota.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_194",
+    "text": "Usilale sana ukiota; amka uanze kuzitafutia miguu ndoto zako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_195",
+    "text": "Mti mrefu ulikuwa mbegu ndogo iliyoamini katika anga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_035",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_196",
+    "text": "Wacha mawazo yako yaruke juu kama tai, lakini weka miguu yako imara ardhini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_197",
+    "text": "Ndoto zisizokuwa na tarehe ya kuanza hubaki kuwa mawingu yanayopita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_198",
+    "text": "Hata ukipoteza ramani mara moja, usipoteze mwanga wa unakokwenda.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_199",
+    "text": "Kila uvumbuzi mkubwa uliwahi kuitwa wazimu kabla haujawa uhalisia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_200",
+    "text": "Tunza ndoto yako kama taa changa wakati upepo wa kukatisha tamaa unavuma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_201",
+    "text": "Moyo usio na ndoto ni kama bahari isiyo na upepo wa kuendesha jahazi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sw_202",
+    "text": "Usiache umri au hali ya sasa ikufunge; ndoto hazina mlango wa mwisho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_203",
+    "text": "Chagua ndoto inayokutisha kidogo; hiyo ndiyo yenye uwezo wa kukukuza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_204",
+    "text": "Ndoto ya kweli haikupimii sifa pekee; inakuuliza uko tayari kutoa nini kwa jamii.",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_205",
+    "text": "Mwanadamu asiyekuwa na mwelekeo hupoteza nguvu zake kwenye kila upepo unaopita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_206",
+    "text": "Mipango bila matendo ni kama mbegu zilizohifadhiwa ghalani bila kupandwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_207",
+    "text": "Lengo moja lililolengwa kwa umakini linashinda ndoto kumi zilizotawanyika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_208",
+    "text": "Andika malengo yako waziwazi; fikra zisizofungwa hupeperushwa na upepo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_209",
+    "text": "Gawa mlima mkubwa katika hatua ndogo unazoweza kuzikamilisha leo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_022",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_210",
+    "text": "Usibadilishe lengo lako kila upepo unapogeuka; badilisha njia tu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_038",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_211",
+    "text": "Kusema hapana kwa mambo yasiyo ya lazima ndiko kunakolinda lengo lako kuu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_212",
+    "text": "Kila jioni jiulize: hatua gani ya leo imenisogeza karibu na ninakotaka kufika?",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_033",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_213",
+    "text": "Umakini ni nguvu adimu katika ulimwengu uliojaa kelele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_214",
+    "text": "Tafuta mwelekeo kabla ya kuongeza mwendo; kukimbia vibaya kunakusogeza mbali zaidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_215",
+    "text": "Heshimu ahadi unazotoa kwa nafsi yako kama unavyoheshimu ahadi kwa wengine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_216",
+    "text": "Mwaka mmoja wa hatua thabiti hubadilisha maisha zaidi ya siku moja ya hamasa kali.",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_217",
+    "text": "Kiongozi wa kweli hutangulia katika huduma na hubaki nyuma anapogawa sifa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_218",
+    "text": "Mti mkuu ukigwa wana wa ndege huyumba; kiongozi mwema hulinda kundi lake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_219",
+    "text": "Kuongoza kwa hofu kunaleta utii wa muda; kuongoza kwa mfano kunaleta heshima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_220",
+    "text": "Kiongozi mwenye busara husikiliza hata sauti ya mtu wa mwisho mstari wa nyuma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_221",
+    "text": "Sauti kubwa haifanyi hoja iwe sahihi; uadilifu ndio unaoipa mamlaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_222",
+    "text": "Ukiona kundi linasonga mbele, liongoze; ukiona linachoka, simama mbele ulihamasishe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_223",
+    "text": "Kiongozi anayekubali kukosea hujenga utamaduni wa ukweli na ukuaji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sw_224",
+    "text": "Lengo la uongozi si kujikusanyia wafuasi, bali ni kukuza viongozi wengine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_225",
+    "text": "Hekima ya uongozi huonekana pale maamuzi magumu yanapofanywa kwa haki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_226",
+    "text": "Usisahau waliokubeba kwenye mabega yao ulipokuwa bado unajifunza kutembea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_027",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sw_227",
+    "text": "Amani ya timu inaanza na uwazi wa kiongozi wao.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_228",
+    "text": "Kiongozi mwema huchukua lawama kwanza na kuwapa wenzake sifa ya ushindi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_229",
+    "text": "Nidhamu ni kufanya kilicho sahihi hata pale ambapo hakuna anayekuona.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_230",
+    "text": "Uhuru wa kweli hauji bila kujidhibiti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_231",
+    "text": "Tabia zako za kila siku ni wasifu wako usiohitaji karatasi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_232",
+    "text": "Hamasa huanza safari, lakini nidhamu ndiyo inayoimaliza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_233",
+    "text": "Mtu asiyeweza kuitawala nafsi yake atatawaliwa na kila kishawishi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_234",
+    "text": "Ratiba ndogo unayoiheshimu kila asubuhi hujenga milima ya matokeo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_018",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_235",
+    "text": "Chagua maumivu madogo ya nidhamu leo badala ya maumivu makubwa ya majuto kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_236",
+    "text": "Jifunze kumaliza unachoanza; nusu ya daraja haiwezi kumvusha mtu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_038",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_237",
+    "text": "Kudhibiti hasira kwa sekunde kumi kunaweza kuokoa amani ya mwaka mzima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_028",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_238",
+    "text": "Mazingira safi na mpangilio mzuri hulea akili tulivu na bunifu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sw_239",
+    "text": "Nidhamu si adhabu; ni zawadi unayoipa nafsi yako ya kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_240",
+    "text": "Fanya kidogo kwa uthabiti badala ya kufanya kingi mara moja tu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_241",
+    "text": "Wakati ni mali isiyokopwa wala kurudishwa ukishapita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_242",
+    "text": "Ngoja ngoja huumiza matumbo; fursa nzuri haikai kungoja mvivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_243",
+    "text": "Siku moja ina thamani ya dhahabu ikiwa utaitumia kujenga jambo la maana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_244",
+    "text": "Usipoteze saa za leo ukilia juu ya sekunde za jana zilizopita.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_sw_245",
+    "text": "Kila kitu kina majira yake; hata mti wa embe hauzai matunda kabla ya maua.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_246",
+    "text": "Ukitaka kujua thamani ya dakika moja, muulize aliyechelewa chombo cha safari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_247",
+    "text": "Mpangilio mzuri wa muda hufanya hata siku fupi ionekane pana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_248",
+    "text": "Wape wapendwa wako muda wako; hiyo ndiyo zawadi isiyoweza kununuliwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_sw_249",
+    "text": "Muda unafichua kila kitu ambacho maneno yalijaribu kukificha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_250",
+    "text": "Jifunze kupumzika kwa wakati kabla mwili haujakulazimisha kusimama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_251",
+    "text": "Kipimo cha hekima ni namna unavyotumia saa zako zisipoonekana na watu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_252",
+    "text": "Sasa ndio wakati pekee ulio mkononi mwako; utumie kwa ukarimu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_253",
+    "text": "Pole pole ndio mwendo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_254",
+    "text": "Subira huvuta heri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_255",
+    "text": "Hata mchele hauivi kwa kulazimisha moto mkubwa kupita kiasi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_256",
+    "text": "Vitu vyenye thamani ya kudumu huchukua muda kukomaa chini ya ardhi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_257",
+    "text": "Mwenye subira hushinda hata yule aliyeanza mbio kwa nguvu zote.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_258",
+    "text": "Usimvute mche kutoka ardhini ili ukue haraka; utaukata mizizi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_259",
+    "text": "Kimya cha subira si udhaifu; ni nguvu ya kungoja majira sahihi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_021",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_260",
+    "text": "Kila tone la uvumilivu linaandaa bahari ya amani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_261",
+    "text": "Jifunze kungoja jibu bila kupoteza utamu wa leo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_262",
+    "text": "Mkulima hapandi mbegu asubuhi na kuvuna jioni; anaamini katika subira.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_025",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_263",
+    "text": "Hasira ni rafiki wa majuto; subira ni mama wa uamuzi wa busara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_264",
+    "text": "Hata milima mikubwa ilichongwa na upepo na mvua kwa miaka mingi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_265",
+    "text": "Ujasiri wa kweli huonekana pale mtu anapochagua haki ingawa miguu inatetemeka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_266",
+    "text": "Ukweli una nguvu ya kipekee unaposemwa na moyo usioogopa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_267",
+    "text": "Ngalawa iliyofungwa ufukweni haipati hadithi za bahari kuu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_sw_268",
+    "text": "Wakati mwingine hatua ya ujasiri zaidi ni kuanza tena baada ya kuanguka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_269",
+    "text": "Mnyonge anayesimama kutetea haki huwa na nguvu kuliko dhalimu mwenye kiburi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_270",
+    "text": "Usikubali hofu ikuchoree mipaka ya maisha yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sw_271",
+    "text": "Kusamehe na kuomba radhi kunahitaji ujasiri mkubwa kuliko kubishana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_272",
+    "text": "Simama peke yako ikiwa umati unakwenda njia isiyo ya haki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_273",
+    "text": "Mvuvi mwenye ujuzi hukomazwa na mikondo ya bahari, si utulivu wa bwawa dogo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_274",
+    "text": "Kuthubutu mara moja kunakupa somo ambalo kusita kwa miaka kumi hakupi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_037",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sw_275",
+    "text": "Vunja ukuta wa hofu kwa tofali moja la uamuzi wa dhati.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_276",
+    "text": "Ujasiri wa kweli unaongozwa na huruma, si ukatili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_277",
+    "text": "Hata baada ya kiangazi kikali, nyasi kavu huchipua tena mvua ikigusa ardhi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_278",
+    "text": "Matumaini ni mwanga mwembamba unaokuongoza mpaka giza lipishe alfajiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_279",
+    "text": "Usiandike neno mwisho kwenye ukurasa ambao Mungu bado anaendelea kuuandika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_280",
+    "text": "Moyo wenye matumaini huweka mbegu hata kwenye udongo mgumu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_281",
+    "text": "Njia moja ikifungwa na mawe, tafuta kijia cha pembeni kinachopeleka bondeni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_282",
+    "text": "Kesho ina siri njema kwa wale wanaokataa kuweka silaha za matumaini chini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_283",
+    "text": "Kila mshumaa unaowashwa ni ushahidi kuwa giza halina neno la mwisho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_008",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_284",
+    "text": "Tabasamu la matumaini huvunja minyororo ya kukata tamaa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_285",
+    "text": "Maji ya bahari yanaporudi nyuma, si mwisho; yanajipanga kurudi na nguvu mpya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sw_286",
+    "text": "Hata siku ya mawingu mazito, jua bado linaendelea kung'ara juu yake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_287",
+    "text": "Shikilia mwanga huo mdogo ulioko mbele yako; utatosha kuonyesha hatua inayofuata.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_288",
+    "text": "Matumaini ya kweli yanafanya kazi na mikono, si kusubiri tu kwa uvivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_289",
+    "text": "Imani humsukuma msafiri kuchora hatua gizani akijua ardhi chini yake ni imara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_290",
+    "text": "Amini kuwa kila kinachotokea kina maana inayoweza kujengea hekima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_291",
+    "text": "Sala ya kimya kutoka moyoni inafika mbali kuliko kelele za majivuno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_292",
+    "text": "Unapokuwa na imani thabiti, mawimbi ya hofu yanapoteza uzito wake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_293",
+    "text": "Mungu hamtupi mja wake anayeomba kwa moyo mnyofu na kufanya juhudi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_016",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_294",
+    "text": "Imani bila matendo mema ni kama taa isiyo na mafuta.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_295",
+    "text": "Kama ndege anavyoruka akiamini tawi litambeba, nawe tembea kwa yakini tulivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_296",
+    "text": "Wakati akili inachoka kutafuta majibu, imani huupa moyo pumziko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_297",
+    "text": "Kuwa mwaminifu kwa maadili yako hata dunia ikijaribu kukulaghai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_298",
+    "text": "Imani inakufundisha kuona mwanga kabla haujafika machoni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_299",
+    "text": "Hekima ya Muumba inaonekana kwenye uimara wa majani madogo na ukubwa wa bahari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_300",
+    "text": "Kila mbegu inayoanguka udongoni inaficha imani ya kuchipua upya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_301",
+    "text": "Kusamehe si kusahau kosa; ni kuweka chini mzigo uliokuwa unakuchoma mabega.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_302",
+    "text": "Kinyongo ni mzigo wa mawe unaoubeba mgongoni mwako ukiamini unamchosha adui.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_303",
+    "text": "Moyo unaosamehe hupata usingizi mwororo usiku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_304",
+    "text": "Kila mtu hukosea; kumhurumia mwingine ni kukubali ubinadamu wetu wote.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_305",
+    "text": "Kabla hujamsamehe ulimwengu, jifunze kujisamehe kwa makosa ya ujana wako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_033",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_sw_306",
+    "text": "Msamaha ni ufunguo unaofungua gereza la zamani na kukupa leo mpya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_307",
+    "text": "Kisasi hukata matawi ya pande zote mbili; msamaha huponya mizizi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_308",
+    "text": "Kuomba msamaha hakukupunguzii heshima; kunaonyesha ukubwa wa roho yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_309",
+    "text": "Acha maneno yaliyopita yafundishe akili yako, si kuharibu amani yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_310",
+    "text": "Upendo wa kweli huweka nafasi ya msamaha hata baada ya dhoruba.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sw_311",
+    "text": "Mwenye moyo mwepesi wa kuachilia chuki huishi na neema tele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_312",
+    "text": "Msamaha si ishara ya kushindwa; ni ishara kuwa amani yako ina thamani kubwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_313",
+    "text": "Shukrani hubadilisha kidogo tulichonacho kuwa cha kutosha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_314",
+    "text": "Moyo wenye shukrani haushindwi kuona uzuri hata katika siku ya kawaida.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_315",
+    "text": "Usisubiri baraka kubwa ndipo useme asante; pumzi ya asubuhi ni zawadi tayari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_316",
+    "text": "Kutoa ni moyo, usambe ni utajiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_317",
+    "text": "Mti haunywi maji yake peke yake; nasi tuwashukuru waliotumwagilia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_sw_318",
+    "text": "Unapohesabu neema zako badala ya malalamiko, roho yako hupata mwanga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_319",
+    "text": "Neno asante ni fupi kulitamka lakini lina uzito wa kufungua mioyo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_320",
+    "text": "Umaskini mkubwa zaidi ni moyo usiojua kuridhika na unachopokea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_321",
+    "text": "Wakati mwingine kile unachokiita chache ndicho mtu mwingine anakiomba kila siku.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_322",
+    "text": "Shukrani ni mlango unaoleta amani katikati ya msongamano wa maisha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_323",
+    "text": "Kumbuka walioshikilia mkono wako kabla hujajua kutembea peke yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_014",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sw_324",
+    "text": "Ukarimu unaanza na moyo unaotambua kuwa vyote tulivyonavyo ni dhamana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_325",
+    "text": "Amani ya kweli haipatikani kwa kunyamazisha dunia, bali kwa kutuliza moyo wako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_326",
+    "text": "Moyo uliotulia ni hazina kubwa kuliko sanduku la dhahabu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_327",
+    "text": "Usipigane kila vita unayoona njiani; amani yako ni ghali mno.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_328",
+    "text": "Maneno ya upole huzima moto wa hasira haraka kuliko mabishano.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_329",
+    "text": "Amani huanza nyumbani kabla haijaenea kijijini na duniani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_sw_330",
+    "text": "Mahali penye ukweli na haki, amani hujenga nyumba yake kwa urahisi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_331",
+    "text": "Chagua kukaa mbali na kelele zisizokuongezea hekima wala furaha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_332",
+    "text": "Utulivu wa ndani ni kama ziwa safi linaloakisi anga kwa uwazi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_035",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_333",
+    "text": "Usiache maneno ya mtu asiye na amani yakupore amani yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_334",
+    "text": "Kama unataka kuishi kwa amani, jifunze kusikiliza bila kujitetea haraka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_335",
+    "text": "Mkono unaotoa amani haupungukiwi kamwe na heshima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_336",
+    "text": "Pumua kwa kina, achilia kisicho ndani ya uwezo wako, na urudie utulivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_337",
+    "text": "Roho inayojijua haihangaiki na kelele za kupita za ulimwengu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_338",
+    "text": "Mwili unahitaji chakula cha ardhi, lakini roho inahitaji wema na ukimya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_339",
+    "text": "Kila kiumbe kina mwangwi wa siri ya uumbaji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_340",
+    "text": "Tafuta utajiri usiooza: huruma, uaminifu na moyo safi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_341",
+    "text": "Unyenyekevu ni mlango mpana wa kuingia katika ufahamu wa kiroho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_342",
+    "text": "Usisubiri hekalu la mawe pekee; moyo uliojaa upendo ni mahali patakatifu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sw_343",
+    "text": "Kila kitu kilichoumbwa kinatufundisha kuwa tumeunganishwa kwa namna ya pekee.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_344",
+    "text": "Katika kimya kirefu cha alfajiri, roho husikia sauti ya hekima yake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_345",
+    "text": "Maisha yenye kusudi yanatazama zaidi ya matakwa ya kibinafsi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_346",
+    "text": "Acha roho yako ikue kwa upole kama mti unaofika karibu na mwanga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_347",
+    "text": "Wema unaoufanya gizani bila kutafuta sifa huinua daraja la nafsi yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_348",
+    "text": "Dunia hii ni kivuli kinachopita; panda mbegu ya mema itakayodumu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_349",
+    "text": "Ishi pale ambapo miguu yako imesimama; kesho bado haijaingia mlangoni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_350",
+    "text": "Pumzi moja ya utulivu inaweza kurudisha akili iliyotawanyika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_351",
+    "text": "Unapokunywa maji, hisi baridi yake; unapoongea na mtu, mpe masikio yako yote.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_352",
+    "text": "Wasiwasi huiba utamu wa leo kwa ajili ya tatizo ambalo halijatokea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_353",
+    "text": "Tazama jani linavyopeperuka na upepo; maisha yapo sasa hivi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sw_354",
+    "text": "Simama dakika moja leo uone uzuri wa anga lililo juu yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_355",
+    "text": "Kazi moja ikifanywa kwa umakini kamili ina uzuri wa sanaa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sw_356",
+    "text": "Usitembee ukitazama nyuma pekee; utajikwaa na mawe yaliyo mbele yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_357",
+    "text": "Kumbukumbu ni nzuri, lakini makao yako ya kweli ni dakika hii ya sasa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sw_358",
+    "text": "Chunguza mawazo yako kama unavyotazama mawingu yakipita bila kuyashikilia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_359",
+    "text": "Utulivu wa dakika chache kabla ya kuanza kazi huboresha siku nzima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_360",
+    "text": "Kila tendo dogo la leo linastahili uwepo wako kamili.",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_361",
+    "text": "Kujikwaa si kuanguka, bali ni kwenda mbele.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_362",
+    "text": "Kila kosa linakuja na somo lenye thamani ikiwa utaamua kulisikiliza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_363",
+    "text": "Usione aibu kwa jaribio lililoshindwa; aibu ni kutokujaribu kabisa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_364",
+    "text": "Hata chuma cha pua hupitia moto na nyundo kabla ya kuwa imara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_365",
+    "text": "Kila unapoanguka shambani, amka na udongo mkononi ukiwa tayari kupanda tena.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_366",
+    "text": "Usimcheke anayejikwaa njiani; huenda njia hiyo ndiyo utakayoipita kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_sw_367",
+    "text": "Kushindwa kwa muda kunakufundisha unachopaswa kurekebisha, si kuwa huwezi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_368",
+    "text": "Mti usiowahi kukatwa matawi hauwezi kutengeneza vivuli vipya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_sw_369",
+    "text": "Badala ya kujificha nyuma ya lawama, chukua somo na uanze ukurasa mpya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_370",
+    "text": "Kivuko kilichobomoka hakikufungi nyumbani; kinakuhimiza ujenge daraja imara zaidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_sw_371",
+    "text": "Wakati mwingine mipango inayobadilika ghafla hukuokoa na njia isiyokufaa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_041",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_sw_372",
+    "text": "Hekima ya mwanafunzi aliyefeli na kurejea haina kipimo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_373",
+    "text": "Mti usiokua unapungua uhai; roho isiyojifunza inalala.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_374",
+    "text": "Usishindane na jirani yako; jitahidi kuwa bora kuliko ulivyokuwa jana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_033",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_375",
+    "text": "Ukuaji wa kweli huanza pale ambapo starehe ya mazoea inaishia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_376",
+    "text": "Hata kipepeo alipitia ukimya wa kifuko kabla ya kupata mabawa ya rangi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_377",
+    "text": "Kila siku inayoongeza ujuzi wako mmoja mdogo inajenga nguvu kubwa baadaye.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sw_378",
+    "text": "Usiogope kuanza kama mwanafunzi katika uwanja mpya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_379",
+    "text": "Tafuta marafiki wanaokupa changamoto ya kuwa bora zaidi, si kukusifia tu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_005",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_380",
+    "text": "Kurekebisha mwenendo wako si udhaifu; ni ishara ya akili inayokua.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_381",
+    "text": "Maji yanayotiririka hubaki safi; akili inayokua hubaki changa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sw_382",
+    "text": "Kubali ukosoaji wa kujenga kama mvua inayoamsha mizizi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_383",
+    "text": "Kila mwaka mpya uwe mrefu zaidi kwa hekima, si kwa umri pekee.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_384",
+    "text": "Mabadiliko makubwa huanza kwa hatua moja ndogo ya ujasiri.",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_385",
+    "text": "Kujijenga mwenyewe ni uwekezaji pekee usio na hasara.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_012",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_386",
+    "text": "Chunga afya ya mwili, akili na ulimi wako; huo ndio mtaji wako wa kwanza.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_387",
+    "text": "Mtu anayesoma kurasa chache kila siku anajenga ngome ya ufahamu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sw_388",
+    "text": "Usiache tabia moja mbaya iharibu miaka mingi ya sifa njema.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_389",
+    "text": "Kuwa mwaminifu kwako mwenyewe; unapojidanganya unafunga mlango wa maendeleo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_390",
+    "text": "Andika mawazo yako na uyapime kwa utulivu; kujitathmini huleta uwazi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_391",
+    "text": "Jenga tabia ya kutatua matatizo badala ya kuyalalamikia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_001",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_392",
+    "text": "Heshima ya kudumu inazaliwa na uaminifu, si na mavazi ya gharama.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_393",
+    "text": "Linda mzunguko wako wa mawazo; unachokilisha akili yako ndicho kinachokulea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_394",
+    "text": "Kujifunza kusema samahani na asante ni msingi wa uungwana.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_395",
+    "text": "Weka muda wa kukaa peke yako ukipanga maisha yako kwa utulivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_396",
+    "text": "Tabia njema ni taa inayokutangulia hata kabla hujatamka jina lako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_397",
+    "text": "Ubunifu ni kuona daraja mahali ambapo wengine wanaona mto tu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sw_398",
+    "text": "Usiogope kuchora mstari wa kwanza uliopinda; sanaa hukua kupitia majaribio.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sw_399",
+    "text": "Mawazo mapya huchipua katika akili yenye udadisi na pumziko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_400",
+    "text": "Kila wimbo mzuri ulizaliwa na ukimya wa msikilizaji makini.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_401",
+    "text": "Fikra huru haikopi kivuli cha wengine; inatengeneza mwanga wake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_sw_402",
+    "text": "Matatizo ya jamii ni malighafi ya wazo jipya la ubunifu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_sw_403",
+    "text": "Jipe nafasi ya kucheza na mawazo bila kuharakisha kuyahukumu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_404",
+    "text": "Sanaa ni lugha ya moyo inayovuka mipaka ya maneno na makabila.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sw_405",
+    "text": "Hifadhi daftari la mawazo madogo; cheche moja inaweza kuwasha moto mkubwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_018",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sw_406",
+    "text": "Kazi ya mikono inayofanywa kwa upendo ina roho yake ya kipekee.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_016",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sw_407",
+    "text": "Usiifunge akili yako kwenye sanduku la mazoea; jaribu njia mpya leo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_041",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_408",
+    "text": "Maumbile ni mwalimu mkuu wa kila msanii na mbunifu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sw_409",
+    "text": "Bahari haipati kiburi kwa ukubwa wake; bado inapokea maji ya kila mto mdogo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_410",
+    "text": "Mti wenye matunda mengi huinama chini kwa unyenyekevu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_411",
+    "text": "Ardhi haiulizi nani anayepanda; hurejesha kwa ukarimu mbegu iliyowekwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_412",
+    "text": "Sikiliza upepo katika matawi; unatufundisha kuwa na wepesi mbele ya mabadiliko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_413",
+    "text": "Jua huchomoza kwa wote bila kuchagua rangi au jina.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_414",
+    "text": "Kutunza miti leo ni kuwahifadhia watoto wetu pumzi ya kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_014",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_415",
+    "text": "Mto haukati tamaa ukikuta jiwe; hupita pembeni au hulichonga polepole.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_416",
+    "text": "Nyota zinaonekana kwa uzuri zaidi wakati usiku uko giza kabisa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_sw_417",
+    "text": "Kila ua huchanua katika msimu wake bila kulalamika kuhusu maua mengine.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_418",
+    "text": "Milima yenye utulivu inatukumbusha uzuri wa msimamo thabiti.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_419",
+    "text": "Mvua ya baraka haianguki upande mmoja tu wa kijiji.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_420",
+    "text": "Binadamu ni sehemu ya dunia hii, si bwana anayepaswa kuiharibu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_421",
+    "text": "Afya ni taji lisiloonekana kichwani mwa mzima; mgonjwa pekee ndiye anayeliona.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_422",
+    "text": "Kinga ni bora kuliko tiba; tunza mwili wako kabla haujalalamika.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_423",
+    "text": "Usingizi mzuri ni daraja linaloleta nguvu mpya kwa akili iliyochoka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_sw_424",
+    "text": "Kula kwa kiasi, tembea kila siku, na uache hasira zisizokujenga.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_sw_425",
+    "text": "Maji safi ni uhai; usisubiri kiu kali ndipo ukumbuke mwili wako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_sw_426",
+    "text": "Kupumzika si uvivu; ni sehemu ya hekima ya kuendelea mbele kwa nguvu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_427",
+    "text": "Amani ya akili hulinda mwili kuliko dawa zisizo na utulivu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_428",
+    "text": "Mali yote ya dunia haiwezi kununua pumzi moja ya afya ikipotea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sw_429",
+    "text": "Mwili wako ni nyumba pekee utakayokaa maisha yako yote; itunze kwa heshima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_430",
+    "text": "Kicheko cha kweli na mazoezi mepesi ni rafiki wa moyo mwenye nguvu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_431",
+    "text": "Sikiliza ishara za mwili wako mapema; ukilipuuza neno lake leo litalazimisha kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_432",
+    "text": "Kila asubuhi unayoamka ukiwa mzima ni sababu ya kutosha kushukuru.",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_433",
+    "text": "Biashara ya kudumu hujengwa juu ya uaminifu, si faida ya siku moja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_434",
+    "text": "Suluhisho la tatizo la jamii ndilo mbegu ya mradi wenye thamani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sw_435",
+    "text": "Anza na hatua ndogo inayokuruhusu kujifunza bila kuanguka vibaya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_436",
+    "text": "Mteja anayeheshimiwa anakuwa tangazo bora lisilolipiwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_437",
+    "text": "Gawanya akiba na juhudi zako kwa busara ili msiba mmoja usikukate nguvu zote.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_438",
+    "text": "Mtaji mkubwa zaidi wa mjasiriamali ni jina lake zuri na uthabiti wake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_sw_439",
+    "text": "Sikiliza soko kwa makini zaidi ya unavyosikiliza majivuno yako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_440",
+    "text": "Hatari iliyopimwa kwa maarifa ni daraja la fursa mpya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_sw_441",
+    "text": "Kila kukosa kwa mauzo kunakuambia jambo la kuboresha kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_sw_442",
+    "text": "Usiogope kuanza duka dogo; hata mbuyu mkubwa ulianzia kwenye ganda dogo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_443",
+    "text": "Mjasiriamali mzuri huthamini ubora hata wakati faida inaonekana ndogo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_444",
+    "text": "Ushirikiano wa kweli huongeza uwezo ambao mtu mmoja hawezi kuufikia.",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sw_445",
+    "text": "Bahari haitishi samaki aliyezaliwa kuogelea ndani yake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_446",
+    "text": "Ustahimilivu ni kuendelea kupiga makasia hata upepo ukipungua.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_sw_447",
+    "text": "Hakuna mlima usiokuwa na njia ya kuupanda kwa mwenye msimamo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_sw_448",
+    "text": "Ukijua kwa nini umeanza, hutavunjwa moyo na urefu wa safari.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_018",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_sw_449",
+    "text": "Mwendo mdogo usiosimama unamshinda mwenye mbio anayechoka njiani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_450",
+    "text": "Msukumo wa ndani ukiwa thabiti, vikwazo vinageuka kuwa mazoezi ya nguvu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_451",
+    "text": "Usikate tamaa dakika moja kabla ya muujiza wa juhudi zako kutokea.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_452",
+    "text": "Mtu mwenye azma haweki lawama juu ya hali ya hewa; hubadilisha mavazi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_453",
+    "text": "Kila tone la jasho lililomwagwa kwa kusudi halipotei bure.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_454",
+    "text": "Hata ukipinda kwa upepo mkali, jifunze kunyooka tena kama mianzi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_455",
+    "text": "Moyo uliokataa kushindwa unatafuta njia mpya wakati zote zimefungwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_456",
+    "text": "Thubutu kumaliza mwendo hata wakati shangwe za mwanzo zimezima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_sw_457",
+    "text": "Si kila anayekushika mkono anakusaidia kuvuka; wengine wanakuvuta nyuma.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_sw_458",
+    "text": "Mema unayoyatenda leo yanaweza kuwa kivuli chako wakati wa jua kali kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_459",
+    "text": "Tajiri wa kweli si mwenye sanduku lililojaa, bali ni mwenye moyo usio na hofu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_460",
+    "text": "Uzoefu ni mwalimu mkali; hutoa mtihani kwanza kisha somo.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_031",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_sw_461",
+    "text": "Usipoweza kuzuia upepo, jifunze kugeuza tanga lako.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_sw_462",
+    "text": "Kila kitu kilichozidi kipimo hugeuka kuwa mzigo badala ya baraka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_463",
+    "text": "Maji yaliyotulia yanaweza kuwa na kina kirefu; usimpuuze mtu kwa ukimya wake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_464",
+    "text": "Sifa za wengine hazipaswi kukufanya ujione mfalme, wala dharau zao hazikupunguzi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_465",
+    "text": "Anayeshika ulimi wake analinda nafsi yake dhidi ya majuto mengi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_sw_466",
+    "text": "Kuna vitu ambavyo pesa inaweza kununua, lakini utu na heshima haviko sokoni.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_sw_467",
+    "text": "Alama ya utu haipotei kwenye kumbukumbu za moyo uliofarijiwa wakati wa dhiki.",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_468",
+    "text": "Wema hauozi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_469",
+    "text": "Hata neno moja la huruma linaweza kuokoa siku ya mtu aliyekata tamaa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_470",
+    "text": "Ukarimu wa kweli hautazami kama mpokeaji ataweza kurudisha fadhila.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_471",
+    "text": "Weka alama ya upole katika kila moyo unaokutana nao.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_sw_472",
+    "text": "Usidharau msaada mdogo; hata kikombe cha maji baridi kinathaminiwa na mwenye kiu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_sw_473",
+    "text": "Huruma hugusa hata nafsi iliyochoka kusikia ahadi za ulimwengu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_004",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_474",
+    "text": "Kuwa mwema kwa wale wasioweza kukupa chochote; hapo ndipo utu unapopimwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_475",
+    "text": "Upole si udhaifu; ni nguvu iliyofunzwa kuheshimu uhai.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_476",
+    "text": "Gawana chakula chako na mwenye njaa; baraka huongezeka kwenye mkono wazi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_sw_477",
+    "text": "Kila tendo la huruma ni mbegu isiyopotea katika shamba la ubinadamu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_029",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_sw_478",
+    "text": "Usisubiri kuwa tajiri ndipo uanze kusaidia; anza kwa moyo mwema ulionao.",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_sw_479",
+    "text": "Hakuna hali inayodumu milele; kubali mabadiliko kama majira ya mwaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_sw_480",
+    "text": "Mabadiliko huanza ndani ya fikra kabla hayajaonekana mtaani.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_sw_481",
+    "text": "Usishikilie majani yaliyokauka wakati msimu mpya unakuletea chipukizi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_482",
+    "text": "Uwezo wa kuzoea hali mpya ni nguvu kubwa ya kuishi kwa hekima.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_483",
+    "text": "Kila mwisho unaobeba somo unafungua mlango wa mwanzo mpya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_sw_484",
+    "text": "Kubali kuachilia kilichopita ili mikono yako iwe huru kupokea kinachokuja.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_sw_485",
+    "text": "Mabadiliko madogo ya kila siku hutoa matokeo makubwa mwishoni mwa mwaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_486",
+    "text": "Anayeogopa kubadilika hubaki mateka wa jana yake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_sw_487",
+    "text": "Kama mto unavyotengeneza njia mpya baada ya mvua, nawe tafuta mkondo mpya.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_sw_488",
+    "text": "Huwezi kuzuia jua kutua, lakini unaweza kujiandaa kwa ajili ya mapambazuko.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_489",
+    "text": "Kila mabadiliko ya kweli ya jamii huanza na mmoja anayesimamia kile anachokifundisha.",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_sw_490",
+    "text": "Ukweli haupindiki hata ukizikwa chini ya ardhi kwa miaka mingi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_sw_491",
+    "text": "Uongo una miguu mifupi; haufiki mbali kabla haujakamatwa.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_sw_492",
+    "text": "Mtu mkweli hulala usingizi mzito kwa sababu hana hofu ya kusahau hadithi yake.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_sw_493",
+    "text": "Uadilifu ni kufanya haki hata wakati kufanya kosa kunaonekana rahisi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_sw_494",
+    "text": "Afadhali ukweli unaouma leo kuliko uongo unaobomoa kesho.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_495",
+    "text": "Ukweli unaposemwa kwa upole huponya badala ya kujeruhi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_496",
+    "text": "Sauti ya dhamiri safi ni mshauri mwaminifu zaidi wa binadamu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_sw_497",
+    "text": "Ahadi ni deni; kuheshimu neno lako ni msingi wa uaminifu.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_sw_498",
+    "text": "Usipotoshe ukweli ili upendwe na umati; heshima ya nafsi yako ni bora zaidi.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_sw_499",
+    "text": "Mwanga wa ukweli hauhitaji kelele nyingi; unajidhihirisha wenyewe.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_sw_500",
+    "text": "Mtu anayekubali ukweli kumhusu mwenyewe yuko tayari kukua bila mipaka.",
+    "author_id": null,
+    "category_ids": [
+      "cat_042",
+      "cat_033"
+    ]
+  }
+]

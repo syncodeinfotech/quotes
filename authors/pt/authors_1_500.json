@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Físico teórico célebre por transformar a física moderna."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Dramaturgo e poeta inglês aclamado por suas peças e versos atemporais."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristóteles",
+    "description": "Filósofo da Grécia Antiga que escreveu amplamente sobre ética, lógica e natureza."
+  },
+  {
+    "id": "author_004",
+    "name": "Sócrates",
+    "description": "Filósofo grego clássico conhecido por questionar certezas e buscar a verdade."
+  },
+  {
+    "id": "author_005",
+    "name": "Platão",
+    "description": "Filósofo grego e fundador da Academia em Atenas."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Líder da independência indiana lembrado pela verdade e pela resistência não violenta."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Monge e filósofo indiano que apresentou o Vedanta ao mundo."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Cientista aeroespacial e ex-presidente da Índia que inspirou milhões de jovens."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Poeta, escritor, compositor e educador bengali, ganhador do Prêmio Nobel."
+  },
+  {
+    "id": "author_010",
+    "name": "Confúcio",
+    "description": "Filósofo chinês antigo cujos ensinamentos enfatizavam a virtude e a harmonia."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Poeta persa e místico sufi do século XIII."
+  },
+  {
+    "id": "author_012",
+    "name": "Lao Tsé",
+    "description": "Sábio chinês antigo tradicionalmente creditado como autor do Tao Te Ching."
+  },
+  {
+    "id": "author_013",
+    "name": "Marco Aurélio",
+    "description": "Imperador romano e filósofo estoico, autor de Meditações."
+  },
+  {
+    "id": "author_014",
+    "name": "Sêneca",
+    "description": "Filósofo estoico, estadista e dramaturgo romano."
+  },
+  {
+    "id": "author_015",
+    "name": "Epicteto",
+    "description": "Filósofo estoico grego que ensinou a liberdade interior e o autodomínio."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Ensaísta, conferencista e filósofo transcendentalista americano."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Naturalista e ensaísta americano, autor de Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Humorista e romancista americano famoso pelo espírito crítico e pelas narrativas."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Poeta, dramaturgo irlandês e mestre dos aforismos."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Escritora, palestrante e ativista americana que superou a surdocegueira."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Filósofo e escritor alemão conhecido por sua crítica cultural incisiva."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Polímata, escritor, inventor e estadista americano."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Décimo sexto presidente dos Estados Unidos, reconhecido por sua clareza moral."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Vigésimo sexto presidente dos Estados Unidos, escritor e conservacionista."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Romancista inglesa celebrada por sua observação perspicaz da sociedade."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Artista, cientista, engenheiro e inventor do Renascimento italiano."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Romancista inglês lembrado pelos retratos sensíveis da sociedade."
+  },
+  {
+    "id": "author_028",
+    "name": "Liev Tolstói",
+    "description": "Romancista russo e pensador moral conhecido por suas profundas reflexões sobre a vida."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Poeta e filósofo libanês-americano, autor de O Profeta."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Poeta austríaco admirado pela introspecção lírica e profundidade."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Poeta americano conhecido pelo verso livre que celebra a humanidade e a natureza."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Poeta americana celebrada por seus versos concisos e meditativos."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Escritora e ensaísta modernista inglesa."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Inventor e empresário americano lembrado pela experimentação persistente."
+  },
+  {
+    "id": "author_035",
+    "name": "Sidarta Gautama (Buda)",
+    "description": "Mestre espiritual cujos ensinamentos deram origem ao budismo."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Mestre e estrategista indiano antigo, autor do Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Poeta místico e santo indiano do século XV, conhecido por seus versos francos."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Poeta e santo indiano do século XVI que compôs o Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Poeta mística e devota do século XVI conhecida por seus cantos devocionais."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Poeta e filósofo tâmil clássico, autor do Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Poeta indiano medieval reverenciado por seus dísticos morais concisos."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Pioneiro da ficção moderna em hindi e urdu, focado na vida rural."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Estadista indiano lembrado por unificar os estados principescos em uma só nação."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Jurista, reformador social indiano e principal arquiteto da Constituição."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Filósofo, poeta e iogue indiano voltado para a evolução espiritual."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Poeta e santo gujarati do século XV famoso por seus hinos devocionais."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Poeta gujarati do século XVII conhecido por seus versos filosóficos afiados."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Poeta, folclorista e escritor gujarati homenageado como Rashtriya Shayar."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Poeta, reformador e pioneiro da prosa moderna gujarati no século XIX."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Renomado poeta gujarati lembrado por seus versos líricos e profundamente emotivos."
+  }
+]

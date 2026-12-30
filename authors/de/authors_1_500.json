@@ -1,0 +1,252 @@
+[
+  {
+    "id": "author_001",
+    "name": "Albert Einstein",
+    "description": "Theoretischer Physiker, der die moderne Physik maßgeblich prägte."
+  },
+  {
+    "id": "author_002",
+    "name": "William Shakespeare",
+    "description": "Englischer Dramatiker und Dichter, berühmt für zeitlose Dramen und Verse."
+  },
+  {
+    "id": "author_003",
+    "name": "Aristoteles",
+    "description": "Antiker griechischer Philosoph, der umfassend über Ethik, Logik und Natur schrieb."
+  },
+  {
+    "id": "author_004",
+    "name": "Sokrates",
+    "description": "Klassischer griechischer Philosoph, bekannt für das Hinterfragen von Annahmen und die Suche nach Wahrheit."
+  },
+  {
+    "id": "author_005",
+    "name": "Platon",
+    "description": "Griechischer Philosoph und Gründer der Akademie in Athen."
+  },
+  {
+    "id": "author_006",
+    "name": "Mahatma Gandhi",
+    "description": "Indischer Unabhängigkeitsführer, bekannt für Wahrheitsliebe und gewaltfreien Widerstand."
+  },
+  {
+    "id": "author_007",
+    "name": "Swami Vivekananda",
+    "description": "Indischer Mönch und Philosoph, der den Vedanta in der Welt bekannt machte."
+  },
+  {
+    "id": "author_008",
+    "name": "A. P. J. Abdul Kalam",
+    "description": "Raumfahrtwissenschaftler und ehemaliger Präsident Indiens, der Millionen junger Menschen inspirierte."
+  },
+  {
+    "id": "author_009",
+    "name": "Rabindranath Tagore",
+    "description": "Bengalisch-indischer Dichter, Schriftsteller, Komponist, Pädagoge und Nobelpreisträger."
+  },
+  {
+    "id": "author_010",
+    "name": "Konfuzius",
+    "description": "Antiker chinesischer Philosoph, dessen Lehren Tugend und Harmonie betonten."
+  },
+  {
+    "id": "author_011",
+    "name": "Rumi",
+    "description": "Persischer Dichter und Sufi-Mystiker des dreizehnten Jahrhunderts."
+  },
+  {
+    "id": "author_012",
+    "name": "Laotse",
+    "description": "Antiker chinesischer Weiser, dem traditionell das Tao Te King zugeschrieben wird."
+  },
+  {
+    "id": "author_013",
+    "name": "Mark Aurel",
+    "description": "Römischer Kaiser und stoischer Philosoph, Verfasser der Selbstbetrachtungen."
+  },
+  {
+    "id": "author_014",
+    "name": "Seneca",
+    "description": "Römischer stoischer Philosoph, Staatsmann und Dramatiker."
+  },
+  {
+    "id": "author_015",
+    "name": "Epiktet",
+    "description": "Griechischer stoischer Philosoph, der innere Freiheit und Selbstbeherrschung lehrte."
+  },
+  {
+    "id": "author_016",
+    "name": "Ralph Waldo Emerson",
+    "description": "Amerikanischer Essayist, Redner und Philosoph des Transzendentalismus."
+  },
+  {
+    "id": "author_017",
+    "name": "Henry David Thoreau",
+    "description": "Amerikanischer Naturforscher, Essayist und Autor von Walden."
+  },
+  {
+    "id": "author_018",
+    "name": "Mark Twain",
+    "description": "Amerikanischer Humorist und Romanautor, berühmt für scharfen Witz und Erzählkunst."
+  },
+  {
+    "id": "author_019",
+    "name": "Oscar Wilde",
+    "description": "Irischer Dichter, Dramatiker und Meister des Aphorismus."
+  },
+  {
+    "id": "author_020",
+    "name": "Helen Keller",
+    "description": "Amerikanische Autorin, Rednerin und Aktivistin, die Taubblindheit überwand."
+  },
+  {
+    "id": "author_021",
+    "name": "Friedrich Nietzsche",
+    "description": "Deutscher Philosoph und Schriftsteller, bekannt für scharfsinnige Kulturkritik."
+  },
+  {
+    "id": "author_022",
+    "name": "Benjamin Franklin",
+    "description": "Amerikanischer Universalgelehrter, Schriftsteller, Erfinder und Staatsmann."
+  },
+  {
+    "id": "author_023",
+    "name": "Abraham Lincoln",
+    "description": "Sechzehnter Präsident der Vereinigten Staaten, geschätzt für moralische Klarheit."
+  },
+  {
+    "id": "author_024",
+    "name": "Theodore Roosevelt",
+    "description": "Sechsundzwanzigster Präsident der Vereinigten Staaten, Schriftsteller und Naturschützer."
+  },
+  {
+    "id": "author_025",
+    "name": "Jane Austen",
+    "description": "Englische Romanautorin, gefeiert für feinsinnige Gesellschaftsbeobachtungen."
+  },
+  {
+    "id": "author_026",
+    "name": "Leonardo da Vinci",
+    "description": "Italienischer Künstler, Wissenschaftler, Ingenieur und Erfinder der Renaissance."
+  },
+  {
+    "id": "author_027",
+    "name": "Charles Dickens",
+    "description": "Englischer Romanautor, bekannt für mitfühlende Schilderungen der Gesellschaft."
+  },
+  {
+    "id": "author_028",
+    "name": "Leo Tolstoi",
+    "description": "Russischer Romanautor und Moralphilosoph, berühmt für tiefe Betrachtungen über das Leben."
+  },
+  {
+    "id": "author_029",
+    "name": "Khalil Gibran",
+    "description": "Libanesisch-amerikanischer Dichter, Philosoph und Autor von Der Prophet."
+  },
+  {
+    "id": "author_030",
+    "name": "Rainer Maria Rilke",
+    "description": "Österreichischer Lyriker, bewundert für poetische Innigkeit und Tiefe."
+  },
+  {
+    "id": "author_031",
+    "name": "Walt Whitman",
+    "description": "Amerikanischer Dichter, bekannt für freie Verse über Menschlichkeit und Natur."
+  },
+  {
+    "id": "author_032",
+    "name": "Emily Dickinson",
+    "description": "Amerikanische Dichterin, gefeiert für knappe, nachdenkliche Lyrik."
+  },
+  {
+    "id": "author_033",
+    "name": "Virginia Woolf",
+    "description": "Englische Schriftstellerin und Essayistin der literarischen Moderne."
+  },
+  {
+    "id": "author_034",
+    "name": "Thomas Edison",
+    "description": "Amerikanischer Erfinder und Unternehmer, bekannt für beharrliches Experimentieren."
+  },
+  {
+    "id": "author_035",
+    "name": "Gautama Buddha",
+    "description": "Spiritueller Lehrer, dessen Lehren den Buddhismus begründeten."
+  },
+  {
+    "id": "author_036",
+    "name": "Chanakya",
+    "description": "Antiker indischer Lehrer, Stratege und Verfasser des Arthashastra."
+  },
+  {
+    "id": "author_037",
+    "name": "Kabir Das",
+    "description": "Indischer Mystiker und Dichter des fünfzehnten Jahrhunderts, bekannt für offene Zweizeiler."
+  },
+  {
+    "id": "author_038",
+    "name": "Tulsidas",
+    "description": "Indischer Heiliger und Dichter des sechzehnten Jahrhunderts, Verfasser des Ramcharitmanas."
+  },
+  {
+    "id": "author_039",
+    "name": "Mirabai",
+    "description": "Mystische Dichterin des sechzehnten Jahrhunderts, bekannt für hingebungsvolle Lieder."
+  },
+  {
+    "id": "author_040",
+    "name": "Thiruvalluvar",
+    "description": "Klassischer tamilischer Dichter und Philosoph, Verfasser des Tirukkural."
+  },
+  {
+    "id": "author_041",
+    "name": "Rahim",
+    "description": "Mittelalterlicher indischer Dichter, verehrt für knappe moralische Zweizeiler."
+  },
+  {
+    "id": "author_042",
+    "name": "Munshi Premchand",
+    "description": "Wegbereiter der modernen Hindi- und Urdu-Erzählkunst mit Fokus auf das Landleben."
+  },
+  {
+    "id": "author_043",
+    "name": "Sardar Vallabhbhai Patel",
+    "description": "Indischer Staatsmann, bekannt für die Vereinigung der Fürstenstaaten zu einer Nation."
+  },
+  {
+    "id": "author_044",
+    "name": "Dr. B. R. Ambedkar",
+    "description": "Indischer Jurist, Sozialreformer und Hauptarchitekt der Verfassung."
+  },
+  {
+    "id": "author_045",
+    "name": "Sri Aurobindo",
+    "description": "Indischer Philosoph, Dichter und Yogi mit Fokus auf spirituelle Entwicklung."
+  },
+  {
+    "id": "author_046",
+    "name": "Narsinh Mehta",
+    "description": "Gujaratischer Heiliger und Dichter des fünfzehnten Jahrhunderts, berühmt für Andachtslieder."
+  },
+  {
+    "id": "author_047",
+    "name": "Akha Bhagat",
+    "description": "Gujaratischer Dichter des siebzehnten Jahrhunderts, bekannt für scharfsinnige philosophische Verse."
+  },
+  {
+    "id": "author_048",
+    "name": "Jhaverchand Meghani",
+    "description": "Gujaratischer Dichter, Volkskundler und Schriftsteller, geehrt als Nationaldichter."
+  },
+  {
+    "id": "author_049",
+    "name": "Narmad",
+    "description": "Gujaratischer Dichter, Reformer und Wegbereiter der modernen Prosa im neunzehnten Jahrhundert."
+  },
+  {
+    "id": "author_050",
+    "name": "Kalapi",
+    "description": "Bedeutender gujaratischer Dichter, bekannt für lyrische und tief emotionale Verse."
+  }
+]

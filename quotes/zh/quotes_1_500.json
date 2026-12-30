@@ -1,0 +1,4497 @@
+[
+  {
+    "id": "quote_zh_001",
+    "text": "学而时习之，不亦说乎？",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_002",
+    "text": "有朋自远方来，不亦乐乎？",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_003",
+    "text": "人不知而不愠，不亦君子乎？",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_028",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_004",
+    "text": "温故而知新，可以为师矣。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_005",
+    "text": "学而不思则罔，思而不学则殆。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_006",
+    "text": "知之为知之，不知为不知，是知也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_042",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_007",
+    "text": "见贤思齐焉，见不贤而内自省也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_008",
+    "text": "三人行，必有我师焉。择其善者而从之，其不善者而改之。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_009",
+    "text": "己所不欲，勿施于人。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_015",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_010",
+    "text": "君子坦荡荡，小人长戚戚。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_028",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_011",
+    "text": "岁寒，然后知松柏之后凋也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_038",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_012",
+    "text": "逝者如斯夫，不舍昼夜。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_013",
+    "text": "三军可夺帅也，匹夫不可夺志也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_038",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_014",
+    "text": "知之者不如好之者，好之者不如乐之者。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_015",
+    "text": "默而识之，学而不厌，诲人不倦。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_016",
+    "text": "敏而好学，不耻下问。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_017",
+    "text": "德不孤，必有邻。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_018",
+    "text": "巧言令色，鲜矣仁。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_019",
+    "text": "言必信，行必果。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_042",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_020",
+    "text": "君子欲讷于言而敏于行。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_021",
+    "text": "君子喻于义，小人喻于利。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_011",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_022",
+    "text": "君子和而不同，小人同而不和。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_023",
+    "text": "过而不改，是谓过矣。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_031",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_024",
+    "text": "朝闻道，夕死可矣。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_013",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_025",
+    "text": "不患人之不己知，患不知人也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_026",
+    "text": "工欲善其事，必先利其器。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_016",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_027",
+    "text": "己欲立而立人，己欲达而达人。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh_028",
+    "text": "知者不惑，仁者不忧，勇者不惧。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_011",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_029",
+    "text": "君子成人之美，不成人之恶。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_040",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_030",
+    "text": "发愤忘食，乐以忘忧，不知老之将至。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_031",
+    "text": "见义不为，无勇也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_023",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_032",
+    "text": "人而无信，不知其可也。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_042",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_033",
+    "text": "君子求诸己，小人求诸人。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_034",
+    "text": "不义而富且贵，于我如浮云。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_042",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_035",
+    "text": "父母在，不远游，游必有方。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh_036",
+    "text": "父母之年，不可不知也。一则以喜，一则以惧。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_037",
+    "text": "以直报怨，以德报德。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_042",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh_038",
+    "text": "欲速则不达，见小利则大事不成。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_022",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_039",
+    "text": "君子泰而不骄，小人骄而不泰。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_010",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_040",
+    "text": "质胜文则野，文胜质则史。文质彬彬，然后君子。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_033",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_041",
+    "text": "其身正，不令而行；其身不正，虽令不从。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_042",
+    "text": "人无远虑，必有近忧。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_011",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_043",
+    "text": "道不同，不相为谋。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_015",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_044",
+    "text": "不怨天，不尤人。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_020",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_045",
+    "text": "有教无类。",
+    "author_id": "author_010",
+    "category_ids": [
+      "cat_012",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_046",
+    "text": "道可道，非常道；名可名，非常名。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_047",
+    "text": "上善若水。水善利万物而不争。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_040",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_048",
+    "text": "千里之行，始于足下。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_049",
+    "text": "合抱之木，生于毫末；九层之台，起于累土。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_016",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_050",
+    "text": "知人者智，自知者明。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_051",
+    "text": "胜人者有力，自胜者强。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_020",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_052",
+    "text": "知足者富，强行者有志。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_053",
+    "text": "祸兮福之所倚，福兮祸之所伏。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_041",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_054",
+    "text": "天下难事，必作于易；天下大事，必作于细。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_018",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_055",
+    "text": "大器晚成，大音希声，大象无形。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_056",
+    "text": "曲则全，枉则直，洼则盈，敝则新。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_057",
+    "text": "致虚极，守静笃。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_058",
+    "text": "功遂身退，天之道也。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_019",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_059",
+    "text": "生而不有，为而不恃，长而不宰。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_019",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_060",
+    "text": "夫唯不争，故天下莫能与之争。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_028",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_061",
+    "text": "柔弱胜刚强。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_022",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_062",
+    "text": "天下之至柔，驰骋天下之至坚。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_063",
+    "text": "慎终如始，则无败事。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_020",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_064",
+    "text": "图难于其易，为大于其细。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_018",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_065",
+    "text": "轻诺必寡信，多易必多难。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_066",
+    "text": "信言不美，美言不信。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_042",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_067",
+    "text": "善者不辩，辩者不善；知者不博，博者不知。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_068",
+    "text": "圣人不积，既以为人己愈有，既以与人己愈多。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_040",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_069",
+    "text": "见素抱朴，少私寡欲。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_070",
+    "text": "飘风不终朝，骤雨不终日。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_071",
+    "text": "企者不立，跨者不行。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_022",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_072",
+    "text": "自见者不明，自是者不彰，自伐者无功，自矜者不长。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_019",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_073",
+    "text": "人法地，地法天，天法道，道法自然。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_035",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_074",
+    "text": "治大国，若烹小鲜。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_019",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_075",
+    "text": "天网恢恢，疏而不失。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_042",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_076",
+    "text": "和其光，同其尘。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_028",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_077",
+    "text": "少则得，多则惑。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_078",
+    "text": "反者道之动，弱者道之用。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_041",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_079",
+    "text": "善行无辙迹，善言无瑕谪。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_080",
+    "text": "知其雄，守其雌。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_028",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh_081",
+    "text": "大成若缺，其用不弊；大盈若冲，其用不穷。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_082",
+    "text": "知足不辱，知止不殆，可以长久。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_027",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_083",
+    "text": "持而盈之，不如其已；揣而锐之，不可长保。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_084",
+    "text": "大直若屈，大巧若拙，大辩若讷。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_011",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_085",
+    "text": "善建者不拔，善抱者不脱。",
+    "author_id": "author_012",
+    "category_ids": [
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_086",
+    "text": "山再高，只要一步一步往上攀，终究能踩在脚下。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_087",
+    "text": "滴水穿石不是靠一瞬间的猛力，而是靠日复一日的专注。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_088",
+    "text": "今日攒下的汗水，往后总会换来意想不到的回报。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_089",
+    "text": "犹豫会把路越想越远，迈步才会让远方渐渐靠近。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_090",
+    "text": "不必一下子闪闪发光，每天比昨天踏实一点就足够。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_091",
+    "text": "拉开差距的往往不是天分，而是无人注视时的那份笃定。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_092",
+    "text": "不怕走得慢，只怕停在原地却还安慰自己已经很累。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_093",
+    "text": "拖延最擅长把最初的热情，慢慢熬成一声轻叹。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_094",
+    "text": "每一次咬牙扛住，都在悄悄锻造一个更沉稳的自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_095",
+    "text": "成功从不是突然炸响的礼花，而是无数安静夜晚熬出的微光。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_096",
+    "text": "心里燃着火的人，冬天的风吹在脸上也觉得清醒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_097",
+    "text": "踏实做事的手艺，岁月从来不会亏待。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_098",
+    "text": "栽树之前先松土浇水，想尝甘果得先熬过不见新芽的日子。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_099",
+    "text": "再难的死局，只要不急着认输，总会露出一条缝隙。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_100",
+    "text": "成大事者不急于一时风光，贵在关键处守得住初心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_101",
+    "text": "看似轻巧的游刃有余，背后都是千百遍的枯燥打磨。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_102",
+    "text": "晨光不会辜负早起的人，远山也不会辜负赶路的人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_103",
+    "text": "歇脚是为了走更远的路，不是为了半途调头。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_104",
+    "text": "稳稳当当做好一件小事，胜过轰轰烈烈计划十件大事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_105",
+    "text": "不再盯着别人的终点线，自己的节奏反而清晰起来。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_106",
+    "text": "百炼成钢的道理再朴素不过：怕热的人，成不了好铁。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh_107",
+    "text": "勤奋不是忙给旁人看的姿态，而是把力气都落在了刀刃上。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_108",
+    "text": "脚步踏实的每一步，都在悄悄缩短你与理想之间的距离。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_109",
+    "text": "心里装着远山的人，风尘仆仆也不觉得苦。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh_110",
+    "text": "做难事必有所得，避难处终究原地踏步。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_111",
+    "text": "与其反复盘算胜负，不如先把手头的活干漂亮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_112",
+    "text": "凡事起头最重，跨过最初那道坎，后面的风会顺很多。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_113",
+    "text": "成就从不挑剔出身，它偏爱那些跌倒了还肯再试一回的人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh_114",
+    "text": "手里有活，脚下有路，心里才不至于发慌。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh_115",
+    "text": "每天多往前挪一小步，积久了便是别人追不上的远方。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_116",
+    "text": "真正的热爱耐得住琐碎，像匠人一遍遍磨平木头的毛刺。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_117",
+    "text": "每一次起早贪黑的笨功夫，都会在某天亮出锋芒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_118",
+    "text": "干活时收起抱怨，收工时才看得见实打实的成绩。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_119",
+    "text": "凡是能做成的事，最初多半看起来有点麻烦。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_120",
+    "text": "成功最好的注脚，是回望来路时自己问心无愧。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_121",
+    "text": "哪怕前方雾重，只要肯迈步，路就会在脚下一点点铺开。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_122",
+    "text": "把力气用在能挪动的石头上，日子才越过越敞亮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_123",
+    "text": "行路人不问天色暗否，只管把灯笼提稳。",
+    "author_id": null,
+    "category_ids": [
+      "cat_038",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_124",
+    "text": "成就感很少来自捷径，多半来自亲手啃下的硬骨头。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_125",
+    "text": "人生如茶，第一口总带点涩，慢慢品才回得来甘甜。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_126",
+    "text": "舒心的日子不是样样遂愿，而是懂得把不顺心轻轻挪开。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_127",
+    "text": "走错的弯道从不白费，它往往顺便教会你看懂了沿途风景。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh_128",
+    "text": "前半生的遗憾留给昨天，后半生的晴天还在前头等着你。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_129",
+    "text": "光阴像慢火煲汤，火候急了容易扑锅，缓着炖才出本味。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_130",
+    "text": "有些答案不必急着撬开，时间自会揭晓最后的底牌。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_131",
+    "text": "活得通透，是看穿了人间烟尘，仍愿以温柔回敬世界。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_132",
+    "text": "生命贵在有质感，不在凑热闹。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_133",
+    "text": "少几分苛责，多几分留白，日子才喘得过气来。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_134",
+    "text": "世事兜转一圈才发现，最珍贵的东西向来不标价钱。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_135",
+    "text": "眼前的这一顿热饭、这一阵晚风，就是生活本身。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_136",
+    "text": "每个人都有自己的花期，催着开的花往往谢得也早。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_137",
+    "text": "把期望放轻一点，惊喜反而更容易不期而遇。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_138",
+    "text": "年轻时想推开所有的门，后来才懂，走好最合身的那一扇就够了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_139",
+    "text": "喧嚣里听得见自己心底的声音，才算没白活一场。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_140",
+    "text": "一时的高低成败，定不了一整段人生的底色。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_141",
+    "text": "顺眼于自己的日子，远比别人嘴里的范本更自在。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_142",
+    "text": "人间百态各有各的难，少指点旁人，多修缮自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_143",
+    "text": "生活不欠谁一份满分答卷，肯认真落笔就已经很好。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_144",
+    "text": "悲欢离合本是常事，好好告别，好好重逢。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_145",
+    "text": "平淡里有回甘，热闹里有清醒，才算得上好光景。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_146",
+    "text": "把每一件寻常日子过出热气腾腾的滋味，就是了不起的本事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_003",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_147",
+    "text": "人情冷暖看多了，更懂得珍惜一碗热粥的实在。",
+    "author_id": null,
+    "category_ids": [
+      "cat_039",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_148",
+    "text": "喜欢藏在寻常细节里，比如饭凉了记得替你温热。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_149",
+    "text": "满心欢喜待你的人，连你没营养的碎碎念都爱听。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_150",
+    "text": "好的情分让人舒展地做自己，不必踮着脚尖小心翼翼。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_151",
+    "text": "人间烟火最熨帖，莫过于黄昏时分有人陪你拎菜回家。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh_152",
+    "text": "过马路时自然牵紧的那只手，胜过十封漂亮情书。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh_153",
+    "text": "爱不是彼此修剪棱角，而是看清差异后依然愿意相拥。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_154",
+    "text": "长久的相守需要一点心动，更需要遇事不退缩的担当。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_155",
+    "text": "思念是一盏拧不灭的灯，越近深夜越显得光亮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_zh_156",
+    "text": "比起甜言蜜语，一句“有我在呢”更让人心里落了地。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_157",
+    "text": "契合的两个人坐在一起，连柴米油盐都生出了温情。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_158",
+    "text": "偏爱留给值得的人，岁月会替你证实那份真心没白给。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_159",
+    "text": "相聚时彼此照亮，独处时各自丰盈，便是爱情最耐看的模样。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_160",
+    "text": "缘分领人相遇，诚意留人驻足，包容伴人走远。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh_161",
+    "text": "某些目光刚碰上，便省去了漫长寒暄。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh_162",
+    "text": "风雨来时共同撑伞，天色放晴一起兜风，便是好姻缘。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_163",
+    "text": "动了真情的人，连提醒添件衣裳都像在写一首短诗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_164",
+    "text": "你扬起嘴角的那一刻，窗外的晚风都柔和了许多。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_165",
+    "text": "陪你扛过低谷的人，最值得分享往后的晴朗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_166",
+    "text": "相爱是彼此撑起一片更宽阔的晴天，而非互相拴住翅膀。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_167",
+    "text": "最踏实的浪漫，是走过柴米琐碎后还想牵着你的手逛晚市。",
+    "author_id": null,
+    "category_ids": [
+      "cat_004",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh_168",
+    "text": "真正的朋友无需日日寒暄，再见面时茶一续话就接上了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh_169",
+    "text": "锦上添花随处可见，雪中送炭的知己千金难逢。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_170",
+    "text": "陪你举杯大笑的人好找，肯静坐听你叹气的人难寻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_171",
+    "text": "人海浩荡，能遇上两三懂你欲言又止的伙伴，已是幸事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_172",
+    "text": "在你忘了自己有多好时，好朋友会替你牢牢记着。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_173",
+    "text": "推杯换盏的热闹散得快，风雨同舟的情分才经得住年月。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_174",
+    "text": "不必硬挤不投缘的圈子，同路人总会循着微光聚拢。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_175",
+    "text": "一句贴心的理解，常常比十句大道理更能抚平心里的皱褶。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_176",
+    "text": "高处时真心贺喜，低谷时不曾掉头，才算过命的交情。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_177",
+    "text": "和投脾气的人待在一块，连空气都不用费力应付。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_178",
+    "text": "并肩熬过青涩岁月的旧友，即便天各一方，提起仍觉温热。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_179",
+    "text": "友谊要想走得远，分寸感、真话和偶尔的惦记缺一不可。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_180",
+    "text": "敢于在某个人面前坦露软肋，是彼此信任最深的印记。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_181",
+    "text": "山河再辽阔，有伙伴同行，大雨也像一段讲给未来的趣事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_182",
+    "text": "岁月筛掉许多过客，留在茶桌旁的都是故交珍宝。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_183",
+    "text": "老来若还能凑在一桌嗑瓜子笑谈当年，人生便不算寂寞。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_184",
+    "text": "幸福躲在琐碎的缝隙里：一碗热面，一声问候，一窗冬阳。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_185",
+    "text": "知足不是停下脚步，而是先抱紧眼前已拥有的光亮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_186",
+    "text": "懂得感恩的人，身处阴雨也看得见屋檐垂下的清亮水珠。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_187",
+    "text": "世上没有毫无瑕疵的晴天，只有愿意捡拾欢喜的目光。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_188",
+    "text": "按时吃饭，睡得香甜，家人安康，已是寻常人顶厚的福泽。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh_189",
+    "text": "欢喜不用等到万事俱全才开启，解难题的途中同样能微笑。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh_190",
+    "text": "铭记曾拉过你一把的手，也谢谢那个没轻易松劲的自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_191",
+    "text": "把别人给过的暖记心上，胸口就长久存着余温。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_192",
+    "text": "道谢要趁人还在身边，别留给后来的遗憾。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_193",
+    "text": "少算计得失，多留意晴朗，眼角的笑纹便会多过愁纹。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_194",
+    "text": "胃口好、睡得着、心不沉，便是人生最实在的富足。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_195",
+    "text": "晨起有盼头，夜归有灯火，凡人所求不过如此。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh_196",
+    "text": "常念一粥一饭的来处，日子自然添了几分厚重。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_197",
+    "text": "心里装得下四季草木，也容得下烟火三餐，便算富足。",
+    "author_id": null,
+    "category_ids": [
+      "cat_006",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_198",
+    "text": "感恩是一道微光，照到哪处日常，哪处便泛起暖意。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_199",
+    "text": "将谢意明明白白说出口，别让真心待你的人以为你忘了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_200",
+    "text": "走过荒坡还愿意留意路边的野花，这份心境最为可贵。",
+    "author_id": null,
+    "category_ids": [
+      "cat_027",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_201",
+    "text": "难过的时候不必急着强颜欢笑，哭一场，心才能腾出空隙。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_202",
+    "text": "有些告别没有喧哗，却在往后经年里一遍遍泛起回音。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_203",
+    "text": "忧伤像一场绵长秋雨，打湿衣角，也把天地洗得更清澈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_204",
+    "text": "想念太久，走过熟悉的街角也会恍惚听见旧日的脚步声。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh_205",
+    "text": "伤口结痂急不得，别用“早就该好”去催逼一颗还疼着的心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_206",
+    "text": "最深的孤单并非独处一室，而是满腹话语不知从何启齿。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_207",
+    "text": "夜深最安静的时刻，人也最容易听见胸口隐隐的潮声。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_208",
+    "text": "泪水从不是示弱的记号，只是心里盛太满时溢出的重量。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_209",
+    "text": "有些疼痛不会一夜蒸发，只是后来你学会了带着它稳步前行。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_210",
+    "text": "失落犹如潮涨潮落，退去时总会留下几枚干净的贝壳。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_211",
+    "text": "莫责怪当初轻易心软的自己，那不过是曾经认真过的证据。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_212",
+    "text": "许多委屈总是在关上门后静静消化，天一亮依旧得体出发。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh_213",
+    "text": "忘不掉的往事就妥帖收进抽屉，不必隔三岔五再掀开来看。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh_214",
+    "text": "雨幕再厚，云层上方依然铺着澄蓝的天色。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_215",
+    "text": "曾以为熬不完的长夜，后来都化作清晨窗前的一声轻叹。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_216",
+    "text": "闷在心里的话越攒越沉，寻个信得过的人说说，比硬扛舒坦得多。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh_217",
+    "text": "秋叶辞枝并非凋零的终章，是在为来年新芽积攒一点安静。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_218",
+    "text": "遗憾总教人念念不忘，也正因此才衬得圆满格外难得。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_219",
+    "text": "倘若此刻觉得寒凉，不妨先把自己裹暖，静候风声缓下来。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_220",
+    "text": "哭完记得去晒晒太阳、吃碗热饭，身体动起来心也会松一松。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_221",
+    "text": "灵感偏爱毫无戒备的散步、片刻发呆和随手涂下的几笔线条。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_222",
+    "text": "换个站位打量四周，寻常的斑驳砖墙也能读出一幅画。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_223",
+    "text": "脑海里闪过的奇想先落纸为安，哪怕粗糙也是一粒种子。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh_224",
+    "text": "模仿让人起步安稳，独立思索才带你踏出自己的轨迹。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_225",
+    "text": "心里留着几分好奇，眼里便不会出现乏味的角落。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_226",
+    "text": "嫩芽怕寒风，好点子也怕刚冒尖就被自己先泼了冷水。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_227",
+    "text": "给看似无用却有趣的闲事留点功夫，灵魂才不易干涸。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_228",
+    "text": "绘画并非照搬物象，而是借着笔触传出心底的一声回响。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_229",
+    "text": "书读得杂、路走得远、眼光看得细，灵光自会在某个晨晓敲门。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_230",
+    "text": "敢问一句“为何非要沿袭旧法”，新意便有了破土的缝隙。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_231",
+    "text": "创意好比山泉，越是畅快往外流淌，井底活水越丰沛。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_232",
+    "text": "动笔不必苦等万全准备，略显青涩的草稿远比白纸更靠近佳作。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh_233",
+    "text": "细察一片枯叶的脉络，有时胜过枯坐着翻十页讲义。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_234",
+    "text": "认真经营一日三餐的人，其实也在以手艺创作着日常。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh_235",
+    "text": "好诗与好曲的妙处，是替我们道出了未及出口的微澜。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_236",
+    "text": "别轻视灵光乍现的那一刻，它兴许能照亮往后整整一个季节。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh_237",
+    "text": "大胆试错，是手艺人与创造者交过最值得的学费。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh_238",
+    "text": "先容想象力舒展双翅，再靠双手把它稳妥落回大地。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_239",
+    "text": "真正留得住人心的作品，总透着创作者掌心的一点余温。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_240",
+    "text": "灵感像夏夜流萤，唯有沉静下来的眼光才追得住它的微光。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_241",
+    "text": "多拐一条陌生小巷，多翻两页闲书，偶遇的火花就在其中。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_242",
+    "text": "先做出雏形再细细推敲，胜过在脑海里空转千百遍。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh_243",
+    "text": "体察生活细微处的滞涩，往往藏着最妙的巧思。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_244",
+    "text": "乐观并非假装荆棘不存在，而是信自己有办法绕过去。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_245",
+    "text": "长夜再漫长终有收场之时，大雪再厚也挡不住枝头的春信。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_246",
+    "text": "怀揣光亮的人，走到哪儿都能顺手点暖一角屋檐。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_247",
+    "text": "今儿没理顺的事且先放放，明早日头升起仍可重新起笔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_248",
+    "text": "所谓希望，是在泥泞低处依然肯抬头望一眼星子的倔强。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_249",
+    "text": "阴云遮得住片刻日色，遮不住苍穹原本的澄澈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_250",
+    "text": "与其立在廊下埋怨骤雨，不如撑开伞听雨珠敲响青石。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_251",
+    "text": "山穷水尽处常藏着柳暗花明，多撑半步或许就豁然开朗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_252",
+    "text": "醒来时送自己一个轻朗的念头，这一天便已占了先机。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh_253",
+    "text": "冬雪积得愈厚，来年破土的嫩绿愈显精神。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_254",
+    "text": "哪怕炭盆里仅剩一粒火星，只要护得住，仍能再燃篝火。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_255",
+    "text": "舒朗的心境像一门手艺，得每天自己动手掸灰整理。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_256",
+    "text": "盯着还剩半杯的清茶，口渴时依然能喝出甘润。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_257",
+    "text": "风波未歇也不必惊慌，安心睡一觉，天明自有一线晴光。",
+    "author_id": null,
+    "category_ids": [
+      "cat_024",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_258",
+    "text": "一句由衷的夸奖不费分文，却能让对方整日都亮堂。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_259",
+    "text": "拔除心头烦乱的杂草，快乐的幼苗才晒得着太阳。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_260",
+    "text": "松柏有松柏的苍翠，花草有花草的芬芳，何必强求长成同一棵树。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_261",
+    "text": "信自己能抵彼岸，双脚其实已经先迈过了半程。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_262",
+    "text": "莫拿旁人的尺子，一遍遍丈量自己独一份的筋骨。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_263",
+    "text": "心里存着定盘星的人，顺境不漂浮，逆境不坍塌。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_264",
+    "text": "挺直脊背并非逞强炫耀，而是提醒自己莫辜负这份坦荡。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_265",
+    "text": "信念是藏在骨肉里的脊梁，风再烈也折不断前行的朝向。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_266",
+    "text": "先活成值得自己托付的人，机会才会放心地落进掌心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_267",
+    "text": "前路暂时看不真切也无妨，方向没错就稳稳迈步。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_268",
+    "text": "底气从不是嗓门喊出来的，是兑现一次次小小诺言攒下来的。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_269",
+    "text": "回望来处才发现，许多曾以为跨不过去的沟壑早被踩在身后。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_270",
+    "text": "稳住心底那杆秤，比博得满堂彩声更让人安稳。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_271",
+    "text": "笃定的信念不必靠喧哗撑腰，静水流深却掷地有声。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_272",
+    "text": "说出心里真实的主见，哪怕嗓音轻柔，也自有千钧分量。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_273",
+    "text": "信时间、信耕耘，更要信那个一直在赶路的自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_274",
+    "text": "眼神笃定、步调从容的人，自带一股令人安心的光泽。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_275",
+    "text": "心有所信，纵使山海遥隔，每一步也走得像归途。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_276",
+    "text": "安全感的根基在于：哪怕独自一人，也能把自己照料周全。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_277",
+    "text": "遭逢误解仍不卑不亢，才是骨子里长出来的自持。",
+    "author_id": null,
+    "category_ids": [
+      "cat_010",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_278",
+    "text": "信念恰如埋在冻土里的籽，寒风越紧，里头越酝酿着春意。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_279",
+    "text": "心里留着一盏灯的人，再难的夜也知道该往何处归航。",
+    "author_id": null,
+    "category_ids": [
+      "cat_025",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_280",
+    "text": "读书未必即刻变作银钱，却能在迷雾里替你多亮几盏灯。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh_281",
+    "text": "良师并非只顾着往壶里注水，而是点亮孩童眼里的好奇。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_282",
+    "text": "书页里的理是别人走过的路，亲历过后才真正长进自己骨血。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_283",
+    "text": "爽快承认“此事我不懂”，恰恰是推开真知的第一把钥匙。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_284",
+    "text": "教育的本分，是让人走出校门后仍保有辨是非、识天地的眼力。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_285",
+    "text": "学问化作了行止与慈悲，才算真正活在了人间。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_286",
+    "text": "上乘的教养是不令旁人局促，上乘的学问是不令旁人疏远。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_287",
+    "text": "求知犹如登高，愈往上攀，愈发觉山外尚有辽阔天地。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_288",
+    "text": "每日多读十页好书，一年光景下来眼界与谈吐自会换模样。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_289",
+    "text": "只要肯放低身段虚心求教，处处皆有可学的长处。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_290",
+    "text": "遇上晦涩书卷不必急着合拢，多读一遍便可能走进它的心境。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_291",
+    "text": "教育最长的馈赠，是让人即使身处窄巷也望得见云天。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_292",
+    "text": "常读书的人，眸子里总藏着比寻常更辽阔的湖海。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_293",
+    "text": "变动不居的岁月里，唯有终身学习不会让人掉队。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_294",
+    "text": "好的师长，是在孩子心里稳稳种下爱阅读、爱发问的根。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_295",
+    "text": "家门里亮着的那盏灯，不管外头风雪多大，总照得见归途。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_296",
+    "text": "父母的叮咛平日嫌絮叨，某天屋里真静下来才懂那有多踏实。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_297",
+    "text": "屋檐下不是争输赢的赛场，而是卸下防备彼此暖手的地方。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh_298",
+    "text": "抽空多陪父母吃几顿热饭，比事后贵重礼盒更贴心窝。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_299",
+    "text": "父母的一言一行，向来比千百遍叮嘱更具力量。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh_300",
+    "text": "手足之间哪怕平日爱斗嘴，真遇急事总第一个挽起袖子。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh_301",
+    "text": "离乡万里最惦记的，终归是母亲端上桌的那一碗家常菜。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_007"
+    ]
+  },
+  {
+    "id": "quote_zh_302",
+    "text": "莫把和颜悦色全留给路人，却把冷脸端给最疼你的至亲。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_303",
+    "text": "一个和睦温热的家庭，是孩子一生取之不尽的底气。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_304",
+    "text": "父母的鬓角悄然染白，夹进你碗里的却始终是最好的那块肉。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_305",
+    "text": "家根扎得深厚，外头走多远也不怕迷了路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_306",
+    "text": "趁长辈尚健朗多听几段陈年往事，时光比想象中跑得急。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_307",
+    "text": "父爱如远山，沉默不语却稳稳替你遮住半边风雨。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014"
+    ]
+  },
+  {
+    "id": "quote_zh_308",
+    "text": "母爱如溪水，细密绵长地将冷暖缝进一针一线。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_309",
+    "text": "千里之外的一通问候电话，能把分散的牵挂稳稳系在一起。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_310",
+    "text": "孝心从不在大张旗鼓的场面里，而在寻常日子的细水长流。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_311",
+    "text": "与最亲近的人好好说话，是一生最该认真修习的功课。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_312",
+    "text": "宽恕不是替过错寻借口，而是把自己的心从旧怨里松开。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_313",
+    "text": "一句暖心的鼓舞，兴许刚好托住了一个快泄气的人。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_314",
+    "text": "死攥着怨恨不放，如同手握烧红炭块，先受伤的总归是自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_315",
+    "text": "切莫把旁人的迁就视作理所当然，再热的心也会被冷落耗凉。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_316",
+    "text": "原谅曾经笨拙的自己，也放过那些未能善终的告别。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_317",
+    "text": "计较愈少则胸怀愈阔，原谅愈早则脚步愈轻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_318",
+    "text": "纠结谁先认错没多大意思，珍惜情分的人更在意能否同行。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_319",
+    "text": "宽容他人是气度，放过自己是清明。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_320",
+    "text": "争吵过后留个缓步的台阶，彼此才好转身。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_321",
+    "text": "由衷的道歉不丢面子，反倒最见一个人肩上的担当。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_322",
+    "text": "欣赏旁人的耀眼之处，折损不了自己的光彩。",
+    "author_id": null,
+    "category_ids": [
+      "cat_015",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_323",
+    "text": "胸口若塞满了怨怼，再明媚的湖光山色也显得灰扑扑。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_324",
+    "text": "梦想令人心折，只因它邀你在寻常烟火里仍抬头仰望星河。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_325",
+    "text": "不拆成日常步骤的宏愿，极易在叹息中沦为空想。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_326",
+    "text": "开创事业不是孤注一掷的豪赌，而是看准需求后稳稳兑现价值。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_327",
+    "text": "把航向写清晰，把桨声划踏实，对岸自会一点点靠近。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh_328",
+    "text": "勿轻视一间小铺子的微光，参天巨木也曾是破土的小苗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh_329",
+    "text": "眼望高处，手落低处，脚踩厚土方能触及天上的星。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_330",
+    "text": "将一件事做到极致，比四面出击更有穿透力。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_331",
+    "text": "靠得住的生意用诚意解难题，不靠花哨说辞贩卖焦灼。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_332",
+    "text": "即便眼下无人喝彩，只要路径没错，就继续把梦打磨扎实。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_333",
+    "text": "变局突至时果断修正航线，但别轻易甩掉手里的罗盘。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_334",
+    "text": "敢从零启程的人，周身总散发着一股蓬勃的生机。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_335",
+    "text": "攒口碑比赚快钱辛苦，却也只有口碑陪你熬过寒冬。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_336",
+    "text": "宏大目标常令人望而生畏，拆成今日能办妥的几桩小事便踏实了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_337",
+    "text": "梦想从不轻易过期，只要脚步还朝着它挪动。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_338",
+    "text": "行商创业最贵重的家底，是患难伙伴与顾客托付的信赖。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh_339",
+    "text": "起点卑微算不上难堪，明明渴望展翅却不肯迈步才可惜。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh_340",
+    "text": "把每一件作品视作赠给好友的薄礼，用心自会被瞧见。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_341",
+    "text": "风浪并非最可怕之处，最怕看不清暗礁又未备退路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_342",
+    "text": "清晰的目标像一张筛网，能滤去大半无谓的喧嚷。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_343",
+    "text": "怀揣理想扎根土地，每一步才走得光明磊落。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_344",
+    "text": "小步试水、勤加复盘，是应对未知市场最稳的打法。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_345",
+    "text": "别让旁观者的冷语，浇熄你费尽力气才护住的那簇火苗。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_346",
+    "text": "许多长青的事业，最早只是为了解开自己也遇上的小疙瘩。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_347",
+    "text": "学会果断说“不”，才能护住最核心的那件大事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_018",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_348",
+    "text": "将愿景排进每日的时辰表，才不会一直飘在云端。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_349",
+    "text": "梦里奔赴过的山海，天亮后总得靠双脚一里一里丈量。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  },
+  {
+    "id": "quote_zh_350",
+    "text": "冷清时仍守得住品控，才是创业者最硬的脊梁。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_351",
+    "text": "领路人并非站于高台号令众人，而是风雨骤至时行在最前。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_352",
+    "text": "把功劳分予众人，将担子揽于自身，人心自然聚拢。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_353",
+    "text": "章法靠制度，聚心靠胸襟，服众靠身体力行。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_354",
+    "text": "托付信任而不失底线，用人之道方能行稳致远。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_355",
+    "text": "令人由衷敬重的从来不是头衔，而是做事时的那份分量。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_356",
+    "text": "扶持身边人变得出挑，自己脚下的路才会越铺越阔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_357",
+    "text": "逢事急着寻解药而非找替罪羊，这便是最见功力的担当。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_358",
+    "text": "温厚中带着原则，宽容里留有章法，最能服人心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_359",
+    "text": "一支队伍走得多远，往往看掌舵人肯不肯继续长进。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_360",
+    "text": "关键处果决拍板，失误时坦然认账，方能让人安心相随。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_361",
+    "text": "把纷繁乱麻留给自己梳理，将清晰简明交给团队落位。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_362",
+    "text": "赏识不同人的专长，才凑得出相互补台的强队。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh_363",
+    "text": "让人在离开你之后仍能独自前行，才是领导最厚重的馈赠。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh_364",
+    "text": "自律并非苦行般的捆绑，而是帮你赎回更高处的自由。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_365",
+    "text": "管住口舌，稳住情绪，迈开双腿，日子自会渐次顺畅。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_366",
+    "text": "真正的成长，多半发生在略感局促却没躲开的那一刻。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_367",
+    "text": "一日修去一小弊，悄然养出一良习，经年必见脱胎换骨。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_368",
+    "text": "情绪涌上心头先按下暂停，不再急着伤人又伤己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_369",
+    "text": "理顺作息，清净案头，人生的掌控感往往发端于细微处。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_370",
+    "text": "最难缠的对手，往往是心里那个惯于寻借口的懒念。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_371",
+    "text": "时常照看并修剪心头多余的抱怨，好比替院中花木疏枝。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_372",
+    "text": "莫待岁暮才唏嘘光阴，把一年拆成无数个认真的清晨。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_373",
+    "text": "少熬夜、少纠葛、勤阅读、多走动，是对自己最划得来的栽培。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_374",
+    "text": "磨砺自己并非讨好万众，而是愈发满意镜中那张踏实的脸。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_375",
+    "text": "把“我向来如此”改作“不妨再试一回”，蜕变的门便敞开了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_376",
+    "text": "自律过硬的人，哪怕独坐一室也不曾敷衍自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_377",
+    "text": "允许多给自己一点时间慢慢变好，方向向上便步步作数。",
+    "author_id": null,
+    "category_ids": [
+      "cat_032",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_378",
+    "text": "将功夫花在打磨自身，好运才会顺理成章靠过来。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_379",
+    "text": "顺手把用罢的物件归回原处，井然有序的日子便从此开始。",
+    "author_id": null,
+    "category_ids": [
+      "cat_020",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_380",
+    "text": "时光从不辩白，却将敷衍与认真分明刻在各人眉眼间。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_381",
+    "text": "光阴最讲公道，每日二十四小时人人相等，高下尽在取舍。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_382",
+    "text": "青涩的果子急不得，未入秋时硬摘下口，终归是酸的。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_383",
+    "text": "守候一壶清水沸腾需得静气，等待人生起势亦须沉淀。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_384",
+    "text": "少叹岁月无情催白头，多问今日是否负了晨昏。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_385",
+    "text": "沉寂下来的岁月不会白流，它在泥土底下默默替你扎根。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_386",
+    "text": "过往不可追回，明日尚未降临，掌心攥得最实的唯有当下。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_387",
+    "text": "耐得住寂寥，守得住节律，自会迎来属于自己的收成。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_388",
+    "text": "嘀嗒前行的指针从不折返，声声提醒人珍惜眼前。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_389",
+    "text": "草木舒叶需等春风，人心通达需经世事。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_390",
+    "text": "岁月恰似细筛，终会替人筛留下最要紧的物件与情义。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_391",
+    "text": "沉住心气把手头活计理顺，好运常紧随在耐心后头。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_392",
+    "text": "善待光阴者，光阴自会将平淡日子酿成陈酒。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_393",
+    "text": "趁筋骨还轻快多走几程山水，莫待鬓霜才叹路远。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_394",
+    "text": "凡须慢慢长成的事——孩童、本领、信任，皆少不了耐心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_022",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh_395",
+    "text": "勇气并非全无畏惧，而是掌心冒汗仍选定向前迈步。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_396",
+    "text": "摔倒并不可耻，长久趴在地上忘了抬头望天才是遗憾。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_397",
+    "text": "毅然辞别错的局与错的人，本身便需极足的胆色。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_398",
+    "text": "挫败犹如生活退回的答卷，红笔清楚圈出了待补之处。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh_399",
+    "text": "将摔过的跟头垫在脚底，再起身时视野便高出一截。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_400",
+    "text": "一次失足定不了一生格局，不过是脚下一块小石子。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_401",
+    "text": "拂去衣袖浮尘重新站稳，远比坐地懊恼体面。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_402",
+    "text": "逆风振翼的飞鸟，才锤炼得出最结实的羽翮。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_403",
+    "text": "允许自己偶尔办砸一桩小事，天塌不下来，阅历反添一笔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_404",
+    "text": "老练射手百发百中，最初也免不了无数次偏靶。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_405",
+    "text": "挫折最惧人细细复盘，一旦捞出教训，它便白绊你一回。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_406",
+    "text": "直面困局远比闪躲省心，躲得愈远，背影拉得愈长。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_038"
+    ]
+  },
+  {
+    "id": "quote_zh_407",
+    "text": "陷入低谷并非终站，只是提示人换条更妥帖的路重行。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_408",
+    "text": "初错是交过的学费，固执不改才算亏本。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_409",
+    "text": "求胜是常情，输得起并从容重来方见真功夫。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_410",
+    "text": "心平犹如静湖，不掀波澜，天光云影自会映得澄明。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_411",
+    "text": "灵魂需一片清静土壤，方听得见被琐碎掩盖的微响。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_412",
+    "text": "内心丰饶之人，独自静坐从不觉荒凉。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_413",
+    "text": "偶或停足仰观晚霞，好提醒自己并非只为赶路而活。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_414",
+    "text": "留一间素净心房，谢绝杂念堆积，只迎清风明月。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_415",
+    "text": "察觉焦灼悄然升起时不必苛责，静观它如浮云缓缓掠过。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_416",
+    "text": "细辨每一口米香与微凉气息，生命本就栖居在眼下细节里。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_417",
+    "text": "心灵的澄澈，多半始于放下事事皆须掌控的执念。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_418",
+    "text": "忙里匀出十分钟发呆喘息，是予神思最妥帖的温养。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_419",
+    "text": "安然的人生从非全无风浪，而是波澜涌来时心底有锚。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_420",
+    "text": "打理念头犹如照看小院，莫任由荒草暗自疯长。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_421",
+    "text": "听清自己心底的低语，远胜于追逐外界阵阵掌声。",
+    "author_id": null,
+    "category_ids": [
+      "cat_029",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_422",
+    "text": "把凌乱思绪一一摊在纸上，写着写着脉络便清楚了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_423",
+    "text": "留白懂得欣赏的人，紧锣密鼓的日子里也活得出悠然。",
+    "author_id": null,
+    "category_ids": [
+      "cat_028",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_424",
+    "text": "身躯是载你走完一生的渡舟，别只顾催帆而忘了补船。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_425",
+    "text": "一场安稳深沉的好眠，是最省钱也最灵验的补剂。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_426",
+    "text": "大地从不喧嚷，却默默养活一草一木与百川生灵。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_427",
+    "text": "年轻时典当气力换来的身外物，迟暮时往往赎不回当初康健。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_428",
+    "text": "雨后新草的清芬与暮色橘云，都是天地不取分文的馈赠。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_027"
+    ]
+  },
+  {
+    "id": "quote_zh_429",
+    "text": "三餐有序，适度流汗，少攒闷气，便是顶朴实的养生诀窍。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_430",
+    "text": "倦了便停下歇息，连田地尚知轮作休耕，何况凡胎肉身。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_431",
+    "text": "夜半仰望群星，那些历经亿万年的微光会让眼前愁绪顿消。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_432",
+    "text": "揣着充盈精气神，才扛得住热气腾腾的俗世日子。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh_433",
+    "text": "早歇半个时辰，多饮几盏温水，身子会默记你的每分善待。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_434",
+    "text": "秋日银杏黄得爽利、落得洒脱，暗中教人适时松手。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_435",
+    "text": "心绪舒畅无郁结，是护体安康的头一道屏障。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_436",
+    "text": "护好脾胃、养住睡眠、舒展腰背，日子过得才更有劲道。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_437",
+    "text": "山川湖海赠人的首课，向来是谦逊与胸襟。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_438",
+    "text": "康健与良知并立，便稳稳撑起了人生最牢靠的两根梁柱。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_042"
+    ]
+  },
+  {
+    "id": "quote_zh_439",
+    "text": "地势早已变迁，死守着泛黄旧图寻不到新的渡口。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_440",
+    "text": "肯掀开全新一页，才不至于长久困在昨天的旧章里。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_024"
+    ]
+  },
+  {
+    "id": "quote_zh_441",
+    "text": "转变绝非一夜之功，是从今日起换一个举动、转一缕念头。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_442",
+    "text": "冬寒退去春信再临，褪去旧壳才能生出合身的新羽。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_443",
+    "text": "与其怵怕变动带出的未知，不如迎候它暗藏的新机。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_009"
+    ]
+  },
+  {
+    "id": "quote_zh_444",
+    "text": "风向转变之际，怨恨风势无益，及早调整帆角方为上策。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_037"
+    ]
+  },
+  {
+    "id": "quote_zh_445",
+    "text": "每段散场都是下回相逢的伏笔，每次蜕变皆为重塑自身的契机。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_446",
+    "text": "随时都容得下重来一局，这正是人生最迷人的宽容。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_031"
+    ]
+  },
+  {
+    "id": "quote_zh_447",
+    "text": "失手一次不等于终生无望，切莫忙着给自己贴上定论。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_010"
+    ]
+  },
+  {
+    "id": "quote_zh_448",
+    "text": "创业好比于荒坡上开道，一锹一镐慢慢垒出通行之路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_016"
+    ]
+  },
+  {
+    "id": "quote_zh_449",
+    "text": "在人声嘈杂里悄然抽身片刻，看看自己的心可还在原位。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_450",
+    "text": "思念再绵长，也别忘了添衣加饭、照料好自身冷暖。",
+    "author_id": null,
+    "category_ids": [
+      "cat_007",
+      "cat_036"
+    ]
+  },
+  {
+    "id": "quote_zh_451",
+    "text": "给新鲜事物腾出一格抽屉，脑海才不易在惯性里生锈。",
+    "author_id": null,
+    "category_ids": [
+      "cat_034",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_452",
+    "text": "低头看路与抬头望星缺一不可，免得仰首时踏进水洼。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_011"
+    ]
+  },
+  {
+    "id": "quote_zh_453",
+    "text": "隔着重重山海仍懂得彼此沉默的人，最是难逢。",
+    "author_id": null,
+    "category_ids": [
+      "cat_005",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh_454",
+    "text": "对耗损心神的旧事道声再见，是一种清醒的善待。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_455",
+    "text": "一盏晚灯、一声“路上小心”，都是牵挂披上的朴素外衣。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_004"
+    ]
+  },
+  {
+    "id": "quote_zh_456",
+    "text": "掌舵者的胸襟有多开阔，队伍便望得多远。",
+    "author_id": null,
+    "category_ids": [
+      "cat_019",
+      "cat_017"
+    ]
+  },
+  {
+    "id": "quote_zh_457",
+    "text": "纵然岁月催人，心底也留一点少年般的澄澈与不甘。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_458",
+    "text": "跨过去的每道坎，后来回头瞧都像托举过你的石阶。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_459",
+    "text": "顺遂时不张狂，困窘时不自贱，方见人格底盘。",
+    "author_id": null,
+    "category_ids": [
+      "cat_033",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh_460",
+    "text": "抬头望一望明月，它从不催促你奔忙，只静静陪你走完夜路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_035",
+      "cat_029"
+    ]
+  },
+  {
+    "id": "quote_zh_461",
+    "text": "放下非要一步到位的执念，先搭起框架再慢慢润色。",
+    "author_id": null,
+    "category_ids": [
+      "cat_001",
+      "cat_034"
+    ]
+  },
+  {
+    "id": "quote_zh_462",
+    "text": "懂得谢别不合身的旧我，才腾得出双手拥抱崭新光景。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_463",
+    "text": "勤勉与踏实，永远是普通人手中最靠谱的那架梯子。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_464",
+    "text": "既望得见星辰远海，又算得清柴米细账，方能走好创业路。",
+    "author_id": null,
+    "category_ids": [
+      "cat_037",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_465",
+    "text": "原谅从前青涩懵懂、绕过弯路的那个自己。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_466",
+    "text": "宽恕他人的鲁莽，等于替自己的胸口拆去一道锁。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_467",
+    "text": "别吝啬替初出茅庐的人搭一把手，你也曾站在那道踌躇的路口。",
+    "author_id": null,
+    "category_ids": [
+      "cat_040",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh_468",
+    "text": "身轻心宽，少积郁闷，便是长久康健的底色。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_469",
+    "text": "哪怕仅有一缕微弱的好奇，也能引你走脱日复一日的沉闷。",
+    "author_id": null,
+    "category_ids": [
+      "cat_008",
+      "cat_013"
+    ]
+  },
+  {
+    "id": "quote_zh_470",
+    "text": "把每一天的琐碎安顿妥当，明朝自会轻朗起来。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_471",
+    "text": "把跌倒后悟出的道理攒成底牌，往后的路便稳多了。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_472",
+    "text": "多陪家中长辈闲话家常，别把顶好的时光留给沉默。",
+    "author_id": null,
+    "category_ids": [
+      "cat_014",
+      "cat_021"
+    ]
+  },
+  {
+    "id": "quote_zh_473",
+    "text": "若感到身心疲乏，便早些熄灯安睡，天大的事留给明日。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_474",
+    "text": "踏实的步伐或许扬不起尘烟，却最稳当抵达远方。",
+    "author_id": null,
+    "category_ids": [
+      "cat_002",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_475",
+    "text": "教书育人如春雨润物，悄无声息却滋养一生。",
+    "author_id": null,
+    "category_ids": [
+      "cat_012",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_476",
+    "text": "真正懂宽容的人，既不纠缠旧账，也不亏待今朝。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_030"
+    ]
+  },
+  {
+    "id": "quote_zh_477",
+    "text": "把梦做得脚踏实地，把日子过得从容有致。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_003"
+    ]
+  },
+  {
+    "id": "quote_zh_478",
+    "text": "学海无涯，常怀敬畏与谦卑，方能越游越远。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_012"
+    ]
+  },
+  {
+    "id": "quote_zh_479",
+    "text": "敢于承担结果的人，才真正握有选择未来的权利。",
+    "author_id": null,
+    "category_ids": [
+      "cat_023",
+      "cat_019"
+    ]
+  },
+  {
+    "id": "quote_zh_480",
+    "text": "把注意力收回自己身上，少操心别家的风吹草动。",
+    "author_id": null,
+    "category_ids": [
+      "cat_030",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_481",
+    "text": "细心呵护身体的微小信号，别等亮起红灯才追悔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_036",
+      "cat_020"
+    ]
+  },
+  {
+    "id": "quote_zh_482",
+    "text": "在变动之中保持柔韧，犹如风中修竹，弯而不折。",
+    "author_id": null,
+    "category_ids": [
+      "cat_041",
+      "cat_035"
+    ]
+  },
+  {
+    "id": "quote_zh_483",
+    "text": "将每一次失误当作磨刀石，锋芒自会日渐清晰。",
+    "author_id": null,
+    "category_ids": [
+      "cat_031",
+      "cat_033"
+    ]
+  },
+  {
+    "id": "quote_zh_484",
+    "text": "保持独立思考的习惯，不随波逐流，也不固步自封。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_041"
+    ]
+  },
+  {
+    "id": "quote_zh_485",
+    "text": "若前路一时迷茫，不妨回头看看自己当初为何出发。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_486",
+    "text": "把每一件小事做细做透，机会自然循迹而来。",
+    "author_id": null,
+    "category_ids": [
+      "cat_016",
+      "cat_002"
+    ]
+  },
+  {
+    "id": "quote_zh_487",
+    "text": "心胸宽了，原本碍事的小石子也就成了垫脚石。",
+    "author_id": null,
+    "category_ids": [
+      "cat_009",
+      "cat_026"
+    ]
+  },
+  {
+    "id": "quote_zh_488",
+    "text": "多看书，多走路，多交良友，眼界与胸襟自会同步打开。",
+    "author_id": null,
+    "category_ids": [
+      "cat_013",
+      "cat_005"
+    ]
+  },
+  {
+    "id": "quote_zh_489",
+    "text": "把时间投资在长久增值的能力上，才不怕岁月更迭。",
+    "author_id": null,
+    "category_ids": [
+      "cat_021",
+      "cat_032"
+    ]
+  },
+  {
+    "id": "quote_zh_490",
+    "text": "敢于想象远方的人，总比守着旧墙的人早看见日出。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_008"
+    ]
+  },
+  {
+    "id": "quote_zh_491",
+    "text": "不翻旧账的人，眼前的路才铺得开。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_015"
+    ]
+  },
+  {
+    "id": "quote_zh_492",
+    "text": "松开对过往失误的耿耿于怀，才能腾出心气好好生活。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_028"
+    ]
+  },
+  {
+    "id": "quote_zh_493",
+    "text": "心怀豁达的人，允许别人在某处笨拙，也允许自己偶尔犯错。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_040"
+    ]
+  },
+  {
+    "id": "quote_zh_494",
+    "text": "把别人的无心之失轻轻放下，最先松快的是自己的眉心。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_006"
+    ]
+  },
+  {
+    "id": "quote_zh_495",
+    "text": "原谅不是抹掉记忆，而是不再拿它反复刺痛今朝。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_039"
+    ]
+  },
+  {
+    "id": "quote_zh_496",
+    "text": "旧日的结解不开时，先放一放，日后心宽了自然松。",
+    "author_id": null,
+    "category_ids": [
+      "cat_026",
+      "cat_022"
+    ]
+  },
+  {
+    "id": "quote_zh_497",
+    "text": "心里住着一个清晰的梦，平淡岁月也生出了坐标。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_018"
+    ]
+  },
+  {
+    "id": "quote_zh_498",
+    "text": "护好心底那点不肯妥协的向往，它会在低谷时拉你一把。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_025"
+    ]
+  },
+  {
+    "id": "quote_zh_499",
+    "text": "趁风华正茂试着去够一够天边的云，即便未成也无悔。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_023"
+    ]
+  },
+  {
+    "id": "quote_zh_500",
+    "text": "梦想不必轰动四方，只要足以点亮你每天清晨的脚步。",
+    "author_id": null,
+    "category_ids": [
+      "cat_017",
+      "cat_001"
+    ]
+  }
+]

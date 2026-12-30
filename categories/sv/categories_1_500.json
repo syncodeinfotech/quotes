@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cat_001",
+    "name": "Motivation",
+    "description": "Citat som väcker handlingskraft, beslutsamhet och personlig drivkraft."
+  },
+  {
+    "id": "cat_002",
+    "name": "Framgång",
+    "description": "Reflektioner om prestation, målmedvetet arbete och meningsfulla mål."
+  },
+  {
+    "id": "cat_003",
+    "name": "Livet",
+    "description": "Eftertänksamma perspektiv på att leva fullt ut genom livets alla skiften."
+  },
+  {
+    "id": "cat_004",
+    "name": "Kärlek",
+    "description": "Ord om tillgivenhet, hängivenhet, ömhet och djup omtanke."
+  },
+  {
+    "id": "cat_005",
+    "name": "Vänskap",
+    "description": "Rader som hedrar lojalitet, förtroende, skratt och sann samhörighet."
+  },
+  {
+    "id": "cat_006",
+    "name": "Lycka",
+    "description": "Insikter om förnöjsamhet, vardagsglädje och ett lätt hjärta."
+  },
+  {
+    "id": "cat_007",
+    "name": "Sorg",
+    "description": "Ärliga reflektioner om bedrövelse, saknad och stilla läkning."
+  },
+  {
+    "id": "cat_008",
+    "name": "Inspiration",
+    "description": "Upplyftande ord som tänder nya perspektiv och inre styrka."
+  },
+  {
+    "id": "cat_009",
+    "name": "Positivt tänkande",
+    "description": "Påminnelser om att vårda optimism, motståndskraft och konstruktiva tankar."
+  },
+  {
+    "id": "cat_010",
+    "name": "Självförtroende",
+    "description": "Uppmuntran att lita på ditt värde, din röst och ditt omdöme."
+  },
+  {
+    "id": "cat_011",
+    "name": "Visdom",
+    "description": "Tidlösa iakttagelser om förståelse, omdöme och klarsyn."
+  },
+  {
+    "id": "cat_012",
+    "name": "Utbildning",
+    "description": "Tankar om undervisning, nyfikenhet och livslångt lärande."
+  },
+  {
+    "id": "cat_013",
+    "name": "Kunskap",
+    "description": "Citat som hyllar utforskande, läsning, insikt och delat vetande."
+  },
+  {
+    "id": "cat_014",
+    "name": "Familj",
+    "description": "Varma ord om föräldrar, syskon, hem och varaktiga rötter."
+  },
+  {
+    "id": "cat_015",
+    "name": "Relationer",
+    "description": "Reflektioner om empati, samtal, respekt och mänskliga band."
+  },
+  {
+    "id": "cat_016",
+    "name": "Hårt arbete",
+    "description": "Citat som hedrar flit, uthållighet, hantverk och ärligt arbete."
+  },
+  {
+    "id": "cat_017",
+    "name": "Drömmar",
+    "description": "Uppmuntran att tänka stort och förbli trogen din vision."
+  },
+  {
+    "id": "cat_018",
+    "name": "Mål",
+    "description": "Praktisk vägledning om fokus, riktning och att omsätta planer i handling."
+  },
+  {
+    "id": "cat_019",
+    "name": "Ledarskap",
+    "description": "Lärdomar om ansvar, ödmjukhet och att leda genom föredöme."
+  },
+  {
+    "id": "cat_020",
+    "name": "Disciplin",
+    "description": "Principer för konsekvens, självbehärskning och dagliga vanor."
+  },
+  {
+    "id": "cat_021",
+    "name": "Tid",
+    "description": "Betraktelser om livets korthet, rätt ögonblick och att värdesätta varje timme."
+  },
+  {
+    "id": "cat_022",
+    "name": "Tålamod",
+    "description": "Påminnelser om att bestående växt mognar långsamt och stadigt."
+  },
+  {
+    "id": "cat_023",
+    "name": "Mod",
+    "description": "Ord för att möta rädsla, ovisshet och svåra val med rak rygg."
+  },
+  {
+    "id": "cat_024",
+    "name": "Hopp",
+    "description": "Milda försäkringar om att ljuset återvänder även efter långa nätter."
+  },
+  {
+    "id": "cat_025",
+    "name": "Tro",
+    "description": "Reflektioner om stilla förtröstan, övertygelse och osedd styrka."
+  },
+  {
+    "id": "cat_026",
+    "name": "Förlåtelse",
+    "description": "Citat om att släppa bitterhet och välja frid framför stolthet."
+  },
+  {
+    "id": "cat_027",
+    "name": "Tacksamhet",
+    "description": "Tankar om att uppskatta enkla gåvor och vardagens rikedom."
+  },
+  {
+    "id": "cat_028",
+    "name": "Frid",
+    "description": "Inbjudningar till stillhet, harmoni och lugn i hjärtat."
+  },
+  {
+    "id": "cat_029",
+    "name": "Andlighet",
+    "description": "Betraktelser över själen, inre uppvaknande och högre mening."
+  },
+  {
+    "id": "cat_030",
+    "name": "Närvaro",
+    "description": "Påminnelser om att stanna upp, andas, iaktta och leva i nuet."
+  },
+  {
+    "id": "cat_031",
+    "name": "Misslyckande",
+    "description": "Ärliga lärdomar om motgångar, snedsteg och att resa sig klokare."
+  },
+  {
+    "id": "cat_032",
+    "name": "Utveckling",
+    "description": "Tankar om att växa, våga lämna det trygga och bli mer av sig själv."
+  },
+  {
+    "id": "cat_033",
+    "name": "Personlig utveckling",
+    "description": "Vägledning för att bygga karaktär, vanor och varaktig självrespekt."
+  },
+  {
+    "id": "cat_034",
+    "name": "Kreativitet",
+    "description": "Gnistor för fantasi, konstnärligt uttryck och eget tänkande."
+  },
+  {
+    "id": "cat_035",
+    "name": "Natur",
+    "description": "Reflektioner över årstider, himmel, älvar och jordens stilla visdom."
+  },
+  {
+    "id": "cat_036",
+    "name": "Hälsa",
+    "description": "Påminnelser om att ta hand om kroppen, vila djupt och värna livskraften."
+  },
+  {
+    "id": "cat_037",
+    "name": "Entreprenörskap",
+    "description": "Insikter om att bygga verksamheter, ta kloka risker och skapa värde."
+  },
+  {
+    "id": "cat_038",
+    "name": "Beslutsamhet",
+    "description": "Ord som hyllar uthållighet, viljestyrka och att inte ge upp för tidigt."
+  },
+  {
+    "id": "cat_039",
+    "name": "Livslärdomar",
+    "description": "Förtätade sanningar vunna genom erfarenhet, misstag och eftertanke."
+  },
+  {
+    "id": "cat_040",
+    "name": "Vänlighet",
+    "description": "Enkla påminnelser om medkänsla, varsamhet och generositet."
+  },
+  {
+    "id": "cat_041",
+    "name": "Förändring",
+    "description": "Reflektioner om förgänglighet, anpassning och att välkomna nya kapitel."
+  },
+  {
+    "id": "cat_042",
+    "name": "Sanning",
+    "description": "Citat som hedrar ärlighet, integritet och karaktärens klarhet."
+  }
+]
